@@ -1,12 +1,13 @@
-# Common original start: primary result interpretation
+# Common original start: finite results
 
 NON-CANONICAL / NO AUTHORITY. L1. Claim #2143.
 Package: PROMO-C-H3-COMMON-START-LINK-N.
 
 **Status: candidate-C for the finite computations in this report.**
 The separate statements in THEOREM.md remain **conditional candidate-T**.
-This draft interprets the committed primary output. It does not assert a
-completed comparison of the two scientific implementations or promotion.
+This report interprets the committed primary output. The separate post-run
+comparison records the extent of agreement with the alternate implementation.
+No scientific promotion follows.
 
 ## 1. Evidence and result
 
@@ -262,6 +263,9 @@ The first old-class failure is full127, absolute241. Actual `(0,0)` and
 values are respectively `(12,6,12,0)` and `(0,-6,12,-6)`; the opposite
 material rail changes correspondingly. B1 at `(7,2)` is recorded there.
 The crossed witness is `(0,0,0)` versus `(0,1,0)`, with the same values.
+The alternate records `(0,0,1)` as its first member instead; it has the same
+old feature. This is an equal-valued representative difference, not identical
+witness input tuples or a disagreement in the scientific failure.
 Old-class cardinalities are `0 -> 2` and `1 -> 1`; the witness records
 SPLIT and no collision. The old-bit-only representation is contaminated
 by later context. This witness does not show old-bit erasure.
@@ -335,9 +339,9 @@ The execution release preceded all four scientific starts. The committed
 and [RUN-RECEIPTS.json](https://github.com/mathorn1973/twist-j/blob/b1fdfc27f6d8131f15c6a7e8be05d4c2afb1f186/notes/C-H3-COMMON-START-LINK-N/RUN-RECEIPTS.json)
 record exit0, empty stderr and unchanged frozen sources for both programs
 on x86_64 and aarch64. Each program's two architectural outputs compare
-byte-identically. These are architecture reproductions. This draft has
-inspected primary scientific output only; cross-program scientific agreement
-remains for its separate comparison report. The authors belong to the same
+byte-identically. These are architecture reproductions. The interpretation
+above was authored from the primary output; the separate comparison report
+checks cross-program scientific agreement. The authors belong to the same
 coordinating session, not an external independent confirmation.
 
 The primary COMPLETE record counts 364130 native ticks with two-sided

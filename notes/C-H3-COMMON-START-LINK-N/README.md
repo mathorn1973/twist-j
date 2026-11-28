@@ -24,6 +24,11 @@ fails strict LOCAL32 and SUM32. The local receiver pair loses the donor
 distinction at full111. Crossed S6 already depends on the original q background
 at full110. These are finite negative results under the unchanged gates.
 
+The50 controls use a separately paid bank-material swap at full107. They are
+diagnostics, not50 additional native original-start histories. The inherited
+preparation is a supplied NON-CANONICAL premise, not an extension of public
+authority.
+
 | Gate | PASS | FAIL | NOT_RUN |
 |---|---:|---:|---:|
 | Local discriminator | 154 | 6 | 0 |
