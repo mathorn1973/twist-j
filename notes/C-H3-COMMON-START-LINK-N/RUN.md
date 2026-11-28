@@ -87,7 +87,8 @@ successful input reports without changing scientific logic or coverage.
 
 The unchanged public law `reproduce/h3-referenced-record/verify.py` has SHA-256
 `4553945d3bf32574ffd55de917859497e9644394f506aaf01ff9492adb8eeedd`.
-All arithmetic in the scientific programs is exact integer ring arithmetic.
+Native trajectories use exact integer ring arithmetic; the valuation audit
+additionally uses exact rational arithmetic, as preregistered.
 
 ## Commands and output custody
 
