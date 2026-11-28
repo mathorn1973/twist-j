@@ -30,8 +30,9 @@ Expected complete SHA-256:
 `ca5d289e41ac5db352daa43c551144439a0b0fe3faef0ad0c7922a4f24115904`.
 Expected complete byte count: `6633654`.
 
-The alternate's exact stdout retains the preregistered name `BREAK.txt` if its
-completed size is within the existing limit. RUN.md records the completed
-executions, architectural comparisons and custody checks when all are done.
+The alternate's exact stdout retains the preregistered name `BREAK.txt`:
+4,252,016 bytes, within the existing limit. RUN.md and RUN-RECEIPTS.json record
+all four completed executions, both direct architectural byte comparisons
+and custody checks. All passed; every scientific stderr was empty.
 The files in this note are unregistered incubation evidence. Ordinary
 repository CI does not run these scientific programs or promote their status.
