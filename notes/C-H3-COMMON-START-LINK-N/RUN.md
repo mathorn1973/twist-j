@@ -152,3 +152,17 @@ stdout is byte-identical for each program. The two different programs use
 different compound-state encodings and output schemas; their whole stdout or
 compound-state hashes are therefore not asserted equal to each other. The
 post-run comparison checks the frozen shared scientific meanings instead.
+
+## Public output readback
+
+The complete captured evidence and execution receipts were pushed at
+`3b344d4ed0fdabee3384cadc9e8089cd765d2cc9`. GitHub connector readback returned
+all16 directory entries with exact Git blob identities and sizes matching
+the committed local tree, including both primary parts, BREAK.txt and the
+manifest. A subsequent fresh public Git fetch reconstructed both streams
+from those public objects. Direct comparison with the retained architecture
+captures passed for every byte of both streams. The frozen execution
+checkout remained clean at its original joint source pin.
+
+Later commits add interpretation and post-run observational review only.
+They do not replace the captured outputs or the frozen scientific sources.
