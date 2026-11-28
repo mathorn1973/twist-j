@@ -900,6 +900,48 @@ def initial_summary(first, support, incoming):
             "compound_account": account_encoding(common)}
 
 
+def compact_contact_observations(rows):
+    """Lossless output-only encoding of the fixed contact-row structure.
+
+    `inputs` preserves row order. For each component, absence from
+    failed_inputs means pass, and absence from failure_witnesses means
+    failure=None. Each input belongs to exactly one receiver-cell profile
+    and one intervening-B profile. Overall row pass/fail is retained
+    separately. The computation and gate consumers keep their original rows.
+    """
+    inputs = tuple(row["input"] for row in rows)
+    names = tuple(rows[0]["components"]) if rows else ()
+    components = {}
+    for name in names:
+        failed = tuple(row["input"] for row in rows if not row["components"][name]["pass"])
+        witnesses = tuple({"input": row["input"], "failure": row["components"][name]["failure"]}
+                          for row in rows if row["components"][name]["failure"] is not None)
+        components[name] = {"checked": len(rows), "passed": len(rows) - len(failed),
+                            "failed_inputs": failed, "failure_witnesses": witnesses}
+    cells, events = {}, {}
+    for row in rows:
+        cells.setdefault(row["receiver_cells"], []).append(row["input"])
+        events.setdefault(row["all_B_108_110"], []).append(row["input"])
+    return {"encoding": "lossless contact profiles v1", "inputs": inputs,
+            "passed_inputs": tuple(row["input"] for row in rows if row["pass"]),
+            "failed_inputs": tuple(row["input"] for row in rows if not row["pass"]),
+            "components": components,
+            "receiver_cell_profiles": tuple({"inputs": keys, "receiver_cells": profile}
+                                              for profile, keys in cells.items()),
+            "intervening_B_profiles": tuple({"inputs": keys, "all_B_108_110": profile}
+                                              for profile, keys in events.items())}
+
+
+def compact_candidate_output(result):
+    out = dict(result)
+    for family in ("actual_contacts", "crossed_contacts"):
+        if family in result:
+            report = result[family]
+            out[family] = {key: value for key, value in report.items() if key != "inputs"}
+            out[family]["contact_observations"] = compact_contact_observations(report["inputs"])
+    return out
+
+
 def a_only(ref):
     support, incoming, _ = stock()
     first, setup, records, pool = {}, {}, {}, {}
@@ -947,7 +989,8 @@ def a_only(ref):
                                   for x, y, tag in h["events"][t] if x == 6)) for p, h in first.items())
     emit("BREAK A_ONLY", {"diagnostic_only": True, "stock": stock_summary(support, incoming),
                           "original_work_failure": original_failure, "bank_archive107_failure": bank_failure,
-                          "source_boundary_failure": source_failure, "inputs": contact_outputs,
+                          "source_boundary_failure": source_failure,
+                          "contact_observations": compact_contact_observations(contact_outputs),
                           "receiver_assumption": "none; no new g, receiver tag, or receiver target values",
                           "retention_observations": retained, "initial_states": initial_summary(first, support, incoming),
                           "states": tuple(state_summary(records, t, ACTUAL) for t in (107, 110, 142)),
@@ -1054,7 +1097,7 @@ def main():
             if verdict == "PASS" and selected[gate] is None:
                 selected[gate] = label
         result["audit"] = dict(AUDIT)
-        emit("BREAK LABEL", result)
+        emit("BREAK LABEL", compact_candidate_output(result))
         clear_caches()
     assert len(pretests) == 80
     a_only(ref)
