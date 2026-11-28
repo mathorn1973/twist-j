@@ -247,7 +247,7 @@ circuit is supplied by this table.
 
 Literal S6 also fails. For actual `(0,1)`, it changes at full111 from
 `(2,-4,-8,0)` to `(-4,-10,-11,0)`. For controlled `(0,0,1)`, it changes
-from `(-4,-10,-11,0)` to `(-6,-12,-12,0)`. The selected full142 feature
+from `(-4,-10,-11,0)` to `(-6,-12,-12,0)`. The selected full142 S6 feature
 groups happen to equal their full110 groups. Endpoint equality does not
 restore the failed requirement of equality at every intervening cut.
 
@@ -356,3 +356,27 @@ stream is unchanged and reconstructible. This is separate from the joint
 source-freeze chronology, which was satisfied for this experiment. It does
 not amend the frozen gates, repeat a scientific run, repair a predecessor's
 different protocol chronology, or promote this note to Canon.
+
+## 9. Completed cross-program observational comparison
+
+[COMPARISON.md](COMPARISON.md) and [COMPARISON.json](COMPARISON.json) record
+MATCH with zero mismatches across 375552 comparisons in56 named categories.
+These are comparisons of already printed data, not additional scientific
+trials. The post-run utility imports neither scientific implementation and
+does not compute another trajectory.
+
+It checks the complete160-label order, all shared gate decisions, supplied
+stock manifests and accounts, 1082 ordered field-family hashes, 38600
+per-input complete accounts, 38575 per-input active accounts, 81025 receiver
+cells, 23140 contact-event occurrences, 64352 retention-event occurrences,
+927 literal first-failure records and1545 class first-failure records.
+The field-family comparison is equality of the stored digests, not a
+reconstruction of full fields that were not printed.
+
+All154 differences of class-witness input representatives are explicitly
+preserved. They concern the crossed old-only split at127: cut, kind, class
+labels and full nested values agree. Different complete compound hashes are
+not compared because their declared encodings differ. Shared complete
+accounts are compared instead. Primary-only feature tables and some reserve
+inventories have no separately printed alternate counterpart; the comparison
+report lists those limits. No comparison count changes the candidate-C scope.

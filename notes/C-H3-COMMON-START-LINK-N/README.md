@@ -66,7 +66,8 @@ not prove the full finite trajectory or retention gates.
 - [EXPECTED.part-0001.txt](EXPECTED.part-0001.txt) followed immediately by
   [EXPECTED.part-0002.txt](EXPECTED.part-0002.txt): complete primary stdout.
 - [BREAK.txt](BREAK.txt): complete alternate stdout.
-- [compare_outputs.py](compare_outputs.py), [COMPARISON.json](COMPARISON.json):
+- [compare_outputs.py](compare_outputs.py), [COMPARISON.md](COMPARISON.md),
+  [COMPARISON.json](COMPARISON.json):
   post-run comparison of recorded observations, without rerunning trajectories.
 - [REVIEW.md](REVIEW.md): same-session static, custody and scope review.
 
