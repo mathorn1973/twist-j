@@ -166,3 +166,31 @@ checkout remained clean at its original joint source pin.
 
 Later commits add interpretation and post-run observational review only.
 They do not replace the captured outputs or the frozen scientific sources.
+
+## Post-run comparison and review
+
+The separate author committed compare_outputs.py and its reports in the Git
+handoff `4fd784757349662451116a5aac3eacfbeb3ff2ce`; their public integration
+is `79ee2066` in this branch's preserved history. The coordinator reviewed
+the complete comparison source and reproduced its JSON and Markdown reports
+byte for byte in a separate output directory. The result is MATCH: 375552
+comparisons in56 categories, zero mismatches and154 explicitly retained
+equal-valued witness-representative differences. No native trajectory was
+executed by this post-run comparison.
+
+The overview helper separately reviewed all615 lines of this utility and the
+committed reports. Its verdict was PASS for these specific pinned outputs.
+The numerical verdict and process exit depend on actual comparisons and
+structural checks fail closed. Its narrative paragraphs describe this fixed
+evidence pair; they are not a generic report generator for other datasets.
+The comparison is explicitly limited to printed shared observations and
+stored full-field digests, with different compound encodings excluded.
+
+REVIEW.md records the interface helper's separate manual review of frozen
+sources, custody, theorem scope, finite witnesses and publication safety.
+The coordinator reviewed both scientific sources, the theorem, all final
+interpretation text and the added comparison utility. The reviewed later
+documentation refinement identifies the returning full142 feature groups
+specifically as S6. Repository POLICY and CANON checks passed locally; the
+pull request's required two-architecture CI and aggregate check are separate
+repository checks, not executions of these unregistered note programs.
