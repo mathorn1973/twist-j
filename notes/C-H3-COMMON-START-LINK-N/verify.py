@@ -495,7 +495,8 @@ def contacts(data, starts, par, donor_post_c, diagnostic=False):
         for name in names:
             retain_first(first_losses, name, losses[name])
         failed = any(losses[n] is not None for n in required)
-        per_input.append(dict(input=key, passes=not failed, first_failures=losses))
+        if failed:
+            per_input.append(dict(input=key, passes=not failed, first_failures=losses))
         if failed and not diagnostic:
             break
     all_done = len(complete) == len(planned)
@@ -508,6 +509,7 @@ def contacts(data, starts, par, donor_post_c, diagnostic=False):
                   passes=all_done and not any(first_losses[n] for n in required),
                   components=components, computed_inputs=list(complete),
                   not_run_inputs=[k for k in planned if k not in complete],
+                  input_report_encoding='failed inputs only; every other computed input passed required components',
                   input_reports=per_input, receiver_cells=grouped_cells(records),
                   intervening_B_events=event_report(all_events),
                   full107=family_summary(starts, 1), full110=family_summary(complete, 0))
