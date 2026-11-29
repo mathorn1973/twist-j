@@ -183,7 +183,8 @@ def audit_a(domain, shifts):
     for integer in range(-16, 17):
         check(delta(scale(integer, ONE)) == scale((integer - integer * integer) // 2, ONE),
               "delta integer")
-    print("A norm_trace=81 anchors=3 integers=33")
+    print("A norm_trace=81 anchors=3 integers=33 delta_j=%s delta_J=%s delta_phi=%s" %
+          (delta(JROOT), delta(UNIT), delta(phi)))
 
 
 def audit_b(shifts):
@@ -256,13 +257,13 @@ def audit_c(domain):
     s = add(ONE, scale(2, t))
     check(sub(scale(4, t), power(t, 3)) == s, "relative determinant")
     check(mul(s, s) == scale(5, ONE), "determinant square")
-    basis = (ONE, t, JROOT, mul(t, JROOT))
+    basis = (ONE, JROOT, power(JROOT, 2), power(JROOT, 3))
     columns = [real_coordinates(read_pair(x)[0]) + real_coordinates(read_pair(x)[1])
                for x in basis]
     matrix = [[columns[column][row] for column in range(4)] for row in range(4)]
     det = determinant(matrix)
     check(abs(det) == 5, "integral index5")
-    print("C integral_determinant=%d" % det)
+    print("C integral_matrix=%s integral_determinant=%d" % (matrix, det))
     for modulus, expected in ((2, 16), (5, 125)):
         counts = Counter(tuple(residue(y, modulus) for y in read_pair(x))
                          for x in product(range(modulus), repeat=4))
@@ -363,7 +364,11 @@ def audit_d():
     print("D split_integer_checks=%d binary_vectors=%d nested=256 third_effect=64" %
           (integer_checks, vectors))
     print("D B_nonassociative=%s versus %s" % (left, right))
-    print("D no_residue_delta=(0,-1) iterated_delta2_of2=-1 ordinary_bit2=0")
+    print("D no_residue_delta=%s versus %s iterated_delta2_of2=%s ordinary_bit2=%d" %
+          (delta(ZERO), delta(scale(2, ONE)), delta(delta(scale(2, ONE))),
+           ((2 >> 2) & 1)))
+    print("D stationary_delta_j=%s cocycles=%s coboundaries=%s intrinsic_char2=0 lifted_divided_cross_at11=1" %
+          (delta(JROOT), cocycles, sorted(coboundaries)))
     print("D prime5_obstructions=4 ternary_carry=(0,1) delta23=%s delta32=%s" %
           (first, second))
 
