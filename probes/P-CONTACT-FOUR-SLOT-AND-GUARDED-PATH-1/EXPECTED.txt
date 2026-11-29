@@ -1,0 +1,13 @@
+P-CONTACT-FOUR-SLOT-AND-GUARDED-PATH-1
+four blocks=1 words=28 depth: 0=4 1=24
+four blocks=2 words=192 depth: 1=32 2=160
+four blocks=3 words=2688 depth: 1=64 2=704 3=1920
+four blocks=4 words=18432 depth: 2=512 3=5120 4=12800
+four distinct nonidentity=21340 inverse cancellations=4 frame/slot controls=4
+guarded five-slot canonical powered spheres 16 144 1152
+guarded paths sizes 2,3,4,5,6,17,41 witness/inverse=1365 odd-centered=1345 all-refused controls=1365
+witness itinerary totals admitted 3443 refused 2080
+41-slot round trip all 79 powers admitted and reversed, 2^79 terminal coefficient (1, 1, 1, 0)
+guarded local fifth/single-power/disjoint/nonreduced checks 20 80 384 4
+guarded chronological word/input/output/mask SHA256 d76022f92b6590a928dabc681a33199b1b9ff6b28fd2398d6989acc2b7b032ce
+completed sections=2 fired=0 NON-CANONICAL L1
