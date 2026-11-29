@@ -1255,3 +1255,8 @@ QUADRATIC-L5-NATIVE-WORD-COUNT	KERNEL-WEDGE-COUPLING	REQUIRES	The registered two
 QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-SOURCE-SYMMETRY	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
 QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
 QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-NATIVE-WORD-COUNT	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The admitted named contact supplies the exact linear map in the declared slot carrier.
+RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The total parity-guarded pair law supplies admission, integrality, reversal and fifth powers.
+C-H3-P7-QUINTIC-MATERIAL-READER-N	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The shared native law and exact accounts in its subsection specify the H3 step and conserved quantities used by the finite experiment.
+RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The admitted pair formula gives every parity-block numerator in the literal slot basis.
+RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT	RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION	REQUIRES	The parity-frame leading residue characterizes a bad transfer and supplies the rank-one top residue of the tail ending in its only half block.
