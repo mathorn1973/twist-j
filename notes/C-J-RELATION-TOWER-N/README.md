@@ -15,6 +15,12 @@ their actual runtime scope belong to RESULT.md and RUN.md. A same-session
 opposition program is not independent external confirmation. No mathematical
 priority is asserted for these formulations or their classical ingredients.
 
+Both frozen first-run programs completed all A-E domains with zero failures
+and zero undefined cases on Linux x86_64, CPython 3.12.14. Their observed
+fibre counts, four-correction delay distribution and complete 124-witness
+digest agree. [Exact comparison](RESULT.md) and [source/run custody](RUN.md)
+state the finite evidence and its limits.
+
 ## 1. Main results
 
 | Result | Exact scope | Proof |
@@ -23,6 +29,7 @@ priority is asserted for these formulations or their classical ingredients.
 | Norm fibres and trace-norm fibres have explicit finite sizes | Every precision n, with residue size q as specified | [NORM.md](NORM.md) |
 | Trace and norm at precision 2n-1 determine a conjugate orbit at precision n; 2n-2 does not suffice uniformly | Both quadratic stages, and the stated general unramified setting | [NORM.md](NORM.md) |
 | Two fixed linear reference readings recover the oriented element at precision n | The explicit trace pairing, not two isolated norm measurements | [NORM.md](NORM.md) |
+| The odd-s two-correction form is literally a norm in the lower two-adic layer of Q_2(zeta_5) | Q_2(sqrt(-3))=Q_2(sqrt(5)); no global identification | [NORM.md](NORM.md#11-the-two-correction-quadratic-form-in-this-tower) |
 | The anchors 0,1,J and phase/Galois covariance select one integral section of the 16 binary residue classes | O=Z[zeta_5], with the anchors included as assumptions | [DYNAMICS.md](DYNAMICS.md) |
 | The same scalar Collatz map and the same symmetries permit a free mixed coefficient 3-gamma | The explicit family F_gamma, gamma in Z | [DYNAMICS.md](DYNAMICS.md) |
 | Odd N common-deadline omissions have delay 0; N=2 has delays 1 or 2; every even N>=4 admits every positive delay | Actual positive original Collatz inputs, altered comparison trajectories | [DEADLINES.md](DEADLINES.md) |
@@ -190,6 +197,16 @@ all-precision argument, not a count of successful examples.
 The unbounded delay does not imply unbounded positive Collatz growth: the
 comparison orbit has been altered and may be negative. SIZE.md states the
 separate exact positive-growth fact and its entry cost.
+
+The two-correction expression has a more specific connection to the norm
+tower. Write s=2r+theta and u=3^r*m, so Q=z^2+3^theta*u^2. At theta=1,
+the local element beta=1+2omega in E satisfies beta^2=-3 and
+Q=N_(E/Q2)(z+u*beta). Its argument has exact valuation one, so its norm
+has valuation two. At theta=0 the Gaussian norm is ramified at two and
+gives valuation one for odd z,u. At five the former quadratic form is
+anisotropic and the latter splits. This is an exact local explanation of
+the same parity switch, with its global and ramified-ring limitations
+stated in NORM.md Section 11.
 
 ## 6. Evidence and custody map
 

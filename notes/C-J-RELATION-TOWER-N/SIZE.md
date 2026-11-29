@@ -49,7 +49,7 @@ corrections or negative comparison orbit are used in this statement.
 
 ### Sharp entry cost
 
-An integer has N initial odd Collatz steps exactly when
+A positive integer has N initial odd Collatz steps exactly when
 
 \[
 x_0\equiv-1\pmod{2^N}.
