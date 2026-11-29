@@ -1,0 +1,52 @@
+== part W1: the automaton against the exact denominator ==
+PASS  W1 all alternating block words up to three blocks: matrix, direction automaton and exact denominator agree  28848 words, top term dead in 1568
+PASS  W1 deep: 4000 random alternating block words up to 40 blocks: the same agreement  top term dead in 2192
+== part W2: cyclic words and the rotation that cuts the only cancelling pair ==
+PASS  W2 6000 random cyclic words: with no cancelling pair the word, and with exactly one the cut rotation, has denominator exactly 2^m  cancelling pairs per word [(0, 2765), (1, 1476), (2, 926), (3, 448), (4, 224), (5, 101), (6, 41), (7, 10), (8, 8), (9, 1)]; rotations tested 4241
+      words with two or more cancelling pairs: 1759; identity among them: 0; least depth per block 1 over 4 (pairs 4)
+== part W3: census of cancelling segments ==
+      r = 0: cancelling / all, by (first half, last half): A>D 1/1, D>A 1/1
+      r = 1: cancelling / all, by (first half, last half): B>B 4/16, C>C 4/16
+      r = 2: cancelling / all, by (first half, last half): A>B 64/256, B>A 64/256, B>C 12/256, C>B 12/256, C>D 64/256, D>C 64/256
+      r = 3: cancelling / all, by (first half, last half): A>A 1024/4096, A>C 192/4096, B>B 156/4096, B>D 192/4096, C>A 192/4096, C>C 156/4096, D>B 192/4096, D>D 1024/4096
+PASS  W3 r = 0: only A>D and D>A (the commuting pair); r = 1: only B (AC)^c B and C (BD)^b C with a balanced middle; r = 2: A f g B when g is balanced, B f g A when f is balanced, C f g D when f is balanced, D f g C when g is balanced, never A..D or D..A  
+== part W4: principal angles of the two parity planes for an odd number of slots ==
+PASS  W4 N = 3 to 13 odd: the matrix between the parity frames is unimodular and the characteristic polynomial of 4 P1 P2 P1 is q_N  N=3: [1, -1]; N=5: [1, -3, 1]; N=7: [1, -5, 6, -1]; N=9: [1, -7, 15, -10, 1]
+== data: how far the exact denominator falls below the number of blocks ==
+      cancelling pairs 0: (blocks minus depth, words) [(0, 1658)]
+      cancelling pairs 1: (blocks minus depth, words) [(1, 620), (2, 66), (3, 2)]
+      cancelling pairs 2: (blocks minus depth, words) [(2, 158), (3, 36), (4, 3)]
+      cancelling pairs 3: (blocks minus depth, words) [(3, 65), (4, 13)]
+      cancelling pairs 4: (blocks minus depth, words) [(4, 16), (5, 6)]
+      cancelling pairs 5: (blocks minus depth, words) [(5, 6)]
+== data: how many levels a single cancelling segment costs (segment taken as a word of r + 2 blocks; all exponents for r up to 3, half-block exponents 1 for r = 4) ==
+      r = 0, A>D: (levels lost, words) [(1, 16)]
+      r = 0, D>A: (levels lost, words) [(1, 16)]
+      r = 1, B>B: (levels lost, words) [(1, 64)]
+      r = 1, C>C: (levels lost, words) [(1, 64)]
+      r = 2, A>B: (levels lost, words) [(1, 1024)]
+      r = 2, B>A: (levels lost, words) [(1, 1024)]
+      r = 2, B>C: (levels lost, words) [(1, 192)]
+      r = 2, C>B: (levels lost, words) [(1, 192)]
+      r = 2, C>D: (levels lost, words) [(1, 1024)]
+      r = 2, D>C: (levels lost, words) [(1, 1024)]
+      r = 3, A>A: (levels lost, words) [(1, 16384)]
+      r = 3, A>C: (levels lost, words) [(1, 3072)]
+      r = 3, B>B: (levels lost, words) [(1, 2496)]
+      r = 3, B>D: (levels lost, words) [(1, 3072)]
+      r = 3, C>A: (levels lost, words) [(1, 3072)]
+      r = 3, C>C: (levels lost, words) [(1, 2496)]
+      r = 3, D>B: (levels lost, words) [(1, 3072)]
+      r = 3, D>D: (levels lost, words) [(1, 16384)]
+      r = 4, A>B: (levels lost, words) [(1, 2496)]
+      r = 4, A>D: (levels lost, words) [(1, 3072)]
+      r = 4, B>A: (levels lost, words) [(1, 2496)]
+      r = 4, B>C: (levels lost, words) [(1, 6412)]
+      r = 4, C>B: (levels lost, words) [(1, 6412)]
+      r = 4, C>D: (levels lost, words) [(1, 2496)]
+      r = 4, D>A: (levels lost, words) [(1, 3072)]
+      r = 4, D>C: (levels lost, words) [(1, 2496)]
+PASS  the commuting pair and the balanced diamonds lose exactly one level  
+      all segments counted: 83640; levels lost, over all of them: [1]
+
+FAILS 0
