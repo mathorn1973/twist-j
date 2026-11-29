@@ -375,19 +375,19 @@ class ArchitectureMapReportTests(unittest.TestCase):
 
     def test_current_counts_match_the_public_summary(self) -> None:
         # audit(ROOT) reads this checkout, not the historical v10 map note.
-        # v117 adds four L1 theorems and one finite H3 computation.
-        self.assertEqual(self.report.claims, 639)
+        # v118 adds the reviewed L1 declarations.
+        self.assertEqual(self.report.claims, 645)
         self.assertEqual(
             self.report.status_counts,
-            {"C": 50, "D": 62, "F": 19, "H": 2, "O": 23, "T": 483},
+            {"C": 51, "D": 62, "F": 19, "H": 2, "O": 23, "T": 488},
         )
         self.assertEqual(
             self.report.evidence_counts,
             {
-                "none": 203,
+                "none": 208,
                 "one-architecture": 9,
                 "recorded-audit": 31,
-                "two-architecture": 396,
+                "two-architecture": 397,
             },
         )
         self.assertFalse(self.report.count_mismatches)
@@ -397,7 +397,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
         self.assertEqual(
             len(self.report.transitive_architecture_dependents), 392
         )
-        self.assertEqual(len(self.report.dependency_terminals), 94)
+        self.assertEqual(len(self.report.dependency_terminals), 95)
         # v95 adds ten inline theorems (architecture_requirement=none).
         # Their declared premise edges add four terminals and no path to
         # DEF-ARCHITECTURE; this is a graph fact, not physical independence.

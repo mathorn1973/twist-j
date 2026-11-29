@@ -1,6 +1,6 @@
-# TWIST-J Public Canon v117
+# TWIST-J Public Canon v118
 
-**Release identity.** Public Canon v117. Normative authority and activation
+**Release identity.** Public Canon v118. Normative authority and activation
 state are declared exclusively by [STATUS.md](../STATUS.md). An identical
 tree on any other ref is a release candidate, not a second authority.
 
@@ -14688,6 +14688,260 @@ The proof is analytical. The exact supplementary audit is
 [relative-contact](../reproduce/relative-contact/README.md); its finite
 cases audit these identities without replacing the universal argument.
 
+### RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP [T]
+
+Let $O=\mathbb Z[j]$, where $\Phi_5(j)=0$, and put $\rho=j^2$. The order of $2$ modulo $5$ is four, so $\Phi_5$ has irreducible separable reduction modulo $2$. Thus $K_2=\mathbb Q_2(j)$ is unramified of degree four, $2$ is a uniformizer, and $k=O/2O=\mathbb F_{16}$. The residue $r$ of $\rho$ has order five. Use $v_2(2)=1$ and $v_2(0)=+\infty$. On the pair $e=\{u,v\}$ put $b_e=\mathbf e_u-\mathbf e_v$, where $\mathbf e_u$ is the $u$th standard slot vector. The linear extension of the admitted contact and its powers are
+
+$$T_e^s=I+\frac{\rho^s-1}{2}b_e b_e^t.$$
+
+They fix the pair sum and rotate the difference by $\rho^s$.
+
+The end contacts $T_{12},T_{34}$ generate $C_5\times C_5$, acting independently on their two pair differences. The middle contact $T_{23}$ has order five. On the sum-zero subspace over $K_2$ take the ordered basis
+
+$$E=(1,1,-1,-1),\quad F=(1,-1,1,-1),\quad G=(1,-1,-1,1).$$
+
+For exponents modulo five put $U_{a,c}=T_{12}^aT_{34}^c$ and $V_b=T_{23}^b$. Applying the pair formula to these basis vectors gives
+
+$$
+U_{a,c}=\begin{pmatrix}1&0&0\\0&(\rho^a+\rho^c)/2&(\rho^a-\rho^c)/2\\0&(\rho^a-\rho^c)/2&(\rho^a+\rho^c)/2\end{pmatrix},\qquad
+V_b=\begin{pmatrix}(1+\rho^b)/2&(1-\rho^b)/2&0\$1-\rho^b)/2&(1+\rho^b)/2&0\\0&0&1\end{pmatrix}.
+$$
+
+In the free-product normal form, a nonempty word $W$ alternates nonidentity end-factor and middle-factor syllables. Either factor may occur first or last. Let $d$ count all $V_b$ and all $U_{a,c}$ with $a\ne c$. Multiply exactly those syllables by two. With $p=(1,1,0)^t$ and $q=(0,1,1)^t$, their reductions are
+
+$$\overline{2V_b}=(1+r^b)pp^t,\qquad \overline{2U_{a,c}}=(r^a+r^c)qq^t.$$
+
+Both coefficients are nonzero. The remaining syllables are $S_a=U_{a,a}=\operatorname{diag}(1,\rho^a,\rho^a)$ with $a\ne0$. In a product of the reduced factors the internal contractions are $p^tq=q^tp=1$ or $p^t\overline{S_a}p=1+r^a\ne0$. Indeed, every two end-factor syllables are separated by a middle factor, and consecutive middle factors in the list of rank-one matrices are separated in the original word by one $S_a$. A diagonal at an endpoint is invertible. Thus $2^d W$ is integral in this basis and has nonzero reduction. This also holds for a lone diagonal or the empty word. In particular,
+
+$$-\min_{i,j}v_2(W_{ij})=d.$$
+
+Any word containing a middle syllable has $d>0$. A lone nonidentity end syllable acts nontrivially on at least one pair difference. Hence the linear group is $(C_5\times C_5)*C_5$, both over $\mathbb Q(j)$ and over $K_2$. The denominator formula refers to the stated three-vector basis. For example $U_{1,1}$ is integral in this basis and has an entry $(1-\rho)/2$ in the ordinary slot basis.
+
+[Finite matrix and guarded-word audit](../probes/P-CONTACT-FOUR-SLOT-AND-GUARDED-PATH-1/RESULT.md)
+
+### RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP [T]
+
+Let $O=\mathbb Z[j]$, with $j$ a primitive fifth root of unity, and let
+$\rho=j^2$. Write $k=O/2O=\mathbb F_{16}$, which is a field because
+the order of $2$ modulo $5$ is four, and let $r$ be the residue of $\rho$.
+For $e=\{u,v\}$ write $b_e=\mathbf e_u-\mathbf e_v$ using the
+standard slot vectors. The total integral gate $D_e$ applies
+$T_e=I+(\rho-1)b_e b_e^{\mathsf T}/2$ when $x_u-x_v\in2O$,
+and fixes all other inputs. On admitted inputs it rotates the pair
+difference by $\rho$ and fixes the pair sum. This preserves admission,
+so $D_e^s$ uses the same guard and the factor $\rho^s$.
+Disjoint gates commute and each gate has fifth power the identity.
+
+For every finite path of $n\ge2$ slots on the full carrier $O^n$, index edge $\{i,i+1\}$ by $i$. The presentation for its total gates is
+
+$$\langle d_1,\ldots,d_{n-1}\mid d_i^5=1,\ [d_i,d_j]=1\ \text{when }|i-j|>1\rangle.$$
+
+These relations give a homomorphism onto the generated group. To prove injectivity choose a shortest syllable spelling of any nonidentity abstract element and read it chronologically. Each power has exponent in $\{1,2,3,4\}$. Between consecutive occurrences of the same edge there is a different overlapping edge, since otherwise their powers can be commuted together and combined. The construction works for every nonempty spelling with this reduced-word property.
+
+Select its first edge $e$. Repeatedly select the first later syllable whose edge meets the current edge. By reducedness the new edge shares exactly one slot with its predecessor. Every skipped syllable before the next selection, or after the last, is disjoint from the current edge.
+
+Assign two distinct residues in $k$ to the two parts of the path by slot parity. For example, take $1,j$. Initially give each slot outside the first edge its assigned residue and give both endpoints of the first edge one common residue. When the next selected edge is $\{b,c\}$ and the current edge is $\{a,b\}$, prescribe the assigned residue of $c$ for both current outputs. All intervening disjoint edges then reject, since their endpoints have opposite assigned residues. The next selected edge admits. The departing slot $a$ retains its assigned residue because $a$ and $c$ have the same parity. This restores the invariant for all slots outside the new edge. At the last selected contact prescribe a common output residue different from the initial residue at one endpoint. Subsequent syllables are disjoint and reject, so that endpoint witnesses a displacement.
+
+These prescriptions can all be met by adjusting just the initial integral input. After $h$ selected syllables let $M_h=T_{e_h}^{s_h}\cdots T_{e_1}^{s_1}$ on the prescribed branch. Each $2T_e^s$ reduces to $(r^s-1)\bar b_e\bar b_e^t$. Consecutive distinct overlapping edges have $\bar b_f^t\bar b_e=1$, so
+
+$$\overline{2^h M_h}=\left(\prod_{i=1}^h(r^{s_i}-1)\right)\bar b_{e_h}\bar b_{e_1}^t.$$
+
+Start with integral lifts of the specified initial residues. At stage $h$ change this input by $2^h z$ with $z\in O^n$. At every earlier cut with $a<h$ admitted syllables the change is in $2^{h-a}O^n$. Induction preserves all earlier residues and guard decisions, including admission at stage $h$. Immediately after that gate the displayed rank-one matrix can change its common residue by any element of $k$, while every other residue stays fixed. Its scalar prefactor is nonzero and $\bar b_{e_1}^t\bar z$ ranges over $k$ by varying one coordinate. This realizes the next prescription. Iteration gives one integral input with the required terminal displacement, proving injectivity.
+
+The full-carrier statement includes even $n$. For odd $n$ it also holds on integral inputs of sum zero. Given a witness $x$ of total $S$, prepare $y_i=nx_i-S$. This has sum zero. Odd scaling and common translation commute with each guarded gate, so the displacement at $y$ is $n$ times the displacement at $x$.
+
+[Finite matrix and guarded-word audit](../probes/P-CONTACT-FOUR-SLOT-AND-GUARDED-PATH-1/RESULT.md)
+
+### RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION [T]
+
+Let $j$ be a primitive fifth root of unity, $O=\mathbb Z[j]$, and $R=\mathbb Z_2[j]$. Use cyclotomic conjugation $\bar j=j^{-1}$ and the standard Hermitian form on $N$ labelled slots. For $N\ge1$ put
+
+$$
+\Gamma_N=\{g\in\operatorname{GL}_N(O[1/2]):g^\dagger g=I,\ g\mathbf1=\mathbf1,\ g\equiv I\pmod{1-j}\}.
+$$
+
+For two distinct slots $r,s$ let $R_{rs}(u)$ fix the other slots and act on the pair by the matrix with diagonal $(1+u)/2$ and off-diagonal $(1-u)/2$. For $g\in\Gamma_N$, $2g\in M_N(O)$ holds exactly when $g$ is a product of $R_{rs}(j^k)$ with $k\in\{1,2,3,4\}$ on pairwise disjoint unordered pairs. The product and its phases are unique up to order. The number of such matrices is
+
+$$
+c_N=\sum_{m=0}^{\lfloor N/2\rfloor}\frac{N!}{(N-2m)!2^m m!}\,4^m,\qquad
+c_0=c_1=1,\qquad c_N=c_{N-1}+4(N-1)c_{N-2}\quad(N\ge2).
+$$
+
+For a matching $M$ let $\Lambda_M=\{x\in R^N:x_r\equiv x_s\pmod{2R}\text{ for }\{r,s\}\in M\}$. Then
+
+$$
+\{g\in\Gamma_N:g\Lambda_M\subseteq R^N\}
+=\operatorname{Stab}_{\Gamma_N}(\Lambda_M)
+=\prod_{\{r,s\}\in M}\langle R_{rs}(j)\rangle\cong C_5^{|M|}.
+$$
+
+If $M\ne M'$, the transporter $\{g\in\Gamma_N:g\Lambda_M=\Lambda_{M'}\}$ is empty.
+
+**Proof.** Write $A=2g$. Every column has Hermitian norm $4$. Also $g^\dagger\mathbf1=\mathbf1$ follows by applying $g^\dagger$ to $g\mathbf1=\mathbf1$, so each column of $A$ sums to $2$. If $z=\sum_{a=0}^4 b_a j^a$ with $b_a\in\mathbb Z$, then
+
+$$
+Q(z)=\operatorname{Tr}_{\mathbb Q(j)/\mathbb Q}(z\bar z)
+=5\sum_a b_a^2-\left(\sum_a b_a\right)^2
+=\sum_{a<b}(b_a-b_b)^2 .
+$$
+
+The identity uses $\operatorname{Tr}(1)=4$ and $\operatorname{Tr}(j^k)=-1$ for $k\ne0\bmod 5$. The coefficient vector is defined up to an integral multiple of the all-ones vector. Reduction modulo $1-j$ sends $j$ to $1$ and identifies $O/(1-j)$ with $\mathbb F_5$. Since $2$ is invertible there, it also defines the congruence on $O[1/2]$. A residue-$2$ entry has a unique representative with coefficient sum $2$. Its squared coefficient sum is even, is at least $2$, and is at most $4$ when $Q\le16$. Thus its trace is $6$ or $16$, and trace $6$ gives exactly two $+1$ coefficients. A nonzero residue-$0$ entry has a unique representative of coefficient sum zero and squared sum at least $2$. Thus $Q\ge10$, with equality exactly for one $+1$ and one $-1$.
+
+A column has trace budget $16$, diagonal residue $2$ and off-diagonal residue $0$. A diagonal of trace $16$ uses the whole budget and must be $2$, by the column sum. A diagonal of trace $6$ forces one off-diagonal of trace $10$. In the five-coefficient representation the sum of these two entries already has coefficient sum $2$, so equality with $2$ holds coefficient by coefficient against $(2,0,0,0,0)$. The single negative coefficient must cancel one positive coefficient at its own index, and the two remaining positive indices are both $0$. The diagonal has distinct positive indices and the off-diagonal has distinct positive and negative indices. Hence for some $k\ne0\bmod5$ the diagonal is $1+j^k$ and the off-diagonal is $1-j^k$.
+
+Two nonzero supports meeting in a single slot have nonzero inner product. A column supported on $\{r,s\}$ therefore forces the other column indexed by that pair to have the same support. If their phases are $u,v$, their inner product, taking conjugation in the second argument, is $(1+u)(1-\bar v)+(1-u)(1+\bar v)=2(1-u\bar v)$, so $u=v$. This gives a matching and uniquely determines each phase. Conversely each block acts by $1,u$ on the orthogonal pair sum and difference lines, has inverse with phase $u^{-1}$, fixes $\mathbf1$, reduces to the identity modulo $1-j$, and becomes integral after multiplication by $2$. Disjoint blocks commute. Counting unordered labelled matchings and the four phase choices per pair gives the sum. The recurrence distinguishes whether the last slot is unmatched or has one of $N-1$ partners and one of four phases.
+
+For the local assertion, $2R^N\subseteq\Lambda_M$, so $g\Lambda_M\subseteq R^N$ forces $2g\in M_N(R)$. In the common basis $1,j,j^2,j^3$, the intersection $R\cap O[1/2]$ is $O$ because $\mathbb Z_2\cap\mathbb Z[1/2]=\mathbb Z$. This gives the global hypothesis on $2g$. The order of $2$ modulo $5$ is four, so $R/2R\cong\mathbb F_{16}$ and each $j^k$ with $1\le k\le4$ has residue distinct from $1$. If the block on $\{r,s\}$ occurs, then on this pair the image is $x_r+(j^k-1)(x_r-x_s)/2$ and $x_s-(j^k-1)(x_r-x_s)/2$. Both coordinates are integral exactly when $x_r\equiv x_s\pmod{2R}$. When this holds their difference is $j^k(x_r-x_s)$, which preserves the congruence. For a pair outside $M$, take an integral vector equal to one on the $M$-block containing $r$ and zero elsewhere, where an unmatched slot makes a singleton block. This vector lies in $\Lambda_M$ and violates the congruence for $\{r,s\}$, so a rotation on that pair cannot occur under the inclusion. Conversely blocks on $M$ preserve the lattice, and the inverse acts by the inverse phases, giving equality. The same test vectors show that two slots are congruent for every vector in $\Lambda_M$ exactly when they form a pair in $M$. Thus distinct matchings give distinct lattices. A transporter would imply inclusion into $R^N$, hence would preserve its source lattice, proving the last claim.
+
+The denominator bound is in the ordinary slot basis. The local statements
+use the global group $\Gamma_N$ acting at $2$. The classification applies to
+all finite sizes and all labelled disjoint pairs.
+
+[Exact public census](https://github.com/mathorn1973/twist-j/blob/a69e50cd04d298aace0c6dce1e6c273a270d8038/probes/P-CONTACT-DENOMINATOR-TWO-1/EXPECTED.txt)
+
+### RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION [T]
+
+Write $O=\mathbf Z[j]$ with $j$ a primitive fifth root of unity, $\rho=j^2$, $k=O/2O$, and $r=\bar\rho$. Here $k\simeq\mathbf F_{16}$: the order of two modulo five is four. The four simple roots on five literal slots are $b_i=e_i-e_{i+1}$, in order $A,B,C,D$. The linear action of an edge power is
+$$
+T_i^a=I+\frac{\rho^a-1}{2}b_i b_i^{\mathsf T}.
+$$
+It is the identity at $a=0$ and multiplies the edge root by $\rho^a$. Denote the ordered root frames $(b_A,b_C)$, $(b_B,b_D)$ by $U_E,U_F$. A block uses one parity and a pair of exponents in $\{0,1,2,3,4\}^2\setminus\{(0,0)\}$. It is full when both exponents are nonzero and half otherwise. Words apply their blocks in the printed order, using alternating parities.
+
+For an $m$-block word with $m\ge1$, denoted $w$, let $P(w)$ be the matrix of its linear action and $d(w)$ the least nonnegative $d$ with $2^dP(w)$ integral. With $D_\ell=\operatorname{diag}(r^{a_\ell}-1,r^{b_\ell}-1)$, and $L=\left(\begin{smallmatrix}1&0\\1&1\end{smallmatrix}\right)$, define
+$$
+K(w)=D_m M_m D_{m-1}\cdots M_2 D_1,\qquad
+ M_\ell=\begin{cases} L & \text{incoming block has parity }E,\\
+ L^{\mathsf T}&\text{incoming block has parity }F.
+ \end{cases}
+$$
+The term at $2^{-m}$ survives, equivalently $d(w)=m$, exactly when $K(w)\ne0$.
+
+#### Proof of the leading-direction criterion
+
+Same-parity roots are orthogonal and have squared norm two. For a block of parity $s$, its numerator is $2I+U_s\operatorname{diag}(\rho^a-1,\rho^b-1)U_s^{\mathsf T}$. The mixed Gram matrix $U_E^{\mathsf T}U_F=-L$, with its transpose for the other orientation. Signs disappear modulo two. Multiplying the block numerators therefore gives
+$$
+\overline{2^mP(w)}=\bar U_{s_m}K(w)\bar U_{s_1}^{\mathsf T}.
+$$
+Each frame has independent columns modulo two, since it consists of nonzero roots on disjoint slot pairs. Its transpose is consequently onto the two-dimensional coordinate space. The outside factors therefore preserve the rank of $K(w)$. Common divisibility by two of the full numerator is equivalent to $K(w)=0$.
+
+The block diagonal matrices of full blocks and both mixed Gram matrices are invertible over $k$. On a nonempty all-full prefix the leading operator has rank two. At the first half block it has rank one and its image is exactly the selected coordinate axis, independently of the preceding full blocks. A half block has a one-dimensional kernel and can kill some inputs even while the operator is nonzero.
+
+Once rank one has been reached, use its image direction $z=y/x$ in the current block frame, with $z=\infty$ for $x=0$. Write $t_a=r^a-1$. The two full block updates, with the projective values at poles, are
+$$
+ z\mapsto (t_b/t_a)(1+z) \quad(E),\qquad
+ z\mapsto (t_b/t_a)z/(1+z)\quad(F).
+$$
+A half block kills exactly the following incoming directions:
+$$
+ A:\infty,\qquad C:1,\qquad B:1,\qquad D:0.
+$$
+Otherwise it sets the outgoing axis to $0$ for $A,B$, or $\infty$ for $C,D$. These formulas are the coordinate outputs of $D_\ell M_\ell$. Zero rank is absorbing at this leading level. The all-full case stays at rank two throughout.
+
+#### Cyclic obstruction
+
+A transfer runs from a half block through the intervening full blocks to the next half block. The initial half selects an axis. The intervening maps are invertible. The terminal half applies a linear functional and selects its own axis. The intervening scalar is zero exactly for a bad transfer. Equivalently, writing the rank-one factors as $u_i v_i^{\mathsf T}$, the scalars are of the form $v_{i+1}^{\mathsf T} F_i u_i$ with $F_i$ the intervening matrix product. A linear word's first and last full sections are invertible on its two-dimensional leading coordinates. Its leading product vanishes exactly when some internal half-to-half scalar is zero. When a bad transfer is tested in isolation this decides loss of the highest possible level. It gives no formula for the exact loss at lower levels, where the surrounding context can matter.
+
+A cyclically alternating word is an even nonempty alternating word whose first and last blocks are in opposite parities. With at least two half blocks count transfers in oriented cyclic order, including wraparound. With zero or one half block set the count to zero and use the linear argument directly. For count zero the original word has depth $m$. For count one cut immediately before the receiving half of the unique bad transfer. This makes the bad transfer the wraparound transfer, and all internal transfers of the rotation are good, so the rotation has depth $m$. Every cyclic rotation of an invertible block product gives a conjugate product. Consequently the original word is nonidentity. The obstruction asserts a necessary condition for cyclically alternating identities. The commutator $A D A^4 D^4$ has four bad transfers and is already trivial under the disjoint-edge commutations. The obstruction leaves the case of two or more bad transfers undecided in general. The full five-slot linear presentation remains open.
+
+#### Context affects the exact denominator loss
+
+A finite counterexample to a fixed loss per bad transfer is the following
+chronological block word. A triple $(s,a,b)$ uses parity $E$ for $s=0$
+and $F$ for $s=1$, with exponents given in that frame's order.
+
+~~~text
+(1,2,2) (0,1,1) (1,2,2) (0,2,2) (1,1,0) (0,1,1)
+(1,1,1) (0,2,2) (1,4,4) (0,3,3) (1,1,1) (0,3,3)
+(1,1,1) (0,3,3) (1,4,4) (0,3,3) (1,0,4) (0,3,3)
+(1,1,1) (0,1,0) (1,2,2) (0,1,1)
+~~~
+
+The sole bad linear transfer connects blocks 4 and 16, counted from zero.
+For an exact depth check, start with $N_0=I$ and multiply $N_i$ on the
+left by the integral block numerator $2I+U_s
+\operatorname{diag}(\rho^a-1,\rho^b-1)U_s^{\mathsf T}$ at each step.
+In the basis $(1,j,j^2,j^3)$, the minimum coefficient valuation of the
+whole numerator is 2. Restarting at the identity for the inclusive
+interval 4 through 16 gives minimum valuation 1. Thus the 22-block word
+has depth 20, and the 13-block interval in isolation has depth 12.
+[Exact public output and contextual witness](https://github.com/mathorn1973/twist-j/blob/0ee23a42c771d8a40f4a12a5a00b888adf838ec0/probes/P-CONTACT-FIVE-LEADING-DIRECTION-1/EXPECTED.txt)
+
+#### Global and local fields of the odd-chain spectrum
+
+For an odd chain of $N=2s+1$ slots the corresponding mixed Gram matrix up to sign is the unit lower bidiagonal $s\times s$ matrix $L_s$. Let $P_E,P_F$ be the orthogonal projectors onto the two parity root spans for the standard dot product. On the first root span the operator $4P_E P_F P_E$ has matrix $L_sL_s^{\mathsf T}$, since the root frame in each parity is orthogonal with norm squared two. Its eigenvalues are $4\cos^2(k\pi/N)=2+\zeta_N^k+\zeta_N^{-k}$, $1\le k\le s$. Indeed the unsigned adjacency matrix of the path of $2s$ roots is the block matrix with off-diagonal blocks $L_s,L_s^{\mathsf T}$. Its sine eigenvectors give eigenvalues $2\cos(k\pi/N)$, whose opposite pairs yield the displayed squares. The $s$ squared values are distinct because $0<k\pi/N<\pi/2$ on this range. For odd $N\ge7$ the primitive real trace has degree $\varphi(N)/2>2$, so the global spectrum cannot lie in the real quadratic subfield of $\mathbf Q(j)$. This global reasoning cannot imply local exclusion. The public argument records splitting at $N=15$. The eigenvalue formula
+also yields the following algebraic classification for every odd $N\ge3$.
+
+Let $K_2=\mathbf Q_2(j)$, the unramified quartic field, and let $\zeta$
+have order $N$. The odd-order roots of unity lift uniquely from the
+residue field in a finite unramified extension containing $K_2$ and
+$\zeta$. Arithmetic Frobenius sends $\zeta$ to $\zeta^2$.
+An element of this extension belongs to $K_2$ exactly when the fourth
+power of Frobenius fixes it. If the first eigenvalue lies in $K_2$, the
+primitive trace $t=\zeta+\zeta^{-1}$ is fixed. Hence $\zeta^{16}$
+is one of the two roots $\zeta,\zeta^{-1}$ of $X^2-tX+1$.
+Conversely, if $\zeta^{16}=\zeta$ or $\zeta^{16}=\zeta^{-1}$, the
+same Frobenius power fixes each $\zeta^k+\zeta^{-k}$.
+It follows that every eigenvalue lies in $K_2$ exactly when $N$
+divides 15 or 17, giving $N=3,5,15,17$ in the stated range.
+At $N=17$ the fourth Frobenius power inverts the primitive root.
+The traces lie in $K_2$, while the primitive root does not. The
+distinct eigenvalues in each split case give algebraic eigenspaces over
+$K_2$. This conclusion concerns algebraic splitting alone.
+
+### RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT [T]
+
+Use the linear contact on five labelled slots over $O[1/2]$, with
+$O=\mathbb Z[j]$, and the alternating parity blocks of
+RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION. A half block acts on
+one edge with a nonzero power. A full block acts on both edges of
+its parity with nonzero powers. Take an isolated word consisting
+chronologically of an initial half block, $r\ge0$ full blocks
+and a terminal half block, with $m=r+2$ blocks. If its single
+half-to-half transfer is good, its exact dyadic denominator depth
+in the ordinary slot basis is $m$. If the transfer is bad, the
+depth is $m-1$.
+
+The leading-residue criterion decides exactly whether the depth
+is $m$. To bound the loss, put $k=O/2O=\mathbb F_{16}$, and let
+$b_e$ be the root of the initial half block. Its linear action
+fixes every $x\in O^5$ with $b_e^{\mathsf T}x=0$. Write $Q$ for
+the product of the remaining $m-1$ blocks, and $U$ for the
+two-root frame of the first block of that tail. The top residue
+of $Q$, at scale $2^{m-1}$, factors through
+$\bar U^{\mathsf T}$. The intervening parity transitions and
+full diagonals are invertible over $k$, and the terminal half
+has rank one. Thus the map following $\bar U^{\mathsf T}$
+has rank one. This also holds for $r=0$, when $Q$ is a single
+half block.
+
+The two roots in $U$ are in the opposite parity from $b_e$.
+Modulo two, all four path roots are independent. Indeed a linear
+relation first forces the coefficient at the first edge to vanish
+by its leaf coordinate, and each next slot forces the next
+coefficient to vanish. The three rows given by $b_e^{\mathsf T}$
+and $U^{\mathsf T}$ are therefore independent over $k$.
+Consequently $\bar U^{\mathsf T}$ maps
+$\ker\bar b_e^{\mathsf T}$ onto $k^2$.
+Choose a residue in this kernel on which the top residue of $Q$
+is nonzero. It lifts to a literal $x\in O^5$ with exact equality
+at the two endpoints of $e$, by using the same integral
+representative for their common residue. The initial half fixes
+$x$. Thus applying the full isolated word to $x$ produces the
+same output as $Q$, whose scaled output at level $m-1$ is
+nonzero modulo two. The full word has depth at least $m-1$.
+Together the two bounds give the two asserted values.
+
+The separate finite audit covers $0\le r\le4$, with endpoint
+powers fixed at one for $r=4$. The all-length conclusion follows
+from the fixed-input argument above. The 22-block word in
+RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION has one bad linear
+transfer and loses two levels, while its isolated 13-block
+interval loses one. It disproves a global rule that subtracts one
+level for each bad linear transfer in an arbitrary word. The
+five-slot linear presentation remains open.
+
+[Original census and exact replay](../probes/P-CONTACT-FIVE-ISOLATED-SEGMENT-1/EXPECTED.txt)
+
 ### Reciprocal relative contact with full-account funding
 
 Let O=Z[j], Phi_5(j)=0, conjugation j->j^4, rho=j^2,
@@ -18656,6 +18910,64 @@ The reader preserves signed calls and enforces the veto by construction.
 Complete correctness on intact and exchanged presentations implies zero
 wrong additions in those arms. This is finite L1 orientation decoding for
 this station and these rosters. Q9 remains open.
+
+### C-H3-P7-QUINTIC-MATERIAL-READER-N [C]
+
+On the native $8\times6$ H3 torus at L1, start at full tick 0 with
+the even matching. The fixed 94-word receiver costs $Q=82523$.
+The two reserved material slots $r_0(0,0),r_0(0,1)$ receive
+$(\phi-\beta\rho^n,\phi+\beta\rho^n)$ in both orders, with
+$\rho=j^2$, $\phi=-j^2-j^3$, $0\le n<5$, and
+$\beta\in\{1,1+7j,1+7j^{-1}\}$. The external mark $\chi_7$
+is the 480th power of the source product modulo 7. H3 evolves
+the literal field and matching. The mark is used to score the output.
+
+In the 30 specified fields, native C transport and B collision give
+a trigger at $(7,3)$ and capture at $(6,3)$. At full16 the
+ordered material rails at $(6,3)$ are $(w,-w)$.
+The four action ports $(t,x,y)$ are $(17,6,2),(18,6,1),(19,6,0),
+(20,6,5)$, in that order. They have common incoming CLK and CORR
+across all 30 fields. The words use the basis $(1,j,j^2,j^3)$.
+Tags 0, 1 and 2 are quiet, B1 and B2.
+
+| $n$ | $\chi_7$ | $w$ | Action tags |
+| ---: | --- | --- | --- |
+| 0 | $1$ | $(8,-8,0,-8)$ | 0200 |
+| 1 | $j^4$ | $(16,8,8,0)$ | 0000 |
+| 2 | $j^2$ | $(16,0,8,8)$ | 2000 |
+| 3 | $j^3$ | $(24,0,8,0)$ | 0010 |
+| 4 | $j$ | $(16,0,16,0)$ | 0001 |
+
+The source prices 10 and 192 give total prices 82533 and 82715.
+The ordered host/donor comparisons at full16 exhaust the two
+within-account blocks, including diagonals, with $10^2+20^2=500$
+comparisons. Each funded substitution puts the donor pair into the
+register and the displaced host pair into a compensating material pair.
+It preserves the host's two linear sums, Hermitian account, scalar
+account, every material column sum and all radiation at the cut.
+All ten payment slots lie outside the 106-slot union of the four
+action ports' backward input cones. At all four ports, the funded and
+register-only comparisons reproduce the donor's full pre- and
+post-B quartets and its tags. The payment-only comparisons reproduce
+the corresponding host values. The natural and intervention trajectories
+reverse to their entire starting fields and matchings, with the stored
+C cuts recovered and B1 and B2 interchanged in reverse. Source removal
+gives no B event through tick 20, blank material
+$\pm(16,0,0,0)$ and code 0000.
+
+For the ten prescribed $\beta=8$ preparations the ordered source
+residues and external marks persist, but the same receiver gives
+the blank material and code 0000 at the specified ports, with the
+same incoming radiation. In the original source order, $n=1$ and
+$n=4$ have equal initial slotwise Hermitian and absolute norms and
+equal complete ledgers at source $Q=262$ and total $Q=82785$.
+Their marks are $j^4$ and $j$. This is a counterexample to universal
+reading of integral representatives by this receiver at these cuts and
+ports. The positive statement covers the specified finite fields and
+funded interventions. The price is the recorded receiver cost. A price
+minimum and physical interpretation lie outside this finite claim.
+
+[Exact finite reproduction and fixed receiver](../probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/RESULT.md)
 
 ## 3. The kernel and the census
 
