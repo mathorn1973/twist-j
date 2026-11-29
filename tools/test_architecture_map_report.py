@@ -151,6 +151,8 @@ class ArchitectureMapReportTests(unittest.TestCase):
         renewal = "RELATIVE-CONTACT-RETAINED-BANK-CAPACITY"
         fixed_word = "RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY"
         owner = "RELATIVE-CONTACT-COMMON-APPARATUS-OPEN"
+        denominator = "RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION"
+        leading = "RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION"
         compiler = "RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER"
         apparatus = "RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS"
         obstruction = "RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION"
@@ -170,6 +172,11 @@ class ArchitectureMapReportTests(unittest.TestCase):
             compiler: {contact, "J-UNIT"},
             apparatus: {contact, compiler, "RELATIVE-CONTACT-FINITE-WORKBANK-REUSE"},
             obstruction: {contact},
+            "RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP": {contact},
+            "RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP": {contact},
+            denominator: set(),
+            leading: {contact},
+            "RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT": {leading},
         }
         # These supplied contact premises do not derive a native-U operation.
         # The optional Gram/archive notes have no new public claim rows.
@@ -182,7 +189,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
             self.assertEqual(normative[item]["layer"], "L1")
             self.assertNotIn(item, self.report.direct_architecture_requires)
             self.assertNotIn(item, self.report.transitive_architecture_dependents)
-            self.assertNotIn(item, self.report.dependency_terminals)
+            self.assertEqual(item in self.report.dependency_terminals, item == denominator)
             self.assertEqual(
                 registry[item]["status"], "T"
             )
@@ -226,6 +233,11 @@ class ArchitectureMapReportTests(unittest.TestCase):
             compiler: ("INLINE_CANON", "none"),
             apparatus: ("INLINE_CANON", "none"),
             obstruction: ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP": ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP": ("INLINE_CANON", "none"),
+            denominator: ("INLINE_CANON", "none"),
+            leading: ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT": ("INLINE_CANON", "none"),
         }
         for item, (kind, architecture_requirement) in expected_evidence.items():
             self.assertEqual(evidence[item]["evidence_kind"], kind)
@@ -375,19 +387,19 @@ class ArchitectureMapReportTests(unittest.TestCase):
 
     def test_current_counts_match_the_public_summary(self) -> None:
         # audit(ROOT) reads this checkout, not the historical v10 map note.
-        # v117 adds four L1 theorems and one finite H3 computation.
-        self.assertEqual(self.report.claims, 639)
+        # v118 adds the reviewed L1 declarations.
+        self.assertEqual(self.report.claims, 645)
         self.assertEqual(
             self.report.status_counts,
-            {"C": 50, "D": 62, "F": 19, "H": 2, "O": 23, "T": 483},
+            {"C": 51, "D": 62, "F": 19, "H": 2, "O": 23, "T": 488},
         )
         self.assertEqual(
             self.report.evidence_counts,
             {
-                "none": 203,
+                "none": 208,
                 "one-architecture": 9,
                 "recorded-audit": 31,
-                "two-architecture": 396,
+                "two-architecture": 397,
             },
         )
         self.assertFalse(self.report.count_mismatches)
@@ -397,7 +409,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
         self.assertEqual(
             len(self.report.transitive_architecture_dependents), 392
         )
-        self.assertEqual(len(self.report.dependency_terminals), 94)
+        self.assertEqual(len(self.report.dependency_terminals), 95)
         # v95 adds ten inline theorems (architecture_requirement=none).
         # Their declared premise edges add four terminals and no path to
         # DEF-ARCHITECTURE; this is a graph fact, not physical independence.
