@@ -170,6 +170,13 @@ this fact with Theorem 4 identifies O/l^n O with W_n(O/lO), with those
 transported operations. The elementary set-bijection proof above does not
 depend on adopting this classical interpretation.
 
+For n>1 no change of coordinates makes addition componentwise on
+(O/lO)^n: its componentwise additive group has exponent l, whereas the
+additive class of 1 in O/l^nO has order l^n. The carried extension law
+therefore contains structure that is not captured by a bare list of
+independent residue coordinates. This follows from the declared integral
+basis and does not add a new finite audit.
+
 Over F_2, the first correction is X_0Y_0 and W_2(F_2) has additive group
 C_4. Over F_16, the second *standard Witt coordinate* of [a]+[b] is ab,
 but the second literal Teichmuller digit is its inverse-Frobenius image,

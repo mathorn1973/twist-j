@@ -68,6 +68,11 @@ is a bijection of sets for every n>=1 and every l!=5. These are Joyal
 coordinates, not the standard Witt coordinates after the first two.
 The right side does not have componentwise ring operations.
 
+This is a structural distinction. For n>1 the class of 1 in O/l^nO has
+additive order l^n. In a componentwise product of n copies of O/lO every
+element has additive order dividing l. No relabelling of the coordinates
+can remove all these carries while preserving addition.
+
 The decisive lemma is
 
     delta_l(x+l^k*a)-delta_l(x)
