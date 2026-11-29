@@ -1,0 +1,161 @@
+{
+  "architecture_byte_comparisons": {
+    "alternate": "PASS",
+    "primary": "PASS"
+  },
+  "execution_release_utc": "2026-11-28T20:20:16Z",
+  "frozen_source_bytes_unchanged": "PASS",
+  "joint_pin": "04665d8fff34c6d6ce8b61c5cbfc2ee8e6539538",
+  "manifest_reconstruction_byte_comparisons": {
+    "alternate": "PASS",
+    "primary": "PASS"
+  },
+  "runs": [
+    {
+      "architecture": "x86_64",
+      "ended_utc": "2026-11-28T20:27:50.971855+00:00",
+      "environment": {
+        "LC_ALL": "C",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "TZ": "UTC"
+      },
+      "exit_code": 0,
+      "pin": "04665d8fff34c6d6ce8b61c5cbfc2ee8e6539538",
+      "platform": "Linux",
+      "program": "notes/C-H3-COMMON-START-LINK-N/verify.py",
+      "python": "3.12.14",
+      "release": "6.18.57",
+      "source_hashes": {
+        "CLARIFICATION.md": "df69c62a633811b4532db7f3f6be8e777cf6bde87c647db6eeb08cdfb0a8c1b8",
+        "EXECUTION.md": "32315dbdc98e3c0517ae8eb7b34a83759b3e39cec10591f0fa840ec3a58f898e",
+        "PREREG.md": "c9132e9841924150bf89cd3885a3b1b82e614439afa3f4d979777711345e7a43",
+        "REPORTING.md": "2d2f3adf3f1c49dfa7ca10d0bfda0ab35165a82e864e09daaca385c0feb3faf2",
+        "break.py": "41f5086593aea9e46a24705dc1d2d4541a6589503d5879c5842b636bb47aaf7e",
+        "model.py": "7b2f12553efe075e97a3814e68b6402690d1f66c389e1a6c45694aeccd91365d",
+        "verify.py": "9716e697462b5f1c4a9c8677d95be32c422904f5d9618b3fe944912d73f15a2d"
+      },
+      "started_utc": "2026-11-28T20:20:36.987344+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 6633654,
+        "sha256": "ca5d289e41ac5db352daa43c551144439a0b0fe3faef0ad0c7922a4f24115904"
+      },
+      "timed_out": false,
+      "wall_seconds_measured": 433.98449049400006
+    },
+    {
+      "architecture": "x86_64",
+      "ended_utc": "2026-11-28T20:31:36.988335+00:00",
+      "environment": {
+        "LC_ALL": "C",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "TZ": "UTC"
+      },
+      "exit_code": 0,
+      "pin": "04665d8fff34c6d6ce8b61c5cbfc2ee8e6539538",
+      "platform": "Linux",
+      "program": "notes/C-H3-COMMON-START-LINK-N/break.py",
+      "python": "3.12.14",
+      "release": "6.18.57",
+      "source_hashes": {
+        "CLARIFICATION.md": "df69c62a633811b4532db7f3f6be8e777cf6bde87c647db6eeb08cdfb0a8c1b8",
+        "EXECUTION.md": "32315dbdc98e3c0517ae8eb7b34a83759b3e39cec10591f0fa840ec3a58f898e",
+        "PREREG.md": "c9132e9841924150bf89cd3885a3b1b82e614439afa3f4d979777711345e7a43",
+        "REPORTING.md": "2d2f3adf3f1c49dfa7ca10d0bfda0ab35165a82e864e09daaca385c0feb3faf2",
+        "break.py": "41f5086593aea9e46a24705dc1d2d4541a6589503d5879c5842b636bb47aaf7e",
+        "model.py": "7b2f12553efe075e97a3814e68b6402690d1f66c389e1a6c45694aeccd91365d",
+        "verify.py": "9716e697462b5f1c4a9c8677d95be32c422904f5d9618b3fe944912d73f15a2d"
+      },
+      "started_utc": "2026-11-28T20:20:36.984235+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 4252016,
+        "sha256": "b6f88c98985e538c21730382af03df7e4227a84460a66203380966eed8d1c922"
+      },
+      "timed_out": false,
+      "wall_seconds_measured": 660.0038994739998
+    },
+    {
+      "architecture": "aarch64",
+      "ended_utc": "2026-11-28T20:25:25.359179+00:00",
+      "environment": {
+        "LC_ALL": "C",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "TZ": "UTC"
+      },
+      "exit_code": 0,
+      "pin": "04665d8fff34c6d6ce8b61c5cbfc2ee8e6539538",
+      "platform": "Linux",
+      "program": "notes/C-H3-COMMON-START-LINK-N/verify.py",
+      "python": "3.12.3",
+      "release": "6.17.0-1014-nvidia",
+      "source_hashes": {
+        "CLARIFICATION.md": "df69c62a633811b4532db7f3f6be8e777cf6bde87c647db6eeb08cdfb0a8c1b8",
+        "EXECUTION.md": "32315dbdc98e3c0517ae8eb7b34a83759b3e39cec10591f0fa840ec3a58f898e",
+        "PREREG.md": "c9132e9841924150bf89cd3885a3b1b82e614439afa3f4d979777711345e7a43",
+        "REPORTING.md": "2d2f3adf3f1c49dfa7ca10d0bfda0ab35165a82e864e09daaca385c0feb3faf2",
+        "break.py": "41f5086593aea9e46a24705dc1d2d4541a6589503d5879c5842b636bb47aaf7e",
+        "model.py": "7b2f12553efe075e97a3814e68b6402690d1f66c389e1a6c45694aeccd91365d",
+        "verify.py": "9716e697462b5f1c4a9c8677d95be32c422904f5d9618b3fe944912d73f15a2d"
+      },
+      "started_utc": "2026-11-28T20:20:45.630516+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 6633654,
+        "sha256": "ca5d289e41ac5db352daa43c551144439a0b0fe3faef0ad0c7922a4f24115904"
+      },
+      "timed_out": false,
+      "wall_seconds_measured": 279.7286500481423
+    },
+    {
+      "architecture": "aarch64",
+      "ended_utc": "2026-11-28T20:27:58.914336+00:00",
+      "environment": {
+        "LC_ALL": "C",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "TZ": "UTC"
+      },
+      "exit_code": 0,
+      "pin": "04665d8fff34c6d6ce8b61c5cbfc2ee8e6539538",
+      "platform": "Linux",
+      "program": "notes/C-H3-COMMON-START-LINK-N/break.py",
+      "python": "3.12.3",
+      "release": "6.17.0-1014-nvidia",
+      "source_hashes": {
+        "CLARIFICATION.md": "df69c62a633811b4532db7f3f6be8e777cf6bde87c647db6eeb08cdfb0a8c1b8",
+        "EXECUTION.md": "32315dbdc98e3c0517ae8eb7b34a83759b3e39cec10591f0fa840ec3a58f898e",
+        "PREREG.md": "c9132e9841924150bf89cd3885a3b1b82e614439afa3f4d979777711345e7a43",
+        "REPORTING.md": "2d2f3adf3f1c49dfa7ca10d0bfda0ab35165a82e864e09daaca385c0feb3faf2",
+        "break.py": "41f5086593aea9e46a24705dc1d2d4541a6589503d5879c5842b636bb47aaf7e",
+        "model.py": "7b2f12553efe075e97a3814e68b6402690d1f66c389e1a6c45694aeccd91365d",
+        "verify.py": "9716e697462b5f1c4a9c8677d95be32c422904f5d9618b3fe944912d73f15a2d"
+      },
+      "started_utc": "2026-11-28T20:20:45.629004+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 4252016,
+        "sha256": "b6f88c98985e538c21730382af03df7e4227a84460a66203380966eed8d1c922"
+      },
+      "timed_out": false,
+      "wall_seconds_measured": 433.28531533596106
+    }
+  ],
+  "schema": "h3-common-start-execution-receipts-v1",
+  "status": "NON-CANONICAL; NO AUTHORITY; same-session reproduction"
+}
