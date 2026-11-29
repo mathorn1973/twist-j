@@ -354,7 +354,7 @@ single architecture. The accompanying proofs retain their declared
 notes into Canon. Same-session separate authorship is not an external
 independence claim.
 
-No threshold, domain, source file or contract was changed after the public
+No threshold, domain, accepted program or contract was changed after the public
 execution pin. The result includes successful obstructions to uniqueness and
 to complete recovery by a norm or shrinking trace history. It establishes no
 native H3 implementation, physical memory, TIL type-order theorem, new
