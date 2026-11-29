@@ -1,0 +1,32 @@
+C-J-FROBENIUS-TRANSFER-N primary exact audit
+A prime=2 inputs=81 pairs=6561 precision=2187
+A prime=3 inputs=81 pairs=6561 precision=2187
+A prime=7 inputs=81 pairs=6561 precision=2187
+A prime=11 inputs=81 pairs=6561 precision=2187
+A norm_trace=81 anchors=3 integers=33 delta_j=(0, 0, 0, 0) delta_J=(0, 0, -1, 0) delta_phi=(0, 0, 1, 1)
+B prime=2 length=1 inputs=16 evaluated=16 images=16 representative_checks=144
+B prime=2 length=2 inputs=256 evaluated=256 images=256 representative_checks=144
+B prime=2 length=3 inputs=4096 evaluated=4096 images=4096 representative_checks=144
+B prime=2 length=4 inputs=65536 evaluated=65536 images=65536 representative_checks=144
+B prime=3 length=1 inputs=81 evaluated=81 images=81 representative_checks=144
+B prime=3 length=2 inputs=6561 evaluated=6561 images=6561 representative_checks=144
+C Teichmuller_pairs=256 convention_witness=((0, 0, 0, 1), (0, 0, 0, 1), (0, 1, 0, 0), (0, 0, 0, 1))
+C conjugate_sums=10 fibres=[1, 1, 1, 1, 2, 2, 2, 2, 2, 2]
+C integral_matrix=[[2, 0, -1, -1], [0, 1, -1, -1], [1, 0, 1, -1], [-1, 2, -1, 0]] integral_determinant=5
+C modulus=2 inputs=16 images=16 fibre_sizes=[1]
+C modulus=5 inputs=625 images=125 fibre_sizes=[5]
+C norm_fibres=[1, 5, 5, 5] kernel_witness=(1, 2, 3, -1) reading=((0, 0, 0, 0), (5, 0, 0, 0))
+D cocycle=0 element_orders=[1, 2, 2, 2]
+D cocycle=1 element_orders=[1, 2, 4, 4]
+D prime5_obstruction_a=1 vector=(-1, 1, 0, 0) residue=(4, 1, 0, 0)
+D prime5_obstruction_a=2 vector=(-1, 0, 1, 0) residue=(4, 0, 1, 0)
+D prime5_obstruction_a=3 vector=(-1, 0, 0, 1) residue=(4, 0, 0, 1)
+D prime5_obstruction_a=4 vector=(-2, -1, -1, -1) residue=(3, 4, 4, 4)
+D split_integer_checks=7225 binary_vectors=511 nested=256 third_effect=64
+D B_nonassociative=(4, 0, 0, 0) versus (2, 0, 1, 1)
+D no_residue_delta=(0, 0, 0, 0) versus (-1, 0, 0, 0) iterated_delta2_of2=(-1, 0, 0, 0) ordinary_bit2=0
+D stationary_delta_j=(0, 0, 0, 0) cocycles=[0, 1] coboundaries=[0] intrinsic_char2=0 lifted_divided_cross_at11=1
+D prime5_obstructions=4 ternary_carry=(0,1) delta23=(-3, 0, 0, 0) delta32=(0, 0, 0, 0)
+failures=0
+undefined_cases=0
+PASS
