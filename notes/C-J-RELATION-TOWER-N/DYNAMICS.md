@@ -66,6 +66,17 @@ therefore proves
 $$r(j^a z)=j^a r(z),\qquad
 r(\sigma^b z)=\sigma^b r(z). \tag{4}$$
 
+These covariances and the three anchors determine the section uniquely,
+even without imposing the small-support rule separately. On root exponents
+the two actions generate all affine maps `a -> 2^b*a+c` of F5, since two
+generates F5's multiplicative group. The residue classes have three orbits:
+zero, the five single-root classes, and the ten two-root classes. For the
+last assertion, an affine map sends the pair `{0,2}` to any prescribed
+pair `{a,b}` of distinct exponents. An equivariant section is therefore
+determined on these orbits by its values at 0, 1 and J. The constructed
+section has those values and satisfies the covariances, which proves the
+claimed uniqueness under the stated anchors.
+
 This is an integral section, not the Teichmuller section. In particular,
 for distinct fifth roots u,v,
 

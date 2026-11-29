@@ -157,7 +157,7 @@ Let `r=v(b)`, capped at n for a finite quotient.
 
 If `n>2r`, all solutions of (8) are precisely
 
-$$c=0\pmod{2^{n-r}}quad\hbox{or}\quad c=-b\pmod{2^{n-r}}. \tag{9}$$
+$$c=0\pmod{2^{n-r}}\quad\hbox{or}\quad c=-b\pmod{2^{n-r}}. \tag{9}$$
 
 For if `v(c)<r`, the product has valuation `2v(c)<n`. If `v(c)>r`,
 its valuation is `v(c)+r`, giving the first class. If `v(c)=r`,
@@ -399,7 +399,7 @@ not automatic. The local identification in (19) holds at two only;
 
 Likewise, the identity `3=J^-1` in F5 means the reduction
 `rho:O -> O/(1-j)=F5`, for which `rho(J)=2`. It is not that identity in
-`O/5O=F5[epsilon]/(epsilon^4)`: there
+`O/5O=F5[epsilon]/(epsilon^4)`, with `epsilon=j-1`: there
 `J=2+2epsilon+epsilon^2` and `3J-1=epsilon+3epsilon^2` is nonzero.
 The residue-field rewrite alone discards the ramified layers and the
 nontrivial fifth roots of unity.
