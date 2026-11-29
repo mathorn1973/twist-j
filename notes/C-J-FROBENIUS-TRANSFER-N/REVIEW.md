@@ -85,8 +85,32 @@ matrix or opposition controls. It identified two evidence-path problems:
 These findings require a pre-execution source revision. They do not change
 any equation, domain, expected value or scientific failure threshold. The
 original primary source remains in Git, and the alternate source remains
-frozen. The accepted revision and final static checks are to be recorded
-below before the prepared package is handed off.
+frozen.
+
+The accepted primary revision was authored in local helper commit
+c8016088687deb10430e8b656820fa9200e154d9 and transferred with git show.
+Its SHA-256 is
+dddc6eeeafdd59c52d9ab9002dde653a16bf6b71999be5019d5803c204ff5f64.
+The root read the complete diff against 74b4e1b. The revision preserves
+the four-coefficient arithmetic and all scientific domains. Exact division
+now raises an explicit undefined-value exception; guarded per-case
+evaluation records the undefined dependency and continues later cases.
+Output records at most three concrete examples per violated condition,
+counts undefined cases separately, prints all four D6 witnesses, and can
+only finish with STOP when a prerequisite is undefined. No rounded
+substitute is returned. This is a static review conclusion, not an executed
+fault-injection test.
+
+The root also added a written additive-order argument to THEOREM.md:
+the componentwise residue product has exponent l, whereas 1 modulo l^nO
+has order l^n. This makes the non-removability of the entire carry law
+explicit for n>1. It adds no finite test.
+
+Final AST parsing and ASCII-source validation passed for both accepted
+programs. PREREG.md and break.py matched their frozen SHA-256 values.
+Whitespace checks passed. All changed repository paths are confined to
+notes/C-J-FROBENIUS-TRANSFER-N. SHA256SUMS records this prepared package;
+it is a source-integrity manifest, not a scientific result.
 
 ## 4. Execution boundary
 
