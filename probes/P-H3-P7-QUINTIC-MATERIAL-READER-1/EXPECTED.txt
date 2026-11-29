@@ -1,0 +1,15 @@
+Fixed-p=7 H3 material reader | NON-CANONICAL L1 | 8x6 | even first
+initial-fields sha256=adf8745041f7758190d3fcce0e3a5dbbc71d273c829a914e26c623fc9edc4c0b natural=30 inverse=20 ticks
+receiver Q=82523 complete Q10=82533 Q192=82715
+n=0 exponent=0 w=(8, -8, 0, -8) B17..20=0200 preparations=6
+n=1 exponent=4 w=(16, 8, 8, 0) B17..20=0000 preparations=6
+n=2 exponent=2 w=(16, 0, 8, 8) B17..20=2000 preparations=6
+n=3 exponent=3 w=(24, 0, 8, 0) B17..20=0010 preparations=6
+n=4 exponent=1 w=(16, 0, 16, 0) B17..20=0001 preparations=6
+natural field/port receipt sha256=3665fc2e6aadba9fa9cedc5fad7e0b3c0d70b6631fe7093dffc142584aad20a6
+binary primary=4 in-block=80 five primary=25
+donors Q10=100 Q192=400 balanced=500 register-only=500 payment-only=500 unchanged-host-RF
+full donor port receipt sha256=d854d01e8fbf88591eecd961e80620d0c6ddd638d5e2144efc15376c9fd85cd4
+source off blank signed 16, code 0000, zero B events
+beta=8 ordered controls=10 Q=82785 n=1,4 exponents=4,1 same blank and code 0000
+beta=8 receipt sha256=0f814faf87c1ad8e7e10402d103cc95389bb74b34afde125a8dd9f6fd49085e1
