@@ -112,7 +112,11 @@ Whitespace checks passed. All changed repository paths are confined to
 notes/C-J-FROBENIUS-TRANSFER-N. SHA256SUMS records this prepared package;
 it is a source-integrity manifest, not a scientific result.
 
-## 4. Execution boundary
+## 4. Execution boundary at the prepared source pin
+
+This section records the boundary before the source pin was published. The
+later authorized execution is recorded in RUN.md; it does not retrospectively
+turn the preceding static checks into numerical confirmation.
 
 No scientific Python source has been imported or executed. AST parsing,
 ASCII checks, checksums, Git operations and whitespace checks are static
@@ -124,3 +128,24 @@ rejection. Both the frozen contract and accepted code must be published
 and read back before actual execution. Future stdout/stderr and run
 metadata must be preserved according to PREREG.md; they cannot be inferred
 from this review. No file in this package asserts a finite runtime PASS.
+
+## 5. Subsequent actual execution and output review
+
+The owner explicitly authorized publication. The original Git history and
+complete prepared source pin c7361cebed567237ea6dd2d09c960b18230fc3b1
+were published and read back before the first scientific execution.
+RUN.md records two completed single-architecture runs with unchanged frozen
+sources, zero exits, empty stderr and no failed or undefined conditions.
+
+The root read the complete EXPECTED.txt and BREAK.txt and compared their
+scientific results. A separate algebra helper read both streams and RUN.md
+from local commit 19413edf07c02872fbc8bee48d96f6ca06f20ecd and compared
+all A/B/C/D outcomes against its pre-execution expectation matrix. It found
+no missing named witness or scientific discrepancy. It independently
+verified each stdout blob's SHA-256 and byte count against RUN.md, without
+rerunning science or reading the verifier sources.
+
+RESULT.md gives the complete comparison. The earlier UNRUN statements in
+this review and the frozen program headers describe preparation at the
+source pin. They are not a claim that the subsequently documented runs did
+not occur. No source or mathematical threshold was altered after that pin.

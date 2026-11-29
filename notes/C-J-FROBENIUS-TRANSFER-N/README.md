@@ -24,17 +24,18 @@ No mathematical priority or new physical law is claimed.
 | Integral correction and all-finite-height theorem | candidate-T, written proof |
 | Norm/trace and reference-pair identities | candidate-T, written proof |
 | Coordinate, ramification and nesting counterexamples | candidate-T, written proof |
-| Finite images, fibres and domains listed below | Algebraically predicted; runtime audit UNRUN |
-| Two separately authored exact implementations | Prepared; only source inspection and AST parsing |
-| Independent numerical confirmation | None |
+| Finite images, fibres and domains listed below | candidate-C; both frozen local audits completed with no violations |
+| Two separately authored exact implementations | Each executed once; exit zero, empty stderr, exact agreement at the declared scientific scope |
+| Independent external numerical confirmation | None; both implementations belong to the same session |
 | Public scientific two-architecture gate | Not attempted or satisfied |
 | Physical writer, retained memory, H3 operation, TIL rank lift | Not established |
-| Public branch, public file pin, draft PR | Publication blocked by automatic approval review |
+| Public branch and source pin | Published and read back at c7361cebed567237ea6dd2d09c960b18230fc3b1 |
 
-No EXPECTED.txt, BREAK.txt, RUN.md, finite PASS or execution receipt exists.
-The existing issue was created before the first push was rejected.
-PREPARATION.md records the incomplete public-first sequence and the limited
-local preparation. It grants no permission to run either scientific program.
+EXPECTED.txt and BREAK.txt now contain the complete actual stdout. RUN.md
+records the public source readback, commands, runtime, hashes and timings;
+RESULT.md compares the scientific outcomes. The initial publication block
+was resolved by explicit owner authorization. PREPARATION.md preserves the
+earlier local-preparation deviation; it is not retroactively erased.
 
 ## 1. The exact transfer law
 
@@ -164,8 +165,8 @@ reading has 125 outputs with five inputs per output. The exact witness
 
     R(1+2j+3j^2-j^3)=(0,5)
 
-exhibits the mod-five loss. These counts are proved algebraically; their
-prescribed exhaustive program audits remain UNRUN.
+exhibits the mod-five loss. These counts are proved algebraically and were
+also obtained by both frozen exhaustive local audits; see RESULT.md.
 
 The connection to marked-reference measurements is the exact expansion
 h(x+r)-h(x)-h(r)=B(x,r). This is an algebraic comparison, not a proof of
@@ -195,7 +196,7 @@ OPPOSITION.md proves and the frozen programs are prepared to audit:
   Mathematical availability, reader access and persistent material
   memory remain different assertions.
 
-## 6. Prepared finite audit and next authorized step
+## 6. Completed finite audit and review boundary
 
 The immutable scientific contract is PREREG.md. The main domains are
 81 integral inputs and all 6561 ordered pairs at each of l=2,3,7,11;
@@ -207,15 +208,23 @@ verify.py uses four polynomial coefficients modulo Phi_5. break.py was
 independently authored from the frozen contract using five cyclic
 coefficients and the all-ones quotient. Its own source commit preceded
 its author's first view of verify.py. Subsequent source review is recorded
-in REVIEW.md. Neither program has run or been imported.
+in REVIEW.md. After explicit authorization and public byte-for-byte source
+readback, both programs ran once on Debian GNU/Linux 13, x86_64, CPython
+3.12.14. Both exited zero with empty stderr and no scientific violations.
+The frozen program bytes, equations, domains and failure thresholds did not
+change after publication. Their historical UNRUN source headers are retained
+as part of the frozen bytes; RUN.md records the later actual execution.
 
-Required next steps remain: explicit authorization of the rejected remote
-write; publish and read back the preregistration and both source pins;
-then run the unchanged scientific suite, preserve complete stdout/stderr
-and metadata, compare all outcomes, and prepare the draft notes PR.
-Any later publication must re-establish the repository's current authority
-and collision basis. No Canon promotion, merge, release, or two-architecture
-scientific status is included in this proposed notes publication.
+All six complete precision maps were bijective on their declared domains,
+covering 76,546 inputs. The Teichmuller counts, both reference readings,
+norm fibres, exact witnesses and all opposition controls agreed. The two
+output streams have intentionally different layouts and check counts.
+Their detailed scientific comparison is in RESULT.md.
+
+This remains a notes candidate for a draft PR. Repository CI checks on
+x86_64 and aarch64 do not select or execute these notes programs. No Canon
+promotion, merge, release, external independent confirmation or public
+two-architecture scientific status is included in this delivery.
 
 ## Reading order
 

@@ -3,6 +3,12 @@
 NON-CANONICAL / NO AUTHORITY. Candidate C-J-FROBENIUS-TRANSFER-N.
 Claim: <https://github.com/mathorn1973/twist-j/issues/2171>.
 
+**Historical preparation record:** the UNRUN statements below describe this
+note at the prepared source pin c7361cebed567237ea6dd2d09c960b18230fc3b1.
+After authorized publication and source readback the frozen programs were
+executed. Current runtime evidence is in RUN.md and RESULT.md. No mathematical
+opposition statement or frozen program was changed to obtain those results.
+
 Status: **candidate-T for the written deductions below; UNRUN for all finite
 audits.** No finite candidate-C, runtime receipt, scientific PASS, public
 publication, or external independent confirmation is asserted here.

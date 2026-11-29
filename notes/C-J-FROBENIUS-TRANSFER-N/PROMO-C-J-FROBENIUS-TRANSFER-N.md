@@ -1,4 +1,4 @@
-# Promotion handoff: prepared, publication and execution pending
+# Promotion handoff: exact audits completed, notes review pending
 
 NON-CANONICAL / NO AUTHORITY. This is not a promotion or a passed gate.
 Candidate: C-J-FROBENIUS-TRANSFER-N.
@@ -13,8 +13,9 @@ Witt theory to Z[zeta_5], with all-height precision coordinates, norm/trace
 transfer identities, two-reference readout, exact obstructions and an
 independently authored prospective finite audit.
 
-All proved statements remain candidate-T. No computation status has been
-earned. No novelty in the underlying mathematical framework is claimed.
+All proved statements remain candidate-T. The executed finite domains have
+candidate-C evidence from two separately authored programs on one x86_64
+host. No novelty in the underlying mathematical framework is claimed.
 Existing carry, pentad, binary-norm-descent, lambda-precision and two-place
 Frobenius claims retain their ownership. No Canon files are modified.
 
@@ -59,26 +60,38 @@ scientific gate is claimed for these new files.
 - Written opposition with scope-specific counterexamples.
 - Mutual analytical review of the proof notes by separate team members.
 - Primary and blind-authored alternate exact Python programs.
-- Static syntax, source and whitespace checks; no scientific execution.
+- Static syntax, source and whitespace checks before scientific execution.
 - Local Git commits preserving the preregistration and authorship sequence.
+- Authorized publication and byte-for-byte public source readback at
+  c7361cebed567237ea6dd2d09c960b18230fc3b1.
+- Both frozen programs executed once, each with exit zero, empty stderr,
+  no scientific violations and unchanged source bytes.
+- Complete stdout streams, exact run records and output comparison.
+- Separate same-session analytical review of every frozen block and output
+  custody from committed evidence, without a scientific rerun.
 
-## Blocked and outstanding
+## Publication resolution and remaining scope
 
 Automatic approval review rejected the initial branch push, citing lack of
-specific authorization for that remote write. No alternate publishing
-channel was used. The public issue exists; the branch and file pins do not.
+specific authorization for that remote write. No workaround was used while
+that approval was missing. The owner subsequently explicitly approved the
+prepared branch transfer and draft notes PR. Authority, hashes and collision
+checks were refreshed; the public main remained the declared basis above.
+The original Git history was published without changing commit identity.
+The frozen preregistration and both accepted programs were then read back
+and verified byte for byte before execution.
 
-Explicit approval is required before publishing the prepared branch and
-draft notes PR. Authority and collisions must then be refreshed. The source
-and preregistration commits must be read back from the remote before either
-scientific program is imported or run. Then execute exactly the frozen
-commands, retain both full output streams and metadata, and compare every
-scientific result. Defects and disagreements are governed by PREREG.md.
+EXPECTED.txt, BREAK.txt and RUN.md now come from actual execution, and
+RESULT.md compares the complete outcomes. They do not copy predictions as
+if they were observations. PREPARATION.md retains the original incomplete
+public-first authoring sequence as a disclosed preparation limitation.
 
-EXPECTED.txt, BREAK.txt and RUN.md must be produced by actual execution,
-never by copying the mathematical predictions in the proof files.
-Single-host execution will not satisfy a public two-architecture gate.
-Any later promotion must follow the public fold and its current checks.
+This handoff targets a draft notes PR linked to issue2171. The required
+repository workflow must pass at the actual PR head. Its two architecture
+jobs do not execute notes verifiers; empty changed-path scientific selection
+does not supply a second execution of this candidate. Single-host evidence
+does not satisfy a public two-architecture scientific gate. Any later
+promotion requires its own public fold and then-current checks.
 
 No H3 law, material memory cycle, TIL rank increase, information creation,
 physical emergence, merge, release or Canon promotion is requested by this
