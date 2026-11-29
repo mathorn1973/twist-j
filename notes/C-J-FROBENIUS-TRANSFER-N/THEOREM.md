@@ -234,6 +234,16 @@ Here O/(1-j)=F_5 follows by setting j=1 in Phi_5. Thus the rank-five
 ring retains an augmentation component and its integral compatibility;
 discarding that component explains the displayed failure of descent.
 
+The all-height bijection in Theorem 4 does not extend to l=5 on A by this
+argument: psi_5 is not an automorphism. In fact let z=5(u-1). Its coefficient
+vector shows z is nonzero modulo 25A, but psi_5(u-1)=0 and
+
+    delta_5(z) = -5^4 (u-1)^5 = 0 mod 5A.
+
+Thus z and 0 have the same first two iterated-delta residues, despite being
+different modulo 25A. This is a written boundary counterexample, not a new
+finite test or an amendment of the frozen audit domains.
+
 ## 7. Scope of the result
 
 The proofs establish arithmetic identities and an arbitrary finite

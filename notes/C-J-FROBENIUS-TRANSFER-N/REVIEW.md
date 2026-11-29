@@ -1,0 +1,102 @@
+# Analytical and static review record
+
+NON-CANONICAL / NO AUTHORITY. Candidate C-J-FROBENIUS-TRANSFER-N.
+This is a source-review record, not a scientific execution receipt.
+All reviewers belong to the same assistant session. No external independent
+confirmation or two-architecture gate is claimed.
+
+## 1. Frozen contract and independent authorship
+
+The scientific preregistration was committed locally at
+26487a13127f599d1b7becd82fb9fceaf7cdb6cc before code authoring.
+Its SHA-256 remains
+e79334bee09e70acb17e522d8eb2e29d78f3e75d88df225bfeacdd5002ca35c6.
+The public-first authoring order was blocked; PREPARATION.md records the
+limited local preparation and the prohibition on scientific execution.
+
+The primary four-coefficient program was committed at
+5ed30d5 and refined by static review at 74b4e1b. The latter refinement
+made its integral matrix use the declared power basis and made named
+anchor/counterexample output more explicit. No scientific condition changed.
+
+The alternate five-cyclic-coefficient program and opposition note were
+committed at cf349f17ce6f09ca06e967991d459f525db53af5 before its author
+first read the primary program. Frozen break.py SHA-256:
+99e52b154f4ff6f97608d38745cab057a835226a86060a13cc3f262af9455be7.
+
+Only after that commit did the breaker inspect primary source 74b4e1b.
+Neither source was imported or executed. The programs share the declared
+scientific contract, not their ring-arithmetic implementation.
+
+## 2. Proof cross-review
+
+The cyclotomic reviewer examined THEOREM.md at
+af35daefdb32866f87779dcdc61beb240cc790f1. The review found no mathematical
+defect in the unique Frobenius lift, coefficientwise exact divisibility
+drop, all-height bijection, coordinate conventions, prime classes,
+obstruction at five or group-ring fibre product. The review explicitly
+checked the boundary l=2,k=1 and the split-prime case, where the minimum
+coefficient valuation need not be multiplicative.
+
+The reviewer requested a scope clarification: existence of delta_5 on the
+rank-five group ring does not extend the bijection theorem there.
+THEOREM.md now includes the hand-derived witness z=5(u-1), whose first
+two iterated-delta residues vanish although z is nonzero modulo25.
+This is an added analytical boundary, not a new finite audit or changed
+threshold.
+
+The algebra reviewer examined ARITHMETIC.md at
+ae3e269f1fb7187866091c8d911d74b48ba57233. Sections1-7 were checked,
+including the r^16 Teichmuller lift, the literal square-root carry,
+both norm/trace identities, all four rows of the integer reading matrix,
+the exact image congruence, index five, the mod-five kernel witness,
+and the proof of four singleton and six double lifted-trace fibres.
+No mathematical defect was found in that scope. The reviewer did not
+re-audit the claim-ownership table or bibliographic numbering.
+
+The root independently read both complete proof notes and their scoped
+opposition, and checked the core displayed derivations. Primary author
+sources were opened for delta-rings, Witt/Joyal coordinates, cyclotomic
+Frobenius and the relation-information comparison. This review does not
+assert novelty or physical realization.
+
+## 3. Static program review
+
+The root inspected the complete frozen alternate implementation. Its cyclic
+convolution and normalization implement the same integral ring through a
+different representation. The reading determinant uses signed permutations
+rather than the primary program's minor expansion. The frozen finite
+A/B/C/D domains and counterexamples are present. No runtime performance,
+output or finite scientific outcome was inferred from this inspection.
+
+After its own source freeze the breaker inspected the primary at74b4e1b.
+It found no algebraic mismatch in reduction, automorphisms, delta identities,
+precision domains, Teichmuller convention, real coordinates, reference
+matrix or opposition controls. It identified two evidence-path problems:
+
+1. A failed exact-division test increased the failure count but returned a
+   floor quotient, allowing subsequent expressions to use a fabricated
+   replacement. This could not yield a false final PASS, but the affected
+   downstream values would not be exact scientific quantities.
+2. Failure examples contained generic labels with one global cap. Concrete
+   inputs and bounded examples per clause would make any failure auditable;
+   the four prime-five obstruction vectors should be explicitly printed.
+
+These findings require a pre-execution source revision. They do not change
+any equation, domain, expected value or scientific failure threshold. The
+original primary source remains in Git, and the alternate source remains
+frozen. The accepted revision and final static checks are to be recorded
+below before the prepared package is handed off.
+
+## 4. Execution boundary
+
+No scientific Python source has been imported or executed. AST parsing,
+ASCII checks, checksums, Git operations and whitespace checks are static
+preparation only. In particular no control was tested by deliberately
+executing a modified scientific program.
+
+Publication requires explicit authorization after the automatic approval
+rejection. Both the frozen contract and accepted code must be published
+and read back before actual execution. Future stdout/stderr and run
+metadata must be preserved according to PREREG.md; they cannot be inferred
+from this review. No file in this package asserts a finite runtime PASS.
