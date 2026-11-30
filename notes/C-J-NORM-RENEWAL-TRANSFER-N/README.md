@@ -79,12 +79,19 @@ proofs, but may not read the primary program before freezing their own source.
 Both complete sources must be publicly pinned and read back before either
 is executed. Compilation and static reading are permitted before that pin.
 
-The first actual stdout files will be `EXPECTED.txt` and `BREAK.txt`.
-`RUN.md` will bind their source pin, exact commands, neutral environment,
-timings, exit codes, stderr disposition, hashes and byte counts. `RESULT.md`
-will distinguish general proofs, finite outcomes, fired falsifiers and
-unresolved claims. A checksum manifest and `PROMO-C-J-NORM-RENEWAL-TRANSFER-N.md`
-will provide the review handoff.
+The first actual stdout files are [EXPECTED.txt](EXPECTED.txt) and
+[BREAK.txt](BREAK.txt). Both complete frozen runs passed at candidate-C and
+agree on all three canonical data digests and the mandatory compared
+results. [RUN.md](RUN.md) records the accepted public source pin, exact
+commands, neutral environment, timings, exit codes, stderr disposition,
+hashes and byte counts. [RESULT.md](RESULT.md) separates general proofs,
+finite outcomes and open obligations. It explicitly records zero nonempty
+C3 same-root events and the untriggered long-window strong-size premises.
+The frozen audit was not broadened after those coverage limits appeared.
+
+[SHA256SUMS](SHA256SUMS) covers the thirteen other files, and
+[PROMO-C-J-NORM-RENEWAL-TRANSFER-N.md](PROMO-C-J-NORM-RENEWAL-TRANSFER-N.md)
+is the review handoff. This handoff is not a promotion.
 
 Ordinary notes-only repository CI does not execute these scientific programs.
 Required repository checks and scientific audits are separate evidence. No
