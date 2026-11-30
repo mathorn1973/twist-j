@@ -182,6 +182,17 @@ the determinant is not a unit; no same-precision inverse at that prime
 is claimed. This distinction is the actual arithmetic role of five in
 this reference system.
 
+For the word relation `eta_w=A-k*phi` in [WORD.md](WORD.md), these same
+readings are
+
+$$R_0(\eta_w)=A+2k=\frac{t+5k}{2},\qquad
+R_1(\eta_w)=A-3k=\frac{t-5k}{2}.$$
+
+Thus the word code `(ell,s,D)` recovers `k=3^s-2^ell` and the positive
+`t=sqrt(4D+5k^2)`, and therefore recovers both oriented readings directly.
+This connects the word code and the reference chart within the same
+quadratic carrier; no change of algebraic or construction order is involved.
+
 The readings can also be written as
 
 $$R_i=N(z+\eta_i)-N(z)-N(\eta_i).$$
@@ -480,6 +491,14 @@ $$q(z)=\frac{\operatorname{Tr}_{K/\mathbb Q}h(z)}2
 In particular the specified scalar line has the exact identity
 
 $$\boxed{q(n+\phi)=2n^2+2n+3=2W(n)+5.} \tag{22}$$
+
+For the word relation itself, the same positive account is
+
+$$q(\eta_w)=2D_w+5k_w^2=\frac{t_w^2+5k_w^2}{2}.$$
+
+This is a cost for storing that literal algebraic element in a marked slot,
+conditional on that encoding. It is not a claim that the contact prepares
+the element or implements the word's scalar map.
 
 Suppose a finite closed contact system conserves a finite total account Q,
 all slot accounts are nonnegative, and a marked slot contains literally
