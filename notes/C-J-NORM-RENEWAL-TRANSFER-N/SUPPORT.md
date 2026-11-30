@@ -577,6 +577,7 @@ generated groups*, Acta Arithmetica **78** (1996), 189-199,
 Theorem 1.1, page 189, is the rank-dependent bound used in S4.
 [Publisher record](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/78/2/109078/the-equation-x-y-1-in-finitely-generated-groups).
 [Primary paper PDF](https://matwbn.icm.edu.pl/ksiazki/aa/aa78/aa7826.pdf).
+[Author-hosted copy, with Theorem 1.1](https://webspace.science.uu.nl/~beuke106/s-units.pdf).
 
 **[GY]** K. Gyory and K. Yu, *Bounds for the solutions of S-unit equations
 and decomposable form equations*, Acta Arithmetica **123** (2006), 9-41,

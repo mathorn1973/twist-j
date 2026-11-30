@@ -472,7 +472,7 @@ For the second term it is safe to include every j!=i. Write
 
     q_left=floor(i/f),
     q_right=floor((R-1-i)/f),
-    q=q_left+q_right<=(R-1)/f<=R-2.
+    q=q_left+q_right<=floor((R-1)/f)<=R-2.
 
 The final inequality uses f>=2 and R>=2. Equations (32)-(33), and the
 fact that q_left!*q_right! divides q!, give
