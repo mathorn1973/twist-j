@@ -145,3 +145,20 @@ Ordinary notes-only repository CI does not run these scientific sources.
 Repository checks, including architecture jobs, cannot be reported as a
 scientific two-architecture replay. No public computation-grade promotion,
 merge, Canon update or release is asserted here.
+
+## 5. Local repository checks
+
+The required local repository checks were run after the first scientific
+outputs and review records were assembled. All returned exit code zero:
+
+| Command | Actual result |
+|---|---|
+| `python3 tools/check_policy.py` | `POLICY PASS` |
+| `python3 tools/check_canon.py` | `CANON PASS v118 claims=645` |
+| `python3 tools/check_ledger.py` | `LEDGER PASS claims=645 items=710 dependencies=1261 evidence=645 history=1196 gates=28 programs=7` |
+| `python3 tools/check_gate_contract.py` | `GATE CONTRACT PASS gates=28` |
+| `python3 -m unittest discover -s tools -p 'test_*.py'` | 252 tests, OK |
+
+These check repository structure and existing contracts. They do not add a
+second scientific architecture or raise the new candidate's status. The
+final pull-request workflow is a separate public receipt for its exact head.
