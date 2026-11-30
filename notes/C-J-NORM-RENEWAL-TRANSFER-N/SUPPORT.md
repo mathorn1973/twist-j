@@ -355,7 +355,7 @@ The last argument also proves that \(P^+(W(n))\to\infty\) as positive
 \(n\to\infty\), without a trajectory. Thus the prime-renewal conclusion
 is not special to Collatz.
 
-For a nonperiodic orbit, S5 applies to its first \(T+1\) states with
+For an unbounded orbit, S5 applies to its first \(T+1\) states with
 \(N=T+1\). Also, after fixing any set of \(k\) allowed split primes,
 more than \(2^{9k+24}\) visited states supported on that set force a repeat.
 This is a waiting bound for **a new prime or a cycle**, as distinct from
@@ -550,7 +550,7 @@ one has
 \]
 
 This permits the factorial lower bound in S5; it supplies no contradiction
-for a nonperiodic orbit. Replacing the actual integer size by a single
+for an unbounded orbit. Replacing the actual integer size by a single
 prime-adic valuation would not remove this gap.
 
 The following are concrete finite audit targets for a separately frozen

@@ -467,6 +467,37 @@ observation omits the polarized relation needed to update a component.
 No equality of the contact dynamics and F_gamma or S, no physical energy
 identification and no implementation of the reference readings follows.
 
+### Conditional cost of an unscaled scalar encoding
+
+This is a proof-only consequence of the same contact account, not an
+additional finite audit domain. For a real element `z=a+b*phi` the contact's
+positive rational account is
+
+$$q(z)=\frac{\operatorname{Tr}_{K/\mathbb Q}h(z)}2
+      =\operatorname{Tr}_{E/\mathbb Q}(z^2)
+      =2N_{E/\mathbb Q}(z)+5b^2.$$
+
+In particular the specified scalar line has the exact identity
+
+$$\boxed{q(n+\phi)=2n^2+2n+3=2W(n)+5.} \tag{22}$$
+
+Suppose a finite closed contact system conserves a finite total account Q,
+all slot accounts are nonnegative, and a marked slot contains literally
+`n_t+phi` at every readout. Then
+
+$$2W(n_t)+5\le Q,\qquad
+n_t\le\left\lfloor\frac{\sqrt{2Q-5}-1}{2}\right\rfloor
+\quad(n_t\ge1).$$
+
+An unbounded positive scalar orbit cannot have this unscaled encoding with
+fixed Q. Adding auxiliary slots while preserving the same total Q does not
+remove this particular obstruction. A different encoding leaves the
+hypotheses and needs a separate realization proof. No existence of the
+stated encoding, no implementation of S by contacts, and no boundedness of
+all scalar Collatz orbits is asserted. The conserved account belongs to the
+contact model; importing it into S without such a realization would assume
+the missing bridge.
+
 ## 9. What a norm ledger preserves
 
 Each exact W(n) on the positive affine line determines its state n. A
