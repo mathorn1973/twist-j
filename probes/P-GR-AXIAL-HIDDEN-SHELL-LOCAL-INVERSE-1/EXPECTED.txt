@@ -1,0 +1,5 @@
+entire calibrated measurement square: real interval Newton strict inclusion PASS
+all sixteen face segments and constant interior Jacobian orientation: degree one PASS
+whole parameter prior: one simple retarded pole in the extended forward square PASS
+two displaced rational geometries: recovered physical-frequency squares PASS
+local two-parameter inverse and forward reconstruction PASS
