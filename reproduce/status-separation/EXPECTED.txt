@@ -1,5 +1,5 @@
 TWIST-J theorem/dictionary separation audit
-historical guards: exact reconstructed v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v118
+historical guards: exact reconstructed v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v119
 exact algebra and finite computations remain distinct from physical readings
 
 PASS 01 COUNTS     registry and companion-ledger counts match Public Canon v85
@@ -274,5 +274,9 @@ PASS 269 V118-PRIOR-BYTES the pinned reverse fold reconstructs exact v117 inputs
 PASS 270 V118-CLAIM-LEDGERS the declared L1 rows have their own Canon headings and preserve all prior registry and normative rows
 PASS 271 V118-EVIDENCE the declared evidence and history rows bind the reviewed public source bytes
 PASS 272 V118-BOUNDARY the live owners, gate ledgers and reproduction inventory persist, with only the declared dependency additions
+PASS 273 V119-PRIOR-BYTES the pinned reverse fold reconstructs exact v118 inputs before all 272 historical guards
+PASS 274 V119-CLAIM-LEDGERS four L1 theorems and one finite computation have their own Canon headings and preserve prior rows
+PASS 275 V119-EVIDENCE the new evidence and lifecycle rows bind the exact source and reproduction bytes
+PASS 276 V119-BOUNDARY the 25 live owners and gate ledgers persist with the declared edges and one new reproduction
 
-RESULT 272/272 ALL PASS
+RESULT 276/276 ALL PASS

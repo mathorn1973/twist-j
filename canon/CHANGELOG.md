@@ -1,11 +1,27 @@
 # Canon changelog (public series)
 
-## Public Canon v118
+## Public Canon v119
 
 <!-- BEGIN GENERATED CURRENT COUNTS -->
+Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+<!-- END GENERATED CURRENT COUNTS -->
+
+Add four L1 theorems and one finite computation. A fixed passive linear
+reader reaches its final equality partition on a synchronized U sheet
+within two transitions. At an inert prime the reduced unit J generates
+the whole absolute norm-one kernel exactly for primes 2 and 3. The
+five-slot contact has conditional coherent-state channel minimax error
+15/16 on unbounded integral preparations, with a separate exact optimum
+for the calibrated pair. In the fixed H3 receiver, one marked word reads
+fifteen intake/phase pairs. The next one-edge read has sharp capacity
+six. The registered computation covers the baselines, controls and
+two-tick reversals of sixty prepared fields.
+
+## Public Canon v118
+
 Registry snapshot: 645 claims; 0 T-LOCK, 488 T, 62 D, 51 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 45.
-<!-- END GENERATED CURRENT COUNTS -->
 
 Add five L1 theorems and one bounded H3 computation. Four-slot linear
 contacts have an exact dyadic depth and the stated free-product
