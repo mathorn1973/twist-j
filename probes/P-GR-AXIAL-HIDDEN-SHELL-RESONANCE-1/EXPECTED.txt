@@ -1,0 +1,5 @@
+vacuum Leaver tail, analytic denominators and Rouche PASS
+shell radius/mass nanounits 2666666667 930000000 pole centre nanounits 379310838 -83823291
+shell radius/mass nanounits 2666666667 875000000 pole centre nanounits 384507961 -79870143
+shell radius/mass nanounits 2700000000 950000000 pole centre nanounits 377877890 -85403210
+three direct shell Jost roots and cross-exclusions PASS
