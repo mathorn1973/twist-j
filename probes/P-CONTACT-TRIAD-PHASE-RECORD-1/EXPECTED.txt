@@ -1,0 +1,4 @@
+G1 full orbits, least refusal periods and five marked states: 12
+G2 common-port writes, source restoration, full accounts and joint inverse: 540
+G3 common-branch depth comparisons on parallel circuits: 16
+All gates use the integral contact. The registered schedule and phase templates are resources.
