@@ -1,0 +1,5 @@
+60 free textures, one orbit, all fifteen exact symbolic matching cubics PASS
+15625 quadratic forms; 1200 active; nonsingular determinant classes 480+480 PASS
+all split quadrics: 240 active, exactly free secant/external pairs; other singulars inactive PASS
+unconstrained fifth-root labels 960/15625; oriented cubic coefficient -4800 PASS
+native quadratic conic atlas cubic classification PASS
