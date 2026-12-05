@@ -1,0 +1,4 @@
+G1 full finite Born controls 125 native states; plus-current probability 17/39385998
+G2 exact cuts versus directed integer transshipment; 33 feasible of 64
+G3 native entire 4D current; 25 sources; 61557 ternary faces; local cone passed
+G4 radial grid, exact finite-size correction and endpoint rate interval passed
