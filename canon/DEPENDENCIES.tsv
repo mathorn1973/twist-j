@@ -1260,3 +1260,12 @@ RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRE
 C-H3-P7-QUINTIC-MATERIAL-READER-N	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The shared native law and exact accounts in its subsection specify the H3 step and conserved quantities used by the finite experiment.
 RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The admitted pair formula gives every parity-block numerator in the literal slot basis.
 RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT	RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION	REQUIRES	The parity-frame leading residue characterizes a bad transfer and supplies the rank-one top residue of the tail ending in its only half block.
+RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The integral guard fixes each branch action and the parity class of each compatible input.
+U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	the indexed native dynamics reach the stated full affine sheet at each synchronized counter
+U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON	DEF-KERNEL-GENERATORS	REQUIRES	the exact native generator formulas give the signed identity and signed simultaneous mirror swap on within-sheet differences
+U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON	DEF-ARCHITECTURE	REQUIRES	the native selector and origin-zero Thue-Morse counter fix branch choices and force the first swap
+J-INERT-NORM-ORDER	J-UNIT	REQUIRES	The cyclotomic unit and its norm specify the reduction.
+J-INERT-NORM-ORDER	J-RESIDUE-PERIOD	REQUIRES	The residue-period identity relates the Fibonacci period to the order of the reduced unit.
+J-INERT-NORM-ORDER	J-BINARY-NORM-INDEX	REQUIRES	The binary norm-one endpoint fixes the characteristic-two case.
+H3-SIGNED-CURRENT-PHASE-READ	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The shared native law and exact accounts in its subsection specify the H3 matching and collision law used in the proof.
+H3-SIGNED-CURRENT-PHASE-CONTROLS	H3-SIGNED-CURRENT-PHASE-READ	REQUIRES	The fifteen preparations, native cuts and signed-current and marked-phase reads fixed for the theorem are the baseline for the deletion and reversal controls.

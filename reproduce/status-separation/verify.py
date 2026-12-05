@@ -3490,6 +3490,522 @@ V112_STANDALONE_SOURCES = frozenset(('notes/canon/METRO-ENC4-CLOSURE-2026-11-13.
 
 
 
+# Byte-pinned v119 inputs and their inverse into v118.
+V119_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1668531,
+                    'current_sha256': '3e88ebe52bafbcb521285dbe8ce907ee3324975c1563791575d7aa5d89b77b3d',
+                    'prior_bytes': 1651097,
+                    'prior_sha256': '90a803672b13ec663d8f6d224bf54764e511469b43e85534f6dbc379dda0d17b',
+                    'restore': [(0, 1, '# TWIST-J Public Canon v118\n'),
+                                (2,
+                                 3,
+                                 '**Release identity.** Public Canon v118. Normative authority and '
+                                 'activation\n'),
+                                (1136, 1169, ''),
+                                (14977, 15061, ''),
+                                (19088, 19116, ''),
+                                (20657, 20714, '')]},
+ 'canon/CHANGELOG.md': {'current_bytes': 227291,
+                        'current_sha256': '9091102c13feeb8faf4af13ff74c61d9440c6a4fe18dd523a92275758c8426fd',
+                        'prior_bytes': 226471,
+                        'prior_sha256': '5df0849616c5a7ec1957ef9a9ca01b04b4fb955d8a8e0626ae48a6f96b7ddec9',
+                        'restore': [(1, 19, ''),
+                                    (22, 22, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                                    (24, 24, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'canon/CORE.md': {'current_bytes': 17207,
+                   'current_sha256': 'eec97140475262e23ccf790aad5c60b0eeb363639d7b9a3b0aac93d86dc06b43',
+                   'prior_bytes': 17207,
+                   'prior_sha256': '8d52ea6da07a207473e7c04255ea3a01d97cb0b27535238d5e98ff003a8bceb9',
+                   'restore': [(2,
+                                3,
+                                '**Release identity:** Public Canon v118. Authority and activation '
+                                'are declared\n'),
+                               (12,
+                                13,
+                                'Public Canon v118 also declares a discrete architecture.\n')]},
+ 'canon/CORE_SELECTION.tsv': {'current_bytes': 349,
+                              'current_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'prior_bytes': 349,
+                              'prior_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'restore': []},
+ 'canon/DEPENDENCIES.tsv': {'current_bytes': 211243,
+                            'current_sha256': '3990ba583d04cb06020c9937a58cf69f0d685be26d09400491220e8985026357',
+                            'prior_bytes': 209771,
+                            'prior_sha256': 'e50c3a81d53b7b5562f389f93286b6cd3d96897b7d4faf19915e6f2a03b67b85',
+                            'restore': [(1262, 1271, '')]},
+ 'canon/EVIDENCE.tsv': {'current_bytes': 130561,
+                        'current_sha256': '84d475c77f7ce1df3d2a88aee271d45530cc0672f1d808ec971c10eff2b6cee3',
+                        'prior_bytes': 129441,
+                        'prior_sha256': '41f75d6a8dcf6d11a3d11d4b4209e1a1c70c35eee6c59ff5739116e672ae8ca5',
+                        'restore': [(646, 651, '')]},
+ 'canon/FRONTIER.md': {'current_bytes': 25630,
+                       'current_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'prior_bytes': 25630,
+                       'prior_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'restore': []},
+ 'canon/FRONTIER_PROGRAMS.tsv': {'current_bytes': 1444,
+                                 'current_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'prior_bytes': 1444,
+                                 'prior_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'restore': []},
+ 'canon/GATES.tsv': {'current_bytes': 13927,
+                     'current_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'prior_bytes': 13927,
+                     'prior_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'restore': []},
+ 'canon/HISTORY.tsv': {'current_bytes': 551969,
+                       'current_sha256': 'c107c1895062014cdbc90a452e15735f973e24467fad5c32552f09594466acd4',
+                       'prior_bytes': 549802,
+                       'prior_sha256': '60a4bae4899e79fcbf541e7a4431910098e2c2d1d8d529a86ee3c2c65882cd9e',
+                       'restore': [(1197, 1202, '')]},
+ 'canon/LEDGER.md': {'current_bytes': 5531,
+                     'current_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'prior_bytes': 5531,
+                     'prior_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'restore': []},
+ 'canon/NORMATIVE.tsv': {'current_bytes': 83939,
+                         'current_sha256': '586c4fe3d231199a3517097883a875276528fe301b52c06e4bd21ca8fad0bb2c',
+                         'prior_bytes': 83281,
+                         'prior_sha256': '7cd701d8b71fc46bdafa85d7d877146505d5f2a6e009b5d8e538d5caaedded43',
+                         'restore': [(711, 716, '')]},
+ 'canon/REGISTRY.tsv': {'current_bytes': 633942,
+                        'current_sha256': '03096040d7facb31b33bc1414f253cc870611ee2addac2368626b06915605802',
+                        'prior_bytes': 629317,
+                        'prior_sha256': 'e8d3228870b432f3fa51cc5154a85386d8eca398e4a409cd1ad02e60ce290afb',
+                        'restore': [(646, 651, '')]},
+ 'canon/SHA256SUMS': {'current_bytes': 415,
+                      'current_sha256': 'e2b3d8f797a76ddc30b7cfa2d21f37cbdc8cee998309b30bec057f3d39b62c94',
+                      'prior_bytes': 415,
+                      'prior_sha256': '5f806403c2876b98ceeda1c3fa4f05b8a9347236e7bccef383d0d1c2b9cce5b3',
+                      'restore': [(0,
+                                   2,
+                                   '90a803672b13ec663d8f6d224bf54764e511469b43e85534f6dbc379dda0d17b  '
+                                   'canon/CANON.md\n'
+                                   '8d52ea6da07a207473e7c04255ea3a01d97cb0b27535238d5e98ff003a8bceb9  '
+                                   'canon/CORE.md\n'),
+                                  (3,
+                                   5,
+                                   'e8d3228870b432f3fa51cc5154a85386d8eca398e4a409cd1ad02e60ce290afb  '
+                                   'canon/REGISTRY.tsv\n'
+                                   '5df0849616c5a7ec1957ef9a9ca01b04b4fb955d8a8e0626ae48a6f96b7ddec9  '
+                                   'canon/CHANGELOG.md\n')]},
+ 'canon/STATUS_COUNTS.tsv': {'current_bytes': 244,
+                             'current_sha256': '7eb1d3c6359b1f4028388b84f18ea7ae4950ced8e7b88d4f2d41ac381294439c',
+                             'prior_bytes': 244,
+                             'prior_sha256': '7d20da53559c5672fed0642b8b6da4eca4641e8572f6755eba194f1c2128f2f8',
+                             'restore': [(1, 2, 'claims\t645\n'),
+                                         (3, 4, 'status_T\t488\n'),
+                                         (5, 6, 'status_C\t51\n'),
+                                         (10, 12, 'reproductions\t45\nevidence_none\t208\n'),
+                                         (14, 15, 'evidence_two-architecture\t397\n')]},
+ 'tools/test_architecture_map_report.py': {'current_bytes': 59134,
+                                           'current_sha256': '60aba1a5f909128d213113599b50935323b7a0b0537a402de66b4c123f929eac',
+                                           'prior_bytes': 55235,
+                                           'prior_sha256': '889cbf39014275b39fedf3a00f6a40a2cec58b0340e7ef570d3791644cb541b3',
+                                           'restore': [(155, 156, ''),
+                                                       (179, 180, ''),
+                                                       (241, 242, ''),
+                                                       (256,
+                                                        259,
+                                                        '                if item == owner else '
+                                                        '"inline",\n'),
+                                                       (392, 470, ''),
+                                                       (472,
+                                                        474,
+                                                        '        # v118 adds the reviewed L1 '
+                                                        'declarations.\n'
+                                                        '        '
+                                                        'self.assertEqual(self.report.claims, '
+                                                        '645)\n'),
+                                                       (476,
+                                                        477,
+                                                        '            {"C": 51, "D": 62, "F": 19, '
+                                                        '"H": 2, "O": 23, "T": 488},\n'),
+                                                       (481, 482, '                "none": 208,\n'),
+                                                       (484,
+                                                        485,
+                                                        '                "two-architecture": '
+                                                        '397,\n'),
+                                                       (490,
+                                                        491,
+                                                        '        '
+                                                        'self.assertEqual(len(self.report.direct_architecture_requires), '
+                                                        '203)\n'),
+                                                       (492,
+                                                        493,
+                                                        '            '
+                                                        'len(self.report.transitive_architecture_dependents), '
+                                                        '392\n')]}}
+V119_ADDITIONS = {'DEPENDENCIES.tsv': [('RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                       'RELATIVE-CONTACT-INTEGRAL-LAW',
+                       'REQUIRES',
+                       'The integral guard fixes each branch action and the parity class of each '
+                       'compatible input.'),
+                      ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                       'U-NATIVE-CHART-AND-QDD-READBACK',
+                       'REQUIRES',
+                       'the indexed native dynamics reach the stated full affine sheet at each '
+                       'synchronized counter'),
+                      ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                       'DEF-KERNEL-GENERATORS',
+                       'REQUIRES',
+                       'the exact native generator formulas give the signed identity and signed '
+                       'simultaneous mirror swap on within-sheet differences'),
+                      ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                       'DEF-ARCHITECTURE',
+                       'REQUIRES',
+                       'the native selector and origin-zero Thue-Morse counter fix branch choices '
+                       'and force the first swap'),
+                      ('J-INERT-NORM-ORDER',
+                       'J-UNIT',
+                       'REQUIRES',
+                       'The cyclotomic unit and its norm specify the reduction.'),
+                      ('J-INERT-NORM-ORDER',
+                       'J-RESIDUE-PERIOD',
+                       'REQUIRES',
+                       'The residue-period identity relates the Fibonacci period to the order of '
+                       'the reduced unit.'),
+                      ('J-INERT-NORM-ORDER',
+                       'J-BINARY-NORM-INDEX',
+                       'REQUIRES',
+                       'The binary norm-one endpoint fixes the characteristic-two case.'),
+                      ('H3-SIGNED-CURRENT-PHASE-READ',
+                       'H3-FUNDED-LONGWAVE-SECTOR',
+                       'REQUIRES',
+                       'The shared native law and exact accounts in its subsection specify the H3 '
+                       'matching and collision law used in the proof.'),
+                      ('H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                       'H3-SIGNED-CURRENT-PHASE-READ',
+                       'REQUIRES',
+                       'The fifteen preparations, native cuts and signed-current and marked-phase '
+                       'reads fixed for the theorem are the baseline for the deletion and reversal '
+                       'controls.')],
+ 'EVIDENCE.tsv': [('RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                   'EV-RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                   'PUBLIC_PROBE',
+                   'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md',
+                   '9c78a45ace141a8f482ddb17fa6e4f26273dbda23b76ed3896ffd7133043c6dc',
+                   'bundle-manifest-sha256-v1',
+                   'two-architecture'),
+                  ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                   'EV-U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                   'PUBLIC_PROBE',
+                   'probes/P-U-OBSERVATION-HORIZON-1/RESULT.md',
+                   '94adbe37d89253577ead07c6d0ad93919c12a4adbe575b9b1fddca8aeb8e5e92',
+                   'bundle-manifest-sha256-v1',
+                   'two-architecture'),
+                  ('J-INERT-NORM-ORDER',
+                   'EV-J-INERT-NORM-ORDER',
+                   'PUBLIC_PROBE',
+                   'probes/P-J-INERT-NORM-ORDER-1/RESULT.md',
+                   '7e3aaebbb96414cb674d5a3d6a068cbf20ed4aeb96b58d001f782e8635f30c77',
+                   'bundle-manifest-sha256-v1',
+                   'two-architecture'),
+                  ('H3-SIGNED-CURRENT-PHASE-READ',
+                   'EV-H3-SIGNED-CURRENT-PHASE-READ',
+                   'INLINE_CANON',
+                   'inline',
+                   'a53e4e340ad746279a1b57b027ed8bd3735ad539fd0e636b3ad1987f4e364d31',
+                   'registry-scope-sha256-v1',
+                   'none'),
+                  ('H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                   'EV-H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                   'REPRODUCTION',
+                   'reproduce/h3-signed-current-phase-read',
+                   'c7ff7ea07ad733d0b1e17680c785f7260803b9413a3543328c584bcdcc3f8b49',
+                   'bundle-manifest-sha256-v1',
+                   'two-architecture')],
+ 'HISTORY.tsv': [('CANON119-DECLARE-RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'ff07593847a6e9ec3ca223ea338bfa13bba6f8bd2159d0e6a05eed1d389b8cf2',
+                  'EV-RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                  'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md',
+                  '9c78a45ace141a8f482ddb17fa6e4f26273dbda23b76ed3896ffd7133043c6dc',
+                  'Declare the conditional five-slot channel bounds from #2165 with distinct '
+                  'finite-pair and unrestricted preparation domains.'),
+                 ('CANON119-DECLARE-U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'a39d96c9498d0f06c39ed7ae7c875f0c0c5f5d73390bb997a7f891cfe86592d8',
+                  'EV-U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                  'probes/P-U-OBSERVATION-HORIZON-1/RESULT.md',
+                  '94adbe37d89253577ead07c6d0ad93919c12a4adbe575b9b1fddca8aeb8e5e92',
+                  'Declare the synchronized passive linear observation horizon with both sharp '
+                  'witnesses and the exact partition census from #2168.'),
+                 ('CANON119-DECLARE-J-INERT-NORM-ORDER',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'J-INERT-NORM-ORDER',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'd945b6fe1bfc0421172d23e02cd5c94c275f55a92eff44f0b078c98a35e60b6d',
+                  'EV-J-INERT-NORM-ORDER',
+                  'probes/P-J-INERT-NORM-ORDER-1/RESULT.md',
+                  '7e3aaebbb96414cb674d5a3d6a068cbf20ed4aeb96b58d001f782e8635f30c77',
+                  'Declare the proof-first classification on all inert primes from #2148 while '
+                  'retaining the finite census separately.'),
+                 ('CANON119-DECLARE-H3-SIGNED-CURRENT-PHASE-READ',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'H3-SIGNED-CURRENT-PHASE-READ',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'a53e4e340ad746279a1b57b027ed8bd3735ad539fd0e636b3ad1987f4e364d31',
+                  'EV-H3-SIGNED-CURRENT-PHASE-READ',
+                  'inline',
+                  'a53e4e340ad746279a1b57b027ed8bd3735ad539fd0e636b3ad1987f4e364d31',
+                  'Declare the marked-word read and sharp next-edge bound from #2182 on its '
+                  'prepared fields.'),
+                 ('CANON119-DECLARE-H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                  'DECLARE',
+                  '-',
+                  'C',
+                  'ffc6c5ec2c9653d87f1354e10dd334e8273923397936820a84c44332c8e0a43f',
+                  'EV-H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                  'reproduce/h3-signed-current-phase-read',
+                  'c7ff7ea07ad733d0b1e17680c785f7260803b9413a3543328c584bcdcc3f8b49',
+                  'Register the matched finite controls and reversals from #2182 using both frozen '
+                  'implementations.')],
+ 'NORMATIVE.tsv': [('RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                    'THEOREM',
+                    'RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX'),
+                   ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                    'THEOREM',
+                    'U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON'),
+                   ('J-INERT-NORM-ORDER',
+                    'THEOREM',
+                    'J-INERT-NORM-ORDER',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::J-INERT-NORM-ORDER'),
+                   ('H3-SIGNED-CURRENT-PHASE-READ',
+                    'THEOREM',
+                    'H3-SIGNED-CURRENT-PHASE-READ',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::H3-SIGNED-CURRENT-PHASE-READ'),
+                   ('H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                    'COMPUTATION',
+                    'H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                    'C',
+                    'L1',
+                    '',
+                    'canon/CANON.md::H3-SIGNED-CURRENT-PHASE-CONTROLS')],
+ 'REGISTRY.tsv': [('RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                   'T',
+                   'At L1, for the five-slot guarded contact schedule 12,34 then 23,45, '
+                   'conditional on the marked five-mode coherent-state encoding with a fixed '
+                   'nonzero common gain and one deterministic CPTP light-only channel with '
+                   'input-independent auxiliaries, the exact minimax trace-distance error on O^5 '
+                   'is 15/16, also on the zero-sum subcarrier with all slots zero modulo 1-j. For '
+                   'the prescribed matched Q=45 pair at squared gain 1/10 the optimal worst-of-two '
+                   'error is (s_o-s_i)/2 > 1/4, with ideal displaced two-port vacuum contrast > '
+                   '5/8 and channel contrast < 1/3.',
+                   '2. Time, space, and the decoder',
+                   'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md',
+                   'A channel or admitted preparation violating either side of the minimax '
+                   'equality in its stated domain, or a failure of the pair optimum or contrast '
+                   'bounds at the specified calibration.'),
+                  ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                   'T',
+                   'for the unchanged origin-zero native U on the full reachable affine sheet at '
+                   'each known common counter n>=3, a supplied fixed passive linear reader R has '
+                   'all-future equality classes given by differences h in ker(tau) with Rh=RSh=0, '
+                   'where tau is total trace and S swaps the two piston coordinate pairs; the '
+                   'first three consecutive observations suffice and two transitions are sharp on '
+                   'each trace; the 42176 instantaneous equality partitions per sheet have 512 '
+                   'stable at the start, 41664 strictly refined, 15625 eventually fully separating '
+                   'and 512 distinct possible limits; the passive mathematical observation '
+                   'contract supplies the clock and reader',
+                   '2. Time, space, and the decoder',
+                   'probes/P-U-OBSERVATION-HORIZON-1/RESULT.md',
+                   'fails if an admitted synchronized pair has a future equality class different '
+                   'from its first-three-observation class, either trace lacks a two-transition '
+                   'sharp witness, or an exact restricted-row-space census count differs; '
+                   'off-phase, cross-counter and adaptive observations are outside the claim'),
+                  ('J-INERT-NORM-ORDER',
+                   'T',
+                   'at L1 for every rational prime p congruent to 2 or 3 modulo 5, in '
+                   'Z[zeta_5]/(p) = F_(p^4), J = 1+zeta_5^2 lies in H_p = ker N_(F_(p^4)/F_p) and '
+                   'has order 5*pi(p), where the Pisano period pi(p) divides 2(p+1) and phi = '
+                   '-zeta_5^2-zeta_5^3 satisfies phi^p=1-phi and phi^(p+1)=-1. For odd p, '
+                   '[H_p:<J>] = ((p^2+1)/10)*(2(p+1)/pi(p)), with both factors integral and the '
+                   'second odd and coprime to five. At p=2 and p=3 the Pisano periods are 3 and 8 '
+                   'and the J orders are 15 and 40, respectively. Full generation of H_p holds '
+                   'exactly at p=2,3.',
+                   '3. The kernel and the census',
+                   'probes/P-J-INERT-NORM-ORDER-1/RESULT.md',
+                   'An inert prime in the stated congruence classes with a different norm '
+                   'membership, Pisano order, index factor or full-generation outcome.'),
+                  ('H3-SIGNED-CURRENT-PHASE-READ',
+                   'T',
+                   'At L1 on the prescribed periodic 8 by 4 native H3 fields with bits 0 then 1, '
+                   'all fifteen supplied preparations have identical complete initial accounts '
+                   'with Q=383. The first post-B receiver CORR word gives the signed first-rail '
+                   'intake I=-s by its scalar account 20+5I and distinguishes all five phase marks '
+                   'in the fixed ring basis. The next pre-collision one-edge CORR read at (7,0), '
+                   'for any common fixed partner word on that transfer, has at most six distinct '
+                   'outputs and the blank partner attains six. Common radiation rotation leaves '
+                   'each corresponding material history and collision tag unchanged.',
+                   '2. Time, space, and the decoder',
+                   'inline',
+                   'An admitted preparation with a different account, intake, first CORR word or '
+                   'scalar trace from the proof; an alias of two different label pairs; a common '
+                   'fixed partner giving more than six next-cut outputs or a blank partner giving '
+                   'other than the six specified words; or a material history or collision-tag '
+                   'change under common radiation rotation.'),
+                  ('H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                   'C',
+                   'At L1 on the prescribed periodic 8 by 4 integer H3 field, both exact '
+                   'implementations check the fifteen baselines and three controls per baseline '
+                   "through two ticks: all 240 poststage cuts preserve their preparation's own "
+                   'accounts and all 60 fields rewind exactly. Deleting the active incident CORR '
+                   'word makes the first post-B receiver CORR zero. Deleting the receiver '
+                   'reference gives equal first post-B receiver CORR for opposite nonzero material '
+                   'preparations at each fixed phase. Globally reversing the prepared material and '
+                   'reference preserves the radiation field and collision tags through both ticks.',
+                   '2. Time, space, and the decoder',
+                   'reproduce/h3-signed-current-phase-read',
+                   'Any of the 60 specified fields with a cut violating its complete initial '
+                   'accounts or an inexact two-tick rewind, or any of the prescribed deletions or '
+                   'material reversals violating the indicated comparison.')]}
+V119_SOURCE_DIGESTS = {'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/BREAK.txt': 'bd526aa393ffb06f97430681731cbacf70d3e8b60d9088b038f5abe066808949',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/EXPECTED.txt': 'b70bea0e671c8623d159af4fa429d0a068fb5983f552679da3454f8476fa676b',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/PREREG.md': '54ecc5fd3719d8fcfae48eeeba98c4bb2a667656c84c5a20ea699025a1d370f3',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/README.md': 'd19abcd47525869c88d8c6e6c03a7004620cfdd65568268936a46de863445391',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/RUN.md': '6e56284745a4747d344b4401f79bf90cee4c2cee49bf6816966eff165d84d7be',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/SHA256SUMS': '8cf05c5d42f695395f4e5cbd8967289cc70d4fe74031d18fedc959f6b46d37bc',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/break.py': '8f94eb9a792c6663f7374973ebd7c0e33954b34a402c788d57a40ebdde8b1ad7',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/verify.py': '4d6abec12aded0f116978c0a900b054a9b91969be68b5b79e0725e97fd40a0a9',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/EXPECTED.txt': '85da1651ca1749178dfaa67a1ea769ecb4bb0ec1b8e295e12f61b83132fc6466',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/PREREG.md': '5a5181623511d057bd522de97517b8c89896b33c17f9a0e6eeacb3d3b09087e2',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md': 'f8a3acfe16cfbc94609ebc7ec87adf2bb3e586bb22595d20ecd6913016a40709',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RUN.md': '81722aa59c9412c7a679ce0ae91a6855173a5e2828dd601efdd82ce24149a61b',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/verify.py': 'cc4afe9db430a237afdfbcdb4ffc8b16038934f7c007772639b165bbf38c3da2',
+ 'probes/P-J-INERT-NORM-ORDER-1/EXPECTED.txt': '4230655cd416cc481dd68258005ce9e41ffbd999b7adeb4b6da4b5feb04b631d',
+ 'probes/P-J-INERT-NORM-ORDER-1/PREREG.md': '8486063588767aa68ac9177b69d45da7a5198538535a992edbad5920050697cc',
+ 'probes/P-J-INERT-NORM-ORDER-1/RESULT.md': '06f96bd78af257ab1c880aacc2e98924c4b3401f73063e527beb1096ecef0796',
+ 'probes/P-J-INERT-NORM-ORDER-1/RUN.md': 'fc617352a842abc669a6ce57ac169d0a976c37a9c5b55582f94fb07b469a5aee',
+ 'probes/P-J-INERT-NORM-ORDER-1/verify.py': '2c8d2931c80e959492855a8c93d92c924db7eda79e4311b2dc88e930f14aef3f',
+ 'probes/P-U-OBSERVATION-HORIZON-1/EXPECTED.txt': '118a1c7e5f15d277b633bd8dff6d3f751c0c5e5fd98f9f039069e38147dd7726',
+ 'probes/P-U-OBSERVATION-HORIZON-1/PREREG.md': '5f91b5f560aee533fa9e5439217d3e6e6a7042a1bc75d824d971218678ad0aed',
+ 'probes/P-U-OBSERVATION-HORIZON-1/RESULT.md': '991c8928e262b9e0815685003eee95ee2262c1a2f3cda4d6c8a55544bd59e1c8',
+ 'probes/P-U-OBSERVATION-HORIZON-1/RUN.md': 'a239148b4957958137c717e0052ba2a8f7fc35578b0dda0918e47d8f8b7b7165',
+ 'probes/P-U-OBSERVATION-HORIZON-1/verify.py': 'd123018c75f8b40a8a5065c5abe794f60681c7a6241c179030779cb06e65360b',
+ 'reproduce/h3-signed-current-phase-read/EXPECTED.txt': 'f0a7122f0323e042566432ac8ffa67377d8f912ef577f6083a38019170f103f8',
+ 'reproduce/h3-signed-current-phase-read/README.md': 'f56aabc6633a1a01ea1855b06ba7b616be60ffb158ca7926b3677a93dc5053a1',
+ 'reproduce/h3-signed-current-phase-read/verify.py': '1751e8afcd0d427b528f40bb46515adefa67db36c09b37801281bac4e24738a8'}
+V119_REPRODUCTIONS = frozenset(('h3-signed-current-phase-read',))
+
+V119_CHECKS = (
+    ('V119-PRIOR-BYTES',
+     'the pinned reverse fold reconstructs exact v118 inputs before all 272 historical guards'),
+    ('V119-CLAIM-LEDGERS',
+     'four L1 theorems and one finite computation have their own Canon headings and preserve prior rows'),
+    ('V119-EVIDENCE',
+     'the new evidence and lifecycle rows bind the exact source and reproduction bytes'),
+    ('V119-BOUNDARY',
+     'the 25 live owners and gate ledgers persist with the declared edges and one new reproduction'),
+)
+
+
+@lru_cache(maxsize=1)
+def v119_current_inputs():
+    """Validate the current inputs and reconstruct exact v118 bytes."""
+    if V119_INPUT_PATCH.keys() != V118_INPUT_PATCH.keys():
+        return None
+    current, previous = {}, {}
+    try:
+        for relative, contract in V119_INPUT_PATCH.items():
+            data = v117_exact_path(ROOT / relative)
+            if (len(data) != contract['current_bytes']
+                    or hashlib.sha256(data).hexdigest() != contract['current_sha256']):
+                return None
+            prior = v111_restore_bytes(data, contract)
+            if prior is None:
+                return None
+            current[relative], previous[relative] = data, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v118_reproduction_dirs():
+    """Project the current reproduction directory set back to v118."""
+    return frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir()) - V119_REPRODUCTIONS
+
+
+def v119_current_checks():
+    failed = [(tag, description, False) for tag, description in V119_CHECKS]
+    inputs = v119_current_inputs()
+    if inputs is None:
+        return failed
+    current, previous = inputs
+
+    def appended(name):
+        relative = 'canon/' + name
+        suffix = ''.join('\t'.join(fields) + '\n' for fields in V119_ADDITIONS[name])
+        return current[relative] == previous[relative] + suffix.encode('utf-8')
+
+    try:
+        declarations = all(appended(name) for name in ('REGISTRY.tsv', 'NORMATIVE.tsv'))
+        canon = current['canon/CANON.md'].decode('utf-8')
+        for claim, status, _, section, _, _ in V119_ADDITIONS['REGISTRY.tsv']:
+            heading = f'\n### {claim} [{status}]\n'
+            heading_at = canon.index(heading)
+            section_at = canon.rfind('\n## ', 0, heading_at)
+            declarations = (declarations and canon.count(heading) == 1 and section_at >= 0
+                            and canon[section_at + 4:].splitlines()[0] == section)
+        provenance = (
+            appended('EVIDENCE.tsv') and appended('HISTORY.tsv')
+            and all(hashlib.sha256(v117_exact_path(ROOT / name)).hexdigest() == digest
+                    for name, digest in V119_SOURCE_DIGESTS.items())
+        )
+        boundary = (
+            appended('DEPENDENCIES.tsv')
+            and all(current['canon/' + name] == previous['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'CORE_SELECTION.tsv', 'GATES.tsv',
+            ))
+            and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
+            and not any(path.is_symlink() for path in REPRODUCE.iterdir())
+            and frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
+            == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS
+            | V117_REPRODUCTIONS | V119_REPRODUCTIONS
+        )
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [(tag, description, ok) for (tag, description), ok in
+            zip(V119_CHECKS, (True, declarations, provenance, boundary))]
+
+
 # Byte-pinned v118 inputs and their inverse into v117.
 V118_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1651097,
                     'current_sha256': '90a803672b13ec663d8f6d224bf54764e511469b43e85534f6dbc379dda0d17b',
@@ -3942,10 +4458,13 @@ def v118_current_inputs():
     """Check v118 inputs and reconstruct exact v117 bytes for the historical audit."""
     if V118_INPUT_PATCH.keys() != V117_INPUT_PATCH.keys():
         return None
+    latest = v119_current_inputs()
+    if latest is None:
+        return None
     current, previous = {}, {}
     try:
         for relative, contract in V118_INPUT_PATCH.items():
-            data = v117_exact_path(ROOT / relative)
+            data = latest[1][relative]
             if (len(data) != contract['current_bytes']
                     or hashlib.sha256(data).hexdigest() != contract['current_sha256']):
                 return None
@@ -3993,7 +4512,7 @@ def v118_current_checks():
             ))
             and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
             and not any(path.is_symlink() for path in REPRODUCE.iterdir())
-            and frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
+            and v118_reproduction_dirs()
             == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS | V117_REPRODUCTIONS
         )
     except (OSError, KeyError, ValueError, IndexError, TypeError):
@@ -4229,7 +4748,7 @@ def v117_current_inputs():
 
 
 def v117_previous_reproduction_dirs():
-    return frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir()) - V117_REPRODUCTIONS
+    return v118_reproduction_dirs() - V117_REPRODUCTIONS
 
 
 def v117_exact_path(path):
@@ -4415,7 +4934,7 @@ def v117_current_checks():
             and len(new_edges) == len(expected_edges) == 10
             and {(row['item_id'], row['depends_on'], row['relation']) for row in new_edges} == expected_edges
             and not any(path.is_symlink() for path in REPRODUCE.iterdir())
-            and frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
+            and v118_reproduction_dirs()
             == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS | V117_REPRODUCTIONS
         )
         pulse = provenance and v117_pulse_return()
@@ -32458,9 +32977,10 @@ def run():
     checks.extend(v116_current_checks())
     checks.extend(v117_current_checks())
     checks.extend(v118_current_checks())
+    checks.extend(v119_current_checks())
 
     print("TWIST-J theorem/dictionary separation audit")
-    print("historical guards: exact reconstructed v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v118")
+    print("historical guards: exact reconstructed v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v119")
     print("exact algebra and finite computations remain distinct from physical readings")
     print()
     passed = 0
