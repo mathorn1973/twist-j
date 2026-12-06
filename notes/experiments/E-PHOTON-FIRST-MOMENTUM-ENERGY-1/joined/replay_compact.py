@@ -18,5 +18,21 @@ def clean(v):
     if isinstance(v,dict):return {k:clean(x) for k,x in v.items()}
     if isinstance(v,list):return [clean(x) for x in v]
     return None if isinstance(v,float) and not math.isfinite(v) else v
-if clean(got)!=expected:raise ValueError('quartet replay changed')
+def same(actual, reference):
+    import math
+    if isinstance(reference, dict):
+        return isinstance(actual, dict) and reference.keys() == actual.keys() and all(
+            same(actual[k], reference[k]) for k in reference)
+    if isinstance(reference, list):
+        return isinstance(actual, list) and len(actual) == len(reference) and all(
+            same(x, y) for x, y in zip(actual, reference))
+    if isinstance(reference, float):
+        return isinstance(actual, (float, int)) and math.isclose(
+            actual, reference, rel_tol=2e-14, abs_tol=2e-15)
+    return type(actual) == type(reference) and actual == reference
+
+# libm and reduction order may change the last few bits of a derived real.
+# Labels, counts, trajectory paths and the computed verdict are exact.
+if not same(clean(got), expected):
+    raise ValueError('Quartet replay changed')
 print('PASS 4 independent full/half tail refits, discrete walker trajectories and full quartet mixing and spectral summary:',got['gate'])
