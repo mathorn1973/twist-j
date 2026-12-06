@@ -1,0 +1,6 @@
+local stars=12; all face masks and extreme tangential pairs pass; target 24 plaquettes and 8 cube charges agree
+comb contours L=2,4,6,12,28 are simple, length L^2+3L; all L^2 full-image sites lie on the contour
+L=2 F=408 N=80 degree2=48 degree4=16 connected=1
+L=4 F=3168 N=896 degree2=384 degree4=256 connected=1
+L=6 F=11736 N=3888 degree2=1296 degree4=1296 connected=1
+address coefficients (F,N) in powers of L/2-1: 408,80; 1136,272; 1112,336; 448,176; 64,32
