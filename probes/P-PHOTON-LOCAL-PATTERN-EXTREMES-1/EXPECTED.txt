@@ -1,0 +1,6 @@
+clamp-shrink: one signed face 804, zero walk 95028; all edge, identity and exterior tests pass
+original free 4-cube: 263 legal fields; 2^24 Z=22251008; 27 joint transforms of three touching/disjoint-face events pass
+isolated rectangle L=1 F=21 current=4 sealed=77
+isolated rectangle L=2 F=34 current=6 sealed=112
+isolated rectangle L=7 F=99 current=16 sealed=287
+isolated rectangle L=23 F=307 current=48 sealed=847
