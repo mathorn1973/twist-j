@@ -1,0 +1,4 @@
+G01 2x2x2 boundary rank 14; charge fibres 125; recovered fillings using order-two labels 125
+G02 five-site coefficient bare 0; dressed 405/33614
+G03 native five-twist spin trace at time 3: 6549/1024, 63/32, 27/512
+G04 mixed-charge vacuum ratio and residue, bins of 1e-8: 13649080, 47728894
