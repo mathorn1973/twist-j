@@ -1,0 +1,5 @@
+G1 normalized Gaussian sextic, all coefficients through degree 1800: PASS
+G2 standard flux and pulled-back stack differ by an exact cochain: 40 instances
+G3 primal versus dual invariant fields on ten cubic covers, 50 flux comparisons: PASS
+G4 full compact-spin sums, independent Fourier traces and integral cover congruences: 40
+The analytic counting conclusion is restricted to fixed prime-factor count.
