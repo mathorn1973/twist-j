@@ -1,0 +1,5 @@
+Gaussian sextic: all 1801 integer coefficients vanish at the modular-form order bound.
+Rational fibers of the symmetric flux equation: (2,1), (0,0), (-1/2,-1/4).
+Rank-zero certificate: conductor 50, root number +1, L(E,1)/2 > z/4; torsion has order 3.
+All 390625 native fields on (2,1,1,1): both orientations, all charges and Galois witnesses pass.
+Native unit sheets close and meet the prescribed stack once on all four incidence controls.
