@@ -28,3 +28,14 @@ The independent aperture quartet measured raw, unweighted physical configuration
 In spatial link coordinates the native Fourier plaquette sine O is an eigenfunction of the normalized temporal convolution K with eigenvalue 1/16. Its Haar norm squared is 1/2. The product of spatial plaquette weights D and the unique Perron state Ω are strictly positive. Projecting √K√D OΩ onto O proves positive vacuum spectral weight at a finite, strictly positive energy for this detector. The proof applies to every periodic L≥3. More than one copy of the same transverse symmetry representation is present, so symmetry alone does not select the lowest energy. A separate direct link calculation bounds the full equal-time response on the eight-cube below by 1.11×10⁻⁷. An independent fixture on Linux x86_64 and aarch64 verified first-harmonic selection and amplitude through five temporal lags in every polarization. [Proof](VACUUM-DETECTOR.md) · [Calibration](../sheets-eight/q-check/CHECK.md)
 
 The six-cube vacuum bounds concern the lowest center-neutral transverse state and the lowest state visible to this detector. Both lie above 0.77870, while the visible edge is at most 0.975050. A strict 6³→8³ decrease follows if the eight-cube vacuum has measured positive weight below the six-cube floor. A proof of detection of the absolute lowest eight-cube state additionally requires an overlap or level-count argument. The open registry entry PHOTON-MASSLESS-PHASE requires a thermodynamic-limit theorem bridge. [Six-cube comparison](../RESULT.md) · [Eight-cube comparison tests](VACUUM-COMPARISON.md)
+
+## Separating initial vacuum and thermal levels
+
+Two replica experiments measured the odds between two length-s time circles and one sewn length-2s circle. Both passed their thin-geometry controls, where the exact answer is known. On 8³ the first softened only the temporal cut in the full transfer at s=32, and the second did so in the electric-center-neutral transfer at s=16. Each used eight independent starts.
+
+| Carrier and base time | Complete ladder round trips per start | Worst coherent-flux R̂ | Fewest physical observations of a topology in a start | Vacuum gate |
+|---|---:|---:|---:|---|
+| Full, 32 | 25–51 | 5.8133 | 33 | Failed |
+| Center-neutral, 16 | 30–47 | 3.5828 | 0 | Failed |
+
+Both had minimum bridge acceptance above 40%. The spatial flux at intermediate nodes retained its initial preparation. The three-error lower purity estimates were 0.1640 and 0.1657 and neither was admitted for subtraction. The higher time correlations from these two series cannot establish a vacuum energy at q=π/4. Their complete compact gates and sampled native moments remain available. [Full replay inputs](../eight-replay/full) · [Neutral replay inputs](../eight-replay/neutral) · [Replay procedure](../eight-replay/README.md)
