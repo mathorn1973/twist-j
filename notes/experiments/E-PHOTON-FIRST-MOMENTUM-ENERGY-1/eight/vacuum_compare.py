@@ -77,7 +77,10 @@ def compare(package):
                      ('v1.5',math.exp(-2*math.asinh(1.5*math.sin(math.pi/8))))]:
         g = power(3)-h*power(2)
         group = {}
-        for center in (.38, .40, .42, .43, .44, h/2, .9*h):
+        centers = (.38, .40, .42, .43, .44)
+        if label == 'v1.5':
+            centers += (h/2, .9*h)
+        for center in centers:
             if center >= h:
                 continue
             amp = 1 if 2*center <= h else h*h/(4*center*(h-center))
