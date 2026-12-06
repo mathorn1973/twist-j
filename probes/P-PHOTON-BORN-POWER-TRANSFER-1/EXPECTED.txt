@@ -1,0 +1,5 @@
+G01 native five-angle transforms and inertia signs passed at seven couplings
+G02 neutral Gauss witness, seven crossing factors and reflected local collar: 18
+G03 native seven-link sums, reflected nonzero exterior and signed local forms: 8
+G04 noncommuting 25-state transfer, both valuation audits; opening exponents: 0^7 1^2 3^4 4^8 6^4
+G05 exhaustive tile signs and six two-tile cosets; uniform local bias <= 13/25
