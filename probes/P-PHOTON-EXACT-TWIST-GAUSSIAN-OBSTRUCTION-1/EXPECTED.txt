@@ -1,0 +1,4 @@
+Physical 23 stack on (2,2,2,1): direct 5^7 spin sum equals the independent 81-mode electric transfer.
+R1=(1827365663+738084381 sqrt(5))/9014111808; R2 is its conjugate; 0<R2<R1^4<1.
+Periodized Gaussian: both analytic tail inequalities and 64 closed rational crossover intervals passed.
+The external unit- and double-flux ratios on this finite carrier cannot share any positive Gaussian parameter.
