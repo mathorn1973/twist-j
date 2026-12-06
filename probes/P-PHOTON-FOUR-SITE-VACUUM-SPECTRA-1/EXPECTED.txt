@@ -1,0 +1,6 @@
+k index 1 ratios / 1e-12 lower cells 12907615297 21249525425 261904368638
+contact then positive weights / 1e-10 lower cells 173124118 18351985 116529310 9691994585
+squared velocity / 1e-9 lower cell 1040045960 lag 19 direct agreement < 1e-32
+k index 2 ratios / 1e-12 lower cells 7266328986 168629038340
+contact then positive weights / 1e-10 lower cells 221979511 5008492 9773011996
+squared velocity / 1e-9 lower cell 1024701443 lag 23 direct agreement < 1e-32
