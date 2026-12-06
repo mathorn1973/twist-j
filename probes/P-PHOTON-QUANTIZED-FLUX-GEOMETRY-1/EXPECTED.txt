@@ -1,0 +1,5 @@
+Native four-torus with orientation order 01,02,03,12,13,23.
+Every dyadic side: shared/complementary two-plane numerators -348 / -698 on the retained stratum; difference 2 mod 4.
+Every ternary-power side: relative-sign raw totals 1 / 7 and reference 4 mod 9; normalized difference 3 mod 9.
+At side five: rank-four sectors divide into 625-element orbits; the specified rank-two sector is 50 mod 125.
+Two currents/height transfers: (14,75,0,0,75) mod 125; full width-two link enumeration agrees.
