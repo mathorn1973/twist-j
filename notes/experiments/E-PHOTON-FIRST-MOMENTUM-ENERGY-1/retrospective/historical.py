@@ -126,7 +126,7 @@ def main():
     writer.writerow(('evidence', 'L', 'quantity', 'speed_cut', 'E_lo', 'E_hi', 'adverse_fraction',
                      'central_fraction', 'lowest_chain_central', 'highest_chain_central'))
     for row in (*torus_rows(load_blocks()), *vacuum_rows(inputs)):
-        writer.writerow([format(v, '.10f') if isinstance(v, float) else v for v in row])
+        writer.writerow(['NA' if v is None else format(v, '.10f') if isinstance(v, float) else v for v in row])
 
 
 if __name__ == '__main__':
