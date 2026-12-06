@@ -1,0 +1,5 @@
+Five specified native flux backgrounds on one isotropic four-dimensional Born torus.
+Common scalar stiffness distribution: exact moment identity through theta degree 1800.
+Odd prime powers (p != 5): simultaneous native curls and residue 125/2048 pass.
+Dyadic powers: 3832 fields, two independent integer numerator sums 750 = 2 mod 4.
+Rational separation: |D| >= 4^(-6 L^4). Degree five/six moment ranks 21/27.
