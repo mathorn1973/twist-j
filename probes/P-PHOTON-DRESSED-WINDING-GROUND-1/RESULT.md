@@ -1,0 +1,7 @@
+# Lowest electric level of a finite Born transfer
+
+All four prospective gates passed on both Linux architectures. Proposed T by the finite proof, with L4 transfer and L6 source specified in the preregistration. The native zero-background 4D link integral supplies a winding observable whose vacuum two-point function recovers the lowest energy of each chosen electric sector at fixed spatial volume. Inserting the product of spatial factors 1+ε cos θ supplies the missing order-two Fourier labels. The finite proof gives explicitly positive overlap on every periodic cubic L³ slice with L≥2. For ε=δ/(3L³) its change from the selected winding Wilson character is uniformly bounded by exp(δ)−1.
+
+The 2×2×2 certificate recovered a full spatial filling in every one of the 125 charge fibres. The exact five-site audit changed a vanishing bare basis coefficient to 405/33614. On the original 2×1×1 spatial companion, with dressing ε=2/7 and a marked pair of compact winding sources of charge (0,1,2), the ground-to-vacuum eigenvalue ratio lies in (0.13649080,0.13649081). Its fraction of the entire equal-time vacuum norm lies in (0.47728894,0.47728895). The independent direct spin sum also recovered all five charged thermal traces at time three.
+
+The result gives a spectral exponent and a finite-time error bound at fixed volume. The numerical lower bound on guaranteed weight decreases with volume. The matrix element of an exactly undressed line, the large-volume excitation energy and its relation to a massless photon are separate questions.
