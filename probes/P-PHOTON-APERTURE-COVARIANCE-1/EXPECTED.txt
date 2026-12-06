@@ -1,0 +1,4 @@
+G1 anchored native blocks and maximum conflicting counts [(486, 341), (648, 384)]
+G2 exact conditional covariance matrices: exteriors, empty forbidden (9, 8)
+G3 physical weak-source curvature equals ordinary integer current variance 1/1192327
+G4 periodic aperture walls, full-section zero, and exact Fourier polarisations 512
