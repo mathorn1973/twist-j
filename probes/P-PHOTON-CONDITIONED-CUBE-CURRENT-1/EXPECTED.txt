@@ -1,0 +1,5 @@
+G01 Native integer boundary, 48 shell labels, both complete histories: N=1,2,3,4 PASS
+G02 Native states 531441 and faces 729; exact neutral+charged blocks 1+9 PASS
+G03 Exact conditional active probabilities N=1..4: 144/145 54016/54027 1015386112/1015390105 5958349815808/5958350211115
+G04 All 12 individual face readers see eigenvalue 44+2*sqrt(163) PASS
+G05 All 15 primary source filters in Q(zeta_5), denominator positive PASS
