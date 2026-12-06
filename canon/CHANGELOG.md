@@ -1,11 +1,44 @@
 # Canon changelog (public series)
 
-## Public Canon v117
+## Public Canon v119
 
 <!-- BEGIN GENERATED CURRENT COUNTS -->
+Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+<!-- END GENERATED CURRENT COUNTS -->
+
+Add four L1 theorems and one finite computation. A fixed passive linear
+reader reaches its final equality partition on a synchronized U sheet
+within two transitions. At an inert prime the reduced unit J generates
+the whole absolute norm-one kernel exactly for primes 2 and 3. The
+five-slot contact has conditional coherent-state channel minimax error
+15/16 on unbounded integral preparations, with a separate exact optimum
+for the calibrated pair. In the fixed H3 receiver, one marked word reads
+fifteen intake/phase pairs. The next one-edge read has sharp capacity
+six. The registered computation covers the baselines, controls and
+two-tick reversals of sixty prepared fields.
+
+## Public Canon v118
+
+Registry snapshot: 645 claims; 0 T-LOCK, 488 T, 62 D, 51 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 45.
+
+Add five L1 theorems and one bounded H3 computation. Four-slot linear
+contacts have an exact dyadic depth and the stated free-product
+presentation. Total guarded contacts on finite paths have only the
+fifth-power and disjoint-commutation relations. The denominator-two
+classification counts phased matchings and determines the stabilizers
+and transporters of their congruence lattices. The five-slot
+leading-residue criterion obstructs cyclic identities with at most one
+bad transfer. An isolated bad transfer loses exactly one denominator
+level, while the displayed contextual word loses two. For odd chains of at least three slots, the spectrum splits over the dyadic field exactly at 3, 5, 15 and 17 slots.
+The fixed p=7 receiver reads 30 prepared fields, passes 500 funded
+substitutions and has the specified beta=8 collision.
+
+## Public Canon v117
+
 Registry snapshot: 639 claims; 0 T-LOCK, 483 T, 62 D, 50 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 45.
-<!-- END GENERATED CURRENT COUNTS -->
 
 Add one finite L1 computation and four L1 theorems. The frozen H3
 station recovers three silent fresh positive intact packets at the

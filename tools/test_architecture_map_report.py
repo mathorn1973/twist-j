@@ -151,6 +151,9 @@ class ArchitectureMapReportTests(unittest.TestCase):
         renewal = "RELATIVE-CONTACT-RETAINED-BANK-CAPACITY"
         fixed_word = "RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY"
         owner = "RELATIVE-CONTACT-COMMON-APPARATUS-OPEN"
+        denominator = "RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION"
+        leading = "RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION"
+        optical = "RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX"
         compiler = "RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER"
         apparatus = "RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS"
         obstruction = "RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION"
@@ -170,6 +173,12 @@ class ArchitectureMapReportTests(unittest.TestCase):
             compiler: {contact, "J-UNIT"},
             apparatus: {contact, compiler, "RELATIVE-CONTACT-FINITE-WORKBANK-REUSE"},
             obstruction: {contact},
+            "RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP": {contact},
+            "RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP": {contact},
+            denominator: set(),
+            leading: {contact},
+            optical: {contact},
+            "RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT": {leading},
         }
         # These supplied contact premises do not derive a native-U operation.
         # The optional Gram/archive notes have no new public claim rows.
@@ -182,7 +191,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
             self.assertEqual(normative[item]["layer"], "L1")
             self.assertNotIn(item, self.report.direct_architecture_requires)
             self.assertNotIn(item, self.report.transitive_architecture_dependents)
-            self.assertNotIn(item, self.report.dependency_terminals)
+            self.assertEqual(item in self.report.dependency_terminals, item == denominator)
             self.assertEqual(
                 registry[item]["status"], "T"
             )
@@ -226,6 +235,12 @@ class ArchitectureMapReportTests(unittest.TestCase):
             compiler: ("INLINE_CANON", "none"),
             apparatus: ("INLINE_CANON", "none"),
             obstruction: ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP": ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP": ("INLINE_CANON", "none"),
+            denominator: ("INLINE_CANON", "none"),
+            leading: ("INLINE_CANON", "none"),
+            optical: ("PUBLIC_PROBE", "two-architecture"),
+            "RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT": ("INLINE_CANON", "none"),
         }
         for item, (kind, architecture_requirement) in expected_evidence.items():
             self.assertEqual(evidence[item]["evidence_kind"], kind)
@@ -239,7 +254,9 @@ class ArchitectureMapReportTests(unittest.TestCase):
                 "probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/RESULT.md"
                 if item == minimum else
                 "probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/RESULT.md"
-                if item == owner else "inline",
+                if item == owner else
+                "probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md"
+                if item == optical else "inline",
             )
 
 
@@ -373,31 +390,109 @@ class ArchitectureMapReportTests(unittest.TestCase):
         for owner in ("QUADRATIC-MEMORY-NATIVE-CONTACT", "QDD-INSTRUMENT-APPARATUS"):
             self.assertEqual(registry[owner]["status"], "O")
 
+    def test_v119_scopes_and_declared_dependencies(self) -> None:
+        normative = {
+            row["item_id"]: row
+            for row in architecture.read_tsv(
+                ROOT / "canon/NORMATIVE.tsv", architecture.NORMATIVE_FIELDS
+            )
+        }
+        registry = {
+            row["claim_id"]: row
+            for row in architecture.read_tsv(
+                ROOT / "canon/REGISTRY.tsv", architecture.REGISTRY_FIELDS
+            )
+        }
+        evidence = {
+            row["claim_id"]: row
+            for row in architecture.read_tsv(
+                ROOT / "canon/EVIDENCE.tsv", architecture.EVIDENCE_FIELDS
+            )
+        }
+        dependencies = architecture.read_tsv(
+            ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+        )
+        requires = architecture.dependency_graph(normative, dependencies, "REQUIRES")
+        horizon = "U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON"
+        phase_read = "H3-SIGNED-CURRENT-PHASE-READ"
+        controls = "H3-SIGNED-CURRENT-PHASE-CONTROLS"
+        expected = {
+            "RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX": (
+                {"RELATIVE-CONTACT-INTEGRAL-LAW"},
+                ("input-independent auxiliaries", "15/16", "prescribed matched Q=45 pair"),
+                "PUBLIC_PROBE",
+            ),
+            horizon: (
+                {
+                    "DEF-ARCHITECTURE",
+                    "DEF-KERNEL-GENERATORS",
+                    "U-NATIVE-CHART-AND-QDD-READBACK",
+                },
+                ("known common counter n>=3", "fixed passive linear reader", "42176"),
+                "PUBLIC_PROBE",
+            ),
+            "J-INERT-NORM-ORDER": (
+                {"J-UNIT", "J-RESIDUE-PERIOD", "J-BINARY-NORM-INDEX"},
+                ("prime p congruent to 2 or 3 modulo 5", "order 5*pi(p)", "exactly at p=2,3"),
+                "PUBLIC_PROBE",
+            ),
+            phase_read: (
+                {"H3-FUNDED-LONGWAVE-SECTOR"},
+                ("fifteen supplied preparations", "first post-B", "at most six distinct outputs"),
+                "INLINE_CANON",
+            ),
+            controls: (
+                {phase_read},
+                ("three controls per baseline through two ticks", "240 poststage cuts", "60 fields"),
+                "REPRODUCTION",
+            ),
+        }
+        for claim, (premises, scope_markers, evidence_kind) in expected.items():
+            with self.subTest(claim=claim):
+                status = "C" if claim == controls else "T"
+                self.assertEqual(normative[claim]["layer"], "L1")
+                self.assertEqual(normative[claim]["status"], status)
+                self.assertEqual(normative[claim]["gate_ids"], "")
+                self.assertEqual(registry[claim]["status"], status)
+                for marker in scope_markers:
+                    self.assertIn(marker, registry[claim]["scope"])
+                self.assertEqual(requires[claim], premises)
+                self.assertEqual(evidence[claim]["evidence_kind"], evidence_kind)
+                self.assertEqual(
+                    evidence[claim]["architecture_requirement"],
+                    "none" if evidence_kind == "INLINE_CANON" else "two-architecture",
+                )
+                self.assertNotIn(claim, self.report.dependency_terminals)
+        self.assertIn(horizon, self.report.direct_architecture_requires)
+        self.assertIn(horizon, self.report.transitive_architecture_dependents)
+        for owner in ("QDD-INSTRUMENT-APPARATUS", "QUADRATIC-MEMORY-NATIVE-CONTACT"):
+            self.assertEqual(registry[owner]["status"], "O")
+
     def test_current_counts_match_the_public_summary(self) -> None:
         # audit(ROOT) reads this checkout, not the historical v10 map note.
-        # v117 adds four L1 theorems and one finite H3 computation.
-        self.assertEqual(self.report.claims, 639)
+        # v119 adds four L1 theorems and one bounded computation.
+        self.assertEqual(self.report.claims, 650)
         self.assertEqual(
             self.report.status_counts,
-            {"C": 50, "D": 62, "F": 19, "H": 2, "O": 23, "T": 483},
+            {"C": 52, "D": 62, "F": 19, "H": 2, "O": 23, "T": 492},
         )
         self.assertEqual(
             self.report.evidence_counts,
             {
-                "none": 203,
+                "none": 209,
                 "one-architecture": 9,
                 "recorded-audit": 31,
-                "two-architecture": 396,
+                "two-architecture": 401,
             },
         )
         self.assertFalse(self.report.count_mismatches)
 
     def test_architecture_is_a_hub_not_the_only_non_algebraic_root(self) -> None:
-        self.assertEqual(len(self.report.direct_architecture_requires), 203)
+        self.assertEqual(len(self.report.direct_architecture_requires), 204)
         self.assertEqual(
-            len(self.report.transitive_architecture_dependents), 392
+            len(self.report.transitive_architecture_dependents), 393
         )
-        self.assertEqual(len(self.report.dependency_terminals), 94)
+        self.assertEqual(len(self.report.dependency_terminals), 95)
         # v95 adds ten inline theorems (architecture_requirement=none).
         # Their declared premise edges add four terminals and no path to
         # DEF-ARCHITECTURE; this is a graph fact, not physical independence.

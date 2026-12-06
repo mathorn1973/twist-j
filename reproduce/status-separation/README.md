@@ -1334,3 +1334,25 @@ The two new reproduction bundles independently replay the finite
 ingredients of the affine and native-word counts. Their boundaries
 distinguish the affine construction's reachable occupied continuation
 from the native lower bound on full ready slices.
+
+
+## Public Canon v118 L1 fold
+
+The v118 adapter reconstructs exact v117 inputs for all 268 historical
+guards. Four additional guards check that the new declarations have their
+own correctly located Canon headings, extend the ledgers without rewriting
+prior rows, and pin the reviewed public source bytes. The live-owner,
+gate-ledger and reproduction boundaries remain fixed. The adapter reads
+sealed evidence and checks custody. The public architecture jobs replay the
+scientific verifiers separately.
+
+
+## Public Canon v119 L1 fold
+
+The v119 adapter reconstructs exact v118 inputs for all 272 historical
+guards. Four additional guards verify the five correctly located Canon
+headings, the unchanged prior claim rows, the declared evidence and
+lifecycle records, and the unchanged live Frontier and gate ledgers.
+The new H3 reproduction is included in the 46-directory inventory and
+excluded from the historical inventory. The current registry has 650
+claims and 25 live H/O rows. The expected result is 276/276.
