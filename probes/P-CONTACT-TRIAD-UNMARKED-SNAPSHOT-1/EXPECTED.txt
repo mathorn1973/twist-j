@@ -1,0 +1,4 @@
+G1 full source periods and third-word exact mark selector: 12 orbits
+G2 one-port material read, nonmark idle, source and anchors restored: 1680 snapshots
+G3 bilateral accounts and inverse on every prepared wire: 1680 snapshots
+Cost: 10*d+21 forward contacts per paused snapshot, common ready apparatus.
