@@ -2,7 +2,17 @@
 
 NON-CANONICAL finite-volume research. The target is the original transverse spatial plaquette sine at q=(2π/L,0,0) in the periodic four-dimensional Born Z5 link measure. Spatial sides are all L in the cubic measurements. The spatial Fourier sum is divided by √(L³), and the six symmetry-equivalent transverse correlators are averaged. Energy is in inverse lattice time steps. The section on thin geometries uses different spatial boundary lengths.
 
-## What the vacuum measurement establishes
+## Movement of the measured vacuum response between two cubes
+
+For each spatial side, let E₅₀ be the first energy at which the original sine has accumulated at least half of its full equal-time **vacuum** response at q=2π/L. A zero-transfer contact counts in that full normalization and sits at infinite energy. On the measured input envelopes,
+
+    E₅₀(6³) < 1.19 < 1.22 < E₅₀(4³).
+
+On 4³ at most 45.34% is below or at 1.22. On 6³ more than 51.86% is strictly below 1.19. Each volume's energy is in the same lattice units. This directly orders a feature of the detector distribution on two isotropic cubes. It leaves open whether the sector ground alone carries a fixed fraction, how its energy scales for larger cubes, and whether a massless thermodynamic limit exists. The thresholds and the 4³ comparison polynomial were chosen retrospectively; the datasets and convergence gates were previously fixed. The marginal three-standard-error intervals have no assigned simultaneous coverage.
+
+The common shrinking window E < 2 asinh(1.5 sin(π/L)) contains more than 71.57% of the total vacuum weight on 4³ and more than 71.95% on 6³. Its respective upper endpoints are approximately 1.84725 and 1.38629. These are cumulative fractions, which allow multiple energies in each window. [Six-cube cumulative calculation](retrospective/DERIVATION.md)
+
+## The lowest transverse levels on the six-cube
 
 On the spatial 6³ cube, the historical measurements and cubic symmetry enclose both the lowest neutral, charge-odd transverse energy and the lowest energy visible to the original sine at q=π/3. With the vacuum energy set to zero,
 
@@ -46,9 +56,17 @@ The cutoff is 2 asinh(1.5 sin(π/L)). Failed rows describe those starting trajec
 
 The older six L⁴ ensembles supplied 3,072 retained blocks. A retrospectively constructed filter removes exact zero-frequency contributions and contact. At L=6,8,12,16,20,24 its adverse upper bounds on the smallest positive thermal difference are 1.222, 0.958, 0.694, 0.526, 0.418 and 0.353. In the v=1.5 window, its lower proportions of *static susceptibility* range from 37.9% to 47.0%. These older streams contain no coherent-winding diagnoses, and this weighting differs from equal-time weighting. [Selected inputs, derivation and replay](retrospective/DERIVATION.md)
 
+## Four-cube vacuum isolation
+
+At temporal length 16 the first physical purity experiment failed (worst split Rhat 3.1966). An independently pinned recovery sampled 16 complete replica ladders at 33 sewing points each. The exact small control and every prospective 4³ diagnostic passed. The lowest exchange acceptance was 19.89%, each ladder made 31–46 end-to-end round trips and the worst split Rhat was 1.00241. The purity estimate was 0.66824 and its stressed lower end 0.5900493442069963, above the one-half threshold. This permits subtraction of excited thermal pairs in the independently mixed 4³ correlators. [Failed first attempt](purity/L4-result.json) · [Recovered purity](purity-recovery/L4-result.json) · [Recovery protocol](purity-recovery/METHOD.md)
+
+The prospectively specified time-128 lag comparison places the lowest visible vacuum energy below 1.36949. The shorter times 32 and 64 did not clear that witness. The same T=128 thermal-to-vacuum comparison on the native sine and the independent held-out operator gave lower mixed D₁ cross amplitudes 0.00994 and 0.01243 at the v=1.5 cutoff. These certify a common vacuum transition in each split. The amplitudes have the units of the difference of lag-one and lag-two correlators. [Original vacuum test](vacuum-4-results.tsv) · [Cross-amplitude replay](shared-band/qualified-vacuum.tsv)
+
 ## Independent attempts to equilibrate the cubes
 
-Updating complete closed columns on the physical measure admitted all four 4³ time extents, as described above. The same method on larger cubes completed four independent starts at each of 6³×12, 6³×24, 8³×16 and 8³×32. All four groups failed the prespecified convergence criteria. On 8³×32 every stream had at least 3,420 fixed-plane changes in every orientation, yet one wound start had no block in the low coherent-flux sector. The conditional 10³ and 12³ extensions of this protocol were therefore not activated. [Complete growing-cube results](growing-orbit-results.tsv) · [Physical four-cube results](orbit-results.tsv) · [Detector weights](orbit-strength.tsv) · [Independent cross-observable test](shared-band/README.md)
+Updating complete closed columns on the physical measure admitted all four 4³ time extents, as described above. The same method on larger cubes completed four independent starts at each of 6³×12, 6³×24, 8³×16 and 8³×32. All four groups failed the prespecified convergence criteria. On 8³×32 every stream had at least 3,420 fixed-plane changes in every orientation, yet one wound start had no block in the low coherent-flux sector. The conditional 10³ and 12³ extensions of this protocol were therefore not activated. The original 40-chain grid already measured those sizes. [Complete growing-cube results](growing-orbit-results.tsv) · [Physical four-cube results](orbit-results.tsv) · [Detector weights](orbit-strength.tsv) · [Independent cross-observable test](shared-band/README.md)
+
+A separately pinned replica-exchange method softened selected columns along a ladder of auxiliary measures, measuring only at its physical endpoint. It completed 12 independent chains on 4³×32, 6³×12 and 8³×16. Each group failed its prespecified transport gate. The four chains at 8³×16 made zero end-to-end round trips, with minimum adjacent exchange acceptance 3.32%. A 6³ start made no changes of coherent winding even though all its split-chain statistics fell below 1.10. Higher times and larger sides that depended on these gates remained closed. Replay on the archived projected blocks gives the same results as the complete generator streams. [Ladder protocol](LADDER.md) · [All transport and failure counts](ladder-results.txt)
 
 ## Thin-space control
 
@@ -56,6 +74,6 @@ On spatial L×1×1 at infinite time, complete numerical diagonalization of the r
 
 ## Reproduction and authority
 
-The thin control was pinned at 7cf10d687593d331a3bd4ef49df706eafaf11622, the first cubes at 3317c9aa304a0bd4decb5a4e53af12bd14be7b3d, long-time compare at 09a2b7136cdbe643f590d58352e99884a51052f5, cut-ladder transport at 14f41f382a09ea3e9fcfa94834e651c2f5c69ca6, full-trace sewing at d553490a2cc38ada44db21d080523d77c00d2ba9, physical four-cube orbits at 59ecd7da18616b9b17d8a5087cc55fcafd8c7968, growing physical orbits at cf42b74ece8acd7571866570fc250d1b043b7903, and the independent purity recovery at 3e73f3316232c744769929cfa5111e23379e04e5. The first-grid directory retains complete blocked outputs. Follow-up tables retain all analysis columns and the SHA-256 inventory of the complete streams; select_lags.py performs that deterministic projection. “No thinning” in the first grid refers to using all retained readings; its fixed two-sweep recording interval is in the execution pin. Product measures across replica temperatures are restricted to the original physical target when measuring the detector.
+The thin control was pinned at 7cf10d687593d331a3bd4ef49df706eafaf11622, the first cubes at 3317c9aa304a0bd4decb5a4e53af12bd14be7b3d, long-time compare at 09a2b7136cdbe643f590d58352e99884a51052f5, cut-ladder transport at 14f41f382a09ea3e9fcfa94834e651c2f5c69ca6, full-trace sewing at d553490a2cc38ada44db21d080523d77c00d2ba9, physical four-cube orbits at 59ecd7da18616b9b17d8a5087cc55fcafd8c7968, growing physical orbits at cf42b74ece8acd7571866570fc250d1b043b7903, and the independent purity recovery at 3e73f3316232c744769929cfa5111e23379e04e5. The first-grid directory retains complete blocked outputs. Follow-up magnetic block tables retain the measured lag columns through four, all ancillary diagnostics and the SHA-256 inventory of the complete streams; select_lags.py performs that deterministic projection. “No thinning” in the first grid refers to using all retained readings; its fixed two-sweep recording interval is in the execution pin. Product measures across replica temperatures are restricted to the original physical target when measuring the detector.
 
 PHOTON-MASSLESS-PHASE is open in Public Canon v119. It requires the complete source theorem, its action and observable hypotheses at N=5, any comparison constants, and thermodynamic-limit control. The cubic datasets supply no uniform-in-L vacuum estimate. [Registry at the immutable public revision](https://github.com/mathorn1973/twist-j/blob/25a055708bdc3342d6ccd387dbb29b7a02bdfdea/canon/REGISTRY.tsv)
