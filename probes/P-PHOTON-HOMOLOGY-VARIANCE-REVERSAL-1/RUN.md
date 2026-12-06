@@ -3,7 +3,7 @@
 Two clean Linux checkouts of the public pin independently verified both file hashes and produced the same four lines.
 
 ```text
-pin_commit: 20f4e1d529eeaba262310d0384c6e82940295490
+pin_commit: 20f4e1d529eeaba262310d0385c5e82940295490
 base_commit: 25a055708bdc3342d6ccd387dbb29b7a02bdfdea
 prereg_sha256: aa17c489d2e7a82b59498d3bce1d3629bf0b846ee3b39cf9bde2e27bd3df6755
 verifier_sha256: cbe5a9e4e882eedc3c6c8cda24aff516f83419e85632d97d6d3c37c1388c320e
