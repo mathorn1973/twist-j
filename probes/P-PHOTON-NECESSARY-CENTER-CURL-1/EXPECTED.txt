@@ -1,0 +1,3 @@
+Periodic/free two-form cohomology: 6,6,0; six explicit stacks and their independent flux cycles.
+15625 native six-face sources: first curl moment 1/64, second exactly zero; all five shifted bins checked.
+Necessary curved-center probability per cube exceeds 0.00000007367497959 in the source-averaged mixture.
