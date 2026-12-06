@@ -1,0 +1,5 @@
+Threshold bracket and theta-product bound: native minus alternative at 36 degrees exceeds 0.00552.
+Free gauge cube: all 3125 independent curvatures confirm the signed half-grid response.
+Posterior cube curl: 3125 settings, 42 classes, unique minimizing sorted class 222333.
+Every conditional nonzero probability is strictly between 0.095615 and 0.991.
+Periodic cell incidence gives the bounded-difference exponent V*u^2/3.
