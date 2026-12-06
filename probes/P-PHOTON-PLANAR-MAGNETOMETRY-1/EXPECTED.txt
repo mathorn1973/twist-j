@@ -1,0 +1,3 @@
+G01 periodic colors and nonflat physical conditional: 6 directions, 15625 assignments, cell counts 26 61
+G02 folded frequency lattice: rank 2, Gram determinant 100, 5/3025 harmonics, all residue transforms exact
+G03 native irrational readout norms: 12158 nonzero integer differences, 586 exact separation checks
