@@ -1,0 +1,4 @@
+All 729 signed local stars and 16 cyclic masks: star saturation and sharp corner slack verified.
+Native two-square current: F=34, N=6, six degree-two vertices and two straight passages.
+2^4, 4^4, 2x4x6x4 and 6^4: F=4V, N=2V; independent V/8 ground bits recovered from native faces.
+Two-cost cube flips: V/4 disjoint supports, unchanged integer current, independently verified energy.
