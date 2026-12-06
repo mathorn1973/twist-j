@@ -5,6 +5,7 @@ import hashlib
 import json
 import math
 import os
+import resource
 from pathlib import Path
 import sys
 
@@ -17,6 +18,12 @@ from analyze import PLANES, STARTS, bound, error, load_chains, rhat
 SP = (0, 1, 3)
 TM = (2, 4, 5)
 MOMENTS = [f'C{j}' for j in range(5)]
+
+
+def memory_guard():
+    rss = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    if rss*(1 if sys.platform == "darwin" else 1024) > 3*1024**3:
+        os._exit(137)
 
 
 def quantized_log(q, center, stiffness):
@@ -105,6 +112,7 @@ def analyze_chain(path, t, *, long=False, scheme='all', histfile=None):
         raw = np.loadtxt(fh, ndmin=2)
     blocks, batch, count = 64, 128 if long else 64, 20
     nr = 1+count*(1 if t == 8 else 2)
+    memory_guard()
     if raw.shape != (blocks*batch*nr, len(fields)) or not np.isfinite(raw).all():
         raise ValueError('Incomplete or nonfinite data')
     x = raw.reshape(blocks, batch, nr, -1)
@@ -118,7 +126,7 @@ def analyze_chain(path, t, *, long=False, scheme='all', histfile=None):
         raise ValueError('Walker identities are not a permutation')
     if scheme == 'all':
         first, stop = 0, nr
-    elif scheme == 'biased' and t == 8 or scheme == 'magnetic' and t != 8:
+    elif (scheme == 'biased' and t == 8) or (scheme == 'magnetic' and t != 8):
         first, stop = 1, count+1
     elif scheme == 'temporal' and t != 8:
         first, stop = count+1, nr
@@ -150,6 +158,7 @@ def analyze_chain(path, t, *, long=False, scheme='all', histfile=None):
                 pairs[:, 0]/(8*t) if rung <= count else pairs[:, 1]/64)
             logbias[:, j] = quantized_log(which, level/18, 640)
     w, logz, overlaps, hist = mixture(indices, logbias, parents)
+    memory_guard()
     if histfile:
         with histfile.open('wb') as stream, gzip.GzipFile(filename='', fileobj=stream, mode='wb', mtime=0) as gz:
             gz.write(json.dumps(encode_hist(pairs, hist, retained), separators=(',', ':')).encode())
@@ -189,6 +198,7 @@ def analyze_chain(path, t, *, long=False, scheme='all', histfile=None):
         for parts in (2, 8):
             group_values = []
             for sl in np.array_split(np.arange(blocks), parts):
+                memory_guard()
                 ww, _, _, _ = mixture(indices[sl], logbias, parents)
                 group_values.append({key: float((ww*col(key)[sl, :, bank]).sum()/ww.sum())
                                      for key in MOMENTS})
