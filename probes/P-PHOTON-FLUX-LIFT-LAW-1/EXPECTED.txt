@@ -1,0 +1,3 @@
+G01 Joint support and separate signed block packings on three native tori: 387, 16929, 19107 pairs
+G02 Full joint and conditioned laws on 2x2x1x2: total variation 133738/46948499
+G03 Independently summed primary and dual 2x2x1x3: total variation 1162418457639375015931/321879728241062173995207
