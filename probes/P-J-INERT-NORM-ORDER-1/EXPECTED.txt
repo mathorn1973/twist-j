@@ -1,0 +1,12 @@
+P-J-INERT-NORM-ORDER-1
+G01 PASS exact prime coverage below 100000 inert 4814
+G02 PASS cyclotomic and golden identities; Frobenius and signed norm
+G03 PASS Pisano period in two representations; five coprime
+G04 PASS independent quartic J orders; residue norm by two routes
+G05 PASS odd index and exact integer factorization; binary exception
+G06 PASS p=2 pi=3 i=2 J=15; p=3 pi=8 i=1 J=40
+G07 PASS full norm-one group attained exactly at 2,3 in audit
+G08 PASS direct first returns and conjugate orders 89
+G09 PASS scope controls p=2, p=3, p=11
+DATA sum_pi=384651543 sum_k=1923257715 table_sha256=45243c5e3a09a7f539c49d83bd01f2ffcab7c75f5bc0bd0c9f8023c4a500d9c6
+VERIFY RESULT 9/9 ALL PASS
