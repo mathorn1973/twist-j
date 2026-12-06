@@ -1,0 +1,12 @@
+Grid 4: strictly positive exact interpolant through Li index 2
+Grid 100: globally nonnegative polynomial has negative expectation at Li index 3
+Grid 500: strictly positive exact interpolant through Li index 5
+Grid 500: globally nonnegative polynomial has negative expectation at Li index 6
+Grid 2500: strictly positive exact interpolant through Li index 7
+Grid 2500: globally nonnegative polynomial has negative expectation at Li index 8
+Grid 12500: strictly positive exact interpolant through Li index 8
+Grid 12500: globally nonnegative polynomial has negative expectation at Li index 9
+Grid 62500: strictly positive exact interpolant through Li index 10
+Grid 62500: globally nonnegative polynomial has negative expectation at Li index 11
+Minimum denominators for prefix lengths 1..10: 4 4 500 500 500 2500 2500 12500 62500 62500
+The first eleven require denominator at least 312500.
