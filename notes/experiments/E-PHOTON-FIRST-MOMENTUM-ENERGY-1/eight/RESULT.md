@@ -39,3 +39,7 @@ Two replica experiments measured the odds between two length-s time circles and 
 | Center-neutral, 16 | 30–47 | 3.5828 | 0 | Failed |
 
 Both had minimum bridge acceptance above 40%. The spatial flux at intermediate nodes retained its initial preparation. The three-error lower purity estimates were 0.1640 and 0.1657 and neither was admitted for subtraction. The higher time correlations from these two series cannot establish a vacuum energy at q=π/4. Their complete compact gates and sampled native moments remain available. [Full replay inputs](../eight-replay/full) · [Neutral replay inputs](../eight-replay/neutral) · [Replay procedure](../eight-replay/README.md)
+
+## Time-extent check of the flux method
+
+At T=16 the joined protocol failed its full four-start mixing test. Both physical endpoints had maximum R̂ below 1.055, and genuine temporal excursions occurred in every stream. All four spatial counts requiring the same field to complete the route through the hottest action and back to a low physical node were zero. The two tail estimates varied across independent starts beyond the prescribed factor of three. No T=32 extension of this method was launched. The standalone whole-action tempering quartet also recorded zero strong spatial high measurements out of 32,768 physical endpoint observations at T=16. The eight-slice acceptance therefore cannot be extended to longer temporal circles by extrapolation. [Joined T=16 decision](../joined/results/T16.json) · [Temperature-only decision](../global-temper/results/T16.json)
