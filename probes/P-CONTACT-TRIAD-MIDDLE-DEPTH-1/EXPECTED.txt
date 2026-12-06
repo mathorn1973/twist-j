@@ -1,0 +1,4 @@
+65 complete clock orbits; 22045 unmarked whole-tick snapshots; depths 0 through 5.
+Middle-word valuation equals full difference depth; each depth histogram and all five deepest states agree.
+One physical port; every source, normalization anchor, compensating pin and inverse agrees in the fixed 5d+6-contact circuit.
+Two independent trace energies and the total cyclotomic word are conserved on every audited snapshot.
