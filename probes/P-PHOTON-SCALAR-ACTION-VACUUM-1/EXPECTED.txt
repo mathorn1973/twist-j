@@ -1,0 +1,4 @@
+G01 cubic scalar images, packet faces, distinct links: 48 384 1536
+G02 exact inverse and logarithmic separation inputs: 375
+G03 positive scalar ratios in 1e-9 bins: (53393092, 53393093) (47166854, 47166855) ; unit-speed massive difference negative
+G04 propagating shares in 1e-9 bins (Born k0,k1; Wilson k0,k1): (987768476, 987768477) (946875155, 946875156) (872880603, 872880604) (947080348, 947080349)
