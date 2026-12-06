@@ -2,7 +2,7 @@
 
 NON-CANONICAL finite-volume experiment, reserved in [issue 2332](https://github.com/mathorn1973/twist-j/issues/2332). The public base is Canon v119, commit 25a055708bdc3342d6ccd387dbb29b7a02bdfdea. The target is the transverse spatial plaquette sine at the first positive momentum of a periodic spatial cube. The open registry row is PHOTON-MASSLESS-PHASE. It requires a complete theorem bridge and thermodynamic-limit control.
 
-[Results and limits of the growing-volume comparison](RESULT.md) · [Cubic vacuum energy and detector-strength proof](multiplicity/PROOF.md) · [First cubic measurement protocol](CUBES.md)
+[Flux mixing, energy and detector response on the eight-cube](eight/RESULT.md) · [Results and limits of the growing-volume comparison](RESULT.md) · [Cubic vacuum energy and detector-strength proof](multiplicity/PROOF.md) · [First cubic measurement protocol](CUBES.md)
 
 Replay the six-cube vacuum energy and individual-line bounds from these checked-in inputs with Python 3:
 
