@@ -130,4 +130,3 @@ theorem phi5_cyclotomicField :
     Phi5 (IsCyclotomicExtension.zeta 5 ℚ (CyclotomicField 5 ℚ)) := by sorry
 
 end TwistJ.Kernel
-

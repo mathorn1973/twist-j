@@ -137,4 +137,3 @@ example : J (IsCyclotomicExtension.zeta 5 ℚ (CyclotomicField 5 ℚ)) *
   J_mul_phi phi5_cyclotomicField
 
 end TwistJ.Kernel
-
