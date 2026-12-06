@@ -1,0 +1,5 @@
+# Result
+
+All three prospective gates passed. In every stated infinite-volume weak limit of the full native Born measure, every fixed locally admissible ternary plaquette pattern occurs with positive lower spatial density almost surely. In a cubic observation window of V sites the largest translated match of any fixed nested complete pattern family has side Θ((log V)^(1/4)). The longest uniformly directed straight current run has length Θ(log V); an isolated rectangular component can realize the lower order. The proof gives uniform two-sided bounds without assuming independence, ergodicity or a phase.
+
+The exact free four-cube audit found 263 native configurations, normalized partition sum 22251008/2²⁴, and passed 27 joint Laplace tests for three sealed events. Direct integer incidence tests from length 1 through 23 include actual isolated currents with the promised external protection. The two independent Linux runs produced identical 415-byte stdout. The mathematical argument and sampling/limit conditions are in PREREG.md. The result supplies neither a limiting distribution of maxima nor a verdict on percolation or a massless phase.
