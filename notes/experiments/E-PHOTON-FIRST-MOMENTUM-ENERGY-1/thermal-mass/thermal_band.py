@@ -1,5 +1,5 @@
 """Retrospective positive periodic-trace band witness on the 8^4 lattice."""
-import glob,json,math,pathlib,sys
+import csv,gzip,json,math,pathlib,sys
 import numpy as np
 exp=pathlib.Path(sys.argv[1]).resolve();sys.path.insert(0,str(exp));from analyze import error
 S=(math.sin(math.pi/8))**2
@@ -23,6 +23,18 @@ def table(data):
 
 if __name__=='__main__':
     for name in sys.argv[2:]:
+        root=pathlib.Path(name)
+        if (root/'L8-T8-cold.tsv').is_file() or (root/'L8-T8-cold.tsv.gz').is_file():
+            all_rows=[]
+            for tag in ('cold','hot','winding01','winding03'):
+                base=root/f'L8-T8-{tag}.tsv'
+                if base.exists():stream=base.open()
+                else:stream=gzip.open(base.with_suffix('.tsv.gz'),'rt')
+                with stream:rows=list(csv.DictReader(stream,delimiter='\t'))
+                if [int(row['block']) for row in rows]!=list(range(64)):raise ValueError('Requires 64 ordered aperture blocks per start')
+                all_rows.append(rows)
+            d=[np.array([[float(r[f'C{i}']) for r in rows] for rows in all_rows]) for i in range(5)];print(root.name,'native_aperture')
+            print(' '.join(f'({a:g},{b:g})={f:.4f}' for a,b,_,__,f in table(d)));continue
         r=[json.loads(p.read_text()) for p in sorted(pathlib.Path(name).glob('L8-T8-*.json')) if not '-hist.' in p.name and not '-decision' in p.name];
         if len(r)!=4:raise ValueError('four full geometries are required')
         if 'native0' in r[0] and 'native1' in r[0]:

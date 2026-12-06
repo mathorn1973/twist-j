@@ -4,7 +4,7 @@ NON-CANONICAL. The spatial box is 8×8×8 with periodic boundary conditions. Its
 
 ## Winding transport at T=8
 
-Two independent four-start methods passed their preregistered diagnostics.
+Two independent four-start window methods passed their prespecified diagnostics. The physical-endpoint aperture experiment below checks which excursions actually reach strong winding in the unmodified ensemble.
 
 | Method | Same-configuration spatial low/high/low excursions per start | High probability by start per 100,000 | Worst monitored R̂ |
 |---|---|---|---:|
