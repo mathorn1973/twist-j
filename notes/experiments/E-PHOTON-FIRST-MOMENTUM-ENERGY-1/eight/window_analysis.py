@@ -42,7 +42,8 @@ def bennett(difference, left, right):
     for _ in range(54):
         mid = (lo+hi)/2
         sigmoid = 1/(1+np.exp(np.clip(mid-d, -700, 700)))
-        if l@sigmoid > r@(1-sigmoid):
+        complement = 1/(1+np.exp(np.clip(d-mid, -700, 700)))
+        if l@sigmoid > r@complement:
             lo = mid
         else:
             hi = mid
