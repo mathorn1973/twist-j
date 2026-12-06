@@ -1,0 +1,7 @@
+# A zero-transfer component in every magnetic channel
+
+**Proposed status T at L4/L6.** On a spatial torus with all three periods at least three, every nonzero coherent sum of the three plaquette sine and three plaquette half-angle tangent readouts has a strictly positive vacuum spectral weight at transfer ratio zero. The proof gives a lower bound on this weight proportional to the sum of squared sensor coefficients, with a constant independent of volume. As a result, the contact part of the six-channel vacuum measure dominates a constant multiple of Haar measure times the identity throughout the limiting momentum torus.
+
+The zero eigenvalue contributes at equal time and vanishes after one time step. Its proof uses the absent link harmonics ±2, a separate seven-link witness that isolates the tangent from the sine, and a uniform estimate on the local vacuum norm. The smaller four-link estimates in the preregistration give stronger bounds when only one sensor is used.
+
+No preregistered falsifier fired. On the separate physical 2×1×1 companion the fraction of each readout's own equal-time response carried by the zero eigenvalue lies between 0.0010187981 and 0.0010187982 for the sine and between 0.0811432831 and 0.0811432832 for the tangent. Their joint odd contact matrix there has rank one. The companion shows why the geometric hypotheses matter for the full-rank statement. These results do not determine the lowest positive energy or the isotropic photon phase.
