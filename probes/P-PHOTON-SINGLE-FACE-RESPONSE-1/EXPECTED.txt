@@ -1,0 +1,6 @@
+G01 periodic spacetime faces checked: 3384
+G02 native two-link conditional angle checks: 900
+G03 native four-slice partition (0, 1) Wilson response (-421072932111, -421072932110) in 1e-9 bins; angle kernels 125
+G04 k 0 mixed total/pole/contact and compensated fraction in 1e-9 bins: (942221056, 942221057) (928549376, 928549377) (13671680, 13671681) (808728318, 808728319)
+G04 k 1 mixed total/pole/contact and compensated fraction in 1e-9 bins: (912200450, 912200451) (946977746, 946977747) (-34777296, -34777295) (543816310, 543816311)
+G04 local null ratio and positive second transform in 1e-9 bins: (496435213, 496435214) (23454943, 23454944)
