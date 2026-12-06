@@ -1,0 +1,4 @@
+native three-face fibre: 125 flux assignments, 9 links, two complex centres
+independent reversible model: two exact positive spectral Dirichlet differences
+periodic signed faces: 360 and 630 distinct; product filters: 8, 8, 16 taps
+exact packet constants, common interior band and two finite Fourier-bin returns
