@@ -1,0 +1,12 @@
+empty A=0 B=0 p=0 trees=0 zero=0 nonzero=20 min=0
+whole A=20 B=0 p=0 trees=0 zero=0 nonzero=20 min=0
+cyclic-band A=16 B=16 p=16 trees=0 zero=144 nonzero=136 min=136
+seam A=9 B=9 p=12 trees=0 zero=93 nonzero=88 min=88
+crossover A=8 B=8 p=12 trees=0 zero=88 nonzero=88 min=88
+winding-wins A=12 B=12 p=14 trees=0 zero=116 nonzero=113 min=113
+near-full A=42 B=14 p=26 trees=0 zero=174 nonzero=176 min=174
+equal-halves A=15 B=15 p=54 trees=12 zero=267 nonzero=237 min=237
+tree-domino A=14 B=14 p=22 trees=1 zero=156 nonzero=164 min=156
+two-trees A=28 B=28 p=30 trees=2 zero=256 nonzero=270 min=256
+islands A=5 B=5 p=16 trees=0 zero=89 nonzero=93 min=89
+integer-cut-lower-and-four-dimensional-upper PASS
