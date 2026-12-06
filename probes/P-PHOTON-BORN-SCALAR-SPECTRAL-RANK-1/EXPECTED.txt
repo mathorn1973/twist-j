@@ -1,0 +1,4 @@
+G01 Three periodic carriers: all individual Wilson Fourier characters distinct and Gauss-closed
+G02 Full two-site even transfer: two distinct rank-one connected energy/contact Gram matrices
+G03 Two bona fide algebraic angular readouts select exclusively finite energy or exact contact
+G04 Full three-time thermal clocks and orbit-increment sum recover all scalar Gram coefficients
