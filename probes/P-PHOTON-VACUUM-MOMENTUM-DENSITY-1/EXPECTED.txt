@@ -1,0 +1,4 @@
+rotated nonsymmetric insertions, null and equal energies: 63 exact periodic traces
+Abel continuation: both signs, finite ratio, contact and constant tail
+tensor Legendre: 25 orthogonality pairs, 125 normalized coefficients, three points
+seed and neighbor-cell mass: exact rational exponents and Remez amplification
