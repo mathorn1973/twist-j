@@ -1,0 +1,4 @@
+L=2: 48 nonzero sheets of area four; at area eight 1224 one-component and 1152 two-component fields.
+L=2 fixed winding-plane pair: 80 fields at shared axis, 64 at disjoint axes. Density coefficient at order eight: 102.
+Checked every binary cut on 3x3 and 4x4, and all unrooted monotone staircases through side five.
+Second occupation coefficients at sides 3 and 4: 104, 160. Leading excess variance at side 2: 384.
