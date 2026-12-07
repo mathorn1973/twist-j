@@ -1,0 +1,24 @@
+n0	near	far	near_word	held_origin_word	absolute_cut:status_and_gap_bounds
+2	-3	-41	+	m_minus	16384:NEGATIVE_CYCLE . | 21601:CHANGED
+2	-3	-41	-	m_plus	16384:NEGATIVE_CYCLE . | 20833:CHANGED
+3	-3	-15	+	m_minus	9209:CHANGED
+3	-3	-15	-	m_plus	10953:CHANGED
+5	-3	-15	+	m_minus	16384:NEGATIVE_CYCLE . | 32768:NEGATIVE_CYCLE . | 34889:CHANGED
+5	-3	-15	-	m_plus	16384:GAP anchors=-106,-94,0 shapes=3,3,1 product_states=3,3 same_tick_gap=11,76 coarse_gap=-111,76 | 32768:GAP anchors=-220,-208,0 shapes=3,3,1 product_states=3,3 same_tick_gap=11,206 coarse_gap=-111,206 | 65536:GAP anchors=-576,-564,0 shapes=3,3,1 product_states=3,3 same_tick_gap=11,562 coarse_gap=-111,562
+5	-3	-25	+	m_minus	16384:NEGATIVE_CYCLE . | 18121:CHANGED
+5	-3	-25	-	m_plus	16384:NEGATIVE_CYCLE . | 17207:CHANGED
+9	-3	-41	+	m_minus	13665:CHANGED
+9	-3	-41	-	m_plus	10361:CHANGED
+9	-9	-25	+	m_minus	16384:NEGATIVE_CYCLE . | 26777:CHANGED
+9	-9	-25	-	m_plus	16384:NEGATIVE_CYCLE . | 17721:CHANGED
+10	-3	-41	+	m_minus	11577:CHANGED
+10	-3	-41	-	m_plus	16384:NEGATIVE_CYCLE . | 32768:NEGATIVE_CYCLE . | 51961:CHANGED
+11	-3	-41	+	m_minus	11575:CHANGED
+11	-3	-41	-	m_plus	16384:NEGATIVE_CYCLE . | 32768:NEGATIVE_CYCLE . | 65536:NEGATIVE_CYCLE .
+12	-3	-41	+	m_minus	16384:NEGATIVE_CYCLE . | 17465:CHANGED
+12	-3	-41	-	m_plus	11575:CHANGED
+12	-5	-41	+	m_minus	15159:CHANGED
+12	-5	-41	-	m_plus	16384:NEGATIVE_CYCLE . | 19255:CHANGED
+14	-9	-15	+	m_minus	13625:CHANGED
+14	-9	-15	-	m_plus	16384:GAP anchors=-122,-104,0 shapes=3,3,1 product_states=3,3 same_tick_gap=17,86 coarse_gap=-105,86 | 32768:GAP anchors=-236,-218,0 shapes=3,3,1 product_states=3,3 same_tick_gap=17,216 coarse_gap=-105,216 | 65536:GAP anchors=-592,-574,0 shapes=3,3,1 product_states=3,3 same_tick_gap=17,572 coarse_gap=-105,572
+bound=block_extrema tested_pairs=11 certified_arms=0/22 changed_arms=19/22 unresolved_arms=3/22 certified_pairs=0/11
