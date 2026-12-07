@@ -1,0 +1,3 @@
+Nine exact four-dimensional Ricci contractions, including angular and radial factors; six Maxwell coefficients per fixture.
+Horizon area measure: spherical gradient penalties 2/3 for z and 8/5 for (1-z^2)cos(2phi).
+Thirty finite collars: both null directions nonnegative; exact area-energy deficit converges to the sharp bound.

@@ -1,0 +1,5 @@
+# Horizon area at fixed optical and Maxwell data
+
+**Proposed theorem for the declared classical exterior.** Static conformal Schwarzschild metrics satisfying the exterior null energy condition are undeformed outside the photon sphere. They preserve the external vacuum shadow, source-free Maxwell scattering and electromagnetic quasinormal poles. Reducing the actual horizon area below the Schwarzschild value requires a negative integrated limit of the exterior static energy density. The area ratio and the angular variation of the conformal factor give the explicit upper bound in the preregistration.
+
+Nonnegative integrated limiting density forces the entire exterior to be Schwarzschild. At each prescribed smaller area the radial null-energy-preserving families approach the bound. The two Linux runs independently passed the direct Einstein tensor, optical and collar checks. All computations matched on all 328 output bytes. The comparison concerns the specified conformal class, static limiting frame and electromagnetic test field. The gravitational perturbation dynamics and the source-to-μ inference rule remain independent inputs.
