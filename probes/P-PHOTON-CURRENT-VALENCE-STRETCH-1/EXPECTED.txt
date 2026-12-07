@@ -1,0 +1,5 @@
+oriented vertex patterns: 1+56+420; all 477 period-four extensions satisfy every edge equation
+saturation: previous sector and 256 distinct maximal currents on an even four-torus
+localized contact: 42 distinct occupied faces, two native loops, both relative signs
+touching stars: private Fourier domination and reduced matrix equal signed sums through seven edges
+geometric paths: 1024 geodesics, a detour, and exact tilted walk counts; stretch bound 7/6
