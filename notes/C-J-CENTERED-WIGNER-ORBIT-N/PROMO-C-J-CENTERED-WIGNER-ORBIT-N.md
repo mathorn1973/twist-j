@@ -5,8 +5,8 @@
 For one localized integer input, repeated application of the five-site
 matrix \(C=I+S\) gives a raw state whose Wigner negativity tends to zero.
 After removing the uniform component at each tick, its negativity tends to
-\(\varphi/5\). The centered vector is a specified representative of the
-cyclotomic quotient. All statements below concern this operator and seed.
+\(\varphi/5\). The centered vector encodes the cyclotomic quotient class
+in integer coordinates. The two limits below concern this operator and seed.
 
 ## Two exact readings of the same integer step
 
@@ -23,8 +23,10 @@ permute the residue classes. Their only rational linear relation, up to
 scaling, is \(1+j+j^2+j^3+j^4=0\), by the minimal polynomial of \(j\).
 Thus \(\pi\) is onto \(\mathbb Z[j]\) and its integer kernel is \(\mathbb Z u\).
 The pair \((d,\pi)\) determines an integer vector uniquely. The integer
-centered representative \(Bv=5v-d(v)u\) depends only on its quotient class,
-has zero sum, satisfies \(\pi(Bv)=5\pi(v)\), and commutes with \(C\).
+vector \(Bv=5v-d(v)u\) depends only on the quotient class of \(v\), has
+zero sum, and satisfies \(\pi(Bv)=5\pi(v)\). Over the rationals,
+\(Bv/5\) is the unique zero-sum representative of the original class.
+The centering map \(B\) commutes with \(C\).
 This does not require an integral direct-sum decomposition.
 
 An integer check using any input \(v\) follows on substituting \(C-I=S\).
@@ -97,7 +99,7 @@ additional hypotheses.
 ## Evidence and scope of the proposal
 
 The argument above proves the limits. The local integer audit checks both
-basis identities, all 25 entries in each of the five limiting profiles,
+basis identities, the multiset of 25 values in each of the five limiting profiles,
 and the cubic sum. Run `python3 audit.py` in this directory. Scientific
 targets were exposed before the local pin. The audit ran on one x86_64
 machine and a second reader reviewed the algebra. No formal public gate
