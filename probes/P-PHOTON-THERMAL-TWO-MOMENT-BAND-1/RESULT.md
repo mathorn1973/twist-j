@@ -1,0 +1,5 @@
+# Sharp finite-period inference agrees with the native winding experiment
+
+Given two normalized thermal correlation moments, the [finite-period moment graph and its explicit cases](PREREG.md) determine the greatest universal lower bound on equal-time spectral weight in an energy band. The extremizers are concrete positive finite transfer systems. Both directions in periodic time enter the graph, including possible static transitions and zero-eigenvalue contacts.
+
+On the native one-site spatial torus the Wilson cosine winding operator at time period 16 has exactly 65537/65538 of its equal-time weight on the ratio 1/2. Using only the first two normalized periodic moments certifies more than 999/1000 inside the wider ratio interval (1/3,2/3), even against arbitrary positive finite transfer competitors. The independent Linux runs matched the small native traces and the three extremal regimes. The general observation concerns transitions in the thermal trace, including excited-to-excited transitions.
