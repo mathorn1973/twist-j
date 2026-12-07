@@ -1,0 +1,9 @@
+# Dense-current measurements in the original four-dimensional Born measure
+
+Status: T within the preregistered probability scope, proposed for review. The proof and all four formal controls passed. No falsifier fired.
+
+For feasible arrays of positive elementary charge-five currents on an $L\times L$ transverse square with limiting density $1/5<\rho\le2/5$, the negative logarithm of each specified local event probability has order $L^4$ at the original coupling. Uniformity holds over all periodic hosts with each period at least $10(L+4)$. In the weak event only $O(L^2)$ sums of signed currents are specified. The outer host and fluctuations within each measured sum remain free. The stronger event fixes the corresponding individual links.
+
+Writing $e=5\rho-1$ and $I(z)=\big[(1+z)\log(1+z)+(1-z)\log(1-z)\big]/2$, the weak-event upper coefficient for $L^{-4}\log\mu$ is bounded by $-\int_0^e(e-z)I(z)\,dz/4$. The same order from below follows by inserting a finite native filling of $O(L^4)$ faces into a local vacant region. The [existing source inequality from #1241](https://github.com/mathorn1973/twist-j/blob/25a055708bdc3342d6ccd387dbb29b7a02bdfdea/notes/C-PHOTON-SECTOR-ORIENTATION-CANCELLATION-N/PROOF.md) is a prior input. Neither the exact limiting rate nor the isotropic bulk photon phase is determined here.
+
+Both Linux architectures returned identical bytes. On the auxiliary 26-face complex, direct enumeration gave 125 ternary states and exact probability $17/39385998$ for the positive prescribed entire current. Of 64 source masks on a separate rectangle, 33 passed both cut and directed-flow tests. The held-out 25-source witness used 61,557 ternary plaquettes and reproduced the complete required four-dimensional boundary. The last gate checked the shell coefficient and the endpoint interval. The auxiliary finite-control probability is specific to its carrier; the main full-measure result follows from the uniform analytic inequalities.
