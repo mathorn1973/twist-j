@@ -1,0 +1,5 @@
+torus (2, 2, 2, 2): coboundary ranks (45, 45); six backgrounds and one mixed character
+torus (2, 2, 2, 5): coboundary ranks (117, 117); six backgrounds and one mixed character
+cut spectra: six sizes and two conjugate charge pairs verified over Z[theta]
+residual gauge phases: 36 two-cut trace comparisons verified
+primal relocation: 15 shared expanded terms; positive residual and prefactor one verified
