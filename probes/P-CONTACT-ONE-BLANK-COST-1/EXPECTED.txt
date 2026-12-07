@@ -1,0 +1,6 @@
+G01 74 pairs, one blank, 149 physical registers, 243 blocks and 524 unit contacts
+G02 conjugate unit counts 524 623 592 691
+G03 target jets (0,0,0,1) and (0,0,0,3); unique three-visit multiplicities 1+2
+G04 61-pair equality shell, 20 minimal words and 10 even exceptions
+G05 constructed equality endpoints 100 across all ten signed exceptions
+schedule sha256 d4a05ba80fb492d151049003cd5bec570d8350767ad32d79ddca19035483023f
