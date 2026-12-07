@@ -1,0 +1,161 @@
+{
+  "runs": [
+    {
+      "architecture": "x86_64",
+      "clean_checkout_before_after": true,
+      "ended_utc": "2026-11-28T23:03:25.075072+00:00",
+      "environment": {
+        "LC_ALL": "C",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "TZ": "UTC"
+      },
+      "exit_code": 0,
+      "implementation": "CPython",
+      "pin": "dcd2f7e6fe4181a142f4e360fccfdfed9e6ef3b9",
+      "platform": "Linux",
+      "program": "notes/C-H3-COMMON-START-DRAIN-N/verify.py",
+      "python": "3.12.14",
+      "release": "6.18.57",
+      "source_hashes": {
+        "notes/C-H3-COMMON-START-DRAIN-N/PREREG.md": "74095619f7e2a4872c782820e04c2f372a5ba540f77d8ea4945b956ddbf35f38",
+        "notes/C-H3-COMMON-START-DRAIN-N/REPORTING.md": "ac04c54abaf0206b9e36db77d2cae4ce4c170b6e0fe35d49bd69f0145ee00192",
+        "notes/C-H3-COMMON-START-DRAIN-N/THEOREM.md": "538e87b28e738c8e5bf1046c2fde5a6727436983e5ff35dbb819b028554e6d3c",
+        "notes/C-H3-COMMON-START-DRAIN-N/break.py": "3f48884b5aea1645b366c86feb17c37620f199e015f40ede037c6da909bb88c7",
+        "notes/C-H3-COMMON-START-DRAIN-N/model.py": "7b2f12553efe075e97a3814e68b6402690d1f66c389e1a6c45694aeccd91365d",
+        "notes/C-H3-COMMON-START-DRAIN-N/verify.py": "ac138879c5ce72959dd1b6a5a642be47e0d0bbc7448c65bac9c6bd677059727e",
+        "reproduce/h3-referenced-record/verify.py": "4553945d3bf32574ffd55de917859497e9644394f506aaf01ff9492adb8eeedd"
+      },
+      "source_unchanged": true,
+      "started_utc": "2026-11-28T23:03:21.094810+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 290220,
+        "sha256": "722ff41d327321b7e64f9943539b004e291e347f6d87c4c2e0f8389663d11190"
+      },
+      "timed_out": false,
+      "wall_seconds_measured": 3.9802400230000785
+    },
+    {
+      "architecture": "x86_64",
+      "clean_checkout_before_after": true,
+      "ended_utc": "2026-11-28T23:03:54.700310+00:00",
+      "environment": {
+        "LC_ALL": "C",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "TZ": "UTC"
+      },
+      "exit_code": 0,
+      "implementation": "CPython",
+      "pin": "dcd2f7e6fe4181a142f4e360fccfdfed9e6ef3b9",
+      "platform": "Linux",
+      "program": "notes/C-H3-COMMON-START-DRAIN-N/break.py",
+      "python": "3.12.14",
+      "release": "6.18.57",
+      "source_hashes": {
+        "notes/C-H3-COMMON-START-DRAIN-N/PREREG.md": "74095619f7e2a4872c782820e04c2f372a5ba540f77d8ea4945b956ddbf35f38",
+        "notes/C-H3-COMMON-START-DRAIN-N/REPORTING.md": "ac04c54abaf0206b9e36db77d2cae4ce4c170b6e0fe35d49bd69f0145ee00192",
+        "notes/C-H3-COMMON-START-DRAIN-N/THEOREM.md": "538e87b28e738c8e5bf1046c2fde5a6727436983e5ff35dbb819b028554e6d3c",
+        "notes/C-H3-COMMON-START-DRAIN-N/break.py": "3f48884b5aea1645b366c86feb17c37620f199e015f40ede037c6da909bb88c7",
+        "notes/C-H3-COMMON-START-DRAIN-N/model.py": "7b2f12553efe075e97a3814e68b6402690d1f66c389e1a6c45694aeccd91365d",
+        "notes/C-H3-COMMON-START-DRAIN-N/verify.py": "ac138879c5ce72959dd1b6a5a642be47e0d0bbc7448c65bac9c6bd677059727e",
+        "reproduce/h3-referenced-record/verify.py": "4553945d3bf32574ffd55de917859497e9644394f506aaf01ff9492adb8eeedd"
+      },
+      "source_unchanged": true,
+      "started_utc": "2026-11-28T23:03:47.459427+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 191334,
+        "sha256": "7fb9a00d95610085191e1c34daa52aa60aad506fe51a643339d6fb18fd001504"
+      },
+      "timed_out": false,
+      "wall_seconds_measured": 7.240861861000667
+    },
+    {
+      "architecture": "aarch64",
+      "clean_checkout_before_after": true,
+      "ended_utc": "2026-11-28T23:03:25.168456+00:00",
+      "environment": {
+        "LC_ALL": "C",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "TZ": "UTC"
+      },
+      "exit_code": 0,
+      "implementation": "CPython",
+      "pin": "dcd2f7e6fe4181a142f4e360fccfdfed9e6ef3b9",
+      "platform": "Linux",
+      "program": "notes/C-H3-COMMON-START-DRAIN-N/verify.py",
+      "python": "3.12.3",
+      "release": "6.17.0-1014-nvidia",
+      "source_hashes": {
+        "notes/C-H3-COMMON-START-DRAIN-N/PREREG.md": "74095619f7e2a4872c782820e04c2f372a5ba540f77d8ea4945b956ddbf35f38",
+        "notes/C-H3-COMMON-START-DRAIN-N/REPORTING.md": "ac04c54abaf0206b9e36db77d2cae4ce4c170b6e0fe35d49bd69f0145ee00192",
+        "notes/C-H3-COMMON-START-DRAIN-N/THEOREM.md": "538e87b28e738c8e5bf1046c2fde5a6727436983e5ff35dbb819b028554e6d3c",
+        "notes/C-H3-COMMON-START-DRAIN-N/break.py": "3f48884b5aea1645b366c86feb17c37620f199e015f40ede037c6da909bb88c7",
+        "notes/C-H3-COMMON-START-DRAIN-N/model.py": "7b2f12553efe075e97a3814e68b6402690d1f66c389e1a6c45694aeccd91365d",
+        "notes/C-H3-COMMON-START-DRAIN-N/verify.py": "ac138879c5ce72959dd1b6a5a642be47e0d0bbc7448c65bac9c6bd677059727e",
+        "reproduce/h3-referenced-record/verify.py": "4553945d3bf32574ffd55de917859497e9644394f506aaf01ff9492adb8eeedd"
+      },
+      "source_unchanged": true,
+      "started_utc": "2026-11-28T23:03:22.328433+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 290220,
+        "sha256": "722ff41d327321b7e64f9943539b004e291e347f6d87c4c2e0f8389663d11190"
+      },
+      "timed_out": false,
+      "wall_seconds_measured": 2.8400033961515874
+    },
+    {
+      "architecture": "aarch64",
+      "clean_checkout_before_after": true,
+      "ended_utc": "2026-11-28T23:03:53.553833+00:00",
+      "environment": {
+        "LC_ALL": "C",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONHASHSEED": "0",
+        "TZ": "UTC"
+      },
+      "exit_code": 0,
+      "implementation": "CPython",
+      "pin": "dcd2f7e6fe4181a142f4e360fccfdfed9e6ef3b9",
+      "platform": "Linux",
+      "program": "notes/C-H3-COMMON-START-DRAIN-N/break.py",
+      "python": "3.12.3",
+      "release": "6.17.0-1014-nvidia",
+      "source_hashes": {
+        "notes/C-H3-COMMON-START-DRAIN-N/PREREG.md": "74095619f7e2a4872c782820e04c2f372a5ba540f77d8ea4945b956ddbf35f38",
+        "notes/C-H3-COMMON-START-DRAIN-N/REPORTING.md": "ac04c54abaf0206b9e36db77d2cae4ce4c170b6e0fe35d49bd69f0145ee00192",
+        "notes/C-H3-COMMON-START-DRAIN-N/THEOREM.md": "538e87b28e738c8e5bf1046c2fde5a6727436983e5ff35dbb819b028554e6d3c",
+        "notes/C-H3-COMMON-START-DRAIN-N/break.py": "3f48884b5aea1645b366c86feb17c37620f199e015f40ede037c6da909bb88c7",
+        "notes/C-H3-COMMON-START-DRAIN-N/model.py": "7b2f12553efe075e97a3814e68b6402690d1f66c389e1a6c45694aeccd91365d",
+        "notes/C-H3-COMMON-START-DRAIN-N/verify.py": "ac138879c5ce72959dd1b6a5a642be47e0d0bbc7448c65bac9c6bd677059727e",
+        "reproduce/h3-referenced-record/verify.py": "4553945d3bf32574ffd55de917859497e9644394f506aaf01ff9492adb8eeedd"
+      },
+      "source_unchanged": true,
+      "started_utc": "2026-11-28T23:03:49.090343+00:00",
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 191334,
+        "sha256": "7fb9a00d95610085191e1c34daa52aa60aad506fe51a643339d6fb18fd001504"
+      },
+      "timed_out": false,
+      "wall_seconds_measured": 4.463470304151997
+    }
+  ],
+  "source_commit": "dcd2f7e6fe4181a142f4e360fccfdfed9e6ef3b9"
+}

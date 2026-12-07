@@ -1,0 +1,3849 @@
+{
+  "allowed_witness_variations": [
+    {
+      "alternate_inputs": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "class_value_sha256": "9343d039d553f5966537bb1b96dfcddd0f937680aba44e8f70006ed5d33aad07",
+      "context": "crossed",
+      "cut": [
+        127,
+        "full",
+        241
+      ],
+      "feature": "old",
+      "kind": "split",
+      "primary_inputs": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "reason": "Different same-class representative; exact cut, kind and full values agree."
+    }
+  ],
+  "category_counts": {
+    "active_account_by_input": {
+      "checked": 300,
+      "matched": 300,
+      "mismatched": 0
+    },
+    "alternate_completion_gate_inventory": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "alternate_contact_gate_inventory": {
+      "checked": 3,
+      "matched": 3,
+      "mismatched": 0
+    },
+    "alternate_first_receiver_event_inventory": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "candidate_gate": {
+      "checked": 11,
+      "matched": 11,
+      "mismatched": 0
+    },
+    "complete_compound_account_by_input": {
+      "checked": 325,
+      "matched": 325,
+      "mismatched": 0
+    },
+    "conditional_B_tag": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "conditional_identity_predicates": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "conditional_pair_after": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "conditional_pair_before": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "conditional_radiation_difference": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "contact_B_events_by_input": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "contact_equivalent_conjunction_by_input": {
+      "checked": 225,
+      "matched": 225,
+      "mismatched": 0
+    },
+    "contact_execution_disposition": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "contact_family_gate": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "contact_first_failing_input": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "contact_input_coverage": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "contact_overall_gate_by_input": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "contact_primary_component_inventory": {
+      "checked": 12,
+      "matched": 12,
+      "mismatched": 0
+    },
+    "contact_primary_row_consistency": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "crossed_added_stock_account": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "drain_B111_archive_receiver_events": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "drain_B111_tag": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "drain_active_conserved_account": {
+      "checked": 225,
+      "matched": 225,
+      "mismatched": 0
+    },
+    "drain_admission_from_printed_difference": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "drain_clause_actual": {
+      "checked": 600,
+      "matched": 600,
+      "mismatched": 0
+    },
+    "drain_clause_expected": {
+      "checked": 600,
+      "matched": 600,
+      "mismatched": 0
+    },
+    "drain_clause_gate": {
+      "checked": 600,
+      "matched": 600,
+      "mismatched": 0
+    },
+    "drain_clause_internal_predicate": {
+      "checked": 600,
+      "matched": 600,
+      "mismatched": 0
+    },
+    "drain_combined_first_failure": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "drain_complete_compound_account": {
+      "checked": 225,
+      "matched": 225,
+      "mismatched": 0
+    },
+    "drain_complete_receiver_cell": {
+      "checked": 225,
+      "matched": 225,
+      "mismatched": 0
+    },
+    "drain_effective_donor": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "drain_family_gate": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "drain_first_family_failure": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "drain_horizontal_pair": {
+      "checked": 450,
+      "matched": 450,
+      "mismatched": 0
+    },
+    "drain_input_conjunction": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "drain_input_first_witness": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "drain_input_gate": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "drain_input_order": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "drain_pair_conserved_account": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "drain_vertical_full110_pair": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "family_distinct_counts": {
+      "checked": 16,
+      "matched": 16,
+      "mismatched": 0
+    },
+    "family_input_order": {
+      "checked": 9,
+      "matched": 9,
+      "mismatched": 0
+    },
+    "first_retention_B_event": {
+      "checked": 4,
+      "matched": 4,
+      "mismatched": 0
+    },
+    "full110_class_witness_against_printed_feature_table": {
+      "checked": 8,
+      "matched": 8,
+      "mismatched": 0
+    },
+    "full110_local_feature_against_contact_cell": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "incoming_donor_combined_account": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "incoming_donor_values": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "initial_active_account_by_input": {
+      "checked": 25,
+      "matched": 25,
+      "mismatched": 0
+    },
+    "initial_complete_account_by_input": {
+      "checked": 25,
+      "matched": 25,
+      "mismatched": 0
+    },
+    "input_custody_crosscheck": {
+      "checked": 3,
+      "matched": 3,
+      "mismatched": 0
+    },
+    "literal_reference_against_printed_full110_feature": {
+      "checked": 6,
+      "matched": 6,
+      "mismatched": 0
+    },
+    "local_pretest_failure_witnesses": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "local_pretest_observation": {
+      "checked": 8,
+      "matched": 8,
+      "mismatched": 0
+    },
+    "local_pretest_parameters": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "local_pretest_positive_expected_cell": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "motion_declared_D": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "motion_disposition": {
+      "checked": 150,
+      "matched": 150,
+      "mismatched": 0
+    },
+    "motion_explicit_swap_observation_count": {
+      "checked": 50,
+      "matched": 50,
+      "mismatched": 0
+    },
+    "motion_first_witness_by_input_and_slot": {
+      "checked": 150,
+      "matched": 150,
+      "mismatched": 0
+    },
+    "motion_inherited_boundary": {
+      "checked": 50,
+      "matched": 50,
+      "mismatched": 0
+    },
+    "motion_inherited_marker": {
+      "checked": 100,
+      "matched": 100,
+      "mismatched": 0
+    },
+    "motion_last_checked_cut": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "motion_observed_cut_count": {
+      "checked": 25,
+      "matched": 25,
+      "mismatched": 0
+    },
+    "motion_source_identity": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "one_candidate_completion": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "ordered_field_family_hash": {
+      "checked": 9,
+      "matched": 9,
+      "mismatched": 0
+    },
+    "original_work_and_source_gate": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "outgoing_radiation_account": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "outgoing_radiation_values": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "outgoing_source_account": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "outgoing_source_values": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "primary_completion_gate_inventory": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "printed_stock_active_complete_account": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "receiver_cell_by_input_and_cut": {
+      "checked": 525,
+      "matched": 525,
+      "mismatched": 0
+    },
+    "reference121_ordered_field_hash": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "reference_active_Q": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "retained_reserve_compound_budget": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "retention_B_events_by_input": {
+      "checked": 75,
+      "matched": 75,
+      "mismatched": 0
+    },
+    "retention_class_failure": {
+      "checked": 10,
+      "matched": 10,
+      "mismatched": 0
+    },
+    "retention_coverage": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "retention_execution_disposition": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "retention_family_gate": {
+      "checked": 4,
+      "matched": 4,
+      "mismatched": 0
+    },
+    "retention_final_complete_account": {
+      "checked": 2,
+      "matched": 2,
+      "mismatched": 0
+    },
+    "retention_literal_failure": {
+      "checked": 6,
+      "matched": 6,
+      "mismatched": 0
+    },
+    "screen_complete_budget": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "screen_first_failure": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "screen_first_input_coverage": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "screen_gate_inventory": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "screen_overall_gate": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "screen_second_input_coverage": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "screen_source_swap_count": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "screen_to_contacts_field_hash": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "shared_input_class_witness_value": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "source_stock_account": {
+      "checked": 5,
+      "matched": 5,
+      "mismatched": 0
+    },
+    "source_stock_values": {
+      "checked": 5,
+      "matched": 5,
+      "mismatched": 0
+    },
+    "stock_complete_account": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "stock_manifest": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "stock_slot_count": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "stock_stated_account": {
+      "checked": 1,
+      "matched": 1,
+      "mismatched": 0
+    },
+    "unselected_donor_retained_account": {
+      "checked": 50,
+      "matched": 50,
+      "mismatched": 0
+    },
+    "unselected_donor_retained_values": {
+      "checked": 50,
+      "matched": 50,
+      "mismatched": 0
+    }
+  },
+  "class_failure_cut_census": {
+    "actual:local": {
+      "[119,\"full\",233,\"collision\"]": 1
+    },
+    "actual:local_joint": {
+      "[119,\"full\",233,\"collision\"]": 1
+    },
+    "actual:old": {
+      "[127,\"full\",241,\"split\"]": 1
+    },
+    "crossed:local": {
+      "[119,\"full\",233,\"collision\"]": 1
+    },
+    "crossed:local_joint": {
+      "[119,\"full\",233,\"collision\"]": 1
+    },
+    "crossed:old": {
+      "[127,\"full\",241,\"split\"]": 1
+    },
+    "crossed:sum": {
+      "[110,\"full\",224,\"split\"]": 1
+    },
+    "crossed:sum_joint": {
+      "[110,\"full\",224,\"split\"]": 1
+    }
+  },
+  "comparison_source_sha256": "167bca4ce1fa0ca249dc83deceec0007337cce4aa625a5416bddb39985d3ab5e",
+  "custody": [
+    {
+      "bytes": 1146,
+      "path": "notes/C-H3-COMMON-START-DRAIN-N/OUTPUT-MANIFEST.json",
+      "sha256": "53300b9482e8e636c871259c7ac01732437d4dbbe616b5027225efaeb479c7e7"
+    },
+    {
+      "bytes": 290220,
+      "path": "notes/C-H3-COMMON-START-DRAIN-N/EXPECTED.txt",
+      "sha256": "722ff41d327321b7e64f9943539b004e291e347f6d87c4c2e0f8389663d11190"
+    },
+    {
+      "bytes": 191334,
+      "path": "notes/C-H3-COMMON-START-DRAIN-N/BREAK.txt",
+      "sha256": "7fb9a00d95610085191e1c34daa52aa60aad506fe51a643339d6fb18fd001504"
+    },
+    {
+      "bytes": 46162,
+      "path": "notes/C-H3-COMMON-START-DRAIN-N/verify.py",
+      "sha256": "ac138879c5ce72959dd1b6a5a642be47e0d0bbc7448c65bac9c6bd677059727e"
+    },
+    {
+      "bytes": 53717,
+      "path": "notes/C-H3-COMMON-START-DRAIN-N/break.py",
+      "sha256": "3f48884b5aea1645b366c86feb17c37620f199e015f40ede037c6da909bb88c7"
+    },
+    {
+      "bytes": 9158,
+      "path": "notes/C-H3-COMMON-START-DRAIN-N/model.py",
+      "sha256": "7b2f12553efe075e97a3814e68b6402690d1f66c389e1a6c45694aeccd91365d"
+    },
+    {
+      "bytes": 16837,
+      "path": "notes/C-H3-COMMON-START-DRAIN-N/PREREG.md",
+      "sha256": "74095619f7e2a4872c782820e04c2f372a5ba540f77d8ea4945b956ddbf35f38"
+    },
+    {
+      "bytes": 4004,
+      "path": "notes/C-H3-COMMON-START-DRAIN-N/REPORTING.md",
+      "sha256": "ac04c54abaf0206b9e36db77d2cae4ce4c170b6e0fe35d49bd69f0145ee00192"
+    }
+  ],
+  "documented_format_variations": [
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          3,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          3,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          4,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          0,
+          4,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          3,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          1,
+          4,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          2,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          2,
+          4,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          1,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          3,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          0,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          3,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          4,
+          0
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    },
+    {
+      "alternate_own_checked_cuts": 7,
+      "context": [
+        "crossed",
+        [
+          4,
+          4,
+          1
+        ]
+      ],
+      "primary_own_checked_cuts": 6,
+      "reason": "Alternate explicitly observes the material-only bank SWAP107; primary inherits full107 and observes108..110. Difference is exactly one checked boundary."
+    }
+  ],
+  "gates": {
+    "alternate": {
+      "ACTUAL_WRITE": "PASS",
+      "BANK_ARCHIVE107": "PASS",
+      "BUFFER109": "PASS",
+      "CROSSED_WRITE": "PASS",
+      "DRAIN111": "PASS",
+      "DRAIN111_ACTUAL": "PASS",
+      "DRAIN111_CROSSED": "PASS",
+      "DRAIN_LOCAL32": "FAIL",
+      "DRAIN_SUM32": "FAIL",
+      "LOCAL32": "FAIL",
+      "LOCAL_PRETEST": "PASS",
+      "ORIGINAL_WORK": "PASS",
+      "READ108": "PASS",
+      "RECEIVER110": "PASS",
+      "SUM32": "FAIL"
+    },
+    "primary": {
+      "ACTUAL_WRITE": "PASS",
+      "BANK_ARCHIVE107": "PASS",
+      "CROSSED_WRITE": "PASS",
+      "DRAIN111": "PASS",
+      "DRAIN111_ACTUAL": "PASS",
+      "DRAIN111_AND_LOCAL32": "FAIL",
+      "DRAIN111_AND_SUM32": "FAIL",
+      "DRAIN111_CONTROL": "PASS",
+      "LOCAL32": "FAIL",
+      "LOCAL_DISCRIMINATOR": "PASS",
+      "ORIGINAL_WORK": "PASS",
+      "SCREEN": "PASS",
+      "SOURCE_BOUNDARY": "PASS",
+      "SUM32": "FAIL"
+    }
+  },
+  "joint_source_commit": "dcd2f7e6fe4181a142f4e360fccfdfed9e6ef3b9",
+  "limits": [
+    "No native rerun. Stored complete-field hashes are compared on identical declared ordered domains; unprinted fields are not reconstructed.",
+    "Compound hashes have different declared serialization domains and are not equated; complete accounts and shared reserve values are compared instead.",
+    "The alternate prints no separate post-C111 active-account tuple. Its printed conserved trajectory account is compared with all three primary111 account cuts; both frozen programs check the invariant at each executed cut.",
+    "The selected displaced control-bank reserve is printed only by the alternate. Its complete account contribution is checked against the shared full-field/compound budget; unselected donor and all shared radiation/source values are compared literally.",
+    "Primary-only full110/full142 feature tables and prefix event inventories lack complete separately printed alternate counterparts; retention first witnesses and all108..142 receiver/archive event relations are compared.",
+    "Different cache and inverse-audit request counts are not equated.",
+    "No scientific threshold, status, scope, or source is changed by this comparison."
+  ],
+  "logical_streams": [
+    {
+      "bytes": 191334,
+      "name": "BREAK.txt",
+      "sha256": "7fb9a00d95610085191e1c34daa52aa60aad506fe51a643339d6fb18fd001504"
+    },
+    {
+      "bytes": 290220,
+      "name": "EXPECTED.txt",
+      "sha256": "722ff41d327321b7e64f9943539b004e291e347f6d87c4c2e0f8389663d11190"
+    }
+  ],
+  "method": {
+    "completed_after_committed_outputs_available": true,
+    "compound_hashes": "Not equated because the two declared reserve encodings differ.",
+    "contact_groups": "Equivalent BANK/READ and READY/BUFFER/RECEIVER conjunctions; complete printed receiver cells and timed B events compared per input.",
+    "event_order": "Timed relations sorted by tick,x,y,tag; grouped primary output does not preserve within-tick emission order.",
+    "initial_structure_authored_before_outputs": true,
+    "inputs": "Committed Git objects; complete logical stdout reconstructed from the custody manifest.",
+    "native_code_imported_or_executed": false,
+    "new_trajectories": 0,
+    "witness_normalization": "Exact cuts, labels and full values; allowed different class representatives are recorded after checking class/value-pair equality."
+  },
+  "metrics": {
+    "class_failures_both_absent": 2,
+    "class_failures_exact_after_pair_orientation": 7,
+    "compound_hash_pairs_intentionally_not_compared": 9,
+    "contact_B_events_by_input_timed_events": 150,
+    "contact_inputs": 75,
+    "drain_inputs_compared": 75,
+    "motion_histories_compared": 75,
+    "ordered_fields_covered_by_equal_domain_hash_comparisons": 325,
+    "retention_B_events_by_input_timed_events": 312,
+    "supplied_radiation_slots_compared": 9,
+    "typed_reserve_values_checked": 1125
+  },
+  "mismatches": [],
+  "observed_first_losses": {
+    "ACTUAL": {
+      "first_archive_B": {
+        "absolute_tick": 241,
+        "event": [
+          7,
+          2,
+          1
+        ],
+        "input": [
+          0,
+          1
+        ],
+        "phase": "second",
+        "stage": "full",
+        "tick": 127
+      },
+      "first_receiver_B": {
+        "absolute_tick": 225,
+        "event": [
+          6,
+          2,
+          2
+        ],
+        "input": [
+          0,
+          1
+        ],
+        "phase": "second",
+        "stage": "full",
+        "tick": 111
+      },
+      "local_classes": {
+        "absolute_tick": 233,
+        "class_cardinalities": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "collision": {
+          "inputs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "value": [
+            [
+              -1,
+              -2,
+              -2,
+              0
+            ],
+            [
+              1,
+              2,
+              2,
+              0
+            ]
+          ]
+        },
+        "feature": "local",
+        "kind": [
+          "COLLISION"
+        ],
+        "split": null,
+        "stage": "full",
+        "tick": 119
+      },
+      "local_joint": {
+        "absolute_tick": 233,
+        "class_cardinalities": [
+          [
+            [
+              0,
+              0
+            ],
+            1
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            1
+          ]
+        ],
+        "collision": {
+          "inputs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "labels": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "value": [
+            [
+              [
+                -27,
+                3,
+                -6,
+                -15
+              ],
+              [
+                27,
+                -3,
+                6,
+                15
+              ],
+              [
+                9,
+                3,
+                0,
+                9
+              ],
+              [
+                -9,
+                -3,
+                0,
+                -9
+              ],
+              [
+                -6,
+                6,
+                -6,
+                6
+              ],
+              [
+                6,
+                -6,
+                6,
+                -6
+              ],
+              [
+                -6,
+                -3,
+                0,
+                0
+              ],
+              [
+                6,
+                3,
+                0,
+                0
+              ],
+              [
+                -30,
+                21,
+                -42,
+                6
+              ],
+              [
+                30,
+                -21,
+                42,
+                -6
+              ],
+              [
+                6,
+                -12,
+                0,
+                0
+              ],
+              [
+                -6,
+                12,
+                0,
+                0
+              ],
+              [
+                9,
+                5,
+                23,
+                3
+              ],
+              [
+                -9,
+                -5,
+                -23,
+                -3
+              ],
+              [
+                8,
+                1,
+                8,
+                -2
+              ],
+              [
+                -8,
+                -1,
+                -8,
+                2
+              ],
+              [
+                10,
+                11,
+                8,
+                6
+              ],
+              [
+                -10,
+                -11,
+                -8,
+                -6
+              ],
+              [
+                11,
+                5,
+                13,
+                1
+              ],
+              [
+                -11,
+                -5,
+                -13,
+                -1
+              ],
+              [
+                5,
+                7,
+                6,
+                -3
+              ],
+              [
+                -5,
+                -7,
+                -6,
+                3
+              ],
+              [
+                19,
+                11,
+                12,
+                13
+              ],
+              [
+                -19,
+                -11,
+                -12,
+                -13
+              ]
+            ],
+            [
+              [
+                -1,
+                -2,
+                -2,
+                0
+              ],
+              [
+                1,
+                2,
+                2,
+                0
+              ]
+            ]
+          ]
+        },
+        "feature": "local_joint",
+        "kind": [
+          "COLLISION"
+        ],
+        "split": null,
+        "stage": "full",
+        "tick": 119
+      },
+      "local_literal": {
+        "absolute_tick": 233,
+        "actual": [
+          [
+            -1,
+            -2,
+            -2,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            0
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            0,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "feature": "local",
+        "input": [
+          0,
+          1
+        ],
+        "phase": "second",
+        "stage": "full",
+        "tick": 119
+      },
+      "old_classes": {
+        "absolute_tick": 241,
+        "class_cardinalities": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "collision": null,
+        "feature": "old",
+        "kind": [
+          "SPLIT"
+        ],
+        "split": {
+          "inputs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "label": 0,
+          "values": [
+            [
+              [
+                -12,
+                -9,
+                -3,
+                -21
+              ],
+              [
+                12,
+                9,
+                3,
+                21
+              ],
+              [
+                -6,
+                15,
+                -3,
+                15
+              ],
+              [
+                6,
+                -15,
+                3,
+                -15
+              ],
+              [
+                -18,
+                -15,
+                -12,
+                -15
+              ],
+              [
+                18,
+                15,
+                12,
+                15
+              ],
+              [
+                27,
+                9,
+                12,
+                33
+              ],
+              [
+                -27,
+                -9,
+                -12,
+                -33
+              ],
+              [
+                -27,
+                15,
+                -36,
+                3
+              ],
+              [
+                27,
+                -15,
+                36,
+                -3
+              ],
+              [
+                -18,
+                3,
+                -12,
+                -9
+              ],
+              [
+                18,
+                -3,
+                12,
+                9
+              ],
+              [
+                7,
+                8,
+                13,
+                12
+              ],
+              [
+                -7,
+                -8,
+                -13,
+                -12
+              ],
+              [
+                7,
+                4,
+                15,
+                -6
+              ],
+              [
+                -7,
+                -4,
+                -15,
+                6
+              ],
+              [
+                12,
+                6,
+                12,
+                0
+              ],
+              [
+                -12,
+                -6,
+                -12,
+                0
+              ],
+              [
+                12,
+                4,
+                12,
+                2
+              ],
+              [
+                -12,
+                -4,
+                -12,
+                -2
+              ],
+              [
+                11,
+                3,
+                11,
+                0
+              ],
+              [
+                -11,
+                -3,
+                -11,
+                0
+              ],
+              [
+                13,
+                15,
+                7,
+                10
+              ],
+              [
+                -13,
+                -15,
+                -7,
+                -10
+              ]
+            ],
+            [
+              [
+                -12,
+                -9,
+                -3,
+                -21
+              ],
+              [
+                12,
+                9,
+                3,
+                21
+              ],
+              [
+                -6,
+                15,
+                -3,
+                15
+              ],
+              [
+                6,
+                -15,
+                3,
+                -15
+              ],
+              [
+                -18,
+                -15,
+                -12,
+                -15
+              ],
+              [
+                18,
+                15,
+                12,
+                15
+              ],
+              [
+                27,
+                9,
+                12,
+                33
+              ],
+              [
+                -27,
+                -9,
+                -12,
+                -33
+              ],
+              [
+                -27,
+                15,
+                -36,
+                3
+              ],
+              [
+                27,
+                -15,
+                36,
+                -3
+              ],
+              [
+                -18,
+                3,
+                -12,
+                -9
+              ],
+              [
+                18,
+                -3,
+                12,
+                9
+              ],
+              [
+                7,
+                8,
+                13,
+                12
+              ],
+              [
+                -7,
+                -8,
+                -13,
+                -12
+              ],
+              [
+                7,
+                4,
+                15,
+                -6
+              ],
+              [
+                -7,
+                -4,
+                -15,
+                6
+              ],
+              [
+                0,
+                -6,
+                12,
+                -6
+              ],
+              [
+                0,
+                6,
+                -12,
+                6
+              ],
+              [
+                12,
+                4,
+                12,
+                2
+              ],
+              [
+                -12,
+                -4,
+                -12,
+                -2
+              ],
+              [
+                11,
+                3,
+                11,
+                0
+              ],
+              [
+                -11,
+                -3,
+                -11,
+                0
+              ],
+              [
+                13,
+                15,
+                7,
+                10
+              ],
+              [
+                -13,
+                -15,
+                -7,
+                -10
+              ]
+            ]
+          ]
+        },
+        "stage": "full",
+        "tick": 127
+      },
+      "old_literal": {
+        "absolute_tick": 225,
+        "actual": [
+          [
+            -24,
+            -12,
+            -18,
+            -21
+          ],
+          [
+            24,
+            12,
+            18,
+            21
+          ],
+          [
+            9,
+            0,
+            6,
+            6
+          ],
+          [
+            -9,
+            0,
+            -6,
+            -6
+          ],
+          [
+            -15,
+            6,
+            0,
+            -6
+          ],
+          [
+            15,
+            -6,
+            0,
+            6
+          ],
+          [
+            -42,
+            -12,
+            -30,
+            -30
+          ],
+          [
+            42,
+            12,
+            30,
+            30
+          ],
+          [
+            6,
+            30,
+            -12,
+            36
+          ],
+          [
+            -6,
+            -30,
+            12,
+            -36
+          ],
+          [
+            12,
+            6,
+            0,
+            21
+          ],
+          [
+            -12,
+            -6,
+            0,
+            -21
+          ],
+          [
+            17,
+            7,
+            15,
+            6
+          ],
+          [
+            -17,
+            -7,
+            -15,
+            -6
+          ],
+          [
+            -3,
+            5,
+            13,
+            0
+          ],
+          [
+            3,
+            -5,
+            -13,
+            0
+          ],
+          [
+            11,
+            5,
+            12,
+            2
+          ],
+          [
+            -11,
+            -5,
+            -12,
+            -2
+          ],
+          [
+            13,
+            5,
+            12,
+            0
+          ],
+          [
+            -13,
+            -5,
+            -12,
+            0
+          ],
+          [
+            7,
+            12,
+            5,
+            6
+          ],
+          [
+            -7,
+            -12,
+            -5,
+            -6
+          ],
+          [
+            17,
+            6,
+            13,
+            4
+          ],
+          [
+            -17,
+            -6,
+            -13,
+            -4
+          ]
+        ],
+        "expected": [
+          [
+            -24,
+            -12,
+            -18,
+            -21
+          ],
+          [
+            24,
+            12,
+            18,
+            21
+          ],
+          [
+            9,
+            0,
+            6,
+            6
+          ],
+          [
+            -9,
+            0,
+            -6,
+            -6
+          ],
+          [
+            -15,
+            6,
+            0,
+            -6
+          ],
+          [
+            15,
+            -6,
+            0,
+            6
+          ],
+          [
+            -42,
+            -12,
+            -30,
+            -30
+          ],
+          [
+            42,
+            12,
+            30,
+            30
+          ],
+          [
+            6,
+            30,
+            -12,
+            36
+          ],
+          [
+            -6,
+            -30,
+            12,
+            -36
+          ],
+          [
+            12,
+            6,
+            0,
+            21
+          ],
+          [
+            -12,
+            -6,
+            0,
+            -21
+          ],
+          [
+            7,
+            8,
+            13,
+            12
+          ],
+          [
+            -7,
+            -8,
+            -13,
+            -12
+          ],
+          [
+            7,
+            4,
+            15,
+            -6
+          ],
+          [
+            -7,
+            -4,
+            -15,
+            6
+          ],
+          [
+            12,
+            6,
+            12,
+            0
+          ],
+          [
+            -12,
+            -6,
+            -12,
+            0
+          ],
+          [
+            12,
+            4,
+            12,
+            2
+          ],
+          [
+            -12,
+            -4,
+            -12,
+            -2
+          ],
+          [
+            5,
+            7,
+            6,
+            -3
+          ],
+          [
+            -5,
+            -7,
+            -6,
+            3
+          ],
+          [
+            19,
+            11,
+            12,
+            13
+          ],
+          [
+            -19,
+            -11,
+            -12,
+            -13
+          ]
+        ],
+        "feature": "old",
+        "input": [
+          0,
+          0
+        ],
+        "phase": "second",
+        "stage": "post-C",
+        "tick": 111
+      },
+      "sum_classes": null,
+      "sum_joint": null,
+      "sum_literal": {
+        "absolute_tick": 225,
+        "actual": [
+          -2,
+          -8,
+          -10,
+          0
+        ],
+        "expected": [
+          2,
+          -4,
+          -8,
+          0
+        ],
+        "feature": "sum",
+        "input": [
+          0,
+          1
+        ],
+        "phase": "second",
+        "stage": "full",
+        "tick": 111
+      }
+    },
+    "CONTROL": {
+      "first_archive_B": {
+        "absolute_tick": 241,
+        "event": [
+          7,
+          2,
+          1
+        ],
+        "input": [
+          0,
+          1,
+          0
+        ],
+        "phase": "control",
+        "stage": "full",
+        "tick": 127
+      },
+      "first_receiver_B": {
+        "absolute_tick": 225,
+        "event": [
+          6,
+          2,
+          2
+        ],
+        "input": [
+          0,
+          1,
+          0
+        ],
+        "phase": "control",
+        "stage": "full",
+        "tick": 111
+      },
+      "local_classes": {
+        "absolute_tick": 233,
+        "class_cardinalities": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "collision": {
+          "inputs": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "value": [
+            [
+              -1,
+              -2,
+              -2,
+              0
+            ],
+            [
+              1,
+              2,
+              2,
+              0
+            ]
+          ]
+        },
+        "feature": "local",
+        "kind": [
+          "COLLISION"
+        ],
+        "split": null,
+        "stage": "full",
+        "tick": 119
+      },
+      "local_joint": {
+        "absolute_tick": 233,
+        "class_cardinalities": [
+          [
+            [
+              0,
+              0
+            ],
+            1
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            1
+          ]
+        ],
+        "collision": {
+          "inputs": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "labels": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "value": [
+            [
+              [
+                -27,
+                3,
+                -6,
+                -15
+              ],
+              [
+                27,
+                -3,
+                6,
+                15
+              ],
+              [
+                9,
+                3,
+                0,
+                9
+              ],
+              [
+                -9,
+                -3,
+                0,
+                -9
+              ],
+              [
+                -6,
+                6,
+                -6,
+                6
+              ],
+              [
+                6,
+                -6,
+                6,
+                -6
+              ],
+              [
+                -6,
+                -3,
+                0,
+                0
+              ],
+              [
+                6,
+                3,
+                0,
+                0
+              ],
+              [
+                -30,
+                21,
+                -42,
+                6
+              ],
+              [
+                30,
+                -21,
+                42,
+                -6
+              ],
+              [
+                6,
+                -12,
+                0,
+                0
+              ],
+              [
+                -6,
+                12,
+                0,
+                0
+              ],
+              [
+                9,
+                5,
+                23,
+                3
+              ],
+              [
+                -9,
+                -5,
+                -23,
+                -3
+              ],
+              [
+                8,
+                1,
+                8,
+                -2
+              ],
+              [
+                -8,
+                -1,
+                -8,
+                2
+              ],
+              [
+                10,
+                11,
+                8,
+                6
+              ],
+              [
+                -10,
+                -11,
+                -8,
+                -6
+              ],
+              [
+                11,
+                5,
+                13,
+                1
+              ],
+              [
+                -11,
+                -5,
+                -13,
+                -1
+              ],
+              [
+                5,
+                7,
+                6,
+                -3
+              ],
+              [
+                -5,
+                -7,
+                -6,
+                3
+              ],
+              [
+                19,
+                11,
+                12,
+                13
+              ],
+              [
+                -19,
+                -11,
+                -12,
+                -13
+              ]
+            ],
+            [
+              [
+                -1,
+                -2,
+                -2,
+                0
+              ],
+              [
+                1,
+                2,
+                2,
+                0
+              ]
+            ]
+          ]
+        },
+        "feature": "local_joint",
+        "kind": [
+          "COLLISION"
+        ],
+        "split": null,
+        "stage": "full",
+        "tick": 119
+      },
+      "local_literal": {
+        "absolute_tick": 233,
+        "actual": [
+          [
+            -1,
+            -2,
+            -2,
+            0
+          ],
+          [
+            1,
+            2,
+            2,
+            0
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            0,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "feature": "local",
+        "input": [
+          0,
+          0,
+          1
+        ],
+        "phase": "control",
+        "stage": "full",
+        "tick": 119
+      },
+      "old_classes": {
+        "absolute_tick": 241,
+        "class_cardinalities": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "collision": null,
+        "feature": "old",
+        "kind": [
+          "SPLIT"
+        ],
+        "split": {
+          "inputs": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "label": 0,
+          "values": [
+            [
+              [
+                -12,
+                -9,
+                -3,
+                -21
+              ],
+              [
+                12,
+                9,
+                3,
+                21
+              ],
+              [
+                -6,
+                15,
+                -3,
+                15
+              ],
+              [
+                6,
+                -15,
+                3,
+                -15
+              ],
+              [
+                -18,
+                -15,
+                -12,
+                -15
+              ],
+              [
+                18,
+                15,
+                12,
+                15
+              ],
+              [
+                27,
+                9,
+                12,
+                33
+              ],
+              [
+                -27,
+                -9,
+                -12,
+                -33
+              ],
+              [
+                -27,
+                15,
+                -36,
+                3
+              ],
+              [
+                27,
+                -15,
+                36,
+                -3
+              ],
+              [
+                -18,
+                3,
+                -12,
+                -9
+              ],
+              [
+                18,
+                -3,
+                12,
+                9
+              ],
+              [
+                7,
+                8,
+                13,
+                12
+              ],
+              [
+                -7,
+                -8,
+                -13,
+                -12
+              ],
+              [
+                7,
+                4,
+                15,
+                -6
+              ],
+              [
+                -7,
+                -4,
+                -15,
+                6
+              ],
+              [
+                12,
+                6,
+                12,
+                0
+              ],
+              [
+                -12,
+                -6,
+                -12,
+                0
+              ],
+              [
+                12,
+                4,
+                12,
+                2
+              ],
+              [
+                -12,
+                -4,
+                -12,
+                -2
+              ],
+              [
+                11,
+                3,
+                11,
+                0
+              ],
+              [
+                -11,
+                -3,
+                -11,
+                0
+              ],
+              [
+                13,
+                15,
+                7,
+                10
+              ],
+              [
+                -13,
+                -15,
+                -7,
+                -10
+              ]
+            ],
+            [
+              [
+                -12,
+                -9,
+                -3,
+                -21
+              ],
+              [
+                12,
+                9,
+                3,
+                21
+              ],
+              [
+                -6,
+                15,
+                -3,
+                15
+              ],
+              [
+                6,
+                -15,
+                3,
+                -15
+              ],
+              [
+                -18,
+                -15,
+                -12,
+                -15
+              ],
+              [
+                18,
+                15,
+                12,
+                15
+              ],
+              [
+                27,
+                9,
+                12,
+                33
+              ],
+              [
+                -27,
+                -9,
+                -12,
+                -33
+              ],
+              [
+                -27,
+                15,
+                -36,
+                3
+              ],
+              [
+                27,
+                -15,
+                36,
+                -3
+              ],
+              [
+                -18,
+                3,
+                -12,
+                -9
+              ],
+              [
+                18,
+                -3,
+                12,
+                9
+              ],
+              [
+                7,
+                8,
+                13,
+                12
+              ],
+              [
+                -7,
+                -8,
+                -13,
+                -12
+              ],
+              [
+                7,
+                4,
+                15,
+                -6
+              ],
+              [
+                -7,
+                -4,
+                -15,
+                6
+              ],
+              [
+                0,
+                -6,
+                12,
+                -6
+              ],
+              [
+                0,
+                6,
+                -12,
+                6
+              ],
+              [
+                12,
+                4,
+                12,
+                2
+              ],
+              [
+                -12,
+                -4,
+                -12,
+                -2
+              ],
+              [
+                11,
+                3,
+                11,
+                0
+              ],
+              [
+                -11,
+                -3,
+                -11,
+                0
+              ],
+              [
+                13,
+                15,
+                7,
+                10
+              ],
+              [
+                -13,
+                -15,
+                -7,
+                -10
+              ]
+            ]
+          ]
+        },
+        "stage": "full",
+        "tick": 127
+      },
+      "old_literal": {
+        "absolute_tick": 225,
+        "actual": [
+          [
+            -24,
+            -12,
+            -18,
+            -21
+          ],
+          [
+            24,
+            12,
+            18,
+            21
+          ],
+          [
+            9,
+            0,
+            6,
+            6
+          ],
+          [
+            -9,
+            0,
+            -6,
+            -6
+          ],
+          [
+            -15,
+            6,
+            0,
+            -6
+          ],
+          [
+            15,
+            -6,
+            0,
+            6
+          ],
+          [
+            -42,
+            -12,
+            -30,
+            -30
+          ],
+          [
+            42,
+            12,
+            30,
+            30
+          ],
+          [
+            6,
+            30,
+            -12,
+            36
+          ],
+          [
+            -6,
+            -30,
+            12,
+            -36
+          ],
+          [
+            12,
+            6,
+            0,
+            21
+          ],
+          [
+            -12,
+            -6,
+            0,
+            -21
+          ],
+          [
+            17,
+            7,
+            15,
+            6
+          ],
+          [
+            -17,
+            -7,
+            -15,
+            -6
+          ],
+          [
+            -3,
+            5,
+            13,
+            0
+          ],
+          [
+            3,
+            -5,
+            -13,
+            0
+          ],
+          [
+            11,
+            5,
+            12,
+            2
+          ],
+          [
+            -11,
+            -5,
+            -12,
+            -2
+          ],
+          [
+            13,
+            5,
+            12,
+            0
+          ],
+          [
+            -13,
+            -5,
+            -12,
+            0
+          ],
+          [
+            7,
+            12,
+            5,
+            6
+          ],
+          [
+            -7,
+            -12,
+            -5,
+            -6
+          ],
+          [
+            17,
+            6,
+            13,
+            4
+          ],
+          [
+            -17,
+            -6,
+            -13,
+            -4
+          ]
+        ],
+        "expected": [
+          [
+            -24,
+            -12,
+            -18,
+            -21
+          ],
+          [
+            24,
+            12,
+            18,
+            21
+          ],
+          [
+            9,
+            0,
+            6,
+            6
+          ],
+          [
+            -9,
+            0,
+            -6,
+            -6
+          ],
+          [
+            -15,
+            6,
+            0,
+            -6
+          ],
+          [
+            15,
+            -6,
+            0,
+            6
+          ],
+          [
+            -42,
+            -12,
+            -30,
+            -30
+          ],
+          [
+            42,
+            12,
+            30,
+            30
+          ],
+          [
+            6,
+            30,
+            -12,
+            36
+          ],
+          [
+            -6,
+            -30,
+            12,
+            -36
+          ],
+          [
+            12,
+            6,
+            0,
+            21
+          ],
+          [
+            -12,
+            -6,
+            0,
+            -21
+          ],
+          [
+            7,
+            8,
+            13,
+            12
+          ],
+          [
+            -7,
+            -8,
+            -13,
+            -12
+          ],
+          [
+            7,
+            4,
+            15,
+            -6
+          ],
+          [
+            -7,
+            -4,
+            -15,
+            6
+          ],
+          [
+            12,
+            6,
+            12,
+            0
+          ],
+          [
+            -12,
+            -6,
+            -12,
+            0
+          ],
+          [
+            12,
+            4,
+            12,
+            2
+          ],
+          [
+            -12,
+            -4,
+            -12,
+            -2
+          ],
+          [
+            5,
+            7,
+            6,
+            -3
+          ],
+          [
+            -5,
+            -7,
+            -6,
+            3
+          ],
+          [
+            19,
+            11,
+            12,
+            13
+          ],
+          [
+            -19,
+            -11,
+            -12,
+            -13
+          ]
+        ],
+        "feature": "old",
+        "input": [
+          0,
+          0,
+          0
+        ],
+        "phase": "control",
+        "stage": "post-C",
+        "tick": 111
+      },
+      "sum_classes": {
+        "absolute_tick": 224,
+        "class_cardinalities": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "collision": null,
+        "feature": "sum",
+        "kind": [
+          "SPLIT"
+        ],
+        "split": {
+          "inputs": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "label": 0,
+          "values": [
+            [
+              -6,
+              -12,
+              -12,
+              0
+            ],
+            [
+              0,
+              -6,
+              -9,
+              0
+            ]
+          ]
+        },
+        "stage": "full",
+        "tick": 110
+      },
+      "sum_joint": {
+        "absolute_tick": 224,
+        "class_cardinalities": [
+          [
+            [
+              0,
+              0
+            ],
+            2
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            2
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            2
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            2
+          ]
+        ],
+        "collision": null,
+        "feature": "sum_joint",
+        "kind": [
+          "SPLIT"
+        ],
+        "split": {
+          "inputs": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "label": [
+            0,
+            0
+          ],
+          "values": [
+            [
+              [
+                [
+                  -24,
+                  -12,
+                  -18,
+                  -21
+                ],
+                [
+                  24,
+                  12,
+                  18,
+                  21
+                ],
+                [
+                  9,
+                  0,
+                  6,
+                  6
+                ],
+                [
+                  -9,
+                  0,
+                  -6,
+                  -6
+                ],
+                [
+                  -15,
+                  6,
+                  0,
+                  -6
+                ],
+                [
+                  15,
+                  -6,
+                  0,
+                  6
+                ],
+                [
+                  -42,
+                  -12,
+                  -30,
+                  -30
+                ],
+                [
+                  42,
+                  12,
+                  30,
+                  30
+                ],
+                [
+                  6,
+                  30,
+                  -12,
+                  36
+                ],
+                [
+                  -6,
+                  -30,
+                  12,
+                  -36
+                ],
+                [
+                  12,
+                  6,
+                  0,
+                  21
+                ],
+                [
+                  -12,
+                  -6,
+                  0,
+                  -21
+                ],
+                [
+                  7,
+                  8,
+                  13,
+                  12
+                ],
+                [
+                  -7,
+                  -8,
+                  -13,
+                  -12
+                ],
+                [
+                  7,
+                  4,
+                  15,
+                  -6
+                ],
+                [
+                  -7,
+                  -4,
+                  -15,
+                  6
+                ],
+                [
+                  12,
+                  6,
+                  12,
+                  0
+                ],
+                [
+                  -12,
+                  -6,
+                  -12,
+                  0
+                ],
+                [
+                  12,
+                  4,
+                  12,
+                  2
+                ],
+                [
+                  -12,
+                  -4,
+                  -12,
+                  -2
+                ],
+                [
+                  5,
+                  7,
+                  6,
+                  -3
+                ],
+                [
+                  -5,
+                  -7,
+                  -6,
+                  3
+                ],
+                [
+                  19,
+                  11,
+                  12,
+                  13
+                ],
+                [
+                  -19,
+                  -11,
+                  -12,
+                  -13
+                ]
+              ],
+              [
+                -6,
+                -12,
+                -12,
+                0
+              ]
+            ],
+            [
+              [
+                [
+                  -24,
+                  -12,
+                  -18,
+                  -21
+                ],
+                [
+                  24,
+                  12,
+                  18,
+                  21
+                ],
+                [
+                  9,
+                  0,
+                  6,
+                  6
+                ],
+                [
+                  -9,
+                  0,
+                  -6,
+                  -6
+                ],
+                [
+                  -15,
+                  6,
+                  0,
+                  -6
+                ],
+                [
+                  15,
+                  -6,
+                  0,
+                  6
+                ],
+                [
+                  -42,
+                  -12,
+                  -30,
+                  -30
+                ],
+                [
+                  42,
+                  12,
+                  30,
+                  30
+                ],
+                [
+                  6,
+                  30,
+                  -12,
+                  36
+                ],
+                [
+                  -6,
+                  -30,
+                  12,
+                  -36
+                ],
+                [
+                  12,
+                  6,
+                  0,
+                  21
+                ],
+                [
+                  -12,
+                  -6,
+                  0,
+                  -21
+                ],
+                [
+                  7,
+                  8,
+                  13,
+                  12
+                ],
+                [
+                  -7,
+                  -8,
+                  -13,
+                  -12
+                ],
+                [
+                  7,
+                  4,
+                  15,
+                  -6
+                ],
+                [
+                  -7,
+                  -4,
+                  -15,
+                  6
+                ],
+                [
+                  12,
+                  6,
+                  12,
+                  0
+                ],
+                [
+                  -12,
+                  -6,
+                  -12,
+                  0
+                ],
+                [
+                  12,
+                  4,
+                  12,
+                  2
+                ],
+                [
+                  -12,
+                  -4,
+                  -12,
+                  -2
+                ],
+                [
+                  5,
+                  7,
+                  6,
+                  -3
+                ],
+                [
+                  -5,
+                  -7,
+                  -6,
+                  3
+                ],
+                [
+                  19,
+                  11,
+                  12,
+                  13
+                ],
+                [
+                  -19,
+                  -11,
+                  -12,
+                  -13
+                ]
+              ],
+              [
+                0,
+                -6,
+                -9,
+                0
+              ]
+            ]
+          ]
+        },
+        "stage": "full",
+        "tick": 110
+      },
+      "sum_literal": {
+        "absolute_tick": 225,
+        "actual": [
+          -4,
+          -10,
+          -11,
+          0
+        ],
+        "expected": [
+          0,
+          -6,
+          -9,
+          0
+        ],
+        "feature": "sum",
+        "input": [
+          0,
+          1,
+          0
+        ],
+        "phase": "control",
+        "stage": "full",
+        "tick": 111
+      }
+    }
+  },
+  "ordered_field_family_hashes": [
+    {
+      "alternate": "fe08b037bfa9096549d9bed2ea0380ac27f4e7c3cdb889745f674b53d9420a8f",
+      "context": "actual/full0",
+      "inputs": 25,
+      "primary": "fe08b037bfa9096549d9bed2ea0380ac27f4e7c3cdb889745f674b53d9420a8f"
+    },
+    {
+      "alternate": "966c726db692d5059c66265118038a406393b6adf14ec7ffb7b9fecd179b7c58",
+      "context": "actual/full107",
+      "inputs": 25,
+      "primary": "966c726db692d5059c66265118038a406393b6adf14ec7ffb7b9fecd179b7c58"
+    },
+    {
+      "alternate": "122d09d9e28a89124ade29d61840d740040e38a6474c1d35deb69b41ede8bda3",
+      "context": "actual/full110",
+      "inputs": 25,
+      "primary": "122d09d9e28a89124ade29d61840d740040e38a6474c1d35deb69b41ede8bda3"
+    },
+    {
+      "alternate": "8aeae026d60e2f6a4429be45ea9b6857220b9f8be3eeee6e77045d65e9435bc6",
+      "context": "actual/full111",
+      "inputs": 25,
+      "primary": "8aeae026d60e2f6a4429be45ea9b6857220b9f8be3eeee6e77045d65e9435bc6"
+    },
+    {
+      "alternate": "3016066a46493683e51a0770d72605a21f85799b80c3cd9c0b7cf468c809781c",
+      "context": "actual/full142",
+      "inputs": 25,
+      "primary": "3016066a46493683e51a0770d72605a21f85799b80c3cd9c0b7cf468c809781c"
+    },
+    {
+      "alternate": "476881a24e78d4b57ef63d51b78c8e6a2c577b7678a3bbeada13c595913991cd",
+      "context": "crossed/full107",
+      "inputs": 50,
+      "primary": "476881a24e78d4b57ef63d51b78c8e6a2c577b7678a3bbeada13c595913991cd"
+    },
+    {
+      "alternate": "a9b31e68be5d551ab3e9bc0b6f6193e60815a4d602c46485f4da63ed7d2fa62e",
+      "context": "crossed/full110",
+      "inputs": 50,
+      "primary": "a9b31e68be5d551ab3e9bc0b6f6193e60815a4d602c46485f4da63ed7d2fa62e"
+    },
+    {
+      "alternate": "e913002e4497913f56f14352e10f85f49b82801081294992e9d17a3185e21fa3",
+      "context": "crossed/full111",
+      "inputs": 50,
+      "primary": "e913002e4497913f56f14352e10f85f49b82801081294992e9d17a3185e21fa3"
+    },
+    {
+      "alternate": "482fdb59599b9cbc99820730d9f8924ca9adc3953f0d699397e4347985d33b65",
+      "context": "crossed/full142",
+      "inputs": 50,
+      "primary": "482fdb59599b9cbc99820730d9f8924ca9adc3953f0d699397e4347985d33b65"
+    }
+  ],
+  "output_commit": "07e7df7125e42eb1c6014af6ef2cfc5181630cdd",
+  "schema": "h3-common-start-drain-observational-comparison-v1",
+  "status": "NON-CANONICAL / NO AUTHORITY; candidate-C observational comparison",
+  "unresolved_comparisons": [],
+  "verdict": "MATCH"
+}

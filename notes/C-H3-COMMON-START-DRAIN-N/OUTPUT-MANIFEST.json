@@ -1,0 +1,37 @@
+{
+  "candidate": "C-H3-COMMON-START-DRAIN-N",
+  "license": "Apache-2.0",
+  "source_commit": "dcd2f7e6fe4181a142f4e360fccfdfed9e6ef3b9",
+  "status": "NON-CANONICAL / NO AUTHORITY",
+  "storage_rule": "PREREG.md Section9, exact single file because each stream is at most4MiB",
+  "streams": [
+    {
+      "bytes": 290220,
+      "lines": 7,
+      "logical_name": "EXPECTED.txt",
+      "parts": [
+        {
+          "byte_offset": 0,
+          "bytes": 290220,
+          "path": "notes/C-H3-COMMON-START-DRAIN-N/EXPECTED.txt",
+          "sha256": "722ff41d327321b7e64f9943539b004e291e347f6d87c4c2e0f8389663d11190"
+        }
+      ],
+      "sha256": "722ff41d327321b7e64f9943539b004e291e347f6d87c4c2e0f8389663d11190"
+    },
+    {
+      "bytes": 191334,
+      "lines": 7,
+      "logical_name": "BREAK.txt",
+      "parts": [
+        {
+          "byte_offset": 0,
+          "bytes": 191334,
+          "path": "notes/C-H3-COMMON-START-DRAIN-N/BREAK.txt",
+          "sha256": "7fb9a00d95610085191e1c34daa52aa60aad506fe51a643339d6fb18fd001504"
+        }
+      ],
+      "sha256": "7fb9a00d95610085191e1c34daa52aa60aad506fe51a643339d6fb18fd001504"
+    }
+  ]
+}
