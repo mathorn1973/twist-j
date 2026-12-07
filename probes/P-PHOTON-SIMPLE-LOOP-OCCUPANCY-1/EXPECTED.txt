@@ -1,0 +1,4 @@
+compact control: one simple cycle of 512 edges, 2997 native plaquettes
+direct native boundary: F=115449 N=41472, one oriented simple cycle; caps 1563 and 4446
+integer threshold: 14N-5F=3363 and 2^14<7^5
+asymptotic construction controls: both 64-lane caps close at 160 signed transverse edges each
