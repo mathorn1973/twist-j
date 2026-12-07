@@ -1,0 +1,4 @@
+G1 window coefficient, atom reserves, separations and factorial products PASS
+G2 affine split and sharp quadratic error including endpoints PASS
+G3 D=4 and D=20 folded angular controls: exact signed repairs and weights PASS
+G4 rational Cayley controls: 4, 6 and 9 exact moments with positive reserves PASS
