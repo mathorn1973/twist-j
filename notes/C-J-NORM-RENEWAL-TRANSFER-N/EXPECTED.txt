@@ -1,0 +1,64 @@
+C-J-NORM-RENEWAL-TRANSFER-N primary finite audit; status=candidate-C
+A1 words=8191 groups=91 sha256=3bdc2cd50c9d2088956985f3f3be3454d32ed01e5fab9a37ea313f5b3d5ae681
+A2 words=31 ordered_pairs=961
+A3 word_repetitions=372
+B histories=256 state_occurrences=8448
+B1 transitions=8192 gcd_histogram=1:8018,11:145,31:29
+B2 pairs=126976 common_prime_power_events=14832 same=1342 switch=1511 ramified=11979 sha256=96ede94d06c0949eeb15a49dd8e2c5af2f5b7aa8c1895f4f83af8006b4abb1cd
+B3 L=2 windows=256 max_product_over_lcm_bits=5 max_tree_budget_bits=5 K_lt_L_cases=3 high_minimum_cases=226
+B3 L=4 windows=256 max_product_over_lcm_bits=11 max_tree_budget_bits=47 K_lt_L_cases=6 high_minimum_cases=0
+B3 L=8 windows=256 max_product_over_lcm_bits=27 max_tree_budget_bits=349 K_lt_L_cases=25 high_minimum_cases=0
+B3 L=16 windows=256 max_product_over_lcm_bits=45 max_tree_budget_bits=2579 K_lt_L_cases=94 high_minimum_cases=0
+B3 L=32 windows=256 max_product_over_lcm_bits=112 max_tree_budget_bits=21398 K_lt_L_cases=175 high_minimum_cases=0
+B3 total_windows=1280
+C1 families=20 block_start_occurrences=60 prime_budget_cases=115
+C1 rows=R,m,n0,K
+C1_row 1,1,3,1
+C1_row 1,2,11,1
+C1_row 1,3,19,1
+C1_row 1,4,27,1
+C1_row 2,1,59,2
+C1_row 2,2,123,5
+C1_row 2,3,187,4
+C1_row 2,4,251,4
+C1_row 3,1,507,5
+C1_row 3,2,1019,7
+C1_row 3,3,1531,7
+C1_row 3,4,2043,7
+C1_row 4,1,4091,6
+C1_row 4,2,8187,6
+C1_row 4,3,12283,8
+C1_row 4,4,16379,9
+C1_row 5,1,32763,12
+C1_row 5,2,65531,12
+C1_row 5,3,98299,11
+C1_row 5,4,131067,10
+C2 input_budget_witnesses=48 factorizations=0
+C3 growth_words=11 families=66 block_start_occurrences=132 block_pairs=88 common_prime_power_events=1 same=0 switch=1
+C3 negative_control input=315 endpoint=355 prime=11 roots=7,3 valuations=1,1 unjustified_same_root_bound=0 expected_failure=1
+D1 inputs=289 words=31 input_block_cases=8959 gram=-2,3;3,-2 determinant=-5
+D2 k=1 inputs=2 W_images=1 fibre_size=2 parity_images=2
+D2 k=2 inputs=4 W_images=2 fibre_size=2 parity_images=4
+D2 k=3 inputs=8 W_images=4 fibre_size=2 parity_images=8
+D2 k=4 inputs=16 W_images=8 fibre_size=2 parity_images=16
+D2 k=5 inputs=32 W_images=16 fibre_size=2 parity_images=32
+D2 k=6 inputs=64 W_images=32 fibre_size=2 parity_images=64
+D2 k=7 inputs=128 W_images=64 fibre_size=2 parity_images=128
+D2 k=8 inputs=256 W_images=128 fibre_size=2 parity_images=256
+D2 k=9 inputs=512 W_images=256 fibre_size=2 parity_images=512
+D2 k=10 inputs=1024 W_images=512 fibre_size=2 parity_images=1024
+D2 k=11 inputs=2048 W_images=1024 fibre_size=2 parity_images=2048
+D2 k=12 inputs=4096 W_images=2048 fibre_size=2 parity_images=4096
+D2 total_inputs=8190 exact_pairs=2049 zero_exceptions=1 positive_pairs=15 same_parity_precision_pairs=176
+D3 gamma_cases=7 upper_norm_x=(24, 0, -4, -4) upper_norm_y=(37, 0, -13, -13)
+D3 contact_cases=2 first_norms=[(3, 0, -2, -2), (5, 0, 2, 2)] total_norm=8
+E1 rows=8448 new_prime_steps=4905 raised_existing_exponent_steps=28 overlap_steps=28 no_new_prime_power_steps=3543 sha256=a1114a4db0fd071cbc51901aebf8ef543306cdb2fc37fa9cfb3ab2ccb2f3ae59
+E2 B=1 A=1 closed=false
+E2 B=5 A=1,2 closed=true
+E2 B=11 A=1,3 closed=false
+E2 B=55 A=1,2,3,7 closed=false
+E2 B=319 A=1,3,5 closed=false
+E2 B=2151655 A=1,2,3,4,5,7,8,14,23,52,62,150 closed=false
+E2 supplied_certificate start=3 states=1,2,3,4,5,8 norm_lcm=2151655 only_cycle=1,2
+E2 finite_sets=6
+PASS A-E failures=0 undefined=0 errors=0
