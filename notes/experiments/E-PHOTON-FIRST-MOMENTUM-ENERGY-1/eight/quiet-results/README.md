@@ -1,0 +1,5 @@
+# Size of the omitted spatial-flux contribution
+
+This independent reconstruction reads the ordered raw window trajectories again and recomputes the twenty biased partition ratios from their integer histograms. In each of the four complete T=8 streams the physical mass at max |G_spatial|>1/4 lies between 0.0000384 and 0.0000604 in this reconstruction. Its entire equal-time magnetic signal, including the intermediate region 1/4<max |G|<3/4, lies between 0.0000118 and 0.0000186.
+
+For a particular trajectory, normalized lag C_d/C_0 is a convex combination of cos(2πnd/T) with weights given by the nonnegative temporal power spectrum. Thus a signed combination Σ a_d C_d on the omitted region is between its equal-time signal times the minimum and maximum of Σ a_d cos(2πnd/T) over discrete n. Even assigning its worst allowed sign leaves the central velocity-1.5 witness larger than 0.00643 in each independent start. This sensitivity calculation addresses how much the rare sector can change the measured common signal; it uses the stratified measurement of that sector and does not replace the winding and equilibrium diagnostics.

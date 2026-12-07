@@ -1,0 +1,12 @@
+conditional transverse sector and visible edge: 0.77870 < E <= 0.975050
+fourth transverse level counted as a distinct line: E4 > 0.97563048 if present
+first-star sum r^6 < 0.011463052; second-star reserve >= 0.20298263^6
+one visible line has fraction > 0.2212 at finite positive energy
+E < 0.97563: one of the first three sector levels has weight > 0.0005802
+E < 1.12 within the first three sector levels: total > 0.2404, one line > 0.0801
+E < 0.98: cubic-polynomial cumulative fraction > .01453, one line > .00363
+E < 1.00: cubic-polynomial cumulative fraction > .06653, one line > .01663
+E < 1.10: cubic-polynomial cumulative fraction > .22800, one line > .15309
+E < 1.20: cubic-polynomial cumulative fraction > .31103, one line > .20598
+E < log(4): cubic-polynomial cumulative fraction > .38966, one line > .21900
+contact included in all equal-time denominators

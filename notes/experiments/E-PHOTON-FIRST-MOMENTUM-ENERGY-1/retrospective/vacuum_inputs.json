@@ -1,0 +1,97 @@
+{
+  "description": "Original first-momentum transverse sine on the finite cubic six-site-per-direction spatial section. Each pair is (estimate, conservative standard error). Lags 0 to 4 in order. No simultaneous coverage is assigned.",
+  "lag_pairs_T36": [
+    [
+      0.36790687356280627,
+      4.961720495399216e-05
+    ],
+    [
+      0.12222673904597751,
+      4.2103412918823245e-05
+    ],
+    [
+      0.04630650359616402,
+      4.004115821582222e-05
+    ],
+    [
+      0.01765281995030098,
+      3.647004986386334e-05
+    ],
+    [
+      0.006722618886065971,
+      3.523965549374989e-05
+    ]
+  ],
+  "lag_pairs_T72": [
+    [
+      0.367907245037345,
+      3.4863329662916555e-05
+    ],
+    [
+      0.12220242774619096,
+      2.7326558647488812e-05
+    ],
+    [
+      0.04632251131436802,
+      2.589552843001911e-05
+    ],
+    [
+      0.0176567420585668,
+      2.415043058637956e-05
+    ],
+    [
+      0.006700780323883155,
+      2.467485430355218e-05
+    ]
+  ],
+  "quadratic_polynomial_T72": [
+    9.858623057701697e-05,
+    2.3042295709677388e-05
+  ],
+  "quadratic_polynomial_definition": "Time-72 unnormalized C3 - 2*y*C2 + y*y*C1, y=exp(-2*asinh(sin(pi/6))). Measured on each original block with covariance retained.",
+  "full_vacuum_probability_lower_T36": 0.9420566436333639,
+  "neutral_purity_lower": 0.7728691116488203,
+  "neutral_gap_lower": 0.31590069835589246,
+  "excited_comparison_factor": 0.010591539807845135,
+  "comparison_rule": "For each d use L_d=C72_d^- - gamma*C36_d^+ - exp(-(72-d)*neutral_gap_lower)*C72_0^+, U_d=C72_d^+, with marginal adverse three-SE endpoints. L_d and U_d bound p0(72) times the true vacuum moment.",
+  "calibrated_purity": true,
+  "report_gate_summaries": {
+    "T36": "all direct prospective diagnostics passed",
+    "T72_winding": "all direct prospective diagnostics passed",
+    "T72_magnetic": "sidecar magnetic Rhat passed"
+  },
+  "source_sha256": {
+    "T36_lag_report": "7f2d36a2b2e6ec8e021eaeffe4cb05d4af8e637cdfbc69ff14af53b64ffa21e2",
+    "T72_winding_report": "b9cf7470acf90604a513f1c680432706b9ef8607e841588535a05933b8bdaf79",
+    "T72_lag_report": "31754b7ea76bed688d356fc81e312a6f628c2b18c64e30cbc4a0db9e203ca444",
+    "vacuum_moment_report": "63822d1a17a42585878f4ffccad23635230a031126a9c485f6fa8f713d715d9e",
+    "independent_purity_recovery": "a0ab1dfa6cba828e910653b67daabb4a782b90e290c6782ae60ea01bdb0ff40b"
+  },
+  "full_source_stream_sha256": {
+    "L6/chain0": "8e4bbdfdfd62f26de5ed2a042ae447f9c1c6ee316ee2684312854d0a25c072ff",
+    "L6/chain1": "40ea06c5d1c518d4b8b5e85a37b4cbb04f24f658b59c73ca4b8041df5d8d4370",
+    "L6/chain2": "4e05d8e93676626a282cbf73dcd1caaf89a9702385935939ae24293f7049e3e6",
+    "L6/chain3": "b0c13f921ca2ee04cc4442b4668e8941e04cc06299a89a944803523e07260fa5",
+    "L8/chain0": "4f77a01bafaab2e4af6c866bc242657a3e3ec4436a87b768c3f40d67fa4fdfbe",
+    "L8/chain1": "eff833076a82003c2b11e6404dd14329bd7005453834e99ceda27b131d56b42c",
+    "L8/chain2": "8d8ab70aa897eb8a2a964aa59294c89b64054720f290e31bfac2ac7b5e708c94",
+    "L8/chain3": "eac01a69edb741300b80199e4a62bdedad47e3120b1761e50ec9d26f5b40dbb2",
+    "L12/chain0": "e95e8b5f6e92508135e00dd90fe088584ef52f0e9d4f1a3b11622e846a73c8c3",
+    "L12/chain1": "a923609a94f10522a162ca53af89e31e8a57347ea2aa1ec7b00ecc59bc4c7d3c",
+    "L12/chain2": "2e1aa7da5ca02962faf9390ea4a0d1c6bae760f7b151ff7db3a46cf0e2cfb234",
+    "L12/chain3": "d25c476819289e8cf8fe4a3ffca5e1d2014f9c6afe18d63321be04c8b82fd1ef",
+    "L16/chain0": "c80026b436e940bf757addf9e95e53d91ac2bf2f816e73cc5ea3fb877e50e42e",
+    "L16/chain1": "95abfcd75dd0bb13528fcb9f9c520b06bd3fcc681383adf4c2a12bd81f26d288",
+    "L16/chain2": "2ab0d14cccebdbcdab6d6bd1082d30389f5df6acd2ea4a31d13f6b6141f15e3c",
+    "L16/chain3": "13e05e27b52a318b8c5bb7d0b3758b81f94b2861af1c89ed8723327651307e06",
+    "L20/chain0": "cd02d2770780e202079c728c69713e6f32ada4c242c73f649ae91e14b20309b8",
+    "L20/chain1": "5ddb6dd3240e16d9e821adb6bf096bd6442d8d4f46ca40d296b760a7eeee82c1",
+    "L20/chain2": "413bd7b48a0d2f69f82480a005be71a88c489dee277411b369208ea07e0b0272",
+    "L20/chain3": "2de83354edf701e6252b0d73766eccecf9abbe8abc7d436f9195d152095f2e58",
+    "L24/chain0": "8bfc39697fbd1204cfa358c675d7d4e516f1a3861cd00f754bc9b7729ba8d61d",
+    "L24/chain1": "627c9114a0e0951aae3cb70a125332395074caa20f0d576efc7de68aeb68bd0b",
+    "L24/chain2": "3f2b4d57fd38c257777891bcb4343ed5a7c0a393c7ac986bfe273d24d8b8a5c7",
+    "L24/chain3": "192c49d85b2625b622dfd8d3d1934a4fd9cff6fe8a01eafa2ca09cd113052a24"
+  },
+  "selected_blocks_sha256": "1bd254fabbfad992303fceb2794b003aba29ee1959e72c98c282384c57b37009"
+}

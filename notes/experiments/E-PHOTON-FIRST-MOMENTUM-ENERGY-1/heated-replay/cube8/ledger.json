@@ -1,0 +1,202 @@
+{
+  "ensemble": "center-neutral-heated-s8",
+  "format": 1,
+  "refinement_commit": "834d7b2f711c4d1197aeaeff085a099fd2313f25",
+  "source_commit": "a5b1527fafce1fcf2393eae3952a52757893e721",
+  "streams": {
+    "start-0": {
+      "archive_bytes": 1741700,
+      "archive_sha256": "d8331d1ecbeba7582d3100e05b18159876902c5222b246e8930b9c29abb70184",
+      "raw": {
+        "endpoint.tsv": {
+          "bytes": 3421426,
+          "columns": 151,
+          "rows": 3072,
+          "sha256": "952e8d1fce517e494566f596a196582aec4abb6952b6c286a9fd266b3847f237"
+        },
+        "fast.tsv": {
+          "bytes": 2012994,
+          "columns": 7,
+          "rows": 49152,
+          "sha256": "0962c3bbd8e149000e81d990d4ac772a92df5985d7b0b4932f03ca6e4cb7de2b"
+        },
+        "nodes.tsv": {
+          "bytes": 2335573,
+          "columns": 36,
+          "rows": 12528,
+          "sha256": "a1c509f6e7470d35ebbf9be7c47842ef593620d16b4bbf52c4cbc49a86359826"
+        }
+      }
+    },
+    "start-1": {
+      "archive_bytes": 1752724,
+      "archive_sha256": "e913ef7fa056c79e8248ba55ff16f92a37cbd7e549fce649415ef5ab33a1adc6",
+      "raw": {
+        "endpoint.tsv": {
+          "bytes": 3440982,
+          "columns": 151,
+          "rows": 3072,
+          "sha256": "dba80fd66548d7990c24a074d282eb78e437541f35597b85d490bcbdf1b4e4de"
+        },
+        "fast.tsv": {
+          "bytes": 2018582,
+          "columns": 7,
+          "rows": 49152,
+          "sha256": "3b5bde57b41eed12b4edbe7b661568c2ae55c396d5f91e51034ac241ffa21d8c"
+        },
+        "nodes.tsv": {
+          "bytes": 2333951,
+          "columns": 36,
+          "rows": 12528,
+          "sha256": "66af469206df199024ec14f657bab6b9dc558acd669f4bc5515645576c04b7fd"
+        }
+      }
+    },
+    "start-2": {
+      "archive_bytes": 1703944,
+      "archive_sha256": "737b4bfca6a3ffa2d8efc2130f360e701156b18442cf3731320771079c375392",
+      "raw": {
+        "endpoint.tsv": {
+          "bytes": 3371221,
+          "columns": 151,
+          "rows": 3072,
+          "sha256": "ec4506ce53cfb386429ce232e2f9abbe7beb2202af63278fee43faed93703aa3"
+        },
+        "fast.tsv": {
+          "bytes": 1974741,
+          "columns": 7,
+          "rows": 49152,
+          "sha256": "f362a30f4274be397c6c2756e42037f51e55d9f72b81eca71e2736bb423586df"
+        },
+        "nodes.tsv": {
+          "bytes": 2332701,
+          "columns": 36,
+          "rows": 12528,
+          "sha256": "39ec0111caa6f305f1d75f2eb5d6cbabed2bae2c8d0b84d6bc74b9936755f3b6"
+        }
+      }
+    },
+    "start-3": {
+      "archive_bytes": 1783532,
+      "archive_sha256": "d0578697dc37bf24eeb0c8da11438a7177103eadaac849a4bb0f8864135db5a0",
+      "raw": {
+        "endpoint.tsv": {
+          "bytes": 3536840,
+          "columns": 151,
+          "rows": 3072,
+          "sha256": "003c89a673788f20a92baca7f0a06b8f0186471a3e6bb8f14cb546c222f90722"
+        },
+        "fast.tsv": {
+          "bytes": 2008939,
+          "columns": 7,
+          "rows": 49152,
+          "sha256": "4aa5a17e774260f1a052264d4ccf358d275b60b8f713d2b91c52c7869a0dcf01"
+        },
+        "nodes.tsv": {
+          "bytes": 2337571,
+          "columns": 36,
+          "rows": 12528,
+          "sha256": "995154d99b544ea4badbfdaa5b2960b8a37d520737006bf32b776df26b1ac812"
+        }
+      }
+    },
+    "start-4": {
+      "archive_bytes": 1778100,
+      "archive_sha256": "a2a4cf4394763e5e8e174aabc90e335ee77b2b9e6145cca66d836fb365ad4378",
+      "raw": {
+        "endpoint.tsv": {
+          "bytes": 3498426,
+          "columns": 151,
+          "rows": 3072,
+          "sha256": "de93a801a6e4fa8a80e1b51976b10908df3840008e673d1584ddf01e5870b207"
+        },
+        "fast.tsv": {
+          "bytes": 2019940,
+          "columns": 7,
+          "rows": 49152,
+          "sha256": "4762affc81389465b21b823eaf5d25cec3fbfe49583c51640b31cc1d4a36d761"
+        },
+        "nodes.tsv": {
+          "bytes": 2336460,
+          "columns": 36,
+          "rows": 12528,
+          "sha256": "edaba02221d48624e10e4d4ded26d2c22056da8ab37b0fcef2105cf803223a27"
+        }
+      }
+    },
+    "start-5": {
+      "archive_bytes": 1781920,
+      "archive_sha256": "572265871adf6268b1342e42d32af623af39386af9a032c7495f99826a6c4db5",
+      "raw": {
+        "endpoint.tsv": {
+          "bytes": 3519865,
+          "columns": 151,
+          "rows": 3072,
+          "sha256": "738db2931a90ee8b0cfa02356ef2ee4cca92a1a0b44cef962bb921f262880491"
+        },
+        "fast.tsv": {
+          "bytes": 2018396,
+          "columns": 7,
+          "rows": 49152,
+          "sha256": "1812e8ead27e51e48e9fa350f4f79a8b1c4ab1187329c91f7aa1bea4dd0f6069"
+        },
+        "nodes.tsv": {
+          "bytes": 2336023,
+          "columns": 36,
+          "rows": 12528,
+          "sha256": "13ce39b55b849cb53cedc98ceb0b30b208c9b03dea2bf64068bfd3996ea1967f"
+        }
+      }
+    },
+    "start-6": {
+      "archive_bytes": 1778100,
+      "archive_sha256": "aeae20e84e14077d2295f203842fd8b42a234dd4386e96b59cd858b0df0d27f5",
+      "raw": {
+        "endpoint.tsv": {
+          "bytes": 3515193,
+          "columns": 151,
+          "rows": 3072,
+          "sha256": "0705a2e09883da30a34473b6742b4167e9c98ee8db552b6fc98162b400931899"
+        },
+        "fast.tsv": {
+          "bytes": 2016644,
+          "columns": 7,
+          "rows": 49152,
+          "sha256": "bf7c43d081b8a6a870fb0868096d660ba18c69e132196df5d45e9486092588ad"
+        },
+        "nodes.tsv": {
+          "bytes": 2335089,
+          "columns": 36,
+          "rows": 12528,
+          "sha256": "bc87e3b99a46327071ab5bc282f4f8a787d5065c834596d246ef0ace29959a0d"
+        }
+      }
+    },
+    "start-7": {
+      "archive_bytes": 1777496,
+      "archive_sha256": "37036e8536c31c864f46ad5ac302f97618777e0bb9f3492853caec0b862deef6",
+      "raw": {
+        "endpoint.tsv": {
+          "bytes": 3513781,
+          "columns": 151,
+          "rows": 3072,
+          "sha256": "24db50645e351ff29dfafac862da31e56f151c94bde16750ce9b27eca0f6f5f4"
+        },
+        "fast.tsv": {
+          "bytes": 2014194,
+          "columns": 7,
+          "rows": 49152,
+          "sha256": "d8225c3e86baf158fd37f96b20ed3e819107b17cc75760ce9d948d82e4298b80"
+        },
+        "nodes.tsv": {
+          "bytes": 2336330,
+          "columns": 36,
+          "rows": 12528,
+          "sha256": "6f0214bf5362d5cd42e2766a99739e17695587f86aa966b2dccb4534a3f6bcd0"
+        }
+      }
+    }
+  },
+  "summary_sha256": "14068ba7463a69379147148073ae0ac8331c4d7e8bb411512d4e5cae03c380d1",
+  "target": "cube8"
+}

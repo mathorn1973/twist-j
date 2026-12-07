@@ -1,0 +1,7 @@
+twelvefold transverse floor E > 0.22912664; sum of distinct first-star r^16 < 0.025577907
+E < 1.337: normalized equal-time vacuum weight > 0.00011; visible edge < 1.337
+E < 1.38: normalized equal-time vacuum weight > .0227
+E < 1.40: normalized equal-time vacuum weight > .0458
+E < 1.45: normalized equal-time vacuum weight > .1204
+E < 1.50: normalized equal-time vacuum weight > .1970
+E < 1.50: some single line has weight > 1.2e-8; no first-line assignment

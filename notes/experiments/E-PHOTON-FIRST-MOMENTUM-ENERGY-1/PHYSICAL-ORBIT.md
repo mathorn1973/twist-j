@@ -1,0 +1,17 @@
+# Independent physical orbit on the 4³ spatial cube
+
+NON-CANONICAL. Use the original periodic Born action, original first-momentum transverse sine, second tangent and their cross channel, measurement normalization and local exact updater as in the initial cubic experiment. On each sweep, after that sampler's local and two-column heat baths and center shifts, draw a uniform oriented plane independently. Use its full closed column-shift orbit in the untwisted physical measure. This law has been used before in direct finite-volume measurements. This independent implementation uses exact algebraic categorical draws and holds no auxiliary rung.
+
+Let n(c,f) count plaquettes with residue f in column c. For a shift s let w(c,s) be the product of physical weights of the shifted column. Conditional probability of increments is proportional to ∏w(c,s_c) on ∑s_c=0 mod 5. A common factor 4^min n(c,f) is removed from each column. First draw unconditioned product shifts, retaining the first closed sample. After 32 failures draw from the identical law using the backward partition table in five residues. At each backward step sum the products of the column mass with the appropriate suffix partition. Both routes use positive masses in the ordered real field Q(√5). The precomputed small-column cumulative thresholds are checked exactly. Lift a closed increment by a comb spanning tree into ordinary periodic links; the other five orientations are untouched. Each update preserves the physical law. Stationarity is still an empirical issue for finite trajectories.
+
+Before new measurements run the exact 2×2 plane fixture. Independently sum all 125 allowed configurations from direct link-action products, verify detailed balance from two centers of the same orbit, compare the suffix table, and apply both the forced backward sampler and the product-rejection sampler with independent curl checks. The source caps L≤4,T≤128 and checks the process memory high-water mark. Off-grid qualification is allowed.
+
+For each T=16,32,64,128 run four fresh starts (cold, hot, 01 wound, 03 wound) in that order, seeds 2602791301+1009T+17i, i=0,…,3. Warm up 4096 sweeps; retain 64 blocks, each 256 measurements taken every two sweeps (32768 retained sweeps). Apply the old rank-normalized and folded split Rhat≤1.10 to the plaquette, four Polyakov moduli, six each of plane-averaged winding squares, signed coherent means and fixed-plane signed fluxes, and original C, X, B at lags 0,…,3. Add the same test on their lag 4, all six oriented squares of the instantaneous coherent means and their instantaneous squared norm summed over orientations. Require all 45 sentinel columns to qualify; constant unresolved sentinels stop the group. Require at least eight fixed-plane observed changes for every chain and orientation. A failed group remains in the record. All per-start and held-out estimates use the original estimator. No run is dropped or extended. Analyze each completed extent independently. Apply the separately pinned vacuum-purity test only where its independent baseline and purity requirements pass. All errors are marginal stress bands without calibrated joint coverage.
+
+Compile orbit.cpp with C++17, GMP and sibling sampler.cpp. After the public pin and readback, run the following commands from the experiment directory:
+
+    ./orbit --selftest
+    python3 orbit_run.py ./orbit /path/to/new/blocks
+    python3 orbit_analysis.py /path/to/new/blocks
+
+Either Python command accepts --time T to run or analyze a single predeclared extent.
