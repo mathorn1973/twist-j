@@ -1,0 +1,6 @@
+Five cyclic two-read histograms: exact reconstruction on the real sector
+Common phase control: all six relative sines nonzero
+Dark-plane effects: exact, all ten pairs in both orders
+All-H effect: exact for each prefix 1..8
+Complete real reconstruction identities: exact
+Ten real effects span dimension 10; every nine plus trace span dimension 10
