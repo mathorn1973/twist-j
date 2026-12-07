@@ -1,0 +1,4 @@
+210 conditional profiles per character: exact fundamental and second-harmonic maxima pass
+native spatial 2^3, N=1: global neutral 140845497/2199023255552 unit dipole 445087047/8796093022208 double dipole 255809223/8796093022208 one-site neutral 237/1024
+native compact spatial 2x1x1, N=3: global neutral 33/50 Polyakov ratios 8/33 and 1/66
+all independent color classes and disjoint dipoles pass; matching fugacity checked for 729 distinct sectors
