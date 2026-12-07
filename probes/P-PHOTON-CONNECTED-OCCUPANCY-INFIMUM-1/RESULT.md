@@ -1,0 +1,5 @@
+# Result
+
+All five prospective gates passed. The finite-support infimum of F_occ(j)/L(j) on the connected class in the original kappa probe is exactly two and every individual finite nonempty current lies strictly above it. This also determines the infimum on ParentWorldline. The connected construction gives minimum-ratio upper bounds from explicit integer fillings with F=4L⁴+24L³+38L² and N=2L⁴+6L³ at even L≥2. Their supports contain precisely L⁴ four-valent and 6L³ two-valent vertices. Each has an oriented Euler circuit. Its individual area minimum need not coincide with the exhibited F.
+
+The finite native checks recovered one connected component at each size, including 3,888 charged edges and 11,736 occupied plaquettes at L=6. The address counts certify the stated exact polynomials. Two independent Linux architectures returned identical stdout. The strict lower bound and the asymptotic construction are proved in PREREG.md. The proposed proof-first status applies to this L4 extremal problem. The previously falsified universal threshold, separate electric roughening problem and massless-photon question retain their existing scopes.
