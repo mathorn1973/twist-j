@@ -14,6 +14,8 @@ import os
 import platform as host_platform
 from pathlib import Path
 import re
+import shutil
+import signal
 import subprocess
 import sys
 import time
@@ -765,12 +767,42 @@ RELAY_REPLAY_IDENTITY = (
 )
 RELAY_REPLAY_TREE_SHA256 = "9ccf7c1510090da316c419987fc4d88d2ae9003b97fc78466a1bfc5dcb919eae"
 
+# These neighbours at 43831646f7fc4b099a17ddb2897046ac69d4339b read only
+# committed data. RELAY and RENEWED each compile and run a single C++ driver
+# in their own TemporaryDirectory. Both include SECOND-WRITE/audit.cpp and
+# import THIRD-CELL modules; RELAY also reads the RECEIVER transcript. ROW0
+# imports its own physical, reader and calibrate modules and executes just the
+# hash-checked h3-referenced-record kernel. Its publication helpers do not run.
+# Bind all three as a unit, including siblings and possible import shadows.
+H3_NATIVE_REPLAYS = frozenset({
+    "P-H3-RELAY-CONTINUATION-1", "P-H3-RENEWED-WORD-CHOICE-1",
+})
+H3_PARALLEL_REPLAYS = H3_NATIVE_REPLAYS | {"P-H3-ROW0-PULSE-RETURN-1"}
+H3_PARALLEL_TREES = {
+    "probes/P-H3-RELAY-CONTINUATION-1": "9ccf7c1510090da316c419987fc4d88d2ae9003b97fc78466a1bfc5dcb919eae",
+    "probes/P-H3-RENEWED-WORD-CHOICE-1": "d2f36eee35540b678543cac0743764a2abd0cbfc49f8aed099b8dec6fe076864",
+    "probes/P-H3-ROW0-PULSE-RETURN-1": "ec5510d65620d1b3a65e20cef3dc6703d6ae4e710a4fa9af651212903d29de74",
+    "probes/P-H3-RECEIVER-OUTPUT-RELAY-1": "8f331a3074580b7dd343c7a7b34346395d251c8a8309abf2e21ffe9373d0a825",
+    "probes/P-H3-SECOND-WRITE-1": "e0ff053d173fe2b5505ae479464f96159742f5d04eb6033bf7cd65221b3e80f9",
+    "probes/P-H3-THIRD-CELL-1": "1fceb9fdf99705c4591d096ee352235f11c5c22dec5769c10ac4d7adf0194a4d",
+    "reproduce/h3-referenced-record": "c1d33d43140bf489a5916c811661d1439d6f3d8d1f461576cc87090fc0f3db00",
+}
+# Keep this audit independent of any later timeout or global reorder review.
+H3_TOOL_NAMESPACE_SHA256 = "66d45fedca6a99ae9641a26c72dae55c7952c85b296c3f32b0654469c60466b0"
+H3_REPLAY_INPUT_SHA256 = {
+    "tools/probe_replay_context.py": "700ba5ce6ca82677d68c413c14bcf398258b1771d9d196d46d77d46e04abcdf2",
+    "tools/probe_replay_contexts.json": "aae40c53b209c6e74e3cbeaa3e9c61a33ef65da97e16e01f718659d5af082fcd",
+    "tools/probe_records.py": "0e1600079b36a95cd0e5b20628b59e47b366908a868bdd641041804b97d53ce8",
+}
+
 REPLAY_WORKERS = 2
-# The two longest measured independent tasks start first to avoid a long tail.
-# Priority changes scheduling only; source admission still happens separately.
+# Start the longest measured pair first within its admitted batch. In the H3
+# window this also staggers the two C++ compilations. Source admission is separate.
 PARALLEL_FIRST = frozenset({
     "P-CURVATURE-GAUSS-SPLIT-1",
     "P-TWO-USE-TYPED-READOUT-CLOSURE-1",
+    "P-H3-RELAY-CONTINUATION-1",
+    "P-H3-ROW0-PULSE-RETURN-1",
 })
 # Reordering is earned by the complete reviewed probe set, including writers.
 # An added/changed probe or replay-context helper restores the original lazy
@@ -1206,7 +1238,24 @@ def as_nonnegative_int(value: str, field: str, probe: str) -> int:
     return number
 
 
-def reproduce(probe: Path) -> None:
+def _run_native_group(command: list[str], *, cwd: Path, env: dict[str, str],
+                      timeout: int) -> subprocess.CompletedProcess:
+    # subprocess.run kills only the Python driver on timeout. Its g++ or
+    # scanner child must stop before the scheduler releases this worker slot.
+    with subprocess.Popen(command, cwd=cwd, env=env, stdout=subprocess.PIPE,
+                          stderr=subprocess.PIPE, start_new_session=True) as child:
+        try:
+            stdout, stderr = child.communicate(timeout=timeout)
+        except BaseException:
+            try:
+                os.killpg(child.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            raise
+        return subprocess.CompletedProcess(command, child.returncode, stdout, stderr)
+
+
+def reproduce(probe: Path, *, native_group: bool = False) -> None:
     name = probe.name
     verifier = probe / "verify.py"
     expected_path = probe / "EXPECTED.txt"
@@ -1305,15 +1354,13 @@ def reproduce(probe: Path) -> None:
     )
     try:
         with _context.execution_root(ROOT, name, fields["pin_commit"], verifier_bytes) as replay_root:
-            result = subprocess.run(
-                [sys.executable, relative_verifier],
-                cwd=replay_root,
-                env=environment,
-                capture_output=True,
-                timeout=_replay_timeout(
-                    probe, fields["pin_commit"], verifier_hash, expected_hash
-                ),
-            )
+            command = [sys.executable, relative_verifier]
+            timeout = _replay_timeout(probe, fields["pin_commit"], verifier_hash, expected_hash)
+            if native_group:
+                result = _run_native_group(command, cwd=replay_root, env=environment, timeout=timeout)
+            else:
+                result = subprocess.run(command, cwd=replay_root, env=environment,
+                                        capture_output=True, timeout=timeout)
     except _context.ReplayContextError as error:
         fail(str(error))
     if result.returncode != 0:
@@ -1338,14 +1385,17 @@ class ReplayOutcome:
     elapsed_seconds: float
 
 
-def _replay_worker(probe: Path) -> ReplayOutcome:
+def _replay_worker(probe: Path, *, native_group: bool = False) -> ReplayOutcome:
     """Capture orchestration messages in a separate spawned worker process."""
     started = time.monotonic()
     output = StringIO()
     success = False
     with redirect_stdout(output):
         try:
-            reproduce(probe)
+            if native_group:
+                reproduce(probe, native_group=True)
+            else:
+                reproduce(probe)
         except SystemExit as error:
             # Even SystemExit(0) is not a completed return from reproduce().
             print(f"FAIL: {probe.name} replay stopped (exit {error.code})")
@@ -1395,14 +1445,58 @@ def _replay_timeout(
     return DEFAULT_REPLAY_TIMEOUT
 
 
-def _parallel_eligible(probe: Path) -> bool:
-    expected = PARALLEL_SOURCE_SHA256.get(probe.name)
-    if expected is None:
+def _h3_toolchain_eligible() -> bool:
+    # Run the frozen commands unchanged. Overrides can load different Python
+    # modules, headers, linker inputs, or produce one shared dependency file.
+    if sys.platform != "linux" or any(os.environ.get(name) for name in (
+        "PYTHONPATH", "PYTHONHOME", "PYTHONPYCACHEPREFIX", "PYTHONUSERBASE",
+        "PYTHONSAFEPATH", "PYTHONPLATLIBDIR", "GCC_EXEC_PREFIX", "COMPILER_PATH",
+        "CPATH", "CPLUS_INCLUDE_PATH", "LIBRARY_PATH", "DEPENDENCIES_OUTPUT",
+        "SUNPRO_DEPENDENCIES", "GCC_COMPARE_DEBUG", "COVERAGE_PROCESS_START",
+    )):
         return False
+    if any(value for name, value in os.environ.items()
+           if name.startswith("LD_") and name != "LD_LIBRARY_PATH"):
+        return False
+    # setup-python puts the running interpreter's own lib on LD_LIBRARY_PATH.
+    libraries = os.environ.get("LD_LIBRARY_PATH")
+    if libraries:
+        interpreter_lib = (Path(sys.base_prefix) / "lib").resolve()
+        if any(not Path(p).is_absolute() or Path(p).resolve() != interpreter_lib
+               for p in libraries.split(os.pathsep)):
+            return False
+    if any(not Path(p).is_absolute() for p in os.get_exec_path()):
+        return False
+    for name in ("g++", "as", "ld"):
+        present = shutil.which(name)
+        if present is None or not Path(present).samefile(Path("/usr/bin") / name):
+            return False
+    for name in ("TMPDIR", "TMP", "TEMP"):
+        directory = os.environ.get(name)
+        if directory and (not Path(directory).is_absolute()
+                          or Path(directory).resolve().is_relative_to(ROOT)):
+            return False
+    return True
+
+
+def _parallel_eligible(probe: Path) -> bool:
     try:
+        if probe.name in H3_PARALLEL_REPLAYS:
+            return (probe.parent == ROOT / "probes" and _h3_toolchain_eligible()
+                    and not (ROOT / "probes").is_symlink()
+                    and not (ROOT / "reproduce").is_symlink()
+                    and _tool_namespace_sha256() == H3_TOOL_NAMESPACE_SHA256
+                    and all(not (ROOT / path).is_symlink()
+                            and sha256((ROOT / path).read_bytes()) == expected
+                            for path, expected in H3_REPLAY_INPUT_SHA256.items())
+                    and all(_probe_tree_sha256(ROOT / path, portable_order=True) == expected
+                            for path, expected in H3_PARALLEL_TREES.items()))
+        expected = PARALLEL_SOURCE_SHA256.get(probe.name)
+        if expected is None:
+            return False
         return (sha256((probe / "verify.py").read_bytes()),
                 _probe_tree_sha256(probe)) == expected
-    except OSError:
+    except (OSError, RuntimeError):
         # Let the unchanged replay report the actual missing/unreadable input.
         return False
 
@@ -1448,6 +1542,12 @@ def _replay_batches(
         # program can change a later probe's import surface before admission.
         parallel: list[Path] = []
         for probe in probes:
+            # A partial selection must not join the native H3 window to a
+            # distant ordinary batch. Every exclusive item still drains it.
+            if parallel and ((probe.name in H3_PARALLEL_REPLAYS)
+                             != (parallel[-1].name in H3_PARALLEL_REPLAYS)):
+                yield parallel
+                parallel = []
             if eligible(probe):
                 parallel.append(probe)
             else:
@@ -1466,7 +1566,7 @@ def _replay_batches(
     parallel: list[Path] = []
     exclusive: list[Path] = []
     for probe in probes:
-        if eligible(probe):
+        if probe.name not in H3_PARALLEL_REPLAYS and eligible(probe):
             parallel.append(probe)
         else:
             exclusive.append(probe)
@@ -1498,8 +1598,8 @@ def replay_selected(
     priority or completion timing. Only the source-hash table admits overlap.
     A shared TWISTJ_EVIDENCE_DIR could make even otherwise independent replay
     helpers collide; reject it before launching anything, without rewriting the
-    verifier environment. Scientific stdout/stderr and the 600-second timeout
-    remain handled solely by the unchanged reproduce(). The elapsed diagnostic
+    verifier environment. reproduce() checks scientific stdout/stderr and
+    applies the bound per-probe timeout. The elapsed diagnostic
     measures worker execution, not time spent queued in the process pool.
     """
     if os.environ.get("TWISTJ_EVIDENCE_DIR"):
@@ -1519,7 +1619,11 @@ def replay_selected(
             pending = []
             for probe in _submission_order(batch):
                 try:
-                    pending.append((probe, pool.submit(worker, probe), None))
+                    if worker is _replay_worker and len(batch) > 1 and probe.name in H3_NATIVE_REPLAYS:
+                        future = pool.submit(_replay_worker, probe, native_group=True)
+                    else:
+                        future = pool.submit(worker, probe)
+                    pending.append((probe, future, None))
                 except Exception:
                     pending.append((probe, None, traceback.format_exc()))
             # Resolve every submitted item, including after a failed replay.
