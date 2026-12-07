@@ -1,0 +1,165 @@
+C-J-FROBENIUS-TRANSFER-N breaker NON-CANONICAL NO-AUTHORITY
+ARITHMETIC five-cyclic-coefficients-quotient-all-ones integers-only
+A_DOMAIN l 2 single_inputs 81 ordered_pairs 6561 precision_cases 2187
+A_DOMAIN l 3 single_inputs 81 ordered_pairs 6561 precision_cases 2187
+A_DOMAIN l 7 single_inputs 81 ordered_pairs 6561 precision_cases 2187
+A_DOMAIN l 11 single_inputs 81 ordered_pairs 6561 precision_cases 2187
+A_ANCHOR j input (0, 1, 0, 0) delta2 (0, 0, 0, 0)
+A_ANCHOR J input (1, 0, 1, 0) delta2 (0, 0, -1, 0)
+A_ANCHOR phi input (0, 0, -1, -1) delta2 (0, 0, 1, 1)
+A_EXTRA_DOMAIN norm_inputs 81 anchors 3 integers 33
+B_MAP l 2 n 1 domain 16 evaluated 16 image 16 collisions 0
+B_LIFT_DOMAIN l 2 n 1 cases 144
+B_MAP l 2 n 2 domain 256 evaluated 256 image 256 collisions 0
+B_LIFT_DOMAIN l 2 n 2 cases 144
+B_MAP l 2 n 3 domain 4096 evaluated 4096 image 4096 collisions 0
+B_LIFT_DOMAIN l 2 n 3 cases 144
+B_MAP l 2 n 4 domain 65536 evaluated 65536 image 65536 collisions 0
+B_LIFT_DOMAIN l 2 n 4 cases 144
+B_MAP l 3 n 1 domain 81 evaluated 81 image 81 collisions 0
+B_LIFT_DOMAIN l 3 n 1 cases 144
+B_MAP l 3 n 2 domain 6561 evaluated 6561 image 6561 collisions 0
+B_LIFT_DOMAIN l 3 n 2 cases 144
+C_FROBENIUS inputs 16 element_periods [(1, 2), (2, 2), (4, 12)] fixed_field 4
+C_PAIR_DOMAIN ordered_pairs 256 annihilator ((0, 0, 0, 0),)
+C_DIGIT_DIFFERENCE a,b,standard_ab,literal_sqrt_ab ((0, 0, 0, 1), (0, 0, 0, 1), (0, 1, 0, 0), (0, 0, 0, 1))
+C_TEICH_TRACE domain 16 image 10 fibre_size_counts [(1, 4), (2, 6)]
+C_RELATIVE_MATRIX entries (((2, 0, 0, 0), (-1, 0, -1, -1)), ((2, 0, 1, 1), (-2, 0, -2, -2))) det (-1, 0, -2, -2)
+C_INTEGRAL_MATRIX domain_basis 1,j,j2,j3 range_basis first(1,t),second(1,t) matrix ((2, 0, -1, -1), (0, 1, -1, -1), (1, 0, 1, -1), (-1, 2, -1, 0)) det 5
+C_READING mod 2 domain 16 image 16 fibre_size_counts [(1, 16)]
+C_READING mod 5 domain 625 image 125 fibre_size_counts [(5, 125)]
+C_NORM_MOD2 domain 16 image 4 fibre_sizes [1, 5, 5, 5]
+C_KERNEL x (1, 2, 3, -1) exact_reading ((0, 0, 0, 0), (5, 0, 0, 0))
+D1_GROUP carry 0 elements ((0, 0), (0, 1), (1, 0), (1, 1)) orders (1, 2, 2, 2)
+D1_GROUP carry 1 elements ((0, 0), (0, 1), (1, 0), (1, 1)) orders (1, 4, 2, 4)
+D1_COUNTS normalized_functions 2 cocycles 2 normalized_one_cochains 2 coboundary_tables ((0, 0, 0, 0),)
+D2_STRAIGHTENING cases 7225
+D2_POLARIZATION b,d,intrinsic,lifted ((0, 0, 0, 0), (0, 1, 0, 0), (1, 0, 0, 0), (1, 1, 0, 1))
+D3_DOMAIN ((0, 1), (1, 2), (2, 4), (3, 8), (4, 16), (5, 32), (6, 64), (7, 128), (8, 256)) total 511
+D4_DOMAIN nested_B 256 third_cross_effect 64
+D4_NONASSOCIATIVITY left (4, 0, 0, 0) right (2, 0, 1, 1)
+D5_WITNESSES delta2(0) (0, 0, 0, 0) delta2(2) (-1, 0, 0, 0) delta2^2(2) (-1, 0, 0, 0) ordinary_third_digit(2) 0 delta2(j) (0, 0, 0, 0)
+D6_WITNESS a 1 j^a-1 (-1, 1, 0, 0) mod5 (4, 1, 0, 0)
+D6_WITNESS a 2 j^a-1 (-1, 0, 1, 0) mod5 (4, 0, 1, 0)
+D6_WITNESS a 3 j^a-1 (-1, 0, 0, 1) mod5 (4, 0, 0, 1)
+D6_WITNESS a 4 j^a-1 (-2, -1, -1, -1) mod5 (3, 4, 4, 4)
+D7_CARRIES ordinary 0 standard_witt (1, 0, 0, 0)
+D8_NONCOMMUTATION delta2_delta3(2) (-3, 0, 0, 0) delta3_delta2(2) (0, 0, 0, 0)
+INTEGRAL_NUMERATOR_COUNTS ((2, 207807), (3, 9672), (7, 3256), (11, 3256))
+CHECK A.addition.l11 count 6561 violations 0
+CHECK A.addition.l2 count 6561 violations 0
+CHECK A.addition.l3 count 6561 violations 0
+CHECK A.addition.l7 count 6561 violations 0
+CHECK A.anchor.J count 1 violations 0
+CHECK A.anchor.j count 1 violations 0
+CHECK A.anchor.phi count 1 violations 0
+CHECK A.conjugation.l11 count 81 violations 0
+CHECK A.conjugation.l2 count 81 violations 0
+CHECK A.conjugation.l3 count 81 violations 0
+CHECK A.conjugation.l7 count 81 violations 0
+CHECK A.frobenius.l11 count 26244 violations 0
+CHECK A.frobenius.l2 count 26244 violations 0
+CHECK A.frobenius.l3 count 26244 violations 0
+CHECK A.frobenius.l7 count 26244 violations 0
+CHECK A.integer count 33 violations 0
+CHECK A.norm_trace count 81 violations 0
+CHECK A.precision_congruence.l11 count 2187 violations 0
+CHECK A.precision_congruence.l2 count 2187 violations 0
+CHECK A.precision_congruence.l3 count 2187 violations 0
+CHECK A.precision_congruence.l7 count 2187 violations 0
+CHECK A.precision_exact_valuation.l11 count 2187 violations 0
+CHECK A.precision_exact_valuation.l2 count 2187 violations 0
+CHECK A.precision_exact_valuation.l3 count 2187 violations 0
+CHECK A.precision_exact_valuation.l7 count 2187 violations 0
+CHECK A.product.l11 count 6561 violations 0
+CHECK A.product.l2 count 6561 violations 0
+CHECK A.product.l3 count 6561 violations 0
+CHECK A.product.l7 count 6561 violations 0
+CHECK A.shift_nonzero.l11 count 9 violations 0
+CHECK A.shift_nonzero.l2 count 9 violations 0
+CHECK A.shift_nonzero.l3 count 9 violations 0
+CHECK A.shift_nonzero.l7 count 9 violations 0
+CHECK B.l2.n1.domain_cardinality count 1 violations 0
+CHECK B.l2.n1.evaluated_cardinality count 1 violations 0
+CHECK B.l2.n1.image_cardinality count 1 violations 0
+CHECK B.l2.n1.no_collisions count 1 violations 0
+CHECK B.l2.n1.range_membership count 16 violations 0
+CHECK B.l2.n2.domain_cardinality count 1 violations 0
+CHECK B.l2.n2.evaluated_cardinality count 1 violations 0
+CHECK B.l2.n2.image_cardinality count 1 violations 0
+CHECK B.l2.n2.no_collisions count 1 violations 0
+CHECK B.l2.n2.range_membership count 256 violations 0
+CHECK B.l2.n3.domain_cardinality count 1 violations 0
+CHECK B.l2.n3.evaluated_cardinality count 1 violations 0
+CHECK B.l2.n3.image_cardinality count 1 violations 0
+CHECK B.l2.n3.no_collisions count 1 violations 0
+CHECK B.l2.n3.range_membership count 4096 violations 0
+CHECK B.l2.n4.domain_cardinality count 1 violations 0
+CHECK B.l2.n4.evaluated_cardinality count 1 violations 0
+CHECK B.l2.n4.image_cardinality count 1 violations 0
+CHECK B.l2.n4.no_collisions count 1 violations 0
+CHECK B.l2.n4.range_membership count 65536 violations 0
+CHECK B.l3.n1.domain_cardinality count 1 violations 0
+CHECK B.l3.n1.evaluated_cardinality count 1 violations 0
+CHECK B.l3.n1.image_cardinality count 1 violations 0
+CHECK B.l3.n1.no_collisions count 1 violations 0
+CHECK B.l3.n1.range_membership count 81 violations 0
+CHECK B.l3.n2.domain_cardinality count 1 violations 0
+CHECK B.l3.n2.evaluated_cardinality count 1 violations 0
+CHECK B.l3.n2.image_cardinality count 1 violations 0
+CHECK B.l3.n2.no_collisions count 1 violations 0
+CHECK B.l3.n2.range_membership count 6561 violations 0
+CHECK B.lift.l2.n1 count 144 violations 0
+CHECK B.lift.l2.n2 count 144 violations 0
+CHECK B.lift.l2.n3 count 144 violations 0
+CHECK B.lift.l2.n4 count 144 violations 0
+CHECK B.lift.l3.n1 count 144 violations 0
+CHECK B.lift.l3.n2 count 144 violations 0
+CHECK C.alternating count 16 violations 0
+CHECK C.bilinear_formula count 256 violations 0
+CHECK C.conjugate_digit count 16 violations 0
+CHECK C.conjugation_frobenius_square count 16 violations 0
+CHECK C.fixed_field_size count 1 violations 0
+CHECK C.frobenius_exact_order count 1 violations 0
+CHECK C.frobenius_fourth count 16 violations 0
+CHECK C.integral_determinant count 1 violations 0
+CHECK C.kernel_witness count 1 violations 0
+CHECK C.nondegenerate count 1 violations 0
+CHECK C.norm_fibres_mod2 count 1 violations 0
+CHECK C.norm_fixed count 16 violations 0
+CHECK C.norm_image_mod2 count 1 violations 0
+CHECK C.norm_power count 16 violations 0
+CHECK C.reading_fibres.mod2 count 1 violations 0
+CHECK C.reading_fibres.mod5 count 1 violations 0
+CHECK C.reading_image.mod2 count 1 violations 0
+CHECK C.reading_image.mod5 count 1 violations 0
+CHECK C.relative_determinant count 1 violations 0
+CHECK C.relative_determinant_square count 1 violations 0
+CHECK C.relative_matrix count 1 violations 0
+CHECK C.teich_addition count 256 violations 0
+CHECK C.teich_trace_fibres count 1 violations 0
+CHECK C.teich_trace_image count 1 violations 0
+CHECK C.teich_witt_difference count 1 violations 0
+CHECK D1.associativity count 128 violations 0
+CHECK D1.coboundaries count 1 violations 0
+CHECK D1.cocycle count 16 violations 0
+CHECK D1.cocycle_count count 1 violations 0
+CHECK D1.element_orders count 2 violations 0
+CHECK D2.intrinsic_polarization count 4 violations 0
+CHECK D2.lifted_carry count 4 violations 0
+CHECK D2.straightening count 7225 violations 0
+CHECK D3.carry_parity count 511 violations 0
+CHECK D4.nested_B count 256 violations 0
+CHECK D4.nonassociativity count 1 violations 0
+CHECK D4.third_cross_effect count 64 violations 0
+CHECK D5.no_descent count 1 violations 0
+CHECK D5.not_ordinary_digit count 1 violations 0
+CHECK D5.root_stops count 1 violations 0
+CHECK D6.no_frobenius5_lift count 4 violations 0
+CHECK D7.different_carries count 1 violations 0
+CHECK D8.noncommuting_delta count 1 violations 0
+CHECK integrality.l11 count 3256 violations 0
+CHECK integrality.l2 count 207807 violations 0
+CHECK integrality.l3 count 9672 violations 0
+CHECK integrality.l7 count 3256 violations 0
+PASS all_frozen_finite_comparisons single_implementation_only
