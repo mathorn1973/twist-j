@@ -1,0 +1,5 @@
+# Complementary winding planes have a six-face interaction
+
+In the finite rectangular native ternary gauge ensemble with every period at least three, two complementary winding planes have a strictly positive leading connected covariance. The minimal joint area equals the area of the two separate sheets. Their first excess over statistical independence requires six additional mixed faces. For isotropic activity y the unnormalized leading coefficient of the covariance is 128 times the four-volume, and the relative excess is 32 y⁶ at leading order. Three mixed orientations contribute two faces each. Positive directional weights therefore measure exactly the four products in the [pinned formula](PREREG.md).
+
+Both independently run modular incidence verifiers reproduced 10368, 13824 and 18432 fields on the three prescribed rectangular carriers, along with the signed local cube reconstruction. The analytical result concerns fixed finite volumes near zero activity. Neither its range in the thermodynamic limit nor its sign on every carrier at y=1/2 has been determined.

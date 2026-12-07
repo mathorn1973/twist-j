@@ -1,0 +1,4 @@
+Native square incidences: complete signed binary fibres at horizontal and vertical active endpoints.
+All mixed routes through surplus six: 0 below six; 32 fields per translated pair of adjacent endpoint edges.
+Disjoint winding covariance counts on 3x3x3x3, 3x4x3x3, 3x4x4x3: 10368 13824 18432
+Eight signed cube necks per anchored mixed face, four background choices; directional mixed powers 2,2,2,0.
