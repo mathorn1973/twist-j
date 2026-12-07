@@ -1,0 +1,4 @@
+Direct frozen Hill and variational evolution: four smooth anharmonic orbits and one harmonic control pass.
+At b=14/15 the tanh-squared crossing gives signed slope 28; the exact constant corridor gives 14/15.
+Sixteen rational optimal-cost orbits; stable e-fold odds factor at tolerance 1/100 is 6509/4709.
+Nineteen Abel monomials reconstruct their periods exactly; the harmonic quartic trace coefficient is negative.
