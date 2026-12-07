@@ -1,0 +1,6 @@
+Spherical kernel Taylor coefficients: 24
+Four-node analytic null jet responds in mass: 138642454122175987/9041052798439200000
+Three Lamb rows and one mass row, determinant bin / 10^12: 1951647 1951648
+Three-mass recovery, sharp signed-moment error constant: 405/448
+UV finite conversion, rational and log(2) parts: 2/3 -30/7
+A 1/log Wilson correction accumulates log(2) in each of nine successive log shells.
