@@ -1,0 +1,423 @@
+# Does the integer H3 law carry native U as a factor? Registered bounds, a reduction and exact pieces
+
+**NON-CANONICAL / L1 / analytical candidate with exact finite checks.**
+Author: A. M. Thorn <thorn@twistj.com>. SPDX-License-Identifier: Apache-2.0.
+Reservation: [#2341](https://github.com/mathorn1973/twist-j/issues/2341).
+
+Public authority is Public Canon v119, tag `canon-v119`, content commit
+`d54944337246a2360d710a6fb238ef98bc3e89c5`, `main` at
+`aec3b579fe6ec3c77d44a555bc2f773017ded43f`. This note changes no Canon claim,
+frontier entry, gate or source. Every result below is restricted to its stated
+class. None decides an owner; the question has no owner in the Canon. A
+proposed owner text is in
+[`notes/canon/H3-NATIVE-U-FACTOR-OWNER-PROPOSAL.md`](../canon/H3-NATIVE-U-FACTOR-OWNER-PROPOSAL.md).
+The work was done by one coordinating session with helper sessions; helpers
+of one session are not independent reviewers. Independent mathematical
+acceptance is pending.
+
+## Result
+
+1. **No owner, and four weaker relations.** No registered claim, gate or
+   frontier entry relates the native update `U` to the integer relative
+   contact, the reciprocal contact or the H3 law. Section 1 lists the four
+   weaker relations the Canon and merged notes do contain.
+2. **The direction is forced.** A selected native step is not injective, a
+   complete H3 tick is a bijection. Only a factor of H3 onto `U` can exist.
+3. **One fixed torus cannot follow `U` for all time,** for any readout, any
+   stride, any waiting rule and any starting counter, even when the output is
+   cut down to the trace or the clock bit. This is an instance of
+   KERNEL-Z6-SYNCHRONIZATION [T] together with finite-shell periodicity; the
+   sharpened form and a horizon bound are in section 3.
+4. **On the recurrent sheets `U` is a clock-driven word in a group of order
+   100.** The checkpoint-dependent selector occurs only while sheets merge.
+   The question therefore splits into CLOCK, FIBRE and MERGER (section 4).
+5. **Residues of H3 move linearly and reversibly.** Modulo `lambda = 1-j` the
+   relative contact is the identity and the reciprocal contact scales the two
+   half-differences by 2 and 3. Two subclass obstructions follow for readouts
+   that are affine in `lambda`-adic digits (sections 5 and 6).
+6. **Exact pieces exist in the unchanged law.** One-tick equality, residue
+   class and sum detectors; data-uniform negation, double transposition and
+   translation of residues (section 7).
+7. **No renewable gate was found.** Every detector found toggles back on the
+   next tick and consumes 2-adic digits of the data. This is a failed search,
+   not an impossibility (section 8).
+
+## 0. Objects and conventions
+
+- `O = Z[j]`, `j` a primitive fifth root of unity, `rho = j^2`, `J = 1+rho`,
+  `I = J^-1`, `phi = -(j^2+j^3)`, `h(z) = z conj(z)`, `T = h(J) = 2-phi`,
+  `q(z) = Tr(h(z))/2`. `lambda = 1-j` is the prime above 5 and `O/lambda = F_5`.
+- **Native side.** `Omega = N_0 x F_5^6`, `U(n,psi) = (n+1, g_s(psi))` with
+  `s = (z(psi) + 2 theta_n) mod 5`, `z` the coordinate sum (trace) and
+  `theta_n = s_2(n) mod 2` (canon/CANON.md 493-518; generators 32975-32990).
+  A point of `F_5^6` is a *checkpoint*; `X_z` is the sheet of trace `z`.
+  To avoid a clash with the H3 account `Q`, the last two checkpoint
+  coordinates are written `(q, r)`.
+- **H3 side.** The complete law on an even torus, canon/CANON.md 18578-18613:
+  a complete state has four `O` coordinates `(r0, r2, CLK, CORR)` per site and
+  a matching bit `p`. One tick `H` applies the relative contact on the
+  `p`-matching (the *C stage*), then the reciprocal contact at every site (the
+  *B stage*), then flips `p`. At a site `d = (r0-r2)/2`, `f = (CLK-CORR)/2`,
+  `mc = (r0+r2)/2`, `fc = (CLK+CORR)/2`. The accounts `Qm, Qr, Qh` and
+  `Q = Tr(Qh)/2` are conserved.
+- A *word* is the pattern of C admissions and B branches taken in one tick.
+- A *factor* is a set `D` of complete H3 states, a fixed stride `tau >= 1` and
+  a fixed readout `Pi` from complete H3 states to `Omega` with
+  `Pi(H^tau x) = U(Pi x)` on `D` and its images over the stated horizon.
+- A *class L* readout is `F_5`-affine in finitely many `lambda`-adic digits,
+  of depth `m <= 4`, of finitely many slots of a finite even torus.
+
+## 1. What the Canon and merged notes already contain
+
+The word "contact" names several different objects in the repository. Inside
+the H3 subsection "native" means the H3 law itself; its matching bit flips at
+every tick and is not the Thue-Morse clock. With that kept apart, the existing
+relations between the native side and a contact object are these.
+
+| Relation | Where | Label at the source | What it is not |
+|---|---|---|---|
+| A coherent contact walk factors onto a native network | COHERENT-W-LOCAL-NATIVE-NETWORK [T] | registered | the source is the walk `W`, the target is `U_net` (cellwise `U` plus a chart coupling every third tick), not unchanged `U` |
+| Native history feeds a supplied funded contact | FUNDED-CONTACT-INVOLUTION [T], U-CONTACT-SOURCE-NONINTERFERENCE [T] | registered | "These conclusions do not derive a native compilation"; a rational carrier, not `O`-valued H3 |
+| The native clock chooses the matching of a relative-contact ring | `probes/P-AUTONOMOUS-CONTACT-RING-1` | NON-CANONICAL, candidate | "It is not derived by an intertwining with all native coordinates"; the schedule differs from the H3 schedule |
+| One two-path contact operation acts inside the linear representation of actual `U` | `notes/C-J-TWO-PATH-NATIVE-BOUNDARY-N` | NON-CANONICAL, conditional candidate | the coherent code, source and readout are supplied; the direction is native hosts contact |
+
+The supplied relative and reciprocal contacts are explicitly not native `U`
+(canon/CANON.md 14712-14713; registry scopes of the RELATIVE-CONTACT-* and
+RECIPROCAL-J-* rows). `canon/DEPENDENCIES.tsv` has no edge between any H3,
+RELATIVE-CONTACT or RECIPROCAL-J claim and any native-`U` claim. No source
+puts the H3 law and native `U` in one statement.
+
+Three notions of "one dynamics" are therefore on the table and should not be
+confused:
+
+```text
+FACTOR        H3 -> U: a readout of H3 states intertwines the tick with U
+              (this note; nothing exists)
+HOSTING       U hosts a contact operation in its linear representation
+              (two-path note; conditional)
+SKEW PRODUCT  the native clock supplies the contact schedule
+              (autonomous contact ring; a declared choice, a different law)
+```
+
+## 2. The direction
+
+For a fixed clock bit the selected step `psi -> g_s(psi)` has image of size
+6250 (`theta = 0`) or 9375 (`theta = 1`) out of 15625, and two checkpoints
+merged by one step always have different selectors, because each `g_k` is an
+involution (`audit_native.py`, part A; KERNEL-Z6-SYNCHRONIZATION [T] states
+the multiplicities of the evolution from counter zero). A complete H3 tick is
+a bijection with an explicit inverse (canon/CANON.md 18599). An injective map
+cannot intertwine a bijection with a non-injective map on a domain where
+merging occurs, so `U` does not embed in H3.
+
+## 3. One fixed torus: no eventual tracking, and a horizon bound
+
+**Lemma 1 (finite orbits).** On a fixed even torus every complete H3
+trajectory is periodic: `Q` is conserved, `2q(v) >= sum v_i^2` bounds every
+integer coefficient, the `Q` shell is finite and `H` permutes it. This is the
+remark at canon/CANON.md 18611.
+
+**Lemma 2 (native trace).** `z(g_s(psi))` depends only on `z(psi)` and the
+clock bit, through `T_0 = (0,4,0,4,4)` and `T_1 = (2,1,1,3,1)`. From every
+checkpoint and every starting counter the trace enters `{1,4}` within nine
+steps, within three from counter zero, and from then on
+`z_(n+1) = 4 - 3 theta_n`. These facts are registered:
+TM-SHEET-SYNCHRONIZING-GRAPH [T], KERNEL-Z6-SYNCHRONIZATION [T],
+U-FINITE-HISTORY-CLOCK-PHASE [T]. `audit_native.py`, part B, rechecks them.
+
+**Lemma 3 (Thue-Morse).** `theta` is not eventually periodic; this follows
+from `theta_(2n) = theta_n`, `theta_(2n+1) = 1 - theta_n` and is proved in the
+Canon inside KERNEL-Z6-SYNCHRONIZATION. It is also overlap-free: a factor
+with period `p` has length at most `2p` (Thue 1912; cited, not proved here).
+
+**Theorem 3.1.** Fix an even torus, a complete state `x`, a native start
+`(n_0, psi_0)` with any counter, and any function `Pi` of the complete H3
+state with values in `F_5`. Let the reading times be `t_k = k tau` for a
+fixed stride, or `t_(k+1) = t_k + w(H^(t_k) x)` for a fixed waiting rule `w`.
+Then there is no `k_0` with `Pi(H^(t_k) x) = z(psi_k)` for all `k >= k_0`,
+where `psi_k` is the checkpoint of `U^k(n_0, psi_0)`. Consequently no fixed
+readout follows the checkpoint, the trace or the clock bit from any point on,
+with or without a finite reader memory.
+
+*Proof.* The forward orbit of `x` is finite by Lemma 1 and the reading map
+sends it to itself, so the readings are eventually periodic. By Lemma 2 the
+trace eventually equals `4 - 3 theta_(n_0+k-1)`, an injective function of the
+clock bit, which is not eventually periodic by Lemma 3.
+
+For stride one, counter zero and agreement from the first step this is the
+case `Y` = orbit of KERNEL-Z6-SYNCHRONIZATION [T], clause S4. The additions
+are the H3 instance, eventual agreement, arbitrary counters, strides, waiting
+rules and reduced outputs.
+
+**Theorem 3.2 (horizon bound).** If `x` has period `P` and
+`P_tau = P / gcd(P, tau)`, agreement of a fixed readout with the native trace
+lasts at most `2 P_tau + 9` consecutive readings (`2 P_tau + 3` from counter
+zero). Hence a horizon `N` needs at least `(N-9)/2` distinct complete states
+on the orbit, and on an `nx` by `ny` torus with account `Q`
+
+```text
+N <= 9 + 4 (2 floor(sqrt(2Q)) + 1)^(16 nx ny).
+```
+
+*Proof.* After entry the readings spell a Thue-Morse factor with period
+`P_tau`; by overlap-freeness its length is at most `2 P_tau`. The count of the
+shell is that of Lemma 1. No sharpness is claimed.
+
+Not excluded: readouts that depend on time, finite horizons with resources
+growing with the horizon, families of tori, infinite hosts, quotients of the
+checkpoint whose native image is eventually periodic, and an H3 field driven
+by an external word.
+
+## 4. The reduction: CLOCK, FIBRE, MERGER
+
+On the reachable sheet at a counter `n >= 3` the selector is
+`4 - 3 theta_(n-1) + 2 theta_n`, constant on the sheet, with index 4, 1, 1, 3
+for the clock-bit pairs 00, 01, 10, 11; on differences of checkpoints the
+branches 4 and 3 act as `-I` and branch 1 as `-S`, where `S` swaps the two
+coordinate pairs (U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON [T]). Each
+recurrent step maps its sheet of 3125 checkpoints bijectively onto the next
+one. `audit_native.py`, parts C and D, rechecks this and adds:
+
+- `g_1, g_3, g_4` generate a group of order 100 = 4 linear parts x 25
+  translations;
+- the linear parts are `I, -I, S, -S`;
+- the translations are exactly the plane of the coordinates `(q, r)`.
+
+So on the recurrent sheets a native checkpoint moves by a word in a group of
+order 100, and the word is dictated by the Thue-Morse sequence alone. The
+selector depends on the checkpoint only in the first steps, where five sheets
+merge into one: the map `E_n` from counter zero is exactly 5-to-1 for
+`n >= 3` and exactly 2-to-1 on `X_14` for `n >= 1`
+(KERNEL-Z6-SYNCHRONIZATION [T], clauses S1 and S2).
+
+A factor therefore has three separable tasks.
+
+```text
+CLOCK    make the word of the H3 stride follow two consecutive clock bits
+         for the whole horizon
+FIBRE    make the stride act through one fixed readout as g_4, g_1 or g_3
+         on a whole sheet, uniformly in the data, and composably step after
+         step
+MERGER   realize the non-injective first steps, where the word must depend
+         on the trace of the checkpoint
+```
+
+By section 3, CLOCK has no solution on one torus for all time. For a finite
+horizon it asks for a prepared copy of the clock bits or for a counter built
+inside the field, both of which are resources.
+
+## 5. Residues of the H3 law
+
+Write `O_m = O/lambda^m`. For `m <= 4` this ring has characteristic 5 and 2
+is a unit in it, so `O_m = F_5[l]/(l^m)` with `l` the class of `lambda`, and
+every element has `m` digits in `F_5`. All statements are about the unchanged
+law. `audit_h3.py` rechecks 5.1, 5.2 and 5.5 on random states, against the
+executable kernel of `probes/P-H3-THIRD-CELL-1`.
+
+**5.1 Digit maps.** An admitted C pair fixes the half-sum and multiplies the
+half-difference by `rho`. An active B branch fixes both centres and sends
+`(d, f)` to `(J d, I f)` (branch 1) or `(I d, J f)` (branch 2). For `m <= 4`
+both are `O_m`-linear, hence `F_5`-linear and homogeneous on digit vectors.
+Modulo `lambda` one has `rho = 1`, `J = 2`, `I = 3`: the C stage is the
+identity on every residue, and an active branch multiplies the residues of
+`(d, f)` by `(2, 3)` or `(3, 2)`.
+
+**5.2 Invariants modulo `lambda`.** Define the residues `d_0`, `f_0` as
+`3 (r0 - r2)` and `3 (CLK - CORR)` modulo `lambda`, and the centre residues
+likewise, so that they exist also when a parity test fails. At each site the
+two centre residues, the product `d_0 f_0` and the zero pattern of
+`(d_0, f_0)` are constant along every trajectory. Nothing is transported
+between sites modulo `lambda`. Transport of digit 0 into digit 1 begins at
+depth two.
+
+**5.3 Finite order.** For a fixed word one tick acts on the residues modulo
+`lambda^m`, `m <= 4`, of the whole torus by one invertible matrix `M_w`.
+Every product `M` of such matrices satisfies `M^4 = I` modulo `lambda` and
+`M^20 = I` modulo `lambda^m`, for every torus size. *Proof.* Modulo `lambda`,
+in the coordinates `(mc, fc, d, f)` of each site, every `M_w` is diagonal
+with entries in `{1,2,3,4}`, so `M^4 = I + N` with `N` divisible by
+`lambda`, hence `N^m = 0`; in characteristic 5, `(I + N)^5 = I + N^5 = I`.
+
+**5.4 The control is exact, not residual.** A C pair is admitted exactly
+when the difference is in `2O`: a condition on the 2-adic side only. A B
+branch fires on an exact equality, `h(f) = T h(d)` or `h(d) = T h(f)`. Its
+shadow modulo `lambda` is `f_0^2 + d_0^2 = 0`, that is `f_0 = 2 d_0` or
+`f_0 = 3 d_0`: nine of the 25 residue pairs. But no residue class decides a
+resonance: for a resonant pair `(d, f)`, a modulus `M = 2^a 5` and a nonzero
+`u` in `O`, the element `h(f + kMu) - T h(d) = k (M tr(f conj u) + k M^2
+h(u))` vanishes for at most two integers `k`, and likewise for the condition
+of the other branch. So every class modulo
+`2^a lambda^m` that contains a resonant pair also contains non-resonant
+pairs. Residues can forbid a branch; they cannot force one.
+
+**5.5 Digit consumption.** For `k >= 1` the outputs of an admitted C pair
+modulo `2^k` are determined by its inputs modulo `2^(k+1)` and not by its
+inputs modulo `2^k`. The same holds for an active B branch among inputs on
+which the same branch is active; the witness is a perturbation along the
+resonant line, `(d, f) -> (d, f) + 2^(k-1) (d_1, f_1)` with `(d_1, f_1)` the
+primitive part of `(d, f)`. A refused or inactive step is the identity and
+uses no digit.
+
+**5.6 Depth.** The restriction `m <= 4` is needed. For `m >= 5` the ring
+`O/lambda^m` has characteristic 25. At `m = 5` an active B branch is not
+`F_5`-linear in digit coordinates, while admitted C pairs still are; from
+`m = 6` neither is. Products of tick maps still satisfy `P^20 = I` on
+`O/lambda^5`, but not in general on `O/lambda^6`. A readout that is additive
+on residues gains nothing at depth 5 over depth 4.
+
+## 6. Two subclass obstructions for class L readouts
+
+Let the checkpoint part of the readout be one affine map of the digit vector
+`delta(x)` of depth `m <= 4`, the same at every counter:
+`psi(x) = A delta(x) + c`. This is the class L of section 0. The counter may
+be read in any way.
+
+**Line lemma.** For either clock bit, the selected step
+`psi -> g_s(psi)` restricted to a line of `F_5^6` is affine exactly when the
+line lies in one selector level. (A line whose direction has trace zero stays
+in one level, where the step is one `g_k`. For a line across levels the
+affinity conditions form a linear system over `F_5` with no solution;
+`audit_native.py`, part E. An exhaustive check over all 9,765,625 such lines
+agrees.)
+
+**Theorem 6.1 (common recurrent word).** Suppose a factor with a class L
+readout, and two prepared states `x, x'` with the same counter that are read
+as two different checkpoints merged by the next native step. Suppose that for
+`k` strides both orbits stay in the set where the factor equation is
+required, follow the same full-torus residue matrices, and the product of
+these matrices over the `k` strides is the identity. Then the factor equation
+fails within `k` strides. In particular, if the common sequence of residue
+matrices is periodic with period `p`, the equation fails within `20p`
+strides, and within `4p` strides when `m = 1`.
+
+*Proof.* Put `v = delta(x) - delta(x')`; then `A v != 0`. After the merging
+step both states are read as one checkpoint, and since the counter is common
+and `U` is deterministic they are read alike at every later stride. By 5.1
+and 5.3 the digit vectors differ by `M_i v` after `i` strides, with `M_i`
+the common product, so `A M_i v = 0` for `1 <= i <= k`. If `M_k = I` this
+gives `A v = 0`. For a periodic sequence `M_(20p) = (M_p)^20 = I` by 5.3.
+
+The hypothesis that `A` does not depend on the counter is essential: with a
+readout matrix that changes from stride to stride the argument fails.
+
+**Theorem 6.2 (saturated common-word piece).** Let `P` be a set of prepared
+states at one counter on which one word acts during the stride and whose
+digit vectors fill an affine subspace. Then `psi(P)` lies in one selector
+level.
+
+*Proof.* On the subspace the stride acts by one linear map `M`, and
+`g_s(psi(x)) = A M delta(x) + c`. Every line in the affine subspace
+`psi(P)` lifts to a line of digit vectors, along which the right-hand side is
+affine in the parameter. So the selected step is affine on every line of
+`psi(P)`, and by the line lemma every such line lies in one selector level.
+
+**Corollary.** If no B branch fires on the prepared set during a stride of
+`tau <= K` ticks, the admission word is a function of the state modulo
+`2^K`. Suppose in addition that the prepared set is closed under adding `2^K`
+times any vector supported on the slots that are read, that these changes
+keep B inactive and do not alter the counter, and that the readout is onto
+all checkpoints at that counter. Then the class of any state under these
+changes contains preimages of all selector levels, which contradicts 6.2. So
+a class L factor in the full form needs B to fire, with a firing pattern that
+depends on the trace of the checkpoint.
+
+Both theorems concern the merging steps and common words across selector
+levels. On the recurrent sheets the selector is constant and neither applies.
+They are subclass obstructions and close nothing.
+
+## 7. Exact pieces in the unchanged law
+
+All constructions use the unchanged tick on small even tori with exact
+integers. Each is a positive piece at its stated scope.
+
+**Equality detector (one tick).** For an integer `a` and `beta` in `O`,
+`h(a+beta) = a^2 + a tr(beta) + h(beta)` with `tr(beta) = beta + conj(beta)`.
+Put `d = phi (a_0 + rho)` and `f = a + rho` at one site whose rails are odd
+against its zero neighbours, so that every C pair touching it is refused.
+Since `T h(phi) = 1`, branch 1 fires exactly when
+`h(a+rho) = h(a_0+rho)`, and `tr(rho)` is irrational, so exactly when
+`a = a_0`. On an 8 by 2 torus with
+`a_0 = 5` and `a` from -20 to 20 the branch fires only at `a = 5`, and every
+other admission and branch in the field is the same for all 41 data.
+
+**Residue-class detector (one tick, one resonance).** With
+`beta = -(c+2) + j + j^2`, whose trace is `-(2c+5)`, and `d = phi (c + beta)`,
+the branch fires exactly on the two integers `c` and `c+5`. On the alphabet
+`0..9` this tests the class of the datum modulo 5. One resonance fires on at
+most two integers, so a class with `r` alphabet members needs `ceil(r/2)`
+detectors. No residue class as a whole can decide a resonance (section 5).
+
+**Sum detector (one tick).** Two integer data `4 a_1` and `-4 a_2` in the CLK
+and CORR rails of the two neighbours are combined by two admitted C pairs
+into `f = (1-rho)(a_1 + a_2 + beta)` at the control site. The branch fires
+exactly when `a_1 + a_2 = s_0`, or with the two-root offset exactly when
+`a_1 + a_2 = c mod 5` on sums `0..8`. The word of that tick does not depend on
+the data.
+
+**Data-uniform residue maps.** On a 2 by 2 torus:
+
+- *Negation.* With zero centres and `f = J d` the site fires branch 1 on two
+  consecutive ticks with one common word for all five residues of the datum,
+  and its four residues are negated.
+- *Double transposition.* The same word exchanges `r0` with `r2` and `CLK`
+  with `CORR` modulo `lambda` for general centres.
+- *Translation by stock.* With the data in the centres and resonant stock in
+  the half-differences, the branch fires for all 25 data residues with one
+  common word and translates the four residues by a constant fixed by the
+  stock.
+
+These are the three ingredients of `g_1`, `g_3`, `g_4` modulo `lambda`. They
+are single-step pieces. They are not a factor, and the translation changes
+sign on alternate ticks instead of accumulating.
+
+## 8. What was not found
+
+**A renewable gate.** An isolated detector alternates branch 1, branch 2,
+branch 1 with period two: the image of a fired branch satisfies the reverse
+resonance, so the next tick undoes it. It re-reads the same datum and no new
+datum can enter. A detector fed through C uses at least two 2-adic digits of
+the data per test, mixes the data with stock, and after one test the data
+slots no longer hold the datum in pure form. To test again, a fresh exact copy
+of the datum has to be supplied to a control whose offset makes it resonant
+again. The C stage provides no fan-out of a value.
+
+This matches the recurring renewal obstacle of the finite H3 records; the
+scope of H3-SECOND-WORD-WRITE [C] says that its finite horizon "supplies no
+general renewal period". It is a failed search over a small design space, not a theorem.
+
+## 9. What remains, named exactly
+
+```text
+FIBRE-R   class L readout, recurrent form: three sheet maps realized by
+          clock-selected words, composably over N steps, without external
+          re-preparation
+CLOCK-R   a control inside the field that follows theta for N steps, with its
+          resource law; a prepared tape is a counted preparation
+MERGER-R  class L readout onto all checkpoints at counter zero, with words
+          that depend on the trace
+WIDER     readouts of exact values, 2-adic data or branch flags; depth m > 4;
+          infinite hosts
+```
+
+Falsifiers of this note: a registered claim that owns the bridge; an error in
+a cited registered statement as used here; a counterexample to Theorem 3.1 or
+3.2, to a statement of section 5, or to one of the two subclass theorems of
+section 6; a detector of section 7 that fails on its stated range; a
+renewable gate inside the stated design space would not falsify section 8,
+it would replace it.
+
+## 10. Reproduction
+
+```sh
+python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_native.py
+python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_h3.py
+```
+
+Both use the Python standard library and exact integers, print PASS or FAIL
+lines and exit with the number of failures. `audit_native.py` covers sections
+2 to 4 and the line lemma of section 6. `audit_h3.py` re-implements the H3
+tick from the Canon text, compares it with the executable kernel of
+`probes/P-H3-THIRD-CELL-1`, and covers 5.1, 5.2, 5.5, the equality detector
+and the three residue maps of section 7. The class and sum detectors of
+section 7 and the matrix statement 5.3 were checked by helper scripts that
+are not part of this note; 5.3 has the proof given above.
