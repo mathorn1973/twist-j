@@ -18,9 +18,10 @@ Checked here:
      an active B branch fixes both centres and multiplies the residues of the
      two half-differences by 2 and 3 (branch 1) or 3 and 2 (branch 2); every
      active site satisfies f0^2 + d0^2 = 0;
-  D  an admitted C pair or an active B branch consumes one 2-adic digit: the
-     output modulo 2^k is determined by the input modulo 2^(k+1) and not by
-     the input modulo 2^k;
+  D  an admitted C pair consumes one 2-adic digit: the output modulo 2^k is
+     determined by the input modulo 2^(k+1) and not by the input modulo 2^k;
+     for an active B branch an explicit pair of sites shows that the input
+     modulo 2^k does not determine the output modulo 2^k;
   E  the one-tick equality detector: with d = phi (a0 + rho), f = a + rho at
      one parity-isolated site, branch 1 fires exactly at a = a0 for
      -20 <= a <= 20, the rest of the word does not depend on a, and the fired
@@ -321,6 +322,21 @@ for trial in range(2000):
         bad_move += 1                                 # a change at digit k must be visible at digit k-1
 check(f"admitted C: output mod 2^k is fixed by the input mod 2^(k+1) and moved by a change at digit k "
       f"({tests} cases, k = 1..5)", bad_keep == 0 and bad_move == 0)
+# active B, branch 1: the sites (mc, fc, d, f) = (0, 0, 1, J) and (t, J t, 1 + t, J (1 + t)) with t = 2^(k-1)
+# both fire branch 1, their four rail values agree modulo 2^k, and their outputs differ modulo 2^k
+ok_b_digit = True
+for k in range(1, 9):
+    t = scal(2 ** (k - 1), ONE)
+    first = [ONE, scal(-1, ONE), J, scal(-1, J)]
+    d2, f2 = add(ONE, t), mul(J, add(ONE, t))
+    second = [add(t, d2), sub(t, d2), add(mul(J, t), f2), sub(mul(J, t), f2)]
+    out1, tag1 = b_site(first)
+    out2, tag2 = b_site(second)
+    same_in = all((x - y) % 2 ** k == 0 for a_, b_ in zip(first, second) for x, y in zip(a_, b_))
+    diff_out = any((x - y) % 2 ** k for a_, b_ in zip(out1, out2) for x, y in zip(a_, b_))
+    ok_b_digit &= tag1 == tag2 == 1 and same_in and diff_out
+check("active B (branch 1), k = 1..8: two sites with equal rails modulo 2^k fire the same branch and "
+      "differ in their outputs modulo 2^k", ok_b_digit)
 
 print("== E. one-tick equality detector ==")
 

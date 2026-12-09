@@ -329,7 +329,8 @@ def native(psi, steps):
     return seq
 
 
-COORDS = 8                                  # six checkpoint coordinates and two base-5 counter digits
+COORDS = 8                                  # six checkpoint coordinates and two base-5 counter digits;
+#                                             two digits serve horizons N < 25, in general d digits with 5^d > N
 BIG = 2 ** (N + 8)
 
 

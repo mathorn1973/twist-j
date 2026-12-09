@@ -18,8 +18,8 @@ acceptance is pending.
 **Revision 2.** A review of the first version found that the factor equation
 posed there is satisfied, for every finite horizon and for the full form, by
 a preparation that stores the future checkpoints. That is correct and is now
-section 9; the open question is restated in section 10 with a restricted
-preparation. The review also found three errors, corrected here: the claim
+section 9; the open question was restated with a restricted preparation
+(now section 11). The review also found three errors, corrected here: the claim
 that only a factor of H3 onto `U` can exist (section 2), the characteristic of
 `O/lambda^m` for large `m` (5.6), and the unconditional last sentence of the
 corollary in section 6.
@@ -27,7 +27,20 @@ corollary in section 6.
 **Revision 3.** Revision 2 restricted the input to a window but let the
 window and the read grow with the horizon. An exact test shows that the
 recurrent form is then satisfied by linear bookkeeping (section 9, last
-part). Section 10 now reads the checkpoint from a register of fixed size.
+part). The checkpoint is now read from a register of fixed size (section
+11).
+
+**Revision 4.** A second review gave a positive construction for the
+recurrent form on a register of fixed size, provided the common preparation
+may contain a precomputed schedule of contacts. It was rebuilt and checked
+here (`audit_register.py`) and is now section 10. What remains open is stated
+in section 11: control from a literal tape of clock bits or from a bounded
+seed, and the merging steps. Smaller corrections from both reviews: the
+counter of section 9 needs more digits for long horizons, the growing-window
+witness uses a weaker encoding than one fixed alphabet, the horizon bound of
+section 3 has a simpler form when the counter is read from the state, the
+word of the sum detector is described exactly, and the 2-adic statement 5.5
+now has a checked witness for the reciprocal contact.
 
 ## Result
 
@@ -55,9 +68,10 @@ part). Section 10 now reads the checkpoint from a register of fixed size.
 6. **Exact pieces exist in the unchanged law.** One-tick equality, residue
    class and sum detectors; data-uniform negation, double transposition and
    translation of residues (section 7).
-7. **No renewable gate was found.** Every detector found toggles back on the
-   next tick and consumes 2-adic digits of the data. This is a failed search,
-   not an impossibility (section 8).
+7. **No renewable gate was found for the reciprocal contact.** Every
+   detector found toggles back on the next tick and consumes 2-adic digits of
+   the data. This is a failed search, not an impossibility (section 8). For
+   the relative contact alone a pair can be renewed (section 10).
 8. **A free preparation satisfies the factor equation by playback.** With
    delay lines built from the relative contact alone, a prepared state can
    store the whole future of its checkpoint, and one fixed readout of depth
@@ -68,10 +82,17 @@ part). Section 10 now reads the checkpoint from a register of fixed size.
    into a number of slots that grows with the horizon, and the read grows
    with it, the recurrent form is satisfied by linear bookkeeping: the
    schedule sits in the coefficients of the fixed readout (section 9).
-10. **The question that remains** is whether the H3 law computes the native
-    transitions on a checkpoint register of fixed size, from the initial
-    checkpoint alone, with a preparation common to all inputs and a counter
-    read from the state (section 10).
+10. **A fixed register with a compiled schedule suffices for the recurrent
+    form.** With 300 register slots at fixed places, one fixed alphabet,
+    stride 10 and one fixed read of three digits, the unchanged law realizes
+    the native checkpoints on a whole reachable sheet for every finite
+    horizon, if the common preparation may contain the precomputed schedule
+    of contacts. The same pair of cells is used again and again, because
+    five admitted contacts are the identity (section 10). This is a candidate
+    positive result of the permissive recurrent question.
+11. **What remains open** is control: a literal tape of clock bits read by a
+    fixed mechanism, or a clock generated from a bounded seed; and the
+    merging steps, where the contacts must depend on the input (section 11).
 
 ## 0. Objects and conventions
 
@@ -196,7 +217,9 @@ rules and reduced outputs.
 **Theorem 3.2 (horizon bound).** If `x` has period `P` and
 `P_tau = P / gcd(P, tau)`, agreement of a fixed readout with the native trace
 lasts at most `2 P_tau + 9` consecutive readings (`2 P_tau + 3` from counter
-zero). Hence a horizon `N` needs at least `(N-9)/2` distinct complete states
+zero). If the counter is read from the state as well, the samples
+`k = 0, ..., N` are pairwise different states, so `P_tau >= N + 1`. In either
+case a horizon `N` needs at least `(N-9)/2` distinct complete states
 on the orbit, and on an `nx` by `ny` torus with account `Q`
 
 ```text
@@ -301,7 +324,11 @@ inputs modulo `2^k`. The same holds for an active B branch among inputs on
 which the same branch is active; the witness is a perturbation along the
 resonant line, `(d, f) -> (d, f) + 2^(k-1) (d_1, f_1)` with `(d_1, f_1)` the
 primitive part of `(d, f)`. A refused or inactive step is the identity and
-uses no digit.
+uses no digit. `audit_h3.py` checks the statement for C on random pairs and,
+for B, an explicit pair of sites for each `k` up to 8: with `t = 2^(k-1)`
+the sites `(mc, fc, d, f) = (0, 0, 1, J)` and `(t, J t, 1 + t, J (1 + t))`
+both fire branch 1, agree modulo `2^k` in all four rails, and differ in
+their outputs modulo `2^k`.
 
 **5.6 Depth.** The restriction `m <= 4` is needed. The ring `O/lambda^m` has
 characteristic `5^ceil(m/4)`: 5 for `m <= 4`, 25 for `5 <= m <= 8`, 125 from
@@ -400,8 +427,11 @@ detectors. No residue class as a whole can decide a resonance (section 5).
 and CORR rails of the two neighbours are combined by two admitted C pairs
 into `f = (1-rho)(a_1 + a_2 + beta)` at the control site. The branch fires
 exactly when `a_1 + a_2 = s_0`, or with the two-root offset exactly when
-`a_1 + a_2 = c mod 5` on sums `0..8`. The word of that tick does not depend on
-the data.
+`a_1 + a_2 = c mod 5` on sums `0..8`. The admissions of that tick and all
+branches away from the control site do not depend on the data; the branch at
+the control site is the detection itself and does. The firing also changes an
+admission at the control site on the following tick. The class and sum
+detectors were checked by helper scripts that are not part of this note.
 
 **Data-uniform residue maps.** On a 2 by 2 torus:
 
@@ -432,7 +462,10 @@ again. The C stage provides no fan-out of a value.
 
 This matches the recurring renewal obstacle of the finite H3 records; the
 scope of H3-SECOND-WORD-WRITE [C] says that its finite horizon "supplies no
-general renewal period". It is a failed search over a small design space, not a theorem.
+general renewal period". It is a failed search over a small design space,
+not a theorem. It concerns gates built on the reciprocal contact. A pair of
+the relative contact alone is renewed after five admitted contacts; section
+10 uses this.
 
 ## 9. Playback: an unrestricted preparation satisfies the factor equation
 
@@ -470,7 +503,9 @@ lower-triangular system in the residue differences: the pair of tick `t`
 contributes nothing before `t` and a free digit at `t`. So the residue
 differences can be chosen successively, and the readout plays back any
 prescribed sequence `y_0, ..., y_N` in `F_5^6`. A counter is read from the
-state in the same way, as two further read coordinates.
+state in the same way, as `d` further read coordinates that play back the
+base-5 digits of the tick, with `5^d > N` (two digits in the audited case
+`N = 5`).
 
 **Consequence.** For each checkpoint `psi` let the prescribed sequence be the
 checkpoints of `U^k(0, psi)`. Then the prepared set `{x(psi)}`, the unchanged
@@ -505,9 +540,11 @@ is not enough if the window may grow. On the recurrent sheets
 `psi_k = W_k psi_0 + t_k` with `W_k` in `{I, -I, S, -S}` and `t_k` fixed by
 the clock. Take, for each coordinate `j` and each tick `t`, a pair whose two
 columns differ by the residue `psi_j`, and for each tick one pair that
-differs by 1. The prepared state then depends on the input only in `6 N + 6`
-window slots, each holding one coordinate; the timing is common to all
-inputs. A fixed readout with matrix coefficients `alpha_t` and vectors
+differs by 1. The prepared state then depends on the input only at
+`6 N + 6` window sites, in both matter rails, each holding one coordinate;
+the timing is common to all inputs. The window value is a base that depends
+on the site plus a multiple of `2^(N+8)` fixed by the coordinate. This is a
+weaker encoding than one fixed alphabet, and it changes with the horizon. A fixed readout with matrix coefficients `alpha_t` and vectors
 `beta_t`, chosen successively from `W_k` and `t_k`, reproduces
 `U^k(3, psi)` on the whole reachable sheet. `audit_playback.py`, part D,
 checks this for `N = 4`: all 3125 checkpoints through the response matrix
@@ -519,78 +556,175 @@ So the question needs a checkpoint register of fixed size: the input enters
 the register once, and the readout reads the same register at every tick and
 for every horizon.
 
-## 10. What remains, named exactly
+## 10. A register of fixed size with a compiled schedule
 
-The preparation and the read are now both restricted.
+A second review gave a construction that meets the stricter demand of a fixed
+register for the recurrent form. It was rebuilt here from its description
+and checked (`audit_register.py`). It is a candidate positive result of a
+permissive question, not an answer to the question of section 11.
+
+**The pair that can be used again.** An admitted contact fixes the centre of
+a pair and multiplies its difference by `rho`. Five admitted contacts of the
+same pair return both values exactly, because `rho^5 = 1`. In one column
+with equal matter rails and zero radiation rails take rows 0 and 1 as the
+inner pair. Row 0 holds the input symbol `e(u) = 16 j^(-u)`; row 1 is the
+port. The inner pair meets on even ticks, the port meets its other neighbour
+on odd ticks, and the neighbour of row 0 on the other side always refuses.
+In each block of ten ticks the port is either written so that the next five
+inner meetings are admitted, or so that all five are refused. After the
+fifth admitted meeting the inner pair has its original two values, so the
+port can be written again and nothing that depends on the input has left
+the pair.
+
+**The schedule is in the preparation.** The values the port must take, tick
+by tick, are prescribed from the program bits `b_1, ..., b_N`. Given the
+values of one row before and after each of its meetings with the next row,
+the values of the next row follow from the inverse of an admitted contact,
+`v = a + 2 (w - a)/D` and `v' = a + v - w` with `D = 1 - rho`, a unit at 2.
+Repeating this outwards, row after row, gives the initial values of the
+whole column modulo `2^(T+2)`, `T = 10 N`; a difference divisible by that
+power keeps every parity test of the horizon unchanged. Multiples of
+`2^(T+2)` then set every residue of the column to 1 and the second digit of
+the port to a chosen `r`. The column is common to all inputs. Its initial
+values encode the whole program.
+
+**The gate.** All residues being 1, an admitted contact leaves the second
+digits unchanged as well. The symbol `e(u)` has residue 1, second digit `u`
+and the same `q` and `h` for every `u`. At the sampled meeting the third
+digit of row 0 gains `r - u`. Subtracting the third digit of an idle column
+with the same input gives the gate output `b_k (r - u)` at tick `10 k`.
+
+**Compiling a sheet.** On a reachable sheet `psi_k = W_k psi_0 + t_k`, with
+`W_k` and `t_k` fixed by the clock (section 4). For each output coordinate
+`i` and input coordinate `j`, three gates with `r = 0` and weights 1, 2, 4
+are switched by the binary digits of the entry `(I - W_k)_(ij)`; together
+with the static read of `psi_i` they give `(W_k psi)_i`. For each
+translation coordinate three pairs of gates with `r = 1` and `r = 0` are
+switched by the binary digits of `(t_k)_i`. That is 144 gate columns and six
+idle reference columns: a register of 300 slots, row 0 in both matter rails
+of 150 columns, at the same places and with the same read weights for every
+horizon. A further column carries an impulse `2^T` whose support spreads by
+one row per tick; its radius, read from the state, gives the counter.
+
+**What is checked.** `audit_register.py` checks the return after five
+contacts; the gate for five programs, both port digits and all five symbols
+(110 strobes), with the same admission word for all inputs, B never firing,
+conserved accounts and equal initial `Qh` and `Q`; and the compiled sheet for
+`(n_0, N) = (3, 3)` and `(8, 3)`: all 3125 checkpoints through measured gate
+responses and two complete fields of 152 by 68 sites simulated directly,
+with the counter read from the state. The proof for every horizon is the
+argument above; the audit covers short horizons.
+
+**What the construction is.** The dynamics really transforms the content of
+a fixed register step after step, and the register is renewed inside the
+law. But the schedule of contacts is computed outside, from the clock up to
+the horizon, and stored in the initial values of the common columns. The
+field law does not derive it. The same construction realizes any prescribed
+sequence of affine maps of the six coordinates. The complete account grows
+exponentially with the horizon.
+
+**Two statements that delimit it.**
+
+- *Depth two with exactly equal Q.* Assume C alone, one word for all inputs
+  through the stride, an input alphabet applied coordinate by coordinate, a
+  fixed affine read of depth two, and exactly the same initial `Q` on the
+  whole sheet. Then the alphabet has constant `q`; since `q(v)` is twice the
+  square of the residue of `v` modulo 5, two different symbols share a
+  residue. Two inputs that exchange these symbols in the last two coordinates
+  then agree modulo `lambda` at every site, their differences stay unchanged
+  modulo `lambda^2` under a common word, and a fixed read of depth two keeps
+  their initial difference. Every recurrent native step negates that
+  difference. So depth two cannot suffice under these assumptions, and the
+  read of three digits above is the first possible depth. The statement says
+  nothing about an active B, about words that depend on the input, or about
+  an account that is only bounded.
+- *Merging.* For a common word through the first stride, any depth up to
+  four and an input alphabet applied coordinate by coordinate, every output
+  coordinate of a class L read is a constant plus a sum of six functions of
+  single coordinates. At counter zero the first output coordinate of the
+  native step at the inputs `0, e_1, e_2, e_1 + e_2` is `0, 0, 0, 2`, with
+  mixed difference 2. So these four inputs cannot all follow one word through
+  the first stride. A solution of the full form needs contacts, or B
+  branches, that depend on the input.
+
+`audit_register.py`, part D, checks the finite facts used by both
+statements.
+
+## 11. What remains, named exactly
+
+Four permissive versions of the question are now decided and do not decide
+the question: a whole forward orbit on one torus (no, section 3); a free
+preparation (yes, by playback, section 9); a window and a read that grow
+with the horizon (yes for the recurrent form, by bookkeeping, section 9); a
+fixed register with a compiled schedule of contacts (yes for the recurrent
+form, section 10). In each positive case something outside the field law did
+the work: the preparation stored the answer, the readout stored the
+schedule, or the preparation stored the compiled program.
+
+The setting that survives:
 
 - A *checkpoint register* is a declared finite set of slots, the same for
   every horizon. At the start each register slot holds the value `e(psi_i)`
   of one checkpoint coordinate under one fixed alphabet `e: F_5 -> O`.
-- Everything else in the prepared state, including any prepared copy of
-  clock bits, is common to all inputs and may grow with the horizon.
+- Everything else in the prepared state is common to all inputs.
 - The checkpoint readout is one fixed map of the content of the register,
   the same at every tick and for every horizon. The counter is read from the
   state.
 
-Playback is excluded, because outside the register nothing depends on the
-input; bookkeeping with a growing window is excluded, because the register
-and its read do not grow. What is asked is that the field law transforms the
-content of the register step after step.
+The open targets, in the order in which they would be attacked:
 
 ```text
-RECURRENT  whole reachable sheet at a counter n_0 >= 3: affine bijections,
-           chosen by the clock, applied to the register step after step
-MERGER     all checkpoints at counter zero: words that depend on the trace
-           of the register content
-CLOCK      the control that selects the words, common to all inputs; a
-           prepared tape of clock bits is a counted resource, an internal
-           counter would generate it
-WIDER      readouts of exact values, 2-adic data or branch flags; depth
-           m > 4; infinite hosts
+TAPE     recurrent form with a literal tape: the common preparation holds
+         the clock bits theta_(n_0), ..., theta_(n_0+N-1), one fixed symbol
+         per bit in declared tape slots, and otherwise a mechanism that does
+         not depend on the bits or on the horizon; the field law must derive
+         the contacts from the tape while it runs
+SEED     recurrent form with the clock generated from a bounded seed
+MERGER   full form at counter zero under the coordinate-wise register
+         alphabet: contacts or branches that depend on the input
+WIDER    readouts of exact values, 2-adic data or branch flags; depth
+         m > 4; infinite hosts
 ```
+
+Before a formal gate is attached to any of them, three things have to be
+fixed in advance: the number of copies of a coordinate in the register, the
+depth of the read, and the definition of the resource (an exactly equal
+account for all inputs, or only a common bound). Section 10 shows that these
+choices matter: with exactly equal `Q` the recurrent form needs depth three.
 
 The readout class matters as much as the register. A class wide enough to
 decode the input and the tick from the exact content of the register would
 let the readout do the computation. Class L cannot: it sees finitely many
 digits through one affine map.
 
-The pieces of sections 5 to 8 keep their meaning here. At depth two an
-admitted contact between a register slot and a neighbour changes digit 1 of
-the slot by the difference of the two residues (5.2). A read that adds digit
-0 and digit 1 therefore sees the slot's own residue with a coefficient that
-drops by one per admitted contact, and the neighbour's residue with a
-coefficient that rises by one. Sign changes, exchanges between two register
-slots and translations by common residues are compositions of such steps,
-and their timing is set by parities. Each such contact uses a 2-adic digit
-of the register (5.5), and the missing renewal of section 8 is what stands
-in the way of repeating them without limit. The detectors of section 7 are
-what MERGER would be built from. The two theorems of section 6 apply
-whenever their hypotheses hold.
-
-Not tested here: whether a schedule of admissions stored in the 2-adic
-digits of the common preparation already gives the recurrent form on a fixed
-register for every horizon. If it does, with an account that grows with the
-horizon, the recurrent form is closed by a stored program, and the content
-of the question is MERGER and the internal clock.
+What the earlier sections contribute to these targets: the detectors of
+section 7 are what MERGER would be built from; the pair of section 10 shows
+that renewal is possible for the relative contact, by returning after five
+admitted contacts, which answers the obstacle of section 8 for C but not for
+the reciprocal contact; the two theorems of section 6 apply whenever their
+hypotheses hold.
 
 Falsifiers of this note: a registered claim that owns the bridge; an error in
 a cited registered statement as used here; a counterexample to Theorem 3.1 or
 3.2, to a statement of section 5, or to one of the two subclass theorems of
-section 6; a detector of section 7 or a construction of section 9 failing on
-its stated range. A renewable gate inside the stated design space would not
-falsify section 8, it would replace it.
+section 6; a detector of section 7 or a construction of section 9 or 10
+failing on its stated range. A renewable gate for the reciprocal contact
+inside the stated design space would not falsify section 8, it would replace
+it.
 
-## 11. Reproduction
+## 12. Reproduction
 
 ```sh
 python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_native.py
 python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_h3.py
 python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_playback.py
+python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_register.py
 ```
 
-All three use the Python standard library and exact integers, print PASS or
+All four use the Python standard library and exact integers, print PASS or
 FAIL lines and exit with the number of failures. `audit_playback.py` covers
-section 9, including the windowed recurrent form. `audit_native.py` covers sections
+section 9, including the windowed recurrent form. `audit_register.py` covers
+section 10 and takes about half a minute. `audit_native.py` covers sections
 2 to 4 and the line lemma of section 6. `audit_h3.py` re-implements the H3
 tick from the Canon text, compares it with the executable kernel of
 `probes/P-H3-THIRD-CELL-1`, and covers 5.1, 5.2, 5.5, the equality detector
