@@ -50,6 +50,16 @@ only a literal tape of clock bits and a mechanism that does not depend on
 them. The wording of negative closure and of the pulled-back native
 invariants is corrected.
 
+**Revision 5.** Two further reviews of revision 4 found errors, corrected
+here: the source and the uniqueness of the registered factor named in
+section 1; the two dependency edges for the native sign laws, which confused
+an oriented value with its sign class; and the sentence of section 5 that
+let the native step act on the register instead of on the read checkpoint.
+They also showed that the judged condition has to exclude a readout that
+computes the update itself, and that the three conditions offered for a
+literal tape are necessary only. The text now says so; the definitions
+involved are added to the decisions of section 6.
+
 ## 1. Why an owner is proposed
 
 Public Canon v119 has two families of exact integer dynamics at L1 that are
@@ -68,9 +78,12 @@ registry scope of RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT says its primitive is
 "supplied, not derived from native U"). Inside the H3 subsection the word
 "native" means the H3 law itself, and `U` is not mentioned. No registered
 claim, gate or frontier entry owns or names the question whether the two
-dynamics are related. The only registered factor onto native checkpoints is
-COHERENT-W-LOCAL-NATIVE-NETWORK [T], whose source is the coherent contact
-walk and whose target is the network `U_net`, not `U`.
+dynamics are related. The registered factors from a contact model onto
+native checkpoints are COHERENT-W-LOCAL-NATIVE-NETWORK [T] and its
+retained-phase realization COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR [T]. Their
+source is a clock-tagged cover of the coherent contact walk (clock, static
+labels, and integer amplitudes to which the raw operator is applied every
+third tick), and their target is the network `U_net`, not `U`.
 
 For bridges between constructions that share only the ring and the account,
 the Canon states its standard once, for two H3 constructions
@@ -203,10 +216,12 @@ Scope (one registry cell):
 > all inputs or a common bound, are functions of N declared in advance; no
 > external word, program, slot permutation, re-preparation or time-dependent
 > control acts within the horizon; a preparation that depends on psi outside
-> the register, a checkpoint read that grows with the horizon, or a common
-> preparation that holds a schedule of contacts computed from the clock, is
-> not admitted, because playback, linear bookkeeping and a stored program
-> then satisfy the factor equation without the law deriving anything; the
+> the register, a checkpoint read that grows with the horizon, a common
+> preparation that holds a schedule of contacts computed from the clock, or
+> a readout class that can recover the input and the elapsed time from exact
+> register values and apply the update itself, is not admitted, because
+> playback, linear bookkeeping, a stored program and a computing reader then
+> satisfy the factor equation without the law deriving anything; the
 > whole-forward-orbit case on one torus is excluded by
 > KERNEL-Z6-SYNCHRONIZATION with finite-shell periodicity; none of these
 > decided cases decides this owner; common ring, residue field, account names
@@ -224,8 +239,9 @@ Falsifier (one registry cell):
 > certificate; a missing interface, failed search, subclass no-go, a witness
 > at finitely many horizons, a preparation that depends on the input outside
 > the register, a checkpoint read that grows with the horizon, a compiled
-> schedule in the common preparation, or a readout, register or image
-> selected after matching is STOP, not closure
+> schedule in the common preparation, a readout that computes the update
+> itself, or a readout, register or image selected after matching is STOP,
+> not closure
 
 ## 4. Proposed ledger rows
 
@@ -261,8 +277,8 @@ Proposed dependency edges:
 | REQUIRES | COMPLETE-STATE-OBSERVATION-CONTRACT | a factor is a descended transition: equal readout states must have equal readout successors |
 | BOUNDED_BY | KERNEL-Z6-SYNCHRONIZATION | sheet table, merging multiplicities, and no finite realization of an origin-zero checkpoint sequence; with finite-shell periodicity this excludes whole forward orbits on one torus and leaves finite horizons open |
 | BOUNDED_BY | U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON | on a reachable sheet the selector depends on two clock bits only and acts on differences as -I or -S; this leaves the construction of the factor open |
-| BOUNDED_BY | U-COUNTER-SEPARABLE-QUOTIENT | the U-invariant quotient and the sign-alternating coordinate must pull back to invariants of the stride on the prepared set; a necessary condition only |
-| BOUNDED_BY | U-NATIVE-INVARIANT-AND-NOWRITE | on X_14 images the registered invariant alternates under the stride; a necessary condition only |
+| BOUNDED_BY | U-COUNTER-SEPARABLE-QUOTIENT | the registered class Q=[kappa] is invariant under every selected step and pulls back to an invariant of the stride on the prepared set; the oriented kappa changes by the registered common sign, which depends on the transition; a necessary condition only |
+| BOUNDED_BY | U-NATIVE-INVARIANT-AND-NOWRITE | on X_14 images the registered class R={V,-V} is invariant under the stride, while the oriented V changes sign at every step; a necessary condition only |
 
 Registered results that must not be cited as bounds, because their alphabet
 is a supplied program of contacts and whole-slot permutations and each
@@ -296,8 +312,10 @@ checkpoint alone. The complete contract must specify:
    re-preparation or time-dependent control acts within the horizon.
 4. The readout. Its checkpoint part is one fixed map of the content of the
    register, in a class and depth frozen independently of successful
-   matching, the same for every horizon and every counter. Its counter part
-   is read from the H3 state, not from the index of the stride.
+   matching, the same for every horizon and every counter. The class must
+   not be able to recover the input and the elapsed time from exact register
+   values and apply U itself. Its counter part is read from the H3 state,
+   not from the index of the stride.
 5. The factor equation Pi_N(H^(tau k) x_N(psi))=U^k(n_0,psi) for 0<=k<=N
    and every psi of one complete declared set, in three separately reported
    forms:
@@ -319,8 +337,9 @@ horizon at which all families fail is a sufficient certificate. An absent
 interface, failed search, subclass obstruction, a witness at finitely many
 horizons, a preparation that depends on the input outside the register, a
 checkpoint read that grows with the horizon, a schedule of contacts computed
-from the clock and stored in the common preparation, or a readout, register
-or image selected after matching leaves this owner at STOP. No physical
+from the clock and stored in the common preparation, a readout that computes
+the update itself, or a readout, register or image selected after matching
+leaves this owner at STOP. No physical
 apparatus, occurrence law or cross-layer obligation closes here.
 
 Four versions of the question are already decided and decide nothing here.
@@ -336,8 +355,11 @@ because five admitted contacts of one pair are the identity. Hence items 1,
 2, 4 and the tape form of item 5.
 
 By U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON, in the tape and seed forms
-the stride must act on the register as one of three affine bijections of
-the sheet, chosen by two consecutive clock bits and not by the checkpoint.
+the stride must act on the read checkpoint as one of three affine bijections
+of the sheet, chosen by two consecutive clock bits and not by the checkpoint.
+The factor equation constrains the read checkpoint only. It does not require
+that the content of the register is transformed or that a stride works on
+what the stride before left in the state.
 The checkpoint-dependent selector occurs only in the merging form, where a
 common word through the first stride is excluded for coordinate-wise
 alphabets and readouts of class L.
@@ -377,21 +399,36 @@ close nothing here.
    for one starting counter the fields for two horizons agree outside the
    added tape cells; and a change of the starting counter changes only the
    cells whose clock bits change. The compiled schedule fails all three.
+   These three conditions are necessary, not sufficient: they constrain the
+   preparation, the positions of the tape cells can themselves carry a
+   schedule while all three hold, and agreement on one prescribed clock word
+   does not show that the written bits are used. The definition also has to
+   fix where the tape cells lie, how tori of different sizes are compared
+   and what the background is, and it needs a test of response on different
+   clock words; with more than one starting counter it must also say where
+   the absolute counter comes from.
 5. **The readout class and depth.** The companion note works with readouts
    whose checkpoint part is `F_5`-affine in finitely many `lambda`-adic
-   digits of depth at most four. With an account exactly equal for all
-   inputs, depth two cannot suffice for the recurrent form under a common
-   word of the relative contact alone; the audited construction uses depth
-   three. A class wide enough to decode the input and the tick from the
-   exact content of the register lets the readout do the computation; the
-   frozen class must exclude that.
+   digits of depth at most four. With `Q` exactly equal for all inputs, a
+   coordinate-wise alphabet and a fixed affine read, depth two cannot
+   suffice for the recurrent form under a common word of the relative
+   contact alone; the audited construction uses depth three. A class wide
+   enough to decode the input and the tick from the exact content of the
+   register lets the readout do the computation; the class must exclude
+   that, and it has to be named in the judged condition, not chosen after
+   it.
 6. **The resource.** Whether the account must be exactly equal for all
-   inputs or only commonly bounded, and how it may grow with the horizon.
-   The audited construction has an exactly equal account that grows
-   exponentially.
+   inputs or only commonly bounded, which account is meant, and how it may
+   grow with the horizon. The audited construction has exactly equal `Q` and
+   `Qh`, growing exponentially; its `Qm` depends on the input.
 7. **Scope.** One stride for all horizons; finite even tori. The Canon
    defines the H3 law on tori only, and a schedule driven by the native
    clock from outside defines a skew product, which is a different target.
+8. **Composition.** The factor equation constrains the read checkpoint only.
+   If the field is meant to compose native steps, so that a stride works on
+   what the stride before left in the state, that needs its own checkable
+   condition. The audited construction with a compiled schedule satisfies
+   the equation without it.
 
 ## 7. What this proposal does not do
 
