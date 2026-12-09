@@ -35,6 +35,12 @@ restricts the preparation: input data may enter only through a declared
 input window, and everything else is common to all inputs. The statement
 that only a factor of H3 onto `U` can exist is also corrected.
 
+**Revision 3.** A window that may grow with the horizon is not enough: the
+recurrent form is then satisfied by linear bookkeeping, with the schedule
+stored in the coefficients of the fixed readout (companion note, section 9,
+last part). The contract now reads the checkpoint from a register of fixed
+size.
+
 ## 1. Why an owner is proposed
 
 Public Canon v119 has two families of exact integer dynamics at L1 that are
@@ -135,8 +141,12 @@ MERGER   realize the non-injective first steps, where the word must depend
 
 An owner that asks for a whole forward orbit on one torus is closed
 negatively by item 2. An owner that leaves the preparation free is closed
-positively by item 4. A meaningful owner freezes a finite horizon, a host
-family with declared resources, and the places where input data may enter.
+positively by item 4. An owner that restricts the input to a window but
+lets the window and the read grow with the horizon is closed positively, in
+its recurrent form, by linear bookkeeping (companion note, section 9). A
+meaningful owner freezes a finite horizon, a host family with declared
+resources, and one checkpoint register of fixed size through which the input
+enters and from which the checkpoint is read.
 
 ## 3. Proposed registry row
 
@@ -152,39 +162,42 @@ Scope (one registry cell):
 > at L1 decide whether the unchanged integer H3 law of
 > H3-FUNDED-LONGWAVE-SECTOR computes the unchanged autonomous update U of
 > DEF-AUTONOMOUS-STATE as a clock-tagged factor from the initial checkpoint
-> alone, on a host family frozen in advance: for every horizon N one even
-> torus, one common prepared state c_N of all slots and the matching bit, one
-> input window of declared slots, one fixed alphabet e:F_5->O and a declared
-> number of copies, so that the prepared state x_N(psi) is c_N with every
-> window slot of coordinate i set to e(psi_i) and nothing else depends on
-> psi; one fixed stride tau and one fixed readout Pi_N to Omega in a readout
-> class fixed before any search, whose checkpoint part does not depend on the
-> counter and whose counter part is read from the H3 state; with
-> Pi_N(H^(tau k) x_N(psi))=U^k(n_0,psi) for 0<=k<=N and every psi in one
-> complete declared set, first a whole reachable sheet at a declared counter
-> n_0>=3, then all checkpoints at counter zero including the merging first
-> steps; torus size, complete account, stock, window copies and every
+> alone, on a host family frozen in advance: one checkpoint register, a
+> declared finite set of slots that is the same for every horizon, and one
+> fixed alphabet e:F_5->O; for every horizon N one even torus and one common
+> prepared state c_N of all slots and the matching bit, so that the prepared
+> state x_N(psi) is c_N with every register slot of coordinate i set to
+> e(psi_i) and nothing else depends on psi; one fixed stride tau and one
+> fixed readout to Omega in a readout class fixed before any search, whose
+> checkpoint part is one fixed map of the register content, the same for
+> every horizon and every counter, and whose counter part is read from the
+> H3 state; with Pi_N(H^(tau k) x_N(psi))=U^k(n_0,psi) for 0<=k<=N and every
+> psi in one complete declared set, first a whole reachable sheet at a
+> declared counter n_0>=3, then all checkpoints at counter zero including
+> the merging first steps; torus size, complete account, stock and every
 > prepared copy of clock bits are resource functions of N; no external word,
 > program, slot permutation, re-preparation or time-dependent control acts
-> within the horizon; a preparation that depends on psi outside the window,
-> in particular one that stores future checkpoints, is not admitted, because
-> such playback satisfies the factor equation for every horizon without
-> computing anything; the whole-forward-orbit case on one torus is excluded
-> by KERNEL-Z6-SYNCHRONIZATION with finite-shell periodicity; neither
-> exclusion decides this owner; common ring, residue field, account names or
-> symbols supply no factor
+> within the horizon; a preparation that depends on psi outside the
+> register, or a checkpoint read that grows with the horizon, is not
+> admitted, because playback and linear bookkeeping then satisfy the factor
+> equation for every horizon without transforming anything; the
+> whole-forward-orbit case on one torus is excluded by
+> KERNEL-Z6-SYNCHRONIZATION with finite-shell periodicity; none of these
+> exclusions decides this owner; common ring, residue field, account names
+> or symbols supply no factor
 
 Falsifier (one registry cell):
 
-> positive closure requires one explicit host family, common preparation,
-> window, alphabet, stride and readout in the frozen class with an exact
+> positive closure requires one explicit register, alphabet, host family,
+> common preparation, stride and readout in the frozen class with an exact
 > proof or complete certificate of the factor equation for every admitted
 > input and every horizon, and the declared resource functions; negative
 > closure requires a proof over the complete independently frozen class that
-> at some horizon no admissible common preparation, window and readout exist;
-> a missing interface, failed search, subclass no-go, a witness at finitely
-> many horizons, a preparation that depends on the input outside the window,
-> or a readout, window or image selected after matching is STOP, not closure
+> at some horizon no admissible common preparation and readout exist; a
+> missing interface, failed search, subclass no-go, a witness at finitely
+> many horizons, a preparation that depends on the input outside the
+> register, a checkpoint read that grows with the horizon, or a readout,
+> register or image selected after matching is STOP, not closure
 
 ## 4. Proposed ledger rows
 
@@ -240,24 +253,22 @@ of DEF-AUTONOMOUS-STATE by the unchanged integer H3 law of
 H3-FUNDED-LONGWAVE-SECTOR, as a clock-tagged factor from the initial
 checkpoint alone. The complete contract must specify:
 
-1. The host family. For every horizon N>=1 one even torus. Torus size,
-   complete account Q, stock, window copies and every prepared copy of clock
-   bits are resource functions of N declared before any search.
-2. The input window. A declared set of slots, one fixed alphabet e:F_5->O
-   and a declared number of copies of each checkpoint coordinate. The
-   prepared state x_N(psi) is one common state c_N with every window slot of
-   coordinate i set to e(psi_i). Nothing outside the window depends on psi.
-3. The common preparation c_N: all remaining slots and the matching bit,
-   the same for every input. It may hold stock and a prepared copy of clock
-   bits; both are counted in item 1.
-4. The law. The unchanged tick H and one fixed stride tau>=1. No external
+1. The checkpoint register. One declared finite set of slots, the same for
+   every horizon, and one fixed alphabet e:F_5->O. At the start every
+   register slot of coordinate i holds e(psi_i).
+2. The host family. For every horizon N>=1 one even torus and one common
+   prepared state c_N of all remaining slots and the matching bit, the same
+   for every input. Nothing outside the register depends on psi. Torus
+   size, complete account Q, stock and every prepared copy of clock bits
+   are resource functions of N declared before any search.
+3. The law. The unchanged tick H and one fixed stride tau>=1. No external
    word, program, slot permutation, re-preparation or time-dependent control
    acts within the horizon.
-5. The readout. One fixed map Pi_N from complete H3 states to Omega in a
-   class frozen independently of successful matching. The checkpoint part
-   does not depend on the counter. The counter part is read from the H3
-   state, not from the index of the stride.
-6. The factor equation Pi_N(H^(tau k) x_N(psi))=U^k(n_0,psi) for 0<=k<=N
+4. The readout. Its checkpoint part is one fixed map of the content of the
+   register, in a class frozen independently of successful matching, the
+   same for every horizon and every counter. Its counter part is read from
+   the H3 state, not from the index of the stride.
+5. The factor equation Pi_N(H^(tau k) x_N(psi))=U^k(n_0,psi) for 0<=k<=N
    and every psi of one complete declared set: first a whole reachable sheet
    X_(q_(n_0)) at a declared counter n_0>=3 (recurrent form), then all of
    F_5^6 at counter zero (full form, including the merging steps).
@@ -268,22 +279,24 @@ complete certificate and the declared resource functions. Negative closure
 requires a proof covering the complete independently frozen class at some
 horizon. An absent interface, failed search, subclass obstruction, a witness
 at finitely many horizons, a preparation that depends on the input outside
-the window, or a readout, window or image selected after matching leaves
-this owner at STOP. No physical apparatus, occurrence law or cross-layer
-obligation closes here.
+the register, a checkpoint read that grows with the horizon, or a readout,
+register or image selected after matching leaves this owner at STOP. No
+physical apparatus, occurrence law or cross-layer obligation closes here.
 
-Two versions of the question are already decided and decide nothing here.
-By KERNEL-Z6-SYNCHRONIZATION S4 and the finite-shell periodicity of the
-complete H3 law, no fixed readout follows an origin-zero checkpoint sequence
-for all n on one torus; hence no single prepared state serves every horizon.
-With a preparation that may depend freely on the input, delay lines of the
-relative contact store the future checkpoints and one fixed readout of depth
-two satisfies the factor equation for every horizon; hence item 2.
+Three versions of the question are already decided and decide nothing
+here. By KERNEL-Z6-SYNCHRONIZATION S4 and the finite-shell periodicity of
+the complete H3 law, no fixed readout follows an origin-zero checkpoint
+sequence for all n on one torus; hence no single prepared state serves
+every horizon. With a preparation that may depend freely on the input,
+delay lines of the relative contact store the future checkpoints and one
+fixed readout of depth two satisfies the factor equation for every horizon.
+With an input window and a read that grow with the horizon, the recurrent
+form is satisfied by linear bookkeeping. Hence items 1 and 4.
 
 By U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON, in the recurrent form the
-stride must act through the readout as one of three affine bijections of
-the sheet, chosen by two consecutive clock bits and not by the checkpoint.
-The checkpoint-dependent selector occurs only in the full form.
+stride must act on the register as one of three affine bijections of the
+sheet, chosen by two consecutive clock bits and not by the checkpoint. The
+checkpoint-dependent selector occurs only in the full form.
 
 By U-COUNTER-SEPARABLE-QUOTIENT and U-NATIVE-INVARIANT-AND-NOWRITE the
 registered native invariants pull back to invariants of the stride on the
@@ -303,21 +316,27 @@ close nothing here.
    the clock-chosen affine maps and avoids the checkpoint-dependent selector.
    The full form adds the merging steps. They can be one owner with two
    clauses or two owners.
-3. **The input window.** Which slots may hold input data, which alphabet
-   `e`, and how many copies of each coordinate. Copies are a fan-out supplied
-   by the preparation; the relative contact supplies none. With enough copies
-   the recurrent form may reduce to linear bookkeeping; the companion note
-   has not tested this.
+3. **The checkpoint register.** Which slots form it, which alphabet `e`,
+   and whether a coordinate may occupy more than one register slot. The
+   register must not grow with the horizon: with `6 N + 6` copies and a read
+   that grows with them the recurrent form is linear bookkeeping (companion
+   note, section 9).
 4. **The clock.** Whether a prepared copy of the clock bits, common to all
    inputs, is admitted as a counted resource, or whether the host must
    generate the bits from a bounded seed. In both cases the counter is read
-   from the state.
+   from the state. With a prepared copy admitted, a schedule of admissions
+   stored in the 2-adic digits of the common preparation may already give
+   the recurrent form on a fixed register; the companion note has not tested
+   this.
 5. **The readout class.** The companion note works with readouts whose
    checkpoint part is `F_5`-affine in finitely many `lambda`-adic digits of
    depth at most four of finitely many slots and does not depend on the
    counter. One of its two subclass obstructions fails for a checkpoint
    readout that changes with the counter. A wider class admits exact values,
-   2-adic data or branch flags and must say so in advance.
+   2-adic data or branch flags and must say so in advance. A class wide
+   enough to decode the input and the tick from the exact content of the
+   register lets the readout do the computation; the frozen class must
+   exclude that.
 6. **Whether the stride may depend on N**, and whether an infinite even
    lattice is in scope. The Canon defines the H3 law on tori only; an
    infinite host would need its own definition first.
