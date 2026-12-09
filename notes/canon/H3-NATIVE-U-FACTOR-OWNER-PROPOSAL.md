@@ -60,6 +60,13 @@ computes the update itself, and that the three conditions offered for a
 literal tape are necessary only. The text now says so; the definitions
 involved are added to the decisions of section 6.
 
+**Revision 6.** The two constructions behind those last two points are now
+in the companion note with an exact audit (section 11): a reader of exact
+values that computes the update itself, and a tape whose cells hold only
+literal clock bits while their positions carry the composed maps. The
+unrestricted exact readout is therefore listed here as a fifth decided
+version of the question.
+
 ## 1. Why an owner is proposed
 
 Public Canon v119 has two families of exact integer dynamics at L1 that are
@@ -171,7 +178,12 @@ compiled schedule of contacts is closed positively, in its recurrent form,
 by a stored program (companion note, section 10): stored copies of the input
 are switched on and off at every sample and the register is renewed inside
 the law, but the program holds the composed maps, computed outside the law,
-and no step uses the result of the step before.
+and no step uses the result of the step before. An owner that fixes the
+register and the common preparation but lets the readout be any exact
+function of the register is closed positively, in its full form with
+merging and with exactly equal `Q`, by a reader that decodes the input and
+the elapsed time and applies the update itself (companion note, section 11):
+the field keeps the input and marks time, and computes nothing native.
 
 What remains are three targets: the recurrent form with a literal tape of
 clock bits, the recurrent form with a clock generated from a bounded seed,
@@ -342,7 +354,7 @@ the update itself, or a readout, register or image selected after matching
 leaves this owner at STOP. No physical
 apparatus, occurrence law or cross-layer obligation closes here.
 
-Four versions of the question are already decided and decide nothing here.
+Five versions of the question are already decided and decide nothing here.
 By KERNEL-Z6-SYNCHRONIZATION S4 and the finite-shell periodicity of the
 complete H3 law, no fixed readout follows an origin-zero checkpoint sequence
 for all n on one torus; hence no single prepared state serves every
@@ -351,8 +363,10 @@ lines of the relative contact store the future checkpoints. With an input
 window and a read that grow with the horizon, the recurrent form is linear
 bookkeeping. With a fixed register and a compiled schedule of contacts in
 the common preparation, the recurrent form is realized by a stored program,
-because five admitted contacts of one pair are the identity. Hence items 1,
-2, 4 and the tape form of item 5.
+because five admitted contacts of one pair are the identity. With a readout
+that may be any exact function of the register, the full form is realized by
+a reader that recovers the input and the elapsed time and applies U itself.
+Hence items 1, 2, 4 and the tape form of item 5.
 
 By U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON, in the tape and seed forms
 the stride must act on the read checkpoint as one of three affine bijections
@@ -402,7 +416,9 @@ close nothing here.
    These three conditions are necessary, not sufficient: they constrain the
    preparation, the positions of the tape cells can themselves carry a
    schedule while all three hold, and agreement on one prescribed clock word
-   does not show that the written bits are used. The definition also has to
+   does not show that the written bits are used (companion note, section 11,
+   with an explicit example and two native facts that a test of response can
+   use). The definition also has to
    fix where the tape cells lie, how tori of different sizes are compared
    and what the background is, and it needs a test of response on different
    clock words; with more than one starting counter it must also say where
@@ -414,9 +430,9 @@ close nothing here.
    suffice for the recurrent form under a common word of the relative
    contact alone; the audited construction uses depth three. A class wide
    enough to decode the input and the tick from the exact content of the
-   register lets the readout do the computation; the class must exclude
-   that, and it has to be named in the judged condition, not chosen after
-   it.
+   register lets the readout do the computation (companion note, section 11,
+   with an audit for the full form); the class must exclude that, and it has
+   to be named in the judged condition, not chosen after it.
 6. **The resource.** Whether the account must be exactly equal for all
    inputs or only commonly bounded, which account is meant, and how it may
    grow with the horizon. The audited construction has exactly equal `Q` and
