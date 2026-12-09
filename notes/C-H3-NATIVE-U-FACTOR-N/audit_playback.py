@@ -29,7 +29,14 @@ Parts:
      on directly simulated complete fields (a sample that contains two
      checkpoints merged by the first native step), B never fires and the
      accounts are conserved; through the measured response matrix the same
-     holds for all 15625 checkpoints.
+     holds for all 15625 checkpoints;
+  D  recurrent form with an input window, N = 4: the prepared state depends on
+     the input only in 6 N + 6 window slots that each hold one checkpoint
+     coordinate; the rest, including the timing, is common to all inputs; one
+     fixed readout whose coefficients store the clock-driven schedule
+     reproduces U^k(3, psi) on the whole reachable sheet.  This is linear
+     bookkeeping, possible because the number of copies and of read slots
+     grows with the horizon.
 """
 from itertools import product
 
@@ -451,6 +458,167 @@ for psi in heads:
             if (tg[c][0] + sum(dg[c][t] * RESP[t][k] for t in dg[c])) % 5 != tg[c][k]:
                 bad += 1
 check("all 15625 checkpoints: the response matrix gives the native sequence and the counter at every tick", bad == 0)
+
+print("== D. recurrent form with an input window: linear bookkeeping, N = 4 ==")
+# Preparation: common to all inputs except a window of 6 N + 6 slots, each holding one checkpoint
+# coordinate as a residue.  For coordinate j and tick t the pair (j, t) differs between its two columns
+# by the residue psi_j, so its read is psi_j m_t(k); "unit" pairs differ by 1; counter pairs as in C.
+# The fixed readout is  head = static + sum_t alpha_t (reads of the pairs (., t)) + sum_t beta_t unit_t.
+N0, ND = 3, 4
+SHEET = [x for x in heads if sum(x) % 5 == (4 - 3 * theta(N0 - 1)) % 5]
+
+
+def native_from(n0, psi, steps):
+    seq = [psi]
+    for n in range(n0, n0 + steps):
+        psi = g((sum(psi) + 2 * theta(n)) % 5, psi)
+        seq.append(psi)
+    return seq
+
+
+IDM = [[int(i == j) for j in range(6)] for i in range(6)]
+SWP = [[0, 0, 1, 0, 0, 0], [0, 0, 0, 1, 0, 0], [1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0],
+       [0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1]]
+
+
+def apply(m, v):
+    return tuple(sum(m[i][j] * v[j] for j in range(6)) % 5 for i in range(6))
+
+
+def affine_form(k):
+    """W_k in {I, -I, S, -S} and t_k with psi_k = W_k psi_0 + t_k on the whole sheet"""
+    for base in (IDM, SWP):
+        for sign in (1, -1):
+            w = [[(sign * v) % 5 for v in row] for row in base]
+            x0 = SHEET[0]
+            tk = tuple((a - b) % 5 for a, b in zip(native_from(N0, x0, k)[k], apply(w, x0)))
+            if all(native_from(N0, x, k)[k] == tuple((a + b) % 5 for a, b in zip(apply(w, x), tk))
+                   for x in SHEET):
+                return w, tk
+    return None
+
+
+FORMS = [affine_form(k) for k in range(ND + 1)]
+check(f"on the sheet at counter {N0} (3125 checkpoints): psi_k = W_k psi_0 + t_k with W_k in {{I,-I,S,-S}}, "
+      f"k = 0..{ND}", all(f is not None for f in FORMS))
+NYD = ND + 5 + (ND + 5) % 2
+RESPD = {t: pair_response(t, NYD, ND, 1)[0] for t in range(1, ND + 1)}
+# successive choice of the fixed readout coefficients alpha_t (6 x 6) and beta_t (6)
+ALPHA, BETA = {}, {}
+for k in range(1, ND + 1):
+    w, tk = FORMS[k]
+    inv = pow(RESPD[k][k], 3, 5)
+    ALPHA[k] = [[((w[i][j] - IDM[i][j] - sum(ALPHA[t][i][j] * RESPD[t][k] for t in ALPHA)) * inv) % 5
+                 for j in range(6)] for i in range(6)]
+    BETA[k] = [((tk[i] - sum(BETA[t][i] * RESPD[t][k] for t in BETA)) * inv) % 5 for i in range(6)]
+BIGD = 2 ** (ND + 8)
+NXD = 2 * (6 * ND + ND + 2 * ND) + 2          # data pairs, unit pairs, counter pairs, static columns
+
+
+def static_slot_d(c):
+    return NXD - 2 + c // (NYD // 2), 2 * (c % (NYD // 2))
+
+
+def counter_digits():
+    out = []
+    for seq in ([k % 5 for k in range(ND + 1)], [(k // 5) % 5 for k in range(ND + 1)]):
+        d = {}
+        for t in range(1, ND + 1):
+            have = (seq[0] + sum(d[u] * RESPD[u][t] for u in d)) % 5
+            d[t] = ((seq[t] - have) * pow(RESPD[t][t], 3, 5)) % 5
+        out.append(d)
+    return out
+
+
+def prepared_window(psi):
+    field = {(x, y): [ZERO, ZERO, ZERO, ZERO] for x in range(NXD) for y in range(NYD)}
+    window, reads = [], {}
+    cd = counter_digits()
+
+    def place(index, t, delta):
+        col, read_row, free_row = fuse_column(t, NYD)
+        xa = 2 * index
+        mult = next(m for m in range(5) if (BIGD * m) % 5 == delta % 5)
+        for y in range(NYD):
+            va = add(col[y], scal(BIGD * mult, ONE)) if y == free_row else col[y]
+            field[(xa, y)] = [va, va, ZERO, ZERO]
+            field[(xa + 1, y)] = [col[y], col[y], ZERO, ZERO]
+        return (xa, xa + 1, read_row), (xa, free_row)
+
+    index = 0
+    for j in range(6):
+        for t in range(1, ND + 1):
+            reads[("data", j, t)], slot = place(index, t, psi[j])
+            window.append(slot)                # the only pair slot that depends on the input
+            index += 1
+    for t in range(1, ND + 1):
+        reads[("unit", t)], _ = place(index, t, 1)
+        index += 1
+    for c in range(2):
+        for t in range(1, ND + 1):
+            reads[("count", c, t)], _ = place(index, t, cd[c][t])
+            index += 1
+    for x in (NXD - 2, NXD - 1):
+        for y in range(NYD):
+            field[(x, y)] = [WALL[y % 2], WALL[y % 2], ZERO, ZERO]
+    for c in range(6):
+        x, y = static_slot_d(c)
+        v = field[(x, y)][0]
+        mult = next(m for m in range(5) if (res(v) + BIGD * m) % 5 == psi[c])
+        field[(x, y)] = [add(v, scal(BIGD * mult, ONE))] * 2 + [ZERO, ZERO]
+        window.append((x, y))
+    return field, reads, window
+
+
+def pair_read(field, spec):
+    xa, xb, row = spec
+    return res(div_pi(sub(field[(xa, row)][0], field[(xb, row)][0])))
+
+
+def readout_window(field, reads):
+    head = [res(field[static_slot_d(c)][0]) for c in range(6)]
+    for t in range(1, ND + 1):
+        data = [pair_read(field, reads[("data", j, t)]) for j in range(6)]
+        unit = pair_read(field, reads[("unit", t)])
+        for i in range(6):
+            head[i] = (head[i] + sum(ALPHA[t][i][j] * data[j] for j in range(6)) + BETA[t][i] * unit) % 5
+    digits_ = [sum(cd_t for cd_t in [pair_read(field, reads[("count", c, t)]) for t in range(1, ND + 1)]) % 5
+               for c in range(2)]
+    return tuple(head), N0 + digits_[0] + 5 * digits_[1]
+
+
+sample_d = SHEET[::271][:12]
+ok_f = ok_c = ok_b = ok_common = True
+ref = None
+for psi in sample_d:
+    field, reads, window = prepared_window(psi)
+    blank, _, _ = prepared_window(SHEET[0])
+    # outside the window the prepared state is the same for every input
+    ok_common &= all(field[s] == blank[s] for s in field if s not in set(window))
+    seq = native_from(N0, psi, ND)
+    p = 0
+    for k in range(ND + 1):
+        head, counter = readout_window(field, reads)
+        ok_f &= head == seq[k]
+        ok_c &= counter == N0 + k
+        if k < ND:
+            field, p, _, fired = tick(field, NXD, NYD, p)
+            ok_b &= fired == 0
+check(f"{len(sample_d)} complete fields of {NXD} x {NYD} sites simulated directly: the fixed readout equals "
+      f"U^k({N0}, psi) for 0 <= k <= {ND} and the counter is read from the state", ok_f and ok_c)
+check(f"outside a window of {6 * ND + 6} slots the prepared state is the same for every input; "
+      "B never fires", ok_common and ok_b)
+bad = 0
+for psi in SHEET:
+    seq = native_from(N0, psi, ND)
+    for k in range(ND + 1):
+        pred = list(psi)
+        for t in range(1, ND + 1):
+            for i in range(6):
+                pred[i] = (pred[i] + sum(ALPHA[t][i][j] * psi[j] * RESPD[t][k] for j in range(6))
+                           + BETA[t][i] * RESPD[t][k]) % 5
+        bad += tuple(pred) != seq[k]
+check("all 3125 checkpoints of the sheet through the response matrix", bad == 0)
 
 print(f"FAILS={FAILS}")
 raise SystemExit(FAILS)

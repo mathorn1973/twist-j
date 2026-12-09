@@ -24,6 +24,11 @@ that only a factor of H3 onto `U` can exist (section 2), the characteristic of
 `O/lambda^m` for large `m` (5.6), and the unconditional last sentence of the
 corollary in section 6.
 
+**Revision 3.** Revision 2 restricted the input to a window but let the
+window and the read grow with the horizon. An exact test shows that the
+recurrent form is then satisfied by linear bookkeeping (section 9, last
+part). Section 10 now reads the checkpoint from a register of fixed size.
+
 ## Result
 
 1. **No owner, and four weaker relations.** No registered claim, gate or
@@ -59,9 +64,14 @@ corollary in section 6.
    two then reproduces `U` for every finite horizon, merging included, with B
    never firing (section 9). So the factor equation with a free preparation
    is not the question.
-9. **The question that remains** is whether the H3 law computes the native
-   transitions from the initial checkpoint alone, with a preparation common
-   to all inputs and a counter read from the state (section 10).
+9. **A window that may grow does not help.** If the input may be copied
+   into a number of slots that grows with the horizon, and the read grows
+   with it, the recurrent form is satisfied by linear bookkeeping: the
+   schedule sits in the coefficients of the fixed readout (section 9).
+10. **The question that remains** is whether the H3 law computes the native
+    transitions on a checkpoint register of fixed size, from the initial
+    checkpoint alone, with a preparation common to all inputs and a counter
+    read from the state (section 10).
 
 ## 0. Objects and conventions
 
@@ -262,7 +272,8 @@ likewise, so that they exist also when a parity test fails. At each site the
 two centre residues, the product `d_0 f_0` and the zero pattern of
 `(d_0, f_0)` are constant along every trajectory. Nothing is transported
 between sites modulo `lambda`. Transport of digit 0 into digit 1 begins at
-depth two.
+depth two: modulo `lambda^2` an admitted C pair `(a, b)` keeps both residues
+and changes the second digits to `a_1 - (a_0 - b_0)` and `b_1 + (a_0 - b_0)`.
 
 **5.3 Finite order.** For a fixed word one tick acts on the residues modulo
 `lambda^m`, `m <= 4`, of the whole torus by one invertible matrix `M_w`.
@@ -488,26 +499,49 @@ is not affine. The corollary needs a prepared set closed under changes of
 high 2-adic digits; this one is not.
 
 So the factor equation alone, with a free preparation, is not the question.
-The question is whether the H3 law computes the native transitions when the
-input enters only as the initial checkpoint and the rest of the preparation
-is common to all inputs.
+
+**A window that grows with the horizon.** Restricting the input to a window
+is not enough if the window may grow. On the recurrent sheets
+`psi_k = W_k psi_0 + t_k` with `W_k` in `{I, -I, S, -S}` and `t_k` fixed by
+the clock. Take, for each coordinate `j` and each tick `t`, a pair whose two
+columns differ by the residue `psi_j`, and for each tick one pair that
+differs by 1. The prepared state then depends on the input only in `6 N + 6`
+window slots, each holding one coordinate; the timing is common to all
+inputs. A fixed readout with matrix coefficients `alpha_t` and vectors
+`beta_t`, chosen successively from `W_k` and `t_k`, reproduces
+`U^k(3, psi)` on the whole reachable sheet. `audit_playback.py`, part D,
+checks this for `N = 4`: all 3125 checkpoints through the response matrix
+and 12 complete fields of 74 by 10 sites simulated directly. Here the
+schedule of the clock is stored in the coefficients of the readout, and the
+input is used once per copy. Nothing is transformed step after step.
+
+So the question needs a checkpoint register of fixed size: the input enters
+the register once, and the readout reads the same register at every tick and
+for every horizon.
 
 ## 10. What remains, named exactly
 
-The preparation is now restricted. An *input window* is a declared set of
-slots; each window slot holds the value `e(psi_i)` of one checkpoint
-coordinate under one fixed alphabet `e: F_5 -> O`, in a declared number of
-copies. Everything else in the prepared state, including any prepared copy of
-clock bits, is common to all inputs. The readout is fixed, its checkpoint part
-does not depend on the counter, and the counter is read from the state.
-Playback is excluded, because outside the window nothing may depend on the
-input.
+The preparation and the read are now both restricted.
+
+- A *checkpoint register* is a declared finite set of slots, the same for
+  every horizon. At the start each register slot holds the value `e(psi_i)`
+  of one checkpoint coordinate under one fixed alphabet `e: F_5 -> O`.
+- Everything else in the prepared state, including any prepared copy of
+  clock bits, is common to all inputs and may grow with the horizon.
+- The checkpoint readout is one fixed map of the content of the register,
+  the same at every tick and for every horizon. The counter is read from the
+  state.
+
+Playback is excluded, because outside the register nothing depends on the
+input; bookkeeping with a growing window is excluded, because the register
+and its read do not grow. What is asked is that the field law transforms the
+content of the register step after step.
 
 ```text
 RECURRENT  whole reachable sheet at a counter n_0 >= 3: affine bijections,
-           chosen by the clock, applied to the window data step after step
+           chosen by the clock, applied to the register step after step
 MERGER     all checkpoints at counter zero: words that depend on the trace
-           of the window data
+           of the register content
 CLOCK      the control that selects the words, common to all inputs; a
            prepared tape of clock bits is a counted resource, an internal
            counter would generate it
@@ -515,23 +549,34 @@ WIDER      readouts of exact values, 2-adic data or branch flags; depth
            m > 4; infinite hosts
 ```
 
-The pieces of sections 5 to 8 keep their meaning in the restricted question.
-The detectors of section 7 act on window data and are what MERGER would be
-built from; the residue maps are what RECURRENT would be built from; the
-missing renewal of section 8 is what stands in the way of repeating either.
-The two theorems of section 6 apply to restricted preparations whenever
-their hypotheses hold.
+The readout class matters as much as the register. A class wide enough to
+decode the input and the tick from the exact content of the register would
+let the readout do the computation. Class L cannot: it sees finitely many
+digits through one affine map.
 
-Not tested here: whether delay lines whose appearing digit is a fixed
-multiple of a window residue, with timing common to all inputs, already give
-the recurrent form when several copies of each coordinate are admitted. If
-they do, the recurrent form is linear bookkeeping and the content of the
-question is MERGER and the internal clock.
+The pieces of sections 5 to 8 keep their meaning here. At depth two an
+admitted contact between a register slot and a neighbour changes digit 1 of
+the slot by the difference of the two residues (5.2). A read that adds digit
+0 and digit 1 therefore sees the slot's own residue with a coefficient that
+drops by one per admitted contact, and the neighbour's residue with a
+coefficient that rises by one. Sign changes, exchanges between two register
+slots and translations by common residues are compositions of such steps,
+and their timing is set by parities. Each such contact uses a 2-adic digit
+of the register (5.5), and the missing renewal of section 8 is what stands
+in the way of repeating them without limit. The detectors of section 7 are
+what MERGER would be built from. The two theorems of section 6 apply
+whenever their hypotheses hold.
+
+Not tested here: whether a schedule of admissions stored in the 2-adic
+digits of the common preparation already gives the recurrent form on a fixed
+register for every horizon. If it does, with an account that grows with the
+horizon, the recurrent form is closed by a stored program, and the content
+of the question is MERGER and the internal clock.
 
 Falsifiers of this note: a registered claim that owns the bridge; an error in
 a cited registered statement as used here; a counterexample to Theorem 3.1 or
 3.2, to a statement of section 5, or to one of the two subclass theorems of
-section 6; a detector of section 7 or the playback of section 9 failing on
+section 6; a detector of section 7 or a construction of section 9 failing on
 its stated range. A renewable gate inside the stated design space would not
 falsify section 8, it would replace it.
 
@@ -545,7 +590,7 @@ python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_playback.py
 
 All three use the Python standard library and exact integers, print PASS or
 FAIL lines and exit with the number of failures. `audit_playback.py` covers
-section 9. `audit_native.py` covers sections
+section 9, including the windowed recurrent form. `audit_native.py` covers sections
 2 to 4 and the line lemma of section 6. `audit_h3.py` re-implements the H3
 tick from the Canon text, compares it with the executable kernel of
 `probes/P-H3-THIRD-CELL-1`, and covers 5.1, 5.2, 5.5, the equality detector
