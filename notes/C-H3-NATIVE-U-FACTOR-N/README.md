@@ -615,13 +615,18 @@ responses and two complete fields of 152 by 68 sites simulated directly,
 with the counter read from the state. The proof for every horizon is the
 argument above; the audit covers short horizons.
 
-**What the construction is.** The dynamics really transforms the content of
-a fixed register step after step, and the register is renewed inside the
-law. But the schedule of contacts is computed outside, from the clock up to
-the horizon, and stored in the initial values of the common columns. The
-field law does not derive it. The same construction realizes any prescribed
-sequence of affine maps of the six coordinates. The complete account grows
-exponentially with the horizon.
+**What the construction is.** At every sample the dynamics switches stored
+copies of the input on or off, and each pair returns to its initial values
+after its block, so the register is renewed inside the law. But no step uses
+the result of the step before. The program holds, for each sample, the bits
+of the composed map `W_k`, `t_k`, computed outside the law from the clock up
+to the horizon and stored in the initial values of the common columns. No
+register slot ever holds a native checkpoint; the checkpoint exists only as
+the weighted sum formed by the readout. This is bookkeeping multiplexed in
+time: the schedule has moved from the coefficients of the readout (section
+9) into the common preparation. The same construction realizes any
+prescribed sequence of affine maps of the six coordinates. The complete
+account grows exponentially with the horizon.
 
 **Two statements that delimit it.**
 
@@ -659,7 +664,8 @@ with the horizon (yes for the recurrent form, by bookkeeping, section 9); a
 fixed register with a compiled schedule of contacts (yes for the recurrent
 form, section 10). In each positive case something outside the field law did
 the work: the preparation stored the answer, the readout stored the
-schedule, or the preparation stored the compiled program.
+schedule, or the preparation stored the compiled program. In none of them
+does a step of the field use the result of the step before.
 
 The setting that survives:
 
@@ -675,16 +681,26 @@ The open targets, in the order in which they would be attacked:
 
 ```text
 TAPE     recurrent form with a literal tape: the common preparation holds
-         the clock bits theta_(n_0), ..., theta_(n_0+N-1), one fixed symbol
-         per bit in declared tape slots, and otherwise a mechanism that does
-         not depend on the bits or on the horizon; the field law must derive
-         the contacts from the tape while it runs
+         the clock bits theta_(n_0), ..., theta_(n_0+N-1), one of two fixed
+         symbol patterns per bit in declared tape cells, and otherwise a
+         mechanism that does not depend on the bits or on the horizon; the
+         field law must derive the contacts, and compose the maps, from the
+         tape while it runs
 SEED     recurrent form with the clock generated from a bounded seed
 MERGER   full form at counter zero under the coordinate-wise register
          alphabet: contacts or branches that depend on the input
 WIDER    readouts of exact values, 2-adic data or branch flags; depth
          m > 4; infinite hosts
 ```
+
+A literal tape can be checked on a prepared field. Every value of the common
+preparation comes from a finite set fixed independently of the horizon; for
+one starting counter the fields for two horizons agree outside the added
+tape cells; and a change of the starting counter changes only the cells
+whose clock bits change. The compiled schedule of section 10 fails all
+three: its largest coefficients have 15, 25 and 35 binary digits for
+`N = 1, 2, 3`, and lengthening the horizon changes almost every value of
+the common columns.
 
 Before a formal gate is attached to any of them, three things have to be
 fixed in advance: the number of copies of a coordinate in the register, the

@@ -155,9 +155,10 @@ lets the window and the read grow with the horizon is closed positively, in
 its recurrent form, by linear bookkeeping (companion note, section 9). An
 owner that fixes the register but lets the common preparation hold a
 compiled schedule of contacts is closed positively, in its recurrent form,
-by a stored program (companion note, section 10): the register is really
-transformed step after step and renewed inside the law, but the schedule is
-computed outside it.
+by a stored program (companion note, section 10): stored copies of the input
+are switched on and off at every sample and the register is renewed inside
+the law, but the program holds the composed maps, computed outside the law,
+and no step uses the result of the step before.
 
 What remains are three targets: the recurrent form with a literal tape of
 clock bits, the recurrent form with a clock generated from a bounded seed,
@@ -368,12 +369,14 @@ close nothing here.
    copies of a coordinate it holds. The audited construction uses 300 slots;
    whether one copy per coordinate can suffice is open. The number must not
    grow with the horizon.
-4. **The tape and the mechanism.** What a literal tape is: which slots, one
-   fixed symbol per clock bit, and in which sense the rest of the common
-   preparation is a mechanism that depends neither on the bits nor on the
-   horizon, for example a fixed pattern repeated or extended by a declared
-   blank value as the host grows. The definition must be checkable on a
-   prepared field.
+4. **The tape and the mechanism.** What a literal tape is: which cells, one
+   of two fixed symbol patterns per clock bit, and in which sense the rest of
+   the common preparation is a mechanism that depends neither on the bits nor
+   on the horizon. One checkable definition: every value of the common
+   preparation comes from a finite set fixed independently of the horizon;
+   for one starting counter the fields for two horizons agree outside the
+   added tape cells; and a change of the starting counter changes only the
+   cells whose clock bits change. The compiled schedule fails all three.
 5. **The readout class and depth.** The companion note works with readouts
    whose checkpoint part is `F_5`-affine in finitely many `lambda`-adic
    digits of depth at most four. With an account exactly equal for all
