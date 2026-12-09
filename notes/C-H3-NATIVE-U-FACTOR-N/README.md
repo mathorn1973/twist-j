@@ -15,14 +15,26 @@ The work was done by one coordinating session with helper sessions; helpers
 of one session are not independent reviewers. Independent mathematical
 acceptance is pending.
 
+**Revision 2.** A review of the first version found that the factor equation
+posed there is satisfied, for every finite horizon and for the full form, by
+a preparation that stores the future checkpoints. That is correct and is now
+section 9; the open question is restated in section 10 with a restricted
+preparation. The review also found three errors, corrected here: the claim
+that only a factor of H3 onto `U` can exist (section 2), the characteristic of
+`O/lambda^m` for large `m` (5.6), and the unconditional last sentence of the
+corollary in section 6.
+
 ## Result
 
 1. **No owner, and four weaker relations.** No registered claim, gate or
    frontier entry relates the native update `U` to the integer relative
    contact, the reciprocal contact or the H3 law. Section 1 lists the four
    weaker relations the Canon and merged notes do contain.
-2. **The direction is forced.** A selected native step is not injective, a
-   complete H3 tick is a bijection. Only a factor of H3 onto `U` can exist.
+2. **The direction.** Where native checkpoints merge, no injective
+   intertwiner from `U` into H3 exists, because a complete H3 tick is a
+   bijection. On the recurrent sheets the native step is injective and that
+   argument gives nothing. `U` factors trivially onto periodic H3 orbits. The
+   note concerns a factor of H3 onto `U`.
 3. **One fixed torus cannot follow `U` for all time,** for any readout, any
    stride, any waiting rule and any starting counter, even when the output is
    cut down to the trace or the clock bit. This is an instance of
@@ -30,7 +42,7 @@ acceptance is pending.
    sharpened form and a horizon bound are in section 3.
 4. **On the recurrent sheets `U` is a clock-driven word in a group of order
    100.** The checkpoint-dependent selector occurs only while sheets merge.
-   The question therefore splits into CLOCK, FIBRE and MERGER (section 4).
+   The computation therefore splits into CLOCK, FIBRE and MERGER (section 4).
 5. **Residues of H3 move linearly and reversibly.** Modulo `lambda = 1-j` the
    relative contact is the identity and the reciprocal contact scales the two
    half-differences by 2 and 3. Two subclass obstructions follow for readouts
@@ -41,6 +53,15 @@ acceptance is pending.
 7. **No renewable gate was found.** Every detector found toggles back on the
    next tick and consumes 2-adic digits of the data. This is a failed search,
    not an impossibility (section 8).
+8. **A free preparation satisfies the factor equation by playback.** With
+   delay lines built from the relative contact alone, a prepared state can
+   store the whole future of its checkpoint, and one fixed readout of depth
+   two then reproduces `U` for every finite horizon, merging included, with B
+   never firing (section 9). So the factor equation with a free preparation
+   is not the question.
+9. **The question that remains** is whether the H3 law computes the native
+   transitions from the initial checkpoint alone, with a preparation common
+   to all inputs and a counter read from the state (section 10).
 
 ## 0. Objects and conventions
 
@@ -106,9 +127,22 @@ For a fixed clock bit the selected step `psi -> g_s(psi)` has image of size
 merged by one step always have different selectors, because each `g_k` is an
 involution (`audit_native.py`, part A; KERNEL-Z6-SYNCHRONIZATION [T] states
 the multiplicities of the evolution from counter zero). A complete H3 tick is
-a bijection with an explicit inverse (canon/CANON.md 18599). An injective map
-cannot intertwine a bijection with a non-injective map on a domain where
-merging occurs, so `U` does not embed in H3.
+a bijection with an explicit inverse (canon/CANON.md 18599).
+
+- **No embedding where checkpoints merge.** An injective map cannot
+  intertwine a non-injective map with a bijection. So on a domain that
+  contains merging checkpoints `U` does not embed in H3.
+- **No such obstruction on the recurrent sheets.** There each native step is
+  a bijection between sheets (section 4), and injectivity excludes nothing.
+- **The reverse direction is trivial.** `U` factors onto periodic H3 orbits:
+  the zero field has period two, only its matching bit moves, and
+  `(n, psi) -> (zero field, n mod 2)` intertwines `U` with the tick. Such
+  factors carry at most invariants of `U` and the counter modulo the period.
+
+The first version of this note said that only a factor of H3 onto `U` can
+exist. That was too strong; the three statements above replace it. The note
+studies the factor of H3 onto `U` because it is the one that would make the
+native update a reading of the field law.
 
 ## 3. One fixed torus: no eventual tracking, and a horizon bound
 
@@ -258,8 +292,9 @@ resonant line, `(d, f) -> (d, f) + 2^(k-1) (d_1, f_1)` with `(d_1, f_1)` the
 primitive part of `(d, f)`. A refused or inactive step is the identity and
 uses no digit.
 
-**5.6 Depth.** The restriction `m <= 4` is needed. For `m >= 5` the ring
-`O/lambda^m` has characteristic 25. At `m = 5` an active B branch is not
+**5.6 Depth.** The restriction `m <= 4` is needed. The ring `O/lambda^m` has
+characteristic `5^ceil(m/4)`: 5 for `m <= 4`, 25 for `5 <= m <= 8`, 125 from
+`m = 9`. At `m = 5` an active B branch is not
 `F_5`-linear in digit coordinates, while admitted C pairs still are; from
 `m = 6` neither is. Products of tick maps still satisfy `P^20 = I` on
 `O/lambda^5`, but not in general on `O/lambda^6`. A readout that is additive
@@ -318,8 +353,11 @@ times any vector supported on the slots that are read, that these changes
 keep B inactive and do not alter the counter, and that the readout is onto
 all checkpoints at that counter. Then the class of any state under these
 changes contains preimages of all selector levels, which contradicts 6.2. So
-a class L factor in the full form needs B to fire, with a firing pattern that
-depends on the trace of the checkpoint.
+under these closure hypotheses on the prepared set a class L factor in the
+full form needs B to fire. Without them it does not: the playback
+construction of section 9 is a class L factor in the full form in which B
+never fires. The first version of this note stated the conclusion without the
+hypotheses; that was wrong.
 
 Both theorems concern the merging steps and common words across selector
 levels. On the recurrent sheets the selector is constant and neither applies.
@@ -385,36 +423,129 @@ This matches the recurring renewal obstacle of the finite H3 records; the
 scope of H3-SECOND-WORD-WRITE [C] says that its finite horizon "supplies no
 general renewal period". It is a failed search over a small design space, not a theorem.
 
-## 9. What remains, named exactly
+## 9. Playback: an unrestricted preparation satisfies the factor equation
+
+A review of the first version of this note found that the factor equation, as
+it was posed there, can be satisfied for every finite horizon and for the full
+form by a preparation that stores the future. The construction was
+reconstructed and checked here independently (`audit_playback.py`).
+
+**A delay line.** Put the same values in the rails `r0` and `r2` of one
+column and zero in `CLK` and `CORR`. Then `d = f = 0` at every site and B
+never fires. Give the rows of the column two alternating classes modulo `2O`,
+so that every vertical pair is refused, and one further row (the igniter)
+with the class of its neighbour. The exact values can be chosen row by row so
+that the single admitted contact moves one row per tick: after an admitted
+contact the row nearer to the read row takes the class of its next neighbour,
+and the row behind returns to a refused class. With `L` rows between the
+igniter and the read row, the contact that reaches the read row is first
+admitted at tick `L + 1`, and at no earlier tick does the read row change.
+The read row is row 0 or row 1 according to the parity of that tick.
+
+**A pair.** Take two such columns that agree modulo a high power of 2 and
+differ only in the residue modulo `lambda` of the row next to the read row.
+Their admission words are equal for the whole horizon (5.5), and the
+difference of digit 1 of the two read rows is zero before tick `L + 1`, equals
+a fixed nonzero multiple of the residue difference at tick `L + 1`, is linear
+in that difference, and afterwards follows a fixed sequence that depends only
+on `L` and on the layout. Reading the difference of the two read rows is a
+fixed linear read of depth two.
+
+**Playback.** Use one pair for each tick `1 <= t <= N` and each of the six
+checkpoint coordinates, on disjoint columns, and six static slots whose
+residues hold the initial checkpoint. Let the checkpoint readout be the fixed
+sum of the static residues and the pair reads. The contributions form a
+lower-triangular system in the residue differences: the pair of tick `t`
+contributes nothing before `t` and a free digit at `t`. So the residue
+differences can be chosen successively, and the readout plays back any
+prescribed sequence `y_0, ..., y_N` in `F_5^6`. A counter is read from the
+state in the same way, as two further read coordinates.
+
+**Consequence.** For each checkpoint `psi` let the prescribed sequence be the
+checkpoints of `U^k(0, psi)`. Then the prepared set `{x(psi)}`, the unchanged
+tick with stride one and the fixed class L readout of depth two satisfy
+`Pi(H^k x(psi)) = U^k(0, psi)` for `0 <= k <= N` and all 15625 checkpoints,
+merging included. The readout is fixed, does not depend on the data or on the
+counter, and B never fires. Everything is in the preparation: the state
+`x(psi)` stores the future checkpoints of `psi`. The same procedure plays back
+any other sequence, so the construction says nothing about `U`.
+
+`audit_playback.py` checks the delay lines for ticks 1 to 25 and the complete
+construction for `N = 5`: complete fields of 82 by 10 sites with 88 read
+slots, simulated directly for 20 checkpoints that include a merging pair, and
+all 15625 checkpoints through the measured response matrix. In this layout
+the torus is `16 N + 2` columns wide and about `N + 5` rows high, and the
+complete account grows like `N 4^N`, because the stored digits sit in high
+2-adic digits; no optimisation is claimed.
+
+This does not contradict section 6. In Theorem 6.1 the common residue
+matrices must have a product that returns to the identity within the horizon;
+here the word changes from tick to tick and the product does not return. In
+Theorem 6.2 the digit vectors of a common-word piece must fill an affine
+subspace; here the whole prepared set is one common-word piece, but its digit
+vectors are the graph of the map that sends a checkpoint to its future, which
+is not affine. The corollary needs a prepared set closed under changes of
+high 2-adic digits; this one is not.
+
+So the factor equation alone, with a free preparation, is not the question.
+The question is whether the H3 law computes the native transitions when the
+input enters only as the initial checkpoint and the rest of the preparation
+is common to all inputs.
+
+## 10. What remains, named exactly
+
+The preparation is now restricted. An *input window* is a declared set of
+slots; each window slot holds the value `e(psi_i)` of one checkpoint
+coordinate under one fixed alphabet `e: F_5 -> O`, in a declared number of
+copies. Everything else in the prepared state, including any prepared copy of
+clock bits, is common to all inputs. The readout is fixed, its checkpoint part
+does not depend on the counter, and the counter is read from the state.
+Playback is excluded, because outside the window nothing may depend on the
+input.
 
 ```text
-FIBRE-R   class L readout, recurrent form: three sheet maps realized by
-          clock-selected words, composably over N steps, without external
-          re-preparation
-CLOCK-R   a control inside the field that follows theta for N steps, with its
-          resource law; a prepared tape is a counted preparation
-MERGER-R  class L readout onto all checkpoints at counter zero, with words
-          that depend on the trace
-WIDER     readouts of exact values, 2-adic data or branch flags; depth m > 4;
-          infinite hosts
+RECURRENT  whole reachable sheet at a counter n_0 >= 3: affine bijections,
+           chosen by the clock, applied to the window data step after step
+MERGER     all checkpoints at counter zero: words that depend on the trace
+           of the window data
+CLOCK      the control that selects the words, common to all inputs; a
+           prepared tape of clock bits is a counted resource, an internal
+           counter would generate it
+WIDER      readouts of exact values, 2-adic data or branch flags; depth
+           m > 4; infinite hosts
 ```
+
+The pieces of sections 5 to 8 keep their meaning in the restricted question.
+The detectors of section 7 act on window data and are what MERGER would be
+built from; the residue maps are what RECURRENT would be built from; the
+missing renewal of section 8 is what stands in the way of repeating either.
+The two theorems of section 6 apply to restricted preparations whenever
+their hypotheses hold.
+
+Not tested here: whether delay lines whose appearing digit is a fixed
+multiple of a window residue, with timing common to all inputs, already give
+the recurrent form when several copies of each coordinate are admitted. If
+they do, the recurrent form is linear bookkeeping and the content of the
+question is MERGER and the internal clock.
 
 Falsifiers of this note: a registered claim that owns the bridge; an error in
 a cited registered statement as used here; a counterexample to Theorem 3.1 or
 3.2, to a statement of section 5, or to one of the two subclass theorems of
-section 6; a detector of section 7 that fails on its stated range; a
-renewable gate inside the stated design space would not falsify section 8,
-it would replace it.
+section 6; a detector of section 7 or the playback of section 9 failing on
+its stated range. A renewable gate inside the stated design space would not
+falsify section 8, it would replace it.
 
-## 10. Reproduction
+## 11. Reproduction
 
 ```sh
 python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_native.py
 python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_h3.py
+python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_playback.py
 ```
 
-Both use the Python standard library and exact integers, print PASS or FAIL
-lines and exit with the number of failures. `audit_native.py` covers sections
+All three use the Python standard library and exact integers, print PASS or
+FAIL lines and exit with the number of failures. `audit_playback.py` covers
+section 9. `audit_native.py` covers sections
 2 to 4 and the line lemma of section 6. `audit_h3.py` re-implements the H3
 tick from the Canon text, compares it with the executable kernel of
 `probes/P-H3-THIRD-CELL-1`, and covers 5.1, 5.2, 5.5, the equality detector
