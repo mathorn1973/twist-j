@@ -42,6 +42,18 @@ section 3 has a simpler form when the counter is read from the state, the
 word of the sum detector is described exactly, and the 2-adic statement 5.5
 now has a checked witness for the reciprocal contact.
 
+**Revision 5.** Two further reviews of revision 4 found errors, corrected
+here. The registered factor in the first row of the table of section 1 has
+as its source a clock-tagged cover of the walk, not the walk, and it has a
+second registered realization. The modulus in 5.4 was right only for depth
+at most four. The width of the playback layout in section 9 was stated for
+two counter digits only. The sentence of section 11 about depth three left
+out the hypotheses of section 10. The reviews also showed that the three
+conditions on a literal tape in section 11 are necessary conditions on the
+preparation and do not certify that the law reads the tape, and that the
+readout class has to be part of the judged condition. Section 11 now says
+so and leaves the definitions involved to the owner.
+
 ## Result
 
 1. **No owner, and four weaker relations.** No registered claim, gate or
@@ -93,6 +105,8 @@ now has a checked witness for the reciprocal contact.
 11. **What remains open** is control: a literal tape of clock bits read by a
     fixed mechanism, or a clock generated from a bounded seed; and the
     merging steps, where the contacts must depend on the input (section 11).
+    In each case the readout must stay in a class that cannot do the
+    computation itself.
 
 ## 0. Objects and conventions
 
@@ -128,7 +142,7 @@ relations between the native side and a contact object are these.
 
 | Relation | Where | Label at the source | What it is not |
 |---|---|---|---|
-| A coherent contact walk factors onto a native network | COHERENT-W-LOCAL-NATIVE-NETWORK [T] | registered | the source is the walk `W`, the target is `U_net` (cellwise `U` plus a chart coupling every third tick), not unchanged `U` |
+| A clock-tagged cover of a coherent contact walk factors onto a native network | COHERENT-W-LOCAL-NATIVE-NETWORK [T]; a second realization with retained phase is COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR [T] | registered | the source is the cover `U_tilde` on clock, static labels and integer amplitudes, which applies the raw integer operator every third tick; it is not the normalized walk `W`. The target is `U_net` (cellwise `U` plus a chart coupling every third tick), not unchanged `U` |
 | Native history feeds a supplied funded contact | FUNDED-CONTACT-INVOLUTION [T], U-CONTACT-SOURCE-NONINTERFERENCE [T] | registered | "These conclusions do not derive a native compilation"; a rational carrier, not `O`-valued H3 |
 | The native clock chooses the matching of a relative-contact ring | `probes/P-AUTONOMOUS-CONTACT-RING-1` | NON-CANONICAL, candidate | "It is not derived by an intertwining with all native coordinates"; the schedule differs from the H3 schedule |
 | One two-path contact operation acts inside the linear representation of actual `U` | `notes/C-J-TWO-PATH-NATIVE-BOUNDARY-N` | NON-CANONICAL, conditional candidate | the coherent code, source and readout are supplied; the direction is native hosts contact |
@@ -136,8 +150,9 @@ relations between the native side and a contact object are these.
 The supplied relative and reciprocal contacts are explicitly not native `U`
 (canon/CANON.md 14712-14713; registry scopes of the RELATIVE-CONTACT-* and
 RECIPROCAL-J-* rows). `canon/DEPENDENCIES.tsv` has no edge between any H3,
-RELATIVE-CONTACT or RECIPROCAL-J claim and any native-`U` claim. No source
-puts the H3 law and native `U` in one statement.
+RELATIVE-CONTACT or RECIPROCAL-J claim and any native-`U` claim. No
+registered claim, gate or frontier entry states a relation between the
+dynamics of the H3 law and of native `U`, or owns the question.
 
 Three notions of "one dynamics" are therefore on the table and should not be
 confused:
@@ -311,8 +326,9 @@ when the difference is in `2O`: a condition on the 2-adic side only. A B
 branch fires on an exact equality, `h(f) = T h(d)` or `h(d) = T h(f)`. Its
 shadow modulo `lambda` is `f_0^2 + d_0^2 = 0`, that is `f_0 = 2 d_0` or
 `f_0 = 3 d_0`: nine of the 25 residue pairs. But no residue class decides a
-resonance: for a resonant pair `(d, f)`, a modulus `M = 2^a 5` and a nonzero
-`u` in `O`, the element `h(f + kMu) - T h(d) = k (M tr(f conj u) + k M^2
+resonance: for a resonant pair `(d, f)`, a modulus `M = 2^a 5^c` with
+`4c >= m` (so that `M` lies in `2^a lambda^m O`; `c = 1` serves every
+`m <= 4`) and a nonzero `u` in `O`, the element `h(f + kMu) - T h(d) = k (M tr(f conj u) + k M^2
 h(u))` vanishes for at most two integers `k`, and likewise for the condition
 of the other branch. So every class modulo
 `2^a lambda^m` that contains a resonant pair also contains non-resonant
@@ -519,10 +535,13 @@ any other sequence, so the construction says nothing about `U`.
 `audit_playback.py` checks the delay lines for ticks 1 to 25 and the complete
 construction for `N = 5`: complete fields of 82 by 10 sites with 88 read
 slots, simulated directly for 20 checkpoints that include a merging pair, and
-all 15625 checkpoints through the measured response matrix. In this layout
-the torus is `16 N + 2` columns wide and about `N + 5` rows high, and the
-complete account grows like `N 4^N`, because the stored digits sit in high
-2-adic digits; no optimisation is claimed.
+all 15625 checkpoints through the measured response matrix. In this layout,
+with `d` counter digits, the torus is `2 (6 + d) N + 2` columns wide and
+about `N + 5` rows high: `16 N + 2` columns for the two digits of the audited
+case, and 452 columns at `N = 25`, which needs three digits. The stored
+digits sit in high 2-adic digits, so the complete account grows
+exponentially with the horizon, roughly like `4^N` for each pair of columns;
+no exact growth rate and no optimisation is claimed.
 
 This does not contradict section 6. In Theorem 6.1 the common residue
 matrices must have a product that returns to the identity within the horizon;
@@ -617,7 +636,8 @@ argument above; the audit covers short horizons.
 
 **What the construction is.** At every sample the dynamics switches stored
 copies of the input on or off, and each pair returns to its initial values
-after its block, so the register is renewed inside the law. But no step uses
+after its block (for the last block the return lies beyond the last sample),
+so the register is renewed inside the law. But no step uses
 the result of the step before. The program holds, for each sample, the bits
 of the composed map `W_k`, `t_k`, computed outside the law from the clock up
 to the horizon and stored in the initial values of the common columns. No
@@ -689,29 +709,47 @@ TAPE     recurrent form with a literal tape: the common preparation holds
 SEED     recurrent form with the clock generated from a bounded seed
 MERGER   full form at counter zero under the coordinate-wise register
          alphabet: contacts or branches that depend on the input
-WIDER    readouts of exact values, 2-adic data or branch flags; depth
-         m > 4; infinite hosts
+WIDER    readouts of 2-adic data or branch flags; depth m > 4; infinite
+         hosts
 ```
 
-A literal tape can be checked on a prepared field. Every value of the common
-preparation comes from a finite set fixed independently of the horizon; for
-one starting counter the fields for two horizons agree outside the added
-tape cells; and a change of the starting counter changes only the cells
-whose clock bits change. The compiled schedule of section 10 fails all
-three: its largest coefficients have 15, 25 and 35 binary digits for
-`N = 1, 2, 3`, and lengthening the horizon changes almost every value of
-the common columns.
+A readout of exact values is not among the targets: it can decode the input
+and a time stamp from the register and apply the update itself.
+
+Three conditions on a prepared field are necessary for a literal tape.
+Every value of the common preparation comes from a finite set fixed
+independently of the horizon; for one starting counter the fields for two
+horizons agree outside the added tape cells; and a change of the starting
+counter changes only the cells whose clock bits change. The compiled
+schedule of section 10 fails all three: its largest coefficients have 15, 25
+and 35 binary digits for `N = 1, 2, 3`, and lengthening the horizon changes
+almost every value of the common columns.
+
+The three conditions are not sufficient. They constrain the preparation, not
+what the law does with it. The positions of the tape cells can themselves
+carry a schedule computed from the clock while all three hold, and agreement
+on one prescribed clock word does not show that the written bits are used.
+A definition of the tape therefore also has to fix in advance where its
+cells lie, how tori of different sizes are compared and what the background
+is, and it needs a test of response on different clock words. These
+definitions are left to the owner.
 
 Before a formal gate is attached to any of them, three things have to be
 fixed in advance: the number of copies of a coordinate in the register, the
 depth of the read, and the definition of the resource (an exactly equal
 account for all inputs, or only a common bound). Section 10 shows that these
-choices matter: with exactly equal `Q` the recurrent form needs depth three.
+choices matter. Under its hypotheses (the relative contact alone, one word
+for all inputs, an alphabet applied coordinate by coordinate, a fixed affine
+read and exactly the same initial `Q`) depth two cannot suffice, and the
+audited construction reads three digits. The account also has to be named:
+in that construction `Q` and `Qh` are the same for all inputs, while `Qm`,
+which is linear in the symbols, is not.
 
 The readout class matters as much as the register. A class wide enough to
 decode the input and the tick from the exact content of the register would
 let the readout do the computation. Class L cannot: it sees finitely many
-digits through one affine map.
+digits through one affine map. The class therefore belongs in the judged
+condition itself, not among the choices that remain after it.
 
 What the earlier sections contribute to these targets: the detectors of
 section 7 are what MERGER would be built from; the pair of section 10 shows
