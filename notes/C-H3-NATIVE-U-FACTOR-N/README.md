@@ -19,7 +19,7 @@ acceptance is pending.
 posed there is satisfied, for every finite horizon and for the full form, by
 a preparation that stores the future checkpoints. That is correct and is now
 section 9; the open question was restated with a restricted preparation
-(now section 11). The review also found three errors, corrected here: the claim
+(now section 12). The review also found three errors, corrected here: the claim
 that only a factor of H3 onto `U` can exist (section 2), the characteristic of
 `O/lambda^m` for large `m` (5.6), and the unconditional last sentence of the
 corollary in section 6.
@@ -28,13 +28,13 @@ corollary in section 6.
 window and the read grow with the horizon. An exact test shows that the
 recurrent form is then satisfied by linear bookkeeping (section 9, last
 part). The checkpoint is now read from a register of fixed size (section
-11).
+12).
 
 **Revision 4.** A second review gave a positive construction for the
 recurrent form on a register of fixed size, provided the common preparation
 may contain a precomputed schedule of contacts. It was rebuilt and checked
 here (`audit_register.py`) and is now section 10. What remains open is stated
-in section 11: control from a literal tape of clock bits or from a bounded
+in section 12: control from a literal tape of clock bits or from a bounded
 seed, and the merging steps. Smaller corrections from both reviews: the
 counter of section 9 needs more digits for long horizons, the growing-window
 witness uses a weaker encoding than one fixed alphabet, the horizon bound of
@@ -47,12 +47,19 @@ here. The registered factor in the first row of the table of section 1 has
 as its source a clock-tagged cover of the walk, not the walk, and it has a
 second registered realization. The modulus in 5.4 was right only for depth
 at most four. The width of the playback layout in section 9 was stated for
-two counter digits only. The sentence of section 11 about depth three left
+two counter digits only. The sentence of section 12 about depth three left
 out the hypotheses of section 10. The reviews also showed that the three
-conditions on a literal tape in section 11 are necessary conditions on the
+conditions on a literal tape in section 12 are necessary conditions on the
 preparation and do not certify that the law reads the tape, and that the
-readout class has to be part of the judged condition. Section 11 now says
+readout class has to be part of the judged condition. Section 12 now says
 so and leaves the definitions involved to the owner.
+
+**Revision 6.** The two constructions behind the last two points of
+revision 5 are now described and audited here (section 11,
+`audit_reader.py`): a reader of exact values that computes the update
+itself, for the full form and with exactly equal `Q`; and a tape whose cells
+hold only literal clock bits while their positions carry the composed maps.
+The former sections 11 and 12 are now 12 and 13.
 
 ## Result
 
@@ -102,9 +109,18 @@ so and leaves the definitions involved to the owner.
     of contacts. The same pair of cells is used again and again, because
     five admitted contacts are the identity (section 10). This is a candidate
     positive result of the permissive recurrent question.
-11. **What remains open** is control: a literal tape of clock bits read by a
+11. **An unrestricted exact readout does the computation itself.** With a
+    register of 22 slots, stride 2 and exactly the same `Q` for all inputs,
+    the field keeps the input and marks time; one fixed reader of exact
+    values recovers both and applies `U`, merging included, for every finite
+    horizon (section 11). So the readout class is part of the question.
+12. **Conditions on a prepared tape do not certify a tape.** A preparation
+    can hold one literal clock bit per cell, with values from a fixed finite
+    set, nested in the horizon and local in the bits, while the positions of
+    its cells carry the composed maps (section 11).
+13. **What remains open** is control: a literal tape of clock bits read by a
     fixed mechanism, or a clock generated from a bounded seed; and the
-    merging steps, where the contacts must depend on the input (section 11).
+    merging steps, where the contacts must depend on the input (section 12).
     In each case the readout must stay in a class that cannot do the
     computation itself.
 
@@ -580,7 +596,7 @@ for every horizon.
 A second review gave a construction that meets the stricter demand of a fixed
 register for the recurrent form. It was rebuilt here from its description
 and checked (`audit_register.py`). It is a candidate positive result of a
-permissive question, not an answer to the question of section 11.
+permissive question, not an answer to the question of section 12.
 
 **The pair that can be used again.** An admitted contact fixes the centre of
 a pair and multiplies its difference by `rho`. Five admitted contacts of the
@@ -675,17 +691,115 @@ account grows exponentially with the horizon.
 `audit_register.py`, part D, checks the finite facts used by both
 statements.
 
-## 11. What remains, named exactly
+## 11. A computing reader, and a tape whose addresses carry the schedule
 
-Four permissive versions of the question are now decided and do not decide
+The reviews of revision 4 gave two further constructions. They were rebuilt
+here and checked (`audit_reader.py`). Like sections 9 and 10 they answer
+permissive versions of the question, and they show what its statement must
+not admit.
+
+**A computing reader.** Let the readout be an arbitrary exact function of the
+register. Then the field only has to keep the input and to mark time. Take a
+torus of 12 columns and `4N + 6` rows with matching bit 0 at the start, equal
+matter rails and zero radiation rails in every column, and stride 2. Then B
+never fires and the columns do not interact. The alphabet is `e(u) = j^u`.
+
+- Six *static* columns hold `e(psi_i)` in row 0 and zero elsewhere. A unit
+  next to zero is always refused, so these slots never change.
+- Five *clock* columns, one for each `v` in `F_5`, hold in rows `2i` and
+  `2i + 1` the values `A_i = a + 2 i^2` and `B_i = a + 2 (i + I)^2`, with
+  `a = e(v)` and `-N-1 <= i <= N+1`. An admitted contact maps a pair `(x, y)`
+  to `(c x + s y, s x + c y)` with `c = J/2` and `s = D/2`, `D = 1 - rho`.
+  Inserting the two profiles and `J I = 1` shows that on the line every
+  tested difference is even and that two ticks add exactly `D I` to every
+  row. On the torus the seam lies outside the backward cone of row 0 up to
+  tick `2N`, so row 0 holds `a + k D I` at tick `2k`, and `D I` is not zero.
+- At the start, row 0 of all five clock columns is overwritten by
+  `e(psi_1)`. In the column with `v = psi_1` this changes nothing.
+- The twelfth column is zero.
+
+The register is row 0 of the eleven non-empty columns in both matter rails:
+22 slots at the same places for every horizon, with twelve copies of the
+first coordinate and two of each other. Nothing else in the prepared state
+depends on the input. One fixed reader decodes `psi` from the static slots,
+selects a clock slot by `psi_1`, obtains `k` from its exact value and returns
+`(k, U^k(0, psi))`. It uses neither the horizon nor the index of the stride.
+The factor equation then holds for all 15625 checkpoints at counter zero,
+merging included, for every finite horizon. The initial `Q` and `Qh` are
+exactly the same for all inputs, because the symbols are units with `h = 1`;
+`Qm` is not. The values of the common preparation grow like `N^2` and the
+account like `N^5`.
+
+`audit_reader.py` checks the identity on the line; the clock and static
+columns under the complete tick for `N = 1, 2, 3, 5, 8, 12`; 36 complete
+fields simulated directly, with the merging inputs `0, e_1, e_2, e_1 + e_2`
+among them; all 15625 inputs for `N = 1, 2, 3` through columns that are
+shown not to interact; and the accounts. The statement for every horizon
+rests on the identity and the cone argument.
+
+What the construction is. The field computes nothing native: the same field
+serves any other rule in place of `U`, because the rule sits in the reader.
+It is not a solution in class L. Every register slot depends on one input
+coordinate at all times, so a class L read is a sum of functions of single
+coordinates, and by the merging statement of section 10 no such sum gives
+the first native step. A read of bounded depth also sees `k` only modulo a
+power of 5 fixed by the depth, because `D I` is divisible by `lambda`. The
+two reviews used different time stamps; the one audited here is the simpler.
+
+**A tape whose addresses carry the schedule.** The three conditions of
+section 12 on a prepared tape concern its values, its nesting in the horizon
+and its locality in the clock bits. Fix the starting counter 3 and six
+affinely independent checkpoints of its sheet. The images of the six fix an
+affine map of the sheet, and under all words of the two controls they take 20
+tables of images. Number the tables once. Let the tape cell of clock bit `i`
+sit in column `i`, in the row whose number is the table after `i + 1` steps
+of the clock from counter 3. Write the symbol 1 or 2 for the bit and zero
+everywhere else. Then every value lies in a set of three; lengthening the
+horizon adds one cell and changes no other; and for another starting counter
+the same cells are used and exactly those change whose bits change. All
+three conditions hold (`audit_reader.py`, part E, for horizons up to 64 and
+starting counters 3 to 59). Yet the rows of the cells spell out the composed
+maps `W_k, t_k` of section 4 for the declared counter: the schedule has moved
+into the geometry.
+
+No dynamics is given here that would bring those maps from the addresses
+into a register, and the demand for a mechanism that does not depend on the
+bits excludes such a placement by its meaning. The point is narrower: the
+three conditions do not detect it. A definition of the tape has to fix its
+geometry before any clock is looked at.
+
+**Agreement on one clock word is not a test of use.** For a finite list of
+horizons, the compiled program of section 10 for the longest of them, kept
+unchanged for the shorter ones, next to a literal tape in columns that
+nothing reads, agrees with the native checkpoints in every listed test at
+one starting counter, and would do so with the tape removed. The ban on
+stored programs excludes it; a finite test of appearance does not.
+
+Two native facts show what a test of response can use (`audit_reader.py`,
+part F). Counters 3 and 8 have the same sheet and the same previous clock
+bit but different current bits, and the checkpoint `(1,0,0,0,0,0)` must go
+to `(0,0,4,0,0,0)` at counter 3 and to `(1,1,3,4,1,1)` at counter 8; a field
+that ignores its tape cannot do both. Counters 3 and 5 have the same sheet
+and the same two clock bits, so at horizon 1 a preparation that may differ
+only in the cells of changed bits is the same for both, and one reader of
+absolute time cannot return both counters from it. A statement over several
+starting counters therefore has to say where the absolute counter comes
+from, or has to read elapsed time. A statement with one declared counter has
+no such conflict.
+
+## 12. What remains, named exactly
+
+Five permissive versions of the question are now decided and do not decide
 the question: a whole forward orbit on one torus (no, section 3); a free
 preparation (yes, by playback, section 9); a window and a read that grow
 with the horizon (yes for the recurrent form, by bookkeeping, section 9); a
 fixed register with a compiled schedule of contacts (yes for the recurrent
-form, section 10). In each positive case something outside the field law did
-the work: the preparation stored the answer, the readout stored the
-schedule, or the preparation stored the compiled program. In none of them
-does a step of the field use the result of the step before.
+form, section 10); an unrestricted exact readout (yes for the full form, by
+a computing reader, section 11). In each positive case something outside
+the field law did the work: the preparation stored the answer, the readout
+stored the schedule, the preparation stored the compiled program, or the
+readout did the computation. In none of them does a step of the field use
+the result of the step before.
 
 The setting that survives:
 
@@ -694,8 +808,9 @@ The setting that survives:
   of one checkpoint coordinate under one fixed alphabet `e: F_5 -> O`.
 - Everything else in the prepared state is common to all inputs.
 - The checkpoint readout is one fixed map of the content of the register,
-  the same at every tick and for every horizon. The counter is read from the
-  state.
+  the same at every tick and for every horizon, in a class that cannot do
+  the computation itself; this note works with class L. The counter is read
+  from the state.
 
 The open targets, in the order in which they would be attacked:
 
@@ -714,7 +829,7 @@ WIDER    readouts of 2-adic data or branch flags; depth m > 4; infinite
 ```
 
 A readout of exact values is not among the targets: it can decode the input
-and a time stamp from the register and apply the update itself.
+and a time stamp from the register and apply the update itself (section 11).
 
 Three conditions on a prepared field are necessary for a literal tape.
 Every value of the common preparation comes from a finite set fixed
@@ -728,7 +843,8 @@ almost every value of the common columns.
 The three conditions are not sufficient. They constrain the preparation, not
 what the law does with it. The positions of the tape cells can themselves
 carry a schedule computed from the clock while all three hold, and agreement
-on one prescribed clock word does not show that the written bits are used.
+on one prescribed clock word does not show that the written bits are used
+(section 11).
 A definition of the tape therefore also has to fix in advance where its
 cells lie, how tori of different sizes are compared and what the background
 is, and it needs a test of response on different clock words. These
@@ -761,24 +877,26 @@ hypotheses hold.
 Falsifiers of this note: a registered claim that owns the bridge; an error in
 a cited registered statement as used here; a counterexample to Theorem 3.1 or
 3.2, to a statement of section 5, or to one of the two subclass theorems of
-section 6; a detector of section 7 or a construction of section 9 or 10
+section 6; a detector of section 7 or a construction of section 9, 10 or 11
 failing on its stated range. A renewable gate for the reciprocal contact
 inside the stated design space would not falsify section 8, it would replace
 it.
 
-## 12. Reproduction
+## 13. Reproduction
 
 ```sh
 python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_native.py
 python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_h3.py
 python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_playback.py
 python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_register.py
+python3 -B notes/C-H3-NATIVE-U-FACTOR-N/audit_reader.py
 ```
 
-All four use the Python standard library and exact integers, print PASS or
+All five use the Python standard library and exact integers, print PASS or
 FAIL lines and exit with the number of failures. `audit_playback.py` covers
 section 9, including the windowed recurrent form. `audit_register.py` covers
-section 10 and takes about half a minute. `audit_native.py` covers sections
+section 10 and takes about half a minute. `audit_reader.py` covers section
+11. `audit_native.py` covers sections
 2 to 4 and the line lemma of section 6. `audit_h3.py` re-implements the H3
 tick from the Canon text, compares it with the executable kernel of
 `probes/P-H3-THIRD-CELL-1`, and covers 5.1, 5.2, 5.5, the equality detector
