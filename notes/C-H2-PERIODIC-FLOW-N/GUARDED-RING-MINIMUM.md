@@ -95,8 +95,11 @@ a periody, přesného svědka a řádek `GUARDED FOUR RING MINIMUM PASS`.
 
 Algebraický limit koeficientů je obecný důkaz. Hodnoty výčtu, rozklady
 oběhů a nulové proudy mají zde stav **candidate-C**, s výslovným
-přiznáním předchozí znalosti výsledku a jednoho místního běhového prostředí.
-Nejde o externí vědeckou oponenturu, dvouarchitekturní veřejnou zkoušku
+přiznáním předchozí znalosti výsledku. Původní místní běh byl následně
+zopakován ze zveřejněného commitu na aarch64; všechny výstupy se přesně
+shodovaly. Přesné zdroje a záznamy uvádí
+[záznam pokračování](VERIFICATION-CONTINUATION.md). Nejde o externí
+vědeckou oponenturu, předregistrovanou dvouarchitekturní veřejnou zkoušku
 ani povýšení do Kánonu.
 
 Poslední měřený běh: Linux, x86_64, CPython 3.12.16; čas 2 908 ms,

@@ -98,3 +98,30 @@ na x86_64 i aarch64 a prošla jeho souhrnná kontrola. **Tyto úlohy CI
 nespouštějí zdejší ověřovače poznámky.** Nelze je proto vydávat za
 vědecký přepočet této práce. Výše popsaný přepočet aarch64 byl zvláštní
 skutečný běh; není formální dvouarchitekturní veřejnou bránou.
+
+## Zveřejněné pokračování a skutečné opakování na aarch64
+
+Úplný obsah pokračování byl zveřejněn jako commit
+`a70faa0f3940f29d8cf4b1cc3388fc69efa5d352`. Všech jeho 36 souborů bylo
+znovu načteno z GitHubu a porovnáno s připraveným obsahem i s otisky
+Git blob. Nevycházelo se pouze ze zprávy, že odeslání větve uspělo.
+
+Na čistém zveřejněném commitu se poté skutečně spustil
+`python3 -B verify_continuation.py` na Linuxu aarch64 s CPythonem 3.11.2.
+Všech pět programů znovu prošlo, návratový kód byl 0, stderr prázdný
+a všechny jejich výstupy souhlasily byte za bytem. Pracovní strom zůstal
+čistý. Souhrnný stdout měl 641 bytů a SHA-256
+`9e15ebc388169d65360d1bbd20179c84c0bdf70bffea3a42e8a808b3af722af2`.
+Před během souhlasily také všechny soubory s tamním SHA256SUMS, jehož
+otisk byl `5168c655b5e6086ab14f708acb45978da3b855cb6b073da6c376d7c9156d9720`.
+
+Oba skutečné záznamy aarch64 jsou v replays_aarch64.json. Původní čtyři
+matematické programy se v pokračování nezměnily. Celkem tedy máme pro
+všech devět programů shodné přesné výstupy na x86_64 a aarch64, s výše
+uvedenými zdrojovými commity. Následující commit přidává tento záznam;
+matematické zdroje, jejich vstupy a očekávané výstupy nemění.
+
+Toto je **neformální opakování přesného výpočtu na dvou architekturách**.
+Nevytváří zpětně předregistraci, formální veřejnou bránu ani nezávislé
+fyzikální měření. Také konečný rozšířený výčet minima zůstává označen
+candidate-C.
