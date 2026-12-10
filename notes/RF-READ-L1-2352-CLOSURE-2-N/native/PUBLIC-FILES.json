@@ -1,0 +1,46 @@
+{
+  "CANDIDATE-FREEZE.json": {
+    "bytes": 417,
+    "sha256": "e6ef4372ed3a2138b158e1c10caab12c2c1f2c228b05d7188335c1ea4037071d"
+  },
+  "CORRECTION.md": {
+    "bytes": 1011,
+    "sha256": "8b22ca64561c5054b79afa1916c5be4f40564c539393d0132b531b91ffe69ed3"
+  },
+  "PREPARED-RECEIVER.md": {
+    "bytes": 17420,
+    "sha256": "c430b6d35f81385973802a0e68097e58444833ea12e6ec8692afc7cb00136e65"
+  },
+  "first-audit/CANDIDATE-FREEZE.json": {
+    "bytes": 392,
+    "sha256": "027ef587b986c50645e618d39ecbf9fd64f510987698ee0115efe824f74e817e"
+  },
+  "first-audit/RESULT.md": {
+    "bytes": 1640,
+    "sha256": "dfc0353b04c7671e1d5cc9b4169cff1e892936bd1b28f7de3b8768c1f03beed2"
+  },
+  "first-audit/verify_prepared_receiver.py": {
+    "bytes": 6320,
+    "sha256": "4f68c125bf2f6abccd7eb092511061ee3f5da7ad11ce2a4ffe2dc505e4eba8a2"
+  },
+  "native_h3_integer.py": {
+    "bytes": 3908,
+    "sha256": "2fcbdc722aed5e9ec40e241c65a484b412fe6c07e5f3add826fa0fcd633284dc"
+  },
+  "prepared-results.json": {
+    "bytes": 1261114,
+    "sha256": "8ae1b815dcc42c5b9ecf4cde367a5aff3f20f4fb23991da923943b342e32580a"
+  },
+  "reduced-results.json": {
+    "bytes": 23723,
+    "sha256": "be90f89986caf74ef8fae8ad4c88c7e69db40a136b6c7a66653596222596014d"
+  },
+  "verify_prepared_receiver.py": {
+    "bytes": 6494,
+    "sha256": "3a0ac397df0c890747b41ec87745d1b173c74ce4ae7267aa1d46deaf1f2551c8"
+  },
+  "verify_reduced_return.py": {
+    "bytes": 5403,
+    "sha256": "58c12bc766ec0bc8a18e4ff0a33fcedbb15886fa90d471fe3d680544a1f2bb23"
+  }
+}

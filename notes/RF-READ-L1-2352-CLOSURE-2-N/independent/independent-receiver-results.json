@@ -1,0 +1,1097 @@
+{
+  "all_intermediate_accounts": true,
+  "cached_cells": 712,
+  "cached_pairs": 726,
+  "coordinates": "five integral trace coordinates in rho basis",
+  "full_tick_inverse_blank_inputs": 9360,
+  "input_count": 750,
+  "inputs": [
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        120,
+        240,
+        -300,
+        -300,
+        240
+      ],
+      "Q": 112,
+      "blank_record_trace": 7,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 0,
+      "memory_shift": [
+        4,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        -120,
+        -240,
+        300,
+        300,
+        -240
+      ],
+      "Q": 112,
+      "blank_record_trace": 2,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 0,
+      "memory_shift": [
+        0,
+        4
+      ],
+      "p": 1,
+      "row0_currents": [
+        -60,
+        -60,
+        -60,
+        -60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        -120,
+        -240,
+        300,
+        300,
+        -240
+      ],
+      "Q": 112,
+      "blank_record_trace": 2,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 1,
+      "memory_shift": [
+        0,
+        4
+      ],
+      "p": 0,
+      "row0_currents": [
+        -60,
+        -60,
+        -60,
+        -60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        120,
+        240,
+        -300,
+        -300,
+        240
+      ],
+      "Q": 112,
+      "blank_record_trace": 7,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 1,
+      "memory_shift": [
+        4,
+        0
+      ],
+      "p": 1,
+      "row0_currents": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        120,
+        240,
+        -300,
+        -300,
+        240
+      ],
+      "Q": 112,
+      "blank_record_trace": 7,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 2,
+      "memory_shift": [
+        4,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        -120,
+        -240,
+        300,
+        300,
+        -240
+      ],
+      "Q": 112,
+      "blank_record_trace": 2,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 2,
+      "memory_shift": [
+        0,
+        4
+      ],
+      "p": 1,
+      "row0_currents": [
+        -60,
+        -60,
+        -60,
+        -60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        -120,
+        -240,
+        300,
+        300,
+        -240
+      ],
+      "Q": 112,
+      "blank_record_trace": 2,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 3,
+      "memory_shift": [
+        0,
+        4
+      ],
+      "p": 0,
+      "row0_currents": [
+        -60,
+        -60,
+        -60,
+        -60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        120,
+        240,
+        -300,
+        -300,
+        240
+      ],
+      "Q": 112,
+      "blank_record_trace": 7,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 3,
+      "memory_shift": [
+        4,
+        0
+      ],
+      "p": 1,
+      "row0_currents": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        120,
+        240,
+        -300,
+        -300,
+        240
+      ],
+      "Q": 112,
+      "blank_record_trace": 7,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 4,
+      "memory_shift": [
+        4,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2208,
+        144,
+        144
+      ],
+      "H_current_five_trace": [
+        -120,
+        -240,
+        300,
+        300,
+        -240
+      ],
+      "Q": 112,
+      "blank_record_trace": 2,
+      "family": "1",
+      "first_full_return_within_312": 130,
+      "k": 4,
+      "memory_shift": [
+        0,
+        4
+      ],
+      "p": 1,
+      "row0_currents": [
+        -60,
+        -60,
+        -60,
+        -60
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -130,
+        390,
+        -325,
+        -325,
+        390
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "J2",
+      "first_full_return_within_312": 120,
+      "k": 0,
+      "memory_shift": [
+        0,
+        1
+      ],
+      "p": 0,
+      "row0_currents": [
+        -65,
+        -65,
+        -65,
+        -65
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        260,
+        -130,
+        0,
+        0,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "J2",
+      "first_full_return_within_312": 12,
+      "k": 0,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 1,
+      "row0_currents": [
+        130,
+        130,
+        130,
+        130
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        260,
+        -130,
+        0,
+        0,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "J2",
+      "first_full_return_within_312": 12,
+      "k": 1,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        130,
+        130,
+        130,
+        130
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -130,
+        390,
+        -325,
+        -325,
+        390
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "J2",
+      "first_full_return_within_312": 120,
+      "k": 1,
+      "memory_shift": [
+        0,
+        1
+      ],
+      "p": 1,
+      "row0_currents": [
+        -65,
+        -65,
+        -65,
+        -65
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        260,
+        -130,
+        0,
+        0,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "J2",
+      "first_full_return_within_312": 12,
+      "k": 2,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        130,
+        130,
+        130,
+        130
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -130,
+        390,
+        -325,
+        -325,
+        390
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "J2",
+      "first_full_return_within_312": 120,
+      "k": 2,
+      "memory_shift": [
+        0,
+        1
+      ],
+      "p": 1,
+      "row0_currents": [
+        -65,
+        -65,
+        -65,
+        -65
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        260,
+        -130,
+        0,
+        0,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "J2",
+      "first_full_return_within_312": 12,
+      "k": 3,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        130,
+        130,
+        130,
+        130
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -130,
+        390,
+        -325,
+        -325,
+        390
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "J2",
+      "first_full_return_within_312": 120,
+      "k": 3,
+      "memory_shift": [
+        0,
+        1
+      ],
+      "p": 1,
+      "row0_currents": [
+        -65,
+        -65,
+        -65,
+        -65
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -130,
+        390,
+        -325,
+        -325,
+        390
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "J2",
+      "first_full_return_within_312": 120,
+      "k": 4,
+      "memory_shift": [
+        0,
+        1
+      ],
+      "p": 0,
+      "row0_currents": [
+        -65,
+        -65,
+        -65,
+        -65
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        260,
+        -130,
+        0,
+        0,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "J2",
+      "first_full_return_within_312": 12,
+      "k": 4,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 1,
+      "row0_currents": [
+        130,
+        130,
+        130,
+        130
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        780,
+        -390,
+        0,
+        0,
+        -390
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "I2",
+      "first_full_return_within_312": 12,
+      "k": 0,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        390,
+        390,
+        390,
+        390
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -390,
+        -130,
+        325,
+        325,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "I2",
+      "first_full_return_within_312": 120,
+      "k": 0,
+      "memory_shift": [
+        1,
+        0
+      ],
+      "p": 1,
+      "row0_currents": [
+        -195,
+        -195,
+        -195,
+        -195
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        780,
+        -390,
+        0,
+        0,
+        -390
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "I2",
+      "first_full_return_within_312": 12,
+      "k": 1,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        390,
+        390,
+        390,
+        390
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -390,
+        -130,
+        325,
+        325,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "I2",
+      "first_full_return_within_312": 120,
+      "k": 1,
+      "memory_shift": [
+        1,
+        0
+      ],
+      "p": 1,
+      "row0_currents": [
+        -195,
+        -195,
+        -195,
+        -195
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -390,
+        -130,
+        325,
+        325,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "I2",
+      "first_full_return_within_312": 120,
+      "k": 2,
+      "memory_shift": [
+        1,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        -195,
+        -195,
+        -195,
+        -195
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        780,
+        -390,
+        0,
+        0,
+        -390
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "I2",
+      "first_full_return_within_312": 12,
+      "k": 2,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 1,
+      "row0_currents": [
+        390,
+        390,
+        390,
+        390
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        780,
+        -390,
+        0,
+        0,
+        -390
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "I2",
+      "first_full_return_within_312": 12,
+      "k": 3,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        390,
+        390,
+        390,
+        390
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -390,
+        -130,
+        325,
+        325,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "I2",
+      "first_full_return_within_312": 120,
+      "k": 3,
+      "memory_shift": [
+        1,
+        0
+      ],
+      "p": 1,
+      "row0_currents": [
+        -195,
+        -195,
+        -195,
+        -195
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        780,
+        -390,
+        0,
+        0,
+        -390
+      ],
+      "Q": 202,
+      "blank_record_trace": 7,
+      "family": "I2",
+      "first_full_return_within_312": 12,
+      "k": 4,
+      "memory_shift": [
+        0,
+        0
+      ],
+      "p": 0,
+      "row0_currents": [
+        390,
+        390,
+        390,
+        390
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "B_counts": [
+        2288,
+        104,
+        104
+      ],
+      "H_current_five_trace": [
+        -390,
+        -130,
+        325,
+        325,
+        -130
+      ],
+      "Q": 202,
+      "blank_record_trace": 2,
+      "family": "I2",
+      "first_full_return_within_312": 120,
+      "k": 4,
+      "memory_shift": [
+        1,
+        0
+      ],
+      "p": 1,
+      "row0_currents": [
+        -195,
+        -195,
+        -195,
+        -195
+      ],
+      "row1_currents": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "native_ticks": 234000,
+  "native_time": 312,
+  "primitive_inverses": true,
+  "scope": "NON-CANONICAL prepared F312 receiver; not autonomous extraction from the unchanged old source",
+  "status": "PASS",
+  "summary_sha256": "6c6c060c46f7c3a23e5c0e345a3c7e95314c131e971940d73293690d55df4fb2",
+  "word_count": 32
+}

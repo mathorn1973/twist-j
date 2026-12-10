@@ -1,0 +1,93 @@
+{
+  "status": "NON-CANONICAL / local result-exposed verification; RF-READ-L1 OPEN",
+  "date": "2026-12-10",
+  "parent_commit": "b93af33dd7dc2f204f8b0972ecbcd643fefae910",
+  "platform": {
+    "os": "Linux",
+    "architecture": "x86_64",
+    "python": "3.12.16"
+  },
+  "command": "python3 -B verify_all.py --search",
+  "returncode": 0,
+  "stderr_empty": true,
+  "exact_byte_replays": [
+    {
+      "kind": "REPLAY",
+      "status": "PASS",
+      "entry": "native/verify_prepared_receiver.py",
+      "output_sha256": "8ae1b815dcc42c5b9ecf4cde367a5aff3f20f4fb23991da923943b342e32580a"
+    },
+    {
+      "kind": "REPLAY",
+      "status": "PASS",
+      "entry": "native/verify_reduced_return.py",
+      "output_sha256": "be90f89986caf74ef8fae8ad4c88c7e69db40a136b6c7a66653596222596014d"
+    },
+    {
+      "kind": "REPLAY",
+      "status": "PASS",
+      "entry": "independent/independent_receiver.py",
+      "output_sha256": "29ec2e48f2c26aa28800d61246df3dbb078a52ed16d4aedf56f686a2dc6c3032"
+    },
+    {
+      "kind": "REPLAY",
+      "status": "PASS",
+      "entry": "independent/compare_receiver.py",
+      "output_sha256": "9d19aff0d4a7e02c41bd3d8d9c2d945055b464bf93872035bf9dfa1593ec2593"
+    },
+    {
+      "kind": "REPLAY",
+      "status": "PASS",
+      "entry": "obstruction/verify_obstruction2.py",
+      "output_sha256": "007fda556e9b3f469c35836da5702516b4577c3ff0093a2bd62b36043aaeadb6"
+    },
+    {
+      "kind": "REPLAY",
+      "status": "PASS",
+      "entry": "control/verify_control.py",
+      "output_sha256": "d8cb823805937cd3500c3ee27cdf822fac9c8cb251eb4884de20ebe9d7a3a451"
+    },
+    {
+      "kind": "REPLAY",
+      "status": "PASS",
+      "entry": "control/scan_receiver.py",
+      "output_sha256": "7653d377d7359ffcb66a37f349303adb0d7594c153e1a0a3eff4ccd01c5c20b2"
+    },
+    {
+      "kind": "REPLAY",
+      "status": "PASS",
+      "entry": "control/verify_initial_bit.py",
+      "output_sha256": "a5bb42dae1e217df94399525e007c1e5e321c98cf32a9b83d21ceefc3785e0aa"
+    },
+    {
+      "kind": "REPLAY",
+      "status": "PASS",
+      "entry": "control/verify_initial_bit_return.py",
+      "output_sha256": "b8bc486cb005febcb065ec898fd0f2e07213d3e4e103b976ac6245e83a8d0d78"
+    },
+    {
+      "kind": "SEARCH",
+      "status": "PASS",
+      "entry": "vertical-search-all.json",
+      "output_sha256": "b9b8e5509859c8c55e04d68a55a6be4a9e3f3fe7b90a0b36b7bfb8762c9a8662"
+    },
+    {
+      "kind": "SEARCH",
+      "status": "PASS",
+      "entry": "active-receiver-search.json",
+      "output_sha256": "452d1d6bd279ae225ee29073b8e3e00dfa5b33bb58bfc40697c3ef86df004aa2"
+    }
+  ],
+  "repository_checks": {
+    "policy": "PASS",
+    "canon": "PASS v119 claims=650",
+    "ledger": "PASS claims=650 items=715 dependencies=1270 evidence=650 history=1201 gates=28 programs=7",
+    "gate_contract": "PASS gates=28",
+    "unit_tests": {
+      "result": "OK",
+      "tests": 253,
+      "exit_code": 0
+    }
+  },
+  "scope": "Two separately written arithmetic implementations and proof review in one session; no external or two-architecture scientific acceptance. Final document clarifications do not change executable files or expected results."
+}

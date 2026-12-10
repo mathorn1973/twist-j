@@ -1,0 +1,19 @@
+{
+  "all_intermediate_transcripts_cross_compared": false,
+  "compared": [
+    "all memory shifts",
+    "all Q accounts",
+    "all four scalar currents",
+    "all four Hermitian currents after exact basis conversion",
+    "B branch counts",
+    "least complete periods",
+    "direction classification"
+  ],
+  "compared_cases": 750,
+  "primary_native_ticks": 234000,
+  "primary_result_sha256": "8ae1b815dcc42c5b9ecf4cde367a5aff3f20f4fb23991da923943b342e32580a",
+  "scope": "Each engine separately audited native ticks, full target states, accounts and inverses. This post-completion script compares stored summaries; it does not rerun or compare every trajectory byte.",
+  "second_native_ticks": 234000,
+  "second_result_sha256": "29ec2e48f2c26aa28800d61246df3dbb078a52ed16d4aedf56f686a2dc6c3032",
+  "status": "PASS"
+}

@@ -1,0 +1,2155 @@
+{
+  "alphabet": "roots",
+  "candidate_count": 100,
+  "clean_witnesses": [],
+  "horizon": 420,
+  "interesting": [
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 306
+    },
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 220
+    },
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 380
+    },
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 220
+    },
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 380
+    },
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 6,
+      "ticks": 1404
+    },
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 5,
+      "ticks": 910
+    },
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 220
+    },
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 4,
+      "ticks": 760
+    },
+    {
+      "a": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 220
+    },
+    {
+      "a": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 698
+    },
+    {
+      "a": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 548
+    },
+    {
+      "a": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 548
+    },
+    {
+      "a": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 548
+    },
+    {
+      "a": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 548
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 380
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 11,
+      "ticks": 1160
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 9,
+      "ticks": 1062
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 11,
+      "ticks": 1160
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 4,
+      "ticks": 760
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 866
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 5,
+      "ticks": 910
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 11,
+      "ticks": 1160
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 7,
+      "ticks": 1370
+    },
+    {
+      "a": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 11,
+      "ticks": 1160
+    },
+    {
+      "a": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 380
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 6,
+      "ticks": 660
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 6,
+      "ticks": 1140
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 6,
+      "ticks": 660
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 4,
+      "ticks": 456
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 866
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 5,
+      "ticks": 910
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 6,
+      "ticks": 660
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 6,
+      "ticks": 1140
+    },
+    {
+      "a": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 6,
+      "ticks": 660
+    },
+    {
+      "a": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 548
+    },
+    {
+      "a": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 548
+    },
+    {
+      "a": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 548
+    },
+    {
+      "a": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 946
+    },
+    {
+      "a": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 548
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 610
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 370
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 610
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 370
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 610
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 468
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 228
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 370
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 610
+    },
+    {
+      "a": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 370
+    },
+    {
+      "a": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 610
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 7,
+      "ticks": 810
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 7,
+      "ticks": 1370
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 7,
+      "ticks": 810
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 4,
+      "ticks": 760
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 2,
+      "ticks": 468
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 3,
+      "ticks": 610
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 7,
+      "ticks": 810
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 5,
+      "ticks": 606
+    },
+    {
+      "a": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [],
+      "tested_inputs": 7,
+      "ticks": 810
+    },
+    {
+      "a": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        0,
+        -1,
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        1,
+        -1,
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        2,
+        -1,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        3,
+        -1,
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "a": [
+        "one",
+        4,
+        1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "b": [
+        "one",
+        4,
+        -1,
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "changed": true,
+      "common": [
+        300
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    }
+  ],
+  "status": "NON-CANONICAL bounded search",
+  "tested_ticks": 88240
+}

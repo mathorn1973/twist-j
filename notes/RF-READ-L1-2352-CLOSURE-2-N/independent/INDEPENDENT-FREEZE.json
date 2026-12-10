@@ -1,0 +1,13 @@
+{
+  "files": {
+    "independent-receiver-results.json": {
+      "bytes": 16792,
+      "sha256": "29ec2e48f2c26aa28800d61246df3dbb078a52ed16d4aedf56f686a2dc6c3032"
+    },
+    "independent_receiver.py": {
+      "bytes": 7374,
+      "sha256": "66c0d75ae2ff8309f153088817dfa014c4a8b8d150dc5e0310ae29e9199a47c1"
+    }
+  },
+  "scope": "Written from the mathematical preparation before reading the primary verifier; expected theorem shared. Five trace coordinates; 750 actual trajectories completed before comparison. Informal result-exposed research, not a public preregistration."
+}

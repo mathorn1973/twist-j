@@ -1,0 +1,13 @@
+{
+  "files": {
+    "native_h3_integer.py": {
+      "bytes": 3908,
+      "sha256": "2fcbdc722aed5e9ec40e241c65a484b412fe6c07e5f3add826fa0fcd633284dc"
+    },
+    "verify_prepared_receiver.py": {
+      "bytes": 6320,
+      "sha256": "4f68c125bf2f6abccd7eb092511061ee3f5da7ad11ce2a4ffe2dc505e4eba8a2"
+    }
+  },
+  "status": "result-exposed exploratory candidate before its full 750-case audit"
+}

@@ -1,0 +1,7199 @@
+{
+  "candidates": 900,
+  "disjoint_records": [],
+  "horizon": 1560,
+  "source_returns": [
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 6450,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 6450,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7800,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 4200,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 6900,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 6900,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7350,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7350,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7800,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 4200,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 4200,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7800,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7350,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7350,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 6900,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7350,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 4200,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7350,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 8250,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 8250,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 6900,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7350,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 4200,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 7350,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 6900,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        252,
+        504,
+        756,
+        1008,
+        1260,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        -1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2460,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "one",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        3,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "J",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        0,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        1,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        2,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "one",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "one",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "one",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        0,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        1,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        924
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 980,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "J",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        0,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        1,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        2,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        3,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    },
+    {
+      "changed": true,
+      "common": [
+        300,
+        600,
+        900,
+        1200,
+        1500
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        -1
+      ],
+      "tested_inputs": 30,
+      "ticks": 2700,
+      "witnesses": []
+    },
+    {
+      "changed": false,
+      "common": [
+        84,
+        168,
+        252,
+        336,
+        420,
+        504,
+        588,
+        672,
+        756,
+        840,
+        924,
+        1008,
+        1092,
+        1176,
+        1260,
+        1344,
+        1428,
+        1512
+      ],
+      "material": [
+        "I",
+        4,
+        1
+      ],
+      "reference": [
+        "I",
+        4,
+        1
+      ],
+      "tested_inputs": 30,
+      "ticks": 380,
+      "witnesses": []
+    }
+  ],
+  "status": "NON-CANONICAL bounded search",
+  "ticks": 2659894
+}
