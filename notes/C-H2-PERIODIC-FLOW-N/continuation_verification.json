@@ -1,0 +1,57 @@
+{
+  "status": "NON-CANONICAL exposed exact audit; no formal public probe",
+  "date": "2026-12-10",
+  "system": "Linux",
+  "architecture": "x86_64",
+  "python": "3.12.16",
+  "source_sha256": {
+    "exact_model.py": "781abcf57a5991b37a731a2b15fadcd659f31ae5bd6e282c212603dd0efef2f4",
+    "verify_c_ring.py": "f6cfd3a15b29af492c0182283858474a3084f3664fcbfec4d10c9c0e4fb810c8",
+    "verify_current_bridge.py": "2eab0dc632b1d280a70018810ddd99adc9fecf87961cc055a3c49cb97fb70522",
+    "verify_guarded_ring_minimum.py": "33e4075c285be68890dd17457f93ea556df4d2e0cfc62e9c85948fd7107173cb",
+    "verify_local_energy_obstruction.py": "da060d9d4bebc87ffbc395a15b2a5b09881372d35150edabeeb662d9ba81da64",
+    "verify_six_ring_witnesses.py": "8e5e54fd04d62f3f8546bc453dff8dcaf2fef6a73bf1f9955a55e3c99afda08f"
+  },
+  "runs": [
+    {
+      "program": "verify_current_bridge.py",
+      "output": "current_bridge_results.json",
+      "returncode": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 17930,
+      "stdout_sha256": "d3322a83e229b42d69a9abdbb920e5e0c86259fd1ce29bdeadc708135b80c5ed"
+    },
+    {
+      "program": "verify_local_energy_obstruction.py",
+      "output": "local_energy_obstruction_result.txt",
+      "returncode": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 906,
+      "stdout_sha256": "8adfda7ce6dbed54ef8d16dc31c643405038b2f27767216b13ec386937c7d052"
+    },
+    {
+      "program": "verify_c_ring.py",
+      "output": "native_ring_result.txt",
+      "returncode": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 2202,
+      "stdout_sha256": "0c5474b0040b0c315aed3b2839051aea98d4bdd3aa02e554d773a4ca6835500a"
+    },
+    {
+      "program": "verify_six_ring_witnesses.py",
+      "output": "six_ring_witnesses_result.txt",
+      "returncode": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 917,
+      "stdout_sha256": "aec553568533a027a5d5a59cf224592e57789f7e15da69d27b55e6770d71bf60"
+    },
+    {
+      "program": "verify_guarded_ring_minimum.py",
+      "output": "guarded_ring_minimum_result.txt",
+      "returncode": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 1528,
+      "stdout_sha256": "aba410c0a1fcbbb3bb7275eb68af2e3806799a2720686145e8ddc6ed37632d99"
+    }
+  ]
+}
