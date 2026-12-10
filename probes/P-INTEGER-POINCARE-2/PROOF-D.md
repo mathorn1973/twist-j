@@ -37,7 +37,7 @@ parts and 25 translations. Two independent implementations give
 |---|---:|---:|---:|---:|
 | Number | 1 | 51 | 24 | 24 |
 
-For `[x,y]=xyx^-1y^-1`, acting from the right,
+For `[x,y]=xyx^-1y^-1`, with the rightmost map applied first,
 
 ```
 [d,e] = T_(q=3,r=0)
@@ -45,7 +45,7 @@ For `[x,y]=xyx^-1y^-1`, acting from the right,
 [b,e] = T_(q=1,r=3).
 ```
 
-These are real noncommutative memory controls in the stated native affine
+These are exact noncommutative memory controls in the stated native affine
 carrier. Their existence does not identify their translation memory with
 binary-icosahedral holonomy or the scalar center of a Weyl carrier.
 
@@ -76,8 +76,9 @@ For `k>=1`, multiplication in the congruence layer gives
     = I+lambda^k(A+B) modulo lambda^(k+1).
 ```
 
-Each kernel layer embeds in an additive matrix space over `F5`. The full
-reduction kernel is a 5-group. Hence every finite image `E_m` is solvable,
+Each kernel layer embeds in an additive matrix space over `F5`. For each
+finite m, the kernel of `E_m -> E_1` is a finite 5-group. Hence every
+finite image `E_m` is solvable,
 and its order has only the primes 2 and 5.
 
 For a homomorphism `f:2I->E`, every reduction of its image is both perfect
