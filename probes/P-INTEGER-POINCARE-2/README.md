@@ -301,6 +301,23 @@ Only the ten torus elements in the finite centralizer preserve the
 600-cell vertex set. The continuous circle is not a continuous family
 of cellular automorphisms of this finite decomposition.
 
+There is a precise phase match in the smooth control below. In its fixed
+descended left-invariant frame, set `F=E+i cB`. Then
+
+```
+F(t,x) = A exp(i tau)(X1-iX2),       tau=2ct/R,
+s = T_flow/5 = pi R/(5c),
+F(t+s,x) = j F(t,x).
+```
+
+On an exceptional order-five energy path, its endpoint after s is the
+same quotient point x. The complex field has undergone an electric-magnetic
+duality phase rotation and is not equal to its initial nonzero value;
+its complete return takes five such intervals. This comparison uses the
+same fixed frame, not pullback by the derivative of the return map or a
+transported frame. It is an exact smooth-control identity derived from
+the displayed field, not a discrete native tick or a deck-group character.
+
 Perfectness gives `Hom(2I,C5)=0` and `Hom(2I,U(1))=0`. The eigenline phase
 on a selected cyclic subgroup is valid locally. It cannot extend as a
 global character, even to its order-twenty normalizer: conjugation there
