@@ -1,0 +1,27 @@
+{
+  "compared_fields": [
+    "source family, phase, initial bit and initial archive",
+    "output archive and complete 39-word endpoint",
+    "signed 84-step accumulator and accumulator modulo 5",
+    "current sign and all-cut 84-step current",
+    "168-step marker inventory (second half follows exact source return)",
+    "complete initial linear/Hermitian/scalar accounts",
+    "source scalar-account back action",
+    "F count, additional C count, native C count and all B counts",
+    "literal fixed command schedule"
+  ],
+  "frozen_helper_files": {
+    "universal_reader_audit.md": "4d89d8977ab6937756beaed20226355bbbad5bcfd68d36184fab419e1918631a",
+    "universal_reader_results.json": "c4b3607a0635a1c127d70b956fae214621e8976029bfb8e00a38f8b0c1b65862",
+    "universal_reader_verify.py": "840699046bf7897daac81c48050488a75286fed1565c3b3a0e5140d63e20d6bb"
+  },
+  "literal_program_commands": 17018,
+  "literal_program_sha256": "339e917c43a1179530378867dbacc8364c8eaa255ac611a7dcff009431104a71",
+  "not_compared": [
+    "primary per-primitive transcript hashes for all 150 cases",
+    "primary accepted/refused-C counts not recorded in helper JSON"
+  ],
+  "saved_complete_outputs_compared": 150,
+  "scope": "same-session post-freeze comparison; not external acceptance",
+  "status": "PASS"
+}

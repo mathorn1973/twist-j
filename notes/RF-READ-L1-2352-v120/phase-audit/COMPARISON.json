@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "cases": 30,
+  "complete_ticks": 380,
+  "comparisons": [
+    "full C fields",
+    "full B fields",
+    "bits",
+    "all B tags",
+    "all directed C currents",
+    "full conserved accounts"
+  ]
+}

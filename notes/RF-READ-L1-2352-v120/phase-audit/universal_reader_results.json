@@ -1,0 +1,3614 @@
+{
+  "C_attempts_per_case": 16850,
+  "F_per_case": 168,
+  "actual_pair_cache": 290,
+  "cases": [
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "14b5d50a78c9c93afc80b2e621452058f0df088c12e6a794675aa4a8468db907",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "b887e96301bb9e1b5b9bccc3c892f5bb39e76d202b999c5cfaaeab8971743987",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "d55fb5eeafde621fbbc79050a9582b73489ff99ee2664af7ac8bc9202c494934",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "2ea96c0d1dc5e8d047dd4937ed9306947c85df0879cacbfa34963ba3bfdd73ed",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "a2f1eec209db92b439e10a92a3a4cf841a5eb5acf2129c46f9eca2a46abb6d98",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "d5c2a0739cd6e72ab758735181f643a125e9d96ad38823fa3d0086ece8f11140",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "03ed8918af2fb39dbe782a607475451ccd774f41ca6c9caa792211022cbf10e7",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "e53472cde0ec9702d9705f7d3689e1596c59662fa3d082dd5b32e0f39e65db89",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "2b17fa3073ad0bd3bb585deed7f2b246e5a4aba3f6395e1e4d77eed2cf5b3de4",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "5e19fe7b8a8282f04b0bbddf4b4364efa40614ac0a2db6b4361e1beb6a9f4483",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "9a3b2991065d6f6f47b45d0ef99ac5b1efcefb8a6cab9400ed991a4f7c5fdc33",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "bb5f0a6c0c03778cf828848cd3ccb52cd01657e1a243b97a91af3264cc65397a",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "000a87b15eec3b1be17063d3062bc38bb39932d5c89f1383d344e39cadf83391",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "84fb6d6d8e6ce18acb3f6aa14c65efd420616f0aa6170cecde32d6112a11e5fd",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "9b0dc58746e966c1fc5c51e11803a2f6534fe206508d988cf6230d101789f833",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "724fa63190b78dfbe344e0ef122379510ef3d5229eefa010587be78a3571dcbf",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "e9a19003df8cee65113541909b0b1083e2fc49f61d3884092e09fae8cc4487b3",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "92b1abdfad1e83a3b5fcd0e4992ff7049cf4132ec7717694904105e7236b50d0",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "4c8e55647e7ce25419b5ee3443aef26e664501a7f5b001f8afe8795df91298bb",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "b06b34032bc6661fbdb53f3aecef4c37bff55472d5720e7682bc85fab3866d9f",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "3bf79fa7ae218e35cea149b0c9bbeb629c902fd2de0032cb884676da68f650cb",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "9410a0ab5f6ffc3c657b495eecd3e5cca96729936712c4379e572378c55172f7",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "e3ef1061866ff31830f485a47694e0e4cb000383fc285a9868dce49c437e03e9",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "77535c8b0e80e25dbdfef28b4a187caa2a1690cba36df2d92a0990ddde66a71c",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "b2a3b79dbb24f6bfa2ff53f6960816fdde7f709abaa4cb3f5f9c3dd8f1e7b39d",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "1cf94bc7e662ac52e03fd424a10d910270684b3c3ddec6f08d93fc1d9e9ee677",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "3563bb3cc5a74b2b7a40e0e733b63992a577af102f33afa88a6d071a28c957be",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "8e3956ed2bc778c8135ed9a767e6b447675e779905ee3340a940e3ca7b9d33be",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "ce15aa94d28b141af985405cb8cc6a61fc54a533a5090f9504cbe84c3e3df4b1",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "d484b98d49307431d9ec52fb80e8782e4733594dc90d5dc8b25c98d9545e137f",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "f8f4098405e7b6919b4e0bd6eb347b8985bf8dff25021d0aa5f8b3035a1c8bcf",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "27285d48631ad04c1f11e5ed2be80bdee8bf8223d6d9ce8f06d737cfa56b2935",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "d1f6236ad6f40d7446e3e0b7e1ae7c24d7ff03ba0db2982f1a7554b964cf7a2c",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "9c9ef3a0ec974267a09737a582d7a8494b45c7be1f3e95ac10af2b89d3281afe",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "605a8312f5147149c03c1c7145c71995fc8914f276f79d8db8d359e29e83e877",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "60d6dab72af1bfce3a6ba1533089a427f91fcae3ea109061d11cf1617cbd17f4",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "8f12b06f8af36406528f27f0b45e967fce72b2b1b57d6ba59edcb5a3dd2ba81e",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "29d58d529e6bdb4bcbd90453ce9dc3545fb0d68e4c13b71ae0a276f232cef7c9",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "7cacb32d0319e30f59ca21dcb43d7e9f8a04e92ec46169b970bb05eb9644cee9",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "fc06b35d22f41ad9d7efb1f5a5fbc735d18378997b836a28f0deab06cef9d33c",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "75c6d5365ccdae67d4785529646f5e5d1cffc065c625f29a3b8e7dedb3c99989",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "9cb9fa003ec462e3d54ab4b68bf089d2de3d570e01e0f2dca44c88de7fd01a4c",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "89f53e0fda0db413403101f97414b2ca18ccb991f3173e2c54f881a2d2255659",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "43847d29aa7a6002bbca8f9979e48e2361e4f0129dc017341ab6f431810b041d",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 133,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        18,
+        30,
+        12,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "6f9bb4896cb11903494f2df3104761d6f7f796b2f40a4154866e0315ae8bebe8",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "67c8847b4e1a7150115c3e42008044dc2641a2fd8c9964d6da4ab6c4709b394b",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "89a0d8947f5f4314e5f7360d3aff69012cd1b55380d53006908b69b29f55c9d1",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "d449d7da4f3b3be6256406af0d2febd49d137d153d88301e815e3c1a765aea8d",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "bf02cf6c79e80102377025ba273d5ffc08ae68d17ce8fa1f126ba21cc75da2d3",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 133,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        12,
+        30,
+        18,
+        24
+      ],
+      "d": "1",
+      "final_state_sha256": "5b7c8ccb924622c165dd8bf987185b2b20712ef7de6a1a02be9c07ed65fdb566",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        75,
+        85
+      ],
+      "source_word_changes_during_C": 6015
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "a0af5135e0306064811c2045e074062b8ab8a04e935afc115ff1ab6dd588689e",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "b96a36728eb58655c4bf21564e0a80b89d42ca66ebb61195c31806d8f00eb788",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "3533bb660abb50d0a21b089491a5f394d7009d839fa5a31a01cbbe3bcd3cb170",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "b05282662983298d082f5e79d04037766f339a7c9de1b453ca597ad8e819f29b",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "eb4089c644678b6b9df70d75ac066d0782ef445c0a58879a122a123f69bf8c76",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "27d03677b7f4d0a00d4c78872f492b43c49d3349e6bf8999a4042feaf8f08618",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "07c5e4e2192ee46cee0b8867a8da2cc3958b3f8db8c20e2ecacccd2cbbb6d16c",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "163216b3ae622fb5a33a78c08ec205333db49be607bfdd5c1837c648d72d29e1",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "792b2a767003a79e327da8c46c01874fd24caf0509c8595c5d6245b8f13d9637",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "c7342c3be964da44af8c1fec608d1dbd5bf31e3530f48a49d50437ec9445d6af",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "266f688ab85a8df29d86ce569b3e73a5811fe87dbf60d779555565a1fe622ed3",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "4a678d43aa2c1e11240afe1792ec8c5e0640e697e568ac60e02eab8c2df0bd9e",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "2d6f3cea746945b4b0ffe582b0b3c596732086a3e4f4b6a145f23b32d9c4c446",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "deb0b68ed92233a7d8e16a134b9681beeecac4b79db2530c50b35036b21c9e93",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "7c855b55224ad014e083386bb6705984fd2d93700a871ee1971456e8b1ccfca1",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "f3db4eaa74e3fb9ecb39f25ccf06ff8eb5e9ffde9f8a53f284d9286490d1296e",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "e931929c42cedea48ccceaa73422d47b93f5cd93fa26e505941c1eadef8843c0",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "6196657de4ccb8827522e02d15e8d5563697f843962e98b0efd5df4e8986c4dd",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "652741ba4020da714f74f51fc6a7f53548c757e57f726443c6c7fc2f1556afed",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "e746c0e41ddcddaba3f89a8eea0a409c2a69a506a15916681ef7a9e9c8851e5b",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "03ed934bef81b8a76d3d1c3b1c3202d96d2e96bdeae29a86f99e1a8765117a42",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "1c6da01c970631cfde23e642a54220d8174010ad8be896a0df30e09761ff6e80",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "63a1a2e25c06f79458f311fcf40186094ab9675ab828182e896de0324b5dda8f",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "fdbec1273fbeea4d7cfb2858e53f538b3180825af5f5e73bc1cf6d9e51fcda8f",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "44e02b1925bf46cb51321d8762d75ccc91d5babec31c248c4909e29fd99a47cd",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "9cf0003da9112173723988c028f34c363ed3b8c558a04690aa736adbdea42caf",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "a60d0de512dc5833bbf9868be30762813bedbc00f3e41a84683c424ab82876f9",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "f2bb012f600cb868b1c0bd8723a5e1c2fd8ff2cddd3ddf175d4e70e5eca596eb",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "2034cfe41177ae795305b5fe1d13afdd9a93152226a978a93e1202c0d328a14a",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "470b62d90150169f23a067f0b6824723ee01caf82a6a7276ff21736ea042885b",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "989ccc861506600a5c7f7946fd1dd880536ecd99fa0a0b14fb7f6e0c0a62c788",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "fa9af70c4a4908ca0368b15ff4876d083275f9229df9a2eea490a67676ea53c0",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "b04e04fae7988bd8fd1cf1a0c82a10a87989463864054f6f28902c61a212e92d",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "8e58793908dce3255238ec8fec1c8d3c6cbc2308da67e6735a61609822a2088d",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "131a3839aa11b717fbf2c138d9cedeba27e126451df7482e49bfd507d5f877d7",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "8596159b8a5579823c503f0c7d99d0a01f788d1d8b091ba9f72c6e54b9fdacd3",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "5f6b89bf6246531fb9c80f6a97ee119e8e0de1537052f5a5db55719d67b9a3de",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "d5e29f5e683742c996cd3b8fb993d59e2fb6389733d4d4804e7cfd3ffbf7c693",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "becc83d4f8f597bd01bd417cc05f46ff9e194f8137e0a2bf6b89f143652c1aaf",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "eddf2fec0a1f31fb871c86459dd6e6e5acfcdbeb1c4c5b1422628a6f597e175f",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "7873991a9c2bf6760619d92d281ae459aa36a8f659c2ae701920635734b42acd",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "016e0a9bb4d76cd32f6f578805af65ead5e0b575948f27be63fe232374888dad",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "6cdcf26422cb9178b3fe1c8dc2f76bfa72ead4b2b388c8c1610ab6d9fd69a23a",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "3e01e3deef74727316db9fad467ce7de00c295433ff5db97d93cc745ab1f80d2",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 3,
+      "Q_total": 213,
+      "W": -5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        14,
+        35,
+        21,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "070575240a44c8d1b05ac17a803e9ab1c2c3f699b6bd886b4f6e0245983bba80",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6170
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "a22cbd5e07c4a00334f2a82f6df6e5a69f8170f15679c511a905508a755d91c2",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "dcabdfac5a0092a52fd701223974752294fe4c39c1d14df9b3c7871f19974a9a",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "4b9305e5c54d6a068185ae79c4d155ce89f9b0c7d7bd3323a675735e1d2913d4",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "b646e0fcc723f0694d3883a45cc0573f934c2ba80b60df4aa1fc58fe4c2d6205",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 2,
+      "Q_total": 213,
+      "W": 5,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        21,
+        35,
+        14,
+        14
+      ],
+      "d": "J2",
+      "final_state_sha256": "6b9051db6db44ca82a1202278a0b286690b98a13c31c1e967859922a4f1cab17",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6025
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "6279b11f9910338a8ae3f6acf1ee7da12bfea584c13c08442fce557d2fcfa936",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "dbc1d77533f739103705890f978f3a40b3b593b9061d11dbfd23244dc08f1340",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "45af524d0e28a5414e407691b458ff8cdd49c60356f417c35040a8cf22c50114",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "409012491c8c1ddf10ab69e758a3007377fb4388e8cc0d0d8df6929795684b29",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "8098b9631aac1539db7c10912b139c3dac6041e5ef25f861b2b6d1fedeb54ba4",
+      "k": 0,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "78824defe4e2d1c1f2f08b2f08ba6019fa76eaf22b213ce84cf92aa2cc6a5b14",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "558cdac83dbcedbb252f12d0b66aa7597930ddb985c1d8bee591f676877c92de",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "a6d5bb836080c33e107667828d14b21baac5764388840113a8cd34ca5d021e7e",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "53af426ade4d9a2a5e6d46d334cf397766516c9073b036cea8b077954b2f3b77",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "7e10d4f28f348040ef5c5a827223fa8dfca269308d130707b4f603afdda67cc7",
+      "k": 0,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "b4be5ceb89d2848ca4a0b618e68a02d88aa2d849f3030c80f7039f6743e68909",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "8ba6f6212a806dda20f493db7791def96e296861b5b959cb323f630c3e11afd1",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "6927d4a0d10a2814c2ff8473cb0003c57acd2cb84ce4161cb21a79681898b78f",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "24cfc6ac5d49f6143006c311bcd2e44ef2881f8cd2d503ea50cb78dcfee3cbaf",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "fba18310b3e4eb5e652cc89fd901ffedd2daed2ce8ac55df8922f49b8a282495",
+      "k": 1,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "7473b71dc155955c4fe96a06e9530607ecb49042270256317c994922a71f4373",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "9988043ae405a8ff18a208011c4b638385fe7de202fc3e6d629a0c1a1d9c18e7",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "ce0da46d2285be5a16a02ce107ba5462d132a5c5f81d84637d4ed4ee81584845",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "886b4fce4fab796005e8e2fb252ac647d5d9d689ebc5c3a41b51ab96433f023c",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "ba908d5c2dceec08347c9e57b11bd9b72d90119d915cda48369f8e26a4eb367b",
+      "k": 1,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "22a3c8dd32ed80233a592db1465266504f107b03d919ef535849772d68707482",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "8630da3fa6eb1f39376bb1d47dd6d879b1fc230617e5bab0c4f6f66da4214cc3",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "03f90807096b202937ba9fe250ecfd78fcd937b39a4dbda38f91c2fc4812a70d",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "e5ef51d344f624cc016f7987328f3a0b0ff6f5f50b47d2a9a881b24985012789",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "f225945e2d8062daea8d59d586308f780cf6e709d52d836c338503c1486d2b21",
+      "k": 2,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "31404ba6f83c7c8ccb9c70a5ff0ac7a1bde72cce66f3974363705836af456058",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "31438c1458900cfbfa6824ae1676f7ac955658c65ef2ffee99b72d266774f7a9",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "1fb1f03087442c96631154cd129e8c8456521e84351aef8d149c1d72f1e656a6",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "f4d2a4648663ceaf4f6fc5899ec37c90bab2b42c1ccf0fa144f5502051f26238",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "e85f04b897ae10448c9652f0fe52b315b9bae71775a25247e3f0a5141a6a4be2",
+      "k": 2,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "3e4a903e5fd4f36ac53c8d448a409e6ec17b12347ecdf72250b0635f05102e98",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "1ad60b4e8de2fdd80a250c26c35fc7e010ef3cf04f8240578e69f258c269917a",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "2d04055aa083a5e66bed04705522a05b2ba07e3a15c25be569698f26cf816b0b",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "e11baa301b6245b689aa5468da09ff7b7daf5c3d692c69d8175c1b78ff09b0c2",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "71babeb957ef4f972eab0260d0786e575f22c7d58c549791e5064330b5a98cf6",
+      "k": 3,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "1066264edb77f88fe2aec13b4cba6f15333c98547accd12e41d672a7ddd1ccc9",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "164c48468e564fadae282c436321407d8c29139824d63d6e9c2672c55cecfd2a",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "4679018d034ac667d4650cf7226071714fa87ea68998a2c41be94219cefb0863",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "df1fb81ac1a70c4b8f92b389eb807788cedda15e9c6555380d9527bf6c4706f7",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "3f176471f312b8fdbb097bc5c0080b3c816decfb37b838d0ceea53931ed7912b",
+      "k": 3,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 0,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "59b3da11b90ea77881e9ee1b993bf12578823ac010fb399fbc3d0351aed9a714",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 1,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "e0db5a866085a21e4feaed7200a5412e697d0ec0188796852a152e361288d7d8",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 2,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "acca82cc8b72829b89aee0b9f3c4718f8e62b80b88786ccdb94bae2c15c955e7",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 3,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "022d7102f27f440e507442a8b11e800f29d16ea5a744a1b11e33dc17239db9c6",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 1,
+      "Q_total": 213,
+      "W": 15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 4,
+      "classes_first84": [
+        28,
+        35,
+        7,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "0150c49cbb77e961c54ac94e33b977cdc5254711d6a94ba95b40795f88b0f936",
+      "k": 4,
+      "p": 0,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 5890
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 0,
+      "archive_out": 1,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "73ab5de51cafd450581a715ae646f2a99c1fd7c9658088339d137309ff5aabf7",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 1,
+      "archive_out": 2,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "fe1c9b485ce53c45e498fee30125fb063665648aa8b4ef5cab68728c1cd454d3",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 2,
+      "archive_out": 3,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "0f2bb2a9ac569910ee9ebf4fdadf16cd8090288118baf513494377da2ecd54ba",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 3,
+      "archive_out": 4,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "64de53da28d98705c7fa98cee1a4d31e1be1cedaab236895b4f40846b4f2415b",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    },
+    {
+      "A_at_84": 4,
+      "Q_total": 213,
+      "W": -15,
+      "added_C_attempts": 16850,
+      "archive_in": 4,
+      "archive_out": 0,
+      "classes_first84": [
+        7,
+        35,
+        28,
+        14
+      ],
+      "d": "J-2",
+      "final_state_sha256": "a0ab932eca59fde993554f3a438f43ea38caf19ab981bc2847fd1ffc958003b5",
+      "k": 4,
+      "p": 1,
+      "source_F": 168,
+      "source_Q_range": [
+        155,
+        165
+      ],
+      "source_word_changes_during_C": 6315
+    }
+  ],
+  "detector_cases": 150,
+  "extra_stock": 53,
+  "independent_K_cases": 500,
+  "native_source_states": 76,
+  "scope": "scheduled accepted contacts; not autonomous H3",
+  "status": "PASS",
+  "words": 39
+}

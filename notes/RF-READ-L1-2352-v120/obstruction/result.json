@@ -1,0 +1,170 @@
+{
+  "blocked_odd_source_B_site_checks": 7680,
+  "extension_runs": 60,
+  "gap_residue_invariant_step_checks": 1920,
+  "general_field_covariance_checks": 128,
+  "integer_basis": [
+    "1",
+    "rho",
+    "rho^2",
+    "rho^3"
+  ],
+  "paired_trajectories": 15,
+  "phase_series_checks": 570,
+  "records": [
+    {
+      "cut_current_p0": 5,
+      "cut_current_p1": -5,
+      "k": 0,
+      "material": "1",
+      "period": 14,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": -5,
+      "cut_current_p1": 5,
+      "k": 1,
+      "material": "1",
+      "period": 14,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": 5,
+      "cut_current_p1": -5,
+      "k": 2,
+      "material": "1",
+      "period": 14,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": -5,
+      "cut_current_p1": 5,
+      "k": 3,
+      "material": "1",
+      "period": 14,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": 5,
+      "cut_current_p1": -5,
+      "k": 4,
+      "material": "1",
+      "period": 14,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": -5,
+      "cut_current_p1": 5,
+      "k": 0,
+      "material": "J2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": 5,
+      "cut_current_p1": -5,
+      "k": 1,
+      "material": "J2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": 5,
+      "cut_current_p1": -5,
+      "k": 2,
+      "material": "J2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": 5,
+      "cut_current_p1": -5,
+      "k": 3,
+      "material": "J2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": -5,
+      "cut_current_p1": 5,
+      "k": 4,
+      "material": "J2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": 15,
+      "cut_current_p1": -15,
+      "k": 0,
+      "material": "Jinv2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": 15,
+      "cut_current_p1": -15,
+      "k": 1,
+      "material": "Jinv2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": -15,
+      "cut_current_p1": 15,
+      "k": 2,
+      "material": "Jinv2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": 15,
+      "cut_current_p1": -15,
+      "k": 3,
+      "material": "Jinv2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    },
+    {
+      "cut_current_p0": 15,
+      "cut_current_p1": -15,
+      "k": 4,
+      "material": "Jinv2",
+      "period": 12,
+      "same_B_tags_history": true,
+      "same_all_slot_h_q_history": true,
+      "same_peak_words_history": true
+    }
+  ],
+  "records_sha256": "78069760942c40b1942778dd8f14eda70c6ae953e8385f59055223aca4928022",
+  "scope": "finite audit of proved reflection and passive-reading obstructions",
+  "source_pin": "1317209e2fa3a8165513d9910f866e9348dc09e6",
+  "status": "PASS"
+}

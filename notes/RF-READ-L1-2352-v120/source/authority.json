@@ -1,0 +1,45 @@
+{
+  "pr": {
+    "url": "https://github.com/mathorn1973/twist-j/pull/2352",
+    "head": "1317209e2fa3a8165513d9910f866e9348dc09e6",
+    "state": "open",
+    "draft": true
+  },
+  "main": "aec3b579fe6ec3c77d44a555bc2f773017ded43f",
+  "canon": {
+    "identity": "Public Canon v119",
+    "content_commit": "d54944337246a2360d710a6fb238ef98bc3e89c5",
+    "tag": "canon-v119",
+    "tag_object": "3e5f4554fc4059da3a1fc51718c953736b5ad243",
+    "tag_target": "25a055708bdc3342d6ccd387dbb29b7a02bdfdea",
+    "sha256": "3e88ebe52bafbcb521285dbe8ce907ee3324975c1563791575d7aa5d89b77b3d",
+    "bytes": 1668531,
+    "blob": "26678dd852c311976f9f70c9343e3478ed3bc179"
+  },
+  "checks": [
+    {
+      "name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/mathorn1973/twist-j/actions/runs/47804189544/job/146578484915"
+    },
+    {
+      "name": "publication",
+      "status": "completed",
+      "conclusion": "skipped",
+      "url": "https://github.com/mathorn1973/twist-j/actions/runs/47804189544/job/146577718776"
+    },
+    {
+      "name": "architecture-aarch64",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/mathorn1973/twist-j/actions/runs/47804189544/job/146577717023"
+    },
+    {
+      "name": "architecture-x86_64",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/mathorn1973/twist-j/actions/runs/47804189544/job/146577716623"
+    }
+  ]
+}
