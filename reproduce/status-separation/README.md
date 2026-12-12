@@ -1356,3 +1356,12 @@ lifecycle records, and the unchanged live Frontier and gate ledgers.
 The new H3 reproduction is included in the 46-directory inventory and
 excluded from the historical inventory. The current registry has 650
 claims and 25 live H/O rows. The expected result is 276/276.
+
+## Public Canon v120, prepared currents and fixed-volume spectra
+
+The v120 checks restore all v119 inputs before running the 276 historical
+guards. They bind each RESULT.md entry to its entire public probe bundle,
+keep the rejected predecessor separate and preserve the frontier, gates,
+core selection and 46 reproduction directories. The expected result is
+280/280. These checks audit custody and scope. The architecture jobs run
+the scientific programs separately.

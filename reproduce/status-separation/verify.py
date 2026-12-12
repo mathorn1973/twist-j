@@ -3490,6 +3490,216 @@ V112_STANDALONE_SOURCES = frozenset(('notes/canon/METRO-ENC4-CLOSURE-2026-11-13.
 
 
 
+# v120 uses the v119 byte contracts as its reverse-fold targets.
+# Each delta records the new byte count, SHA-256 and inverse line edits.
+V120_DELTA = {'canon/CANON.md': (1680481,
+                    '248a6a25ca6c068cd029d16f11467c7cc46aca47e22b65423d14db06260f09c8',
+                    [(0,
+                      3,
+                      '# TWIST-J Public Canon v119\n'
+                      '\n'
+                      '**Release identity.** Public Canon v119. Normative authority and '
+                      'activation\n'),
+                     (19116, 19254, ''),
+                     (25763, 25841, '')]),
+ 'canon/CHANGELOG.md': (228059,
+                        '4e65699f89e2365633ff2d9b7281a7f9f19d518531302cfaa41ccaa8b4adb433',
+                        [(2, 3, '## Public Canon v119\n'),
+                         (5,
+                          6,
+                          'Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 '
+                          'O, 19 F; 25 live H/O.\n'),
+                         (8, 23, '')]),
+ 'canon/CORE.md': (17207,
+                   '847b01a5483d6f1afd4efe9a06b9f46835f76b885ad85ab6ed300d3a5b482870',
+                   [(2,
+                     3,
+                     '**Release identity:** Public Canon v119. Authority and activation are '
+                     'declared\n'),
+                    (12, 13, 'Public Canon v119 also declares a discrete architecture.\n')]),
+ 'canon/DEPENDENCIES.tsv': (212204,
+                            'c2adf3456c79bc1075ea48cfed1ab9246a288ac163ae8059f9e37417ec05d119',
+                            [(1271, 1277, '')]),
+ 'canon/EVIDENCE.tsv': (131490,
+                        '65e33bf2e5d500a98ed9fe75599f6e997716726f867ef61fbe8278bc080b562e',
+                        [(651, 655, '')]),
+ 'canon/HISTORY.tsv': (553765,
+                       'a491c6215f6df80c8eb9e462437204a9f706af91ae5edcb7a39d10c34fd0c356',
+                       [(1202, 1206, '')]),
+ 'canon/NORMATIVE.tsv': (84435,
+                         '9b7a4b11317fcc62b3e39ecbab01766fc1a55237d71f1ac87675b5dbe09e8810',
+                         [(716, 720, '')]),
+ 'canon/REGISTRY.tsv': (637002,
+                        '9ac1922f1d3505136f71a33ac2cc0b51ca600880b02c5c74752a22fb67b852b7',
+                        [(651, 655, '')]),
+ 'canon/SHA256SUMS': (415,
+                      'ce36fa06041cf71f078193a5763d6cb9439a415881d7adb670a69571cddebe84',
+                      [(0,
+                        2,
+                        '3e88ebe52bafbcb521285dbe8ce907ee3324975c1563791575d7aa5d89b77b3d  '
+                        'canon/CANON.md\n'
+                        'eec97140475262e23ccf790aad5c60b0eeb363639d7b9a3b0aac93d86dc06b43  '
+                        'canon/CORE.md\n'),
+                       (3,
+                        5,
+                        '03096040d7facb31b33bc1414f253cc870611ee2addac2368626b06915605802  '
+                        'canon/REGISTRY.tsv\n'
+                        '9091102c13feeb8faf4af13ff74c61d9440c6a4fe18dd523a92275758c8426fd  '
+                        'canon/CHANGELOG.md\n')]),
+ 'canon/STATUS_COUNTS.tsv': (244,
+                             '922b7b4e56e0af94afbdc2e69c97862e3205a1552dd85a0bf1014f5f12e84143',
+                             [(1, 2, 'claims\t650\n'),
+                              (3, 4, 'status_T\t492\n'),
+                              (5, 6, 'status_C\t52\n'),
+                              (14, 15, 'evidence_two-architecture\t401\n')]),
+ 'tools/test_architecture_map_report.py': (61717,
+                                           '2f5ffb752d65119ae3eb1a1379b1dbcb4c65ea3d5cb79fa66e831244394940a9',
+                                           [(470, 518, ''),
+                                            (520,
+                                             522,
+                                             '        # v119 adds four L1 theorems and one '
+                                             'bounded computation.\n'
+                                             '        self.assertEqual(self.report.claims, '
+                                             '650)\n'),
+                                            (524,
+                                             525,
+                                             '            {"C": 52, "D": 62, "F": 19, "H": 2, '
+                                             '"O": 23, "T": 492},\n'),
+                                            (532,
+                                             533,
+                                             '                "two-architecture": 401,\n'),
+                                            (540,
+                                             541,
+                                             '            '
+                                             'len(self.report.transitive_architecture_dependents), '
+                                             '393\n')])}
+
+V120_CLAIMS = {'PHOTON-FOUR-SITE-VACUUM-SPECTRA': ('C',
+                                     '9. The photon and the electron',
+                                     'probes/P-PHOTON-FOUR-SITE-VACUUM-SPECTRA-1/RESULT.md'),
+ 'H3-REFERENCE-CIRCULATION': ('T',
+                              '2. Time, space, and the decoder',
+                              'probes/P-H3-REFERENCE-CIRCULATION-2/RESULT.md'),
+ 'H3-RECIPROCAL-AXIS-PHASE-CONTROL': ('T',
+                                      '2. Time, space, and the decoder',
+                                      'probes/P-H3-RELATIONAL-SUPPORT-1/RESULT.md'),
+ 'H3-C-CONTACT-CURRENT-QUANTIZATION': ('T',
+                                       '2. Time, space, and the decoder',
+                                       'probes/P-H3-NATIVE-CLOSED-FLOW-1/RESULT.md')}
+V120_REJECTED = 'probes/P-H3-REFERENCE-CIRCULATION-1'
+V120_REJECTED_SHA256 = '02b6c414d9b15bc99c4ce8a6b463ae387ca82d137cfd9351a5f8c90ffdc4cf69'
+V120_CHECKS = (
+    ('V120-PRIOR-BYTES', 'the inverse edits reconstruct all v119 inputs for 276 historical guards'),
+    ('V120-CLAIM-LEDGERS', 'three L1 theorems and one finite L4 computation extend the old ledgers'),
+    ('V120-EVIDENCE', 'four complete source bundles and the separate rejected comparison remain pinned'),
+    ('V120-BOUNDARY', 'the frontier, gates, core selection and reproduction set are unchanged'),
+)
+
+
+@lru_cache(maxsize=1)
+def v120_current_inputs():
+    """Verify all current bytes, including unchanged inputs, and recover v119."""
+    current, previous = {}, {}
+    try:
+        for relative, old in V119_INPUT_PATCH.items():
+            data = v117_exact_path(ROOT / relative)
+            size, digest, edits = V120_DELTA.get(
+                relative, (old['current_bytes'], old['current_sha256'], ())
+            )
+            if len(data) != size or hashlib.sha256(data).hexdigest() != digest:
+                return None
+            prior = v111_restore_bytes(data, {
+                'restore': edits, 'prior_bytes': old['current_bytes'],
+                'prior_sha256': old['current_sha256'],
+            })
+            if prior is None:
+                return None
+            current[relative], previous[relative] = data, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v120_bundle_digest(directory):
+    folder = ROOT / directory
+    if folder.is_symlink() or not folder.is_dir():
+        raise ValueError(directory)
+    paths = []
+    for path in folder.rglob('*'):
+        parts = path.relative_to(folder).parts
+        if '__pycache__' in parts or 'RUNS' in parts or path.suffix == '.pyc':
+            continue
+        if path.is_symlink():
+            raise ValueError(directory)
+        if path.is_file():
+            paths.append(path.relative_to(ROOT).as_posix())
+    manifest = ''.join(
+        hashlib.sha256(v117_exact_path(ROOT / path)).hexdigest() + '  ' + path + '\n'
+        for path in sorted(paths)
+    )
+    return hashlib.sha256(manifest.encode('utf-8')).hexdigest()
+
+
+def v120_current_checks():
+    failed = [(tag, description, False) for tag, description in V120_CHECKS]
+    inputs = v120_current_inputs()
+    if inputs is None:
+        return failed
+    current, previous = inputs
+
+    def added(name, key=0):
+        relative = 'canon/' + name + '.tsv'
+        data, prefix = current[relative], previous[relative]
+        if not data.startswith(prefix):
+            raise ValueError(name)
+        rows = [line.split('\t') for line in data[len(prefix):].decode('utf-8').splitlines()]
+        by_claim = {row[key]: row for row in rows}
+        if len(rows) != len(by_claim) or by_claim.keys() != V120_CLAIMS.keys():
+            raise ValueError(name)
+        return by_claim
+
+    try:
+        registry, normative = added('REGISTRY'), added('NORMATIVE')
+        evidence, history = added('EVIDENCE'), added('HISTORY', 4)
+        canon = current['canon/CANON.md'].decode('utf-8')
+        declarations = True
+        custody = v120_bundle_digest(V120_REJECTED) == V120_REJECTED_SHA256
+        for claim, (status, section, path) in V120_CLAIMS.items():
+            heading = f'\n### {claim} [{status}]\n'
+            before = canon[:canon.index(heading)]
+            row = registry[claim]
+            layer = 'L4' if status == 'C' else 'L1'
+            declarations = declarations and (
+                canon.count(heading) == 1
+                and before.rsplit('\n## ', 1)[-1].splitlines()[0] == section
+                and row[1] == status and row[3:5] == [section, path]
+                and normative[claim][2:6] == [claim, status, layer, '']
+            )
+            digest = v120_bundle_digest(path.rsplit('/', 1)[0])
+            event = history[claim]
+            custody = custody and (
+                evidence[claim][2:] == ['PUBLIC_PROBE', path, digest,
+                                        'bundle-manifest-sha256-v1', 'two-architecture']
+                and event[3:8] == ['canon-v120', claim, 'DECLARE', '-', status]
+                and event[8] == hashlib.sha256(row[2].encode('utf-8')).hexdigest()
+                and event[9:12] == [evidence[claim][1], path, digest]
+            )
+        boundary = (
+            current['canon/DEPENDENCIES.tsv'].startswith(previous['canon/DEPENDENCIES.tsv'])
+            and all(current['canon/' + name] == previous['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'CORE_SELECTION.tsv', 'GATES.tsv',
+            ))
+            and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
+            and not any(path.is_symlink() for path in REPRODUCE.iterdir())
+            and frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
+            == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS
+            | V117_REPRODUCTIONS | V119_REPRODUCTIONS
+        )
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [(tag, description, ok) for (tag, description), ok in
+            zip(V120_CHECKS, (True, declarations, custody, boundary))]
+
 # Byte-pinned v119 inputs and their inverse into v118.
 V119_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1668531,
                     'current_sha256': '3e88ebe52bafbcb521285dbe8ce907ee3324975c1563791575d7aa5d89b77b3d',
@@ -3939,13 +4149,16 @@ V119_CHECKS = (
 
 @lru_cache(maxsize=1)
 def v119_current_inputs():
-    """Validate the current inputs and reconstruct exact v118 bytes."""
+    """Restore v118 from the byte-checked v119 view."""
+    latest = v120_current_inputs()
+    if latest is None:
+        return None
     if V119_INPUT_PATCH.keys() != V118_INPUT_PATCH.keys():
         return None
     current, previous = {}, {}
     try:
         for relative, contract in V119_INPUT_PATCH.items():
-            data = v117_exact_path(ROOT / relative)
+            data = latest[1][relative]
             if (len(data) != contract['current_bytes']
                     or hashlib.sha256(data).hexdigest() != contract['current_sha256']):
                 return None
@@ -32978,9 +33191,10 @@ def run():
     checks.extend(v117_current_checks())
     checks.extend(v118_current_checks())
     checks.extend(v119_current_checks())
+    checks.extend(v120_current_checks())
 
     print("TWIST-J theorem/dictionary separation audit")
-    print("historical guards: exact reconstructed v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v119")
+    print("historical guards: exact reconstructed v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v120")
     print("exact algebra and finite computations remain distinct from physical readings")
     print()
     passed = 0
