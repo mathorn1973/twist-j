@@ -1269,3 +1269,9 @@ J-INERT-NORM-ORDER	J-RESIDUE-PERIOD	REQUIRES	The residue-period identity relates
 J-INERT-NORM-ORDER	J-BINARY-NORM-INDEX	REQUIRES	The binary norm-one endpoint fixes the characteristic-two case.
 H3-SIGNED-CURRENT-PHASE-READ	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The shared native law and exact accounts in its subsection specify the H3 matching and collision law used in the proof.
 H3-SIGNED-CURRENT-PHASE-CONTROLS	H3-SIGNED-CURRENT-PHASE-READ	REQUIRES	The fifteen preparations, native cuts and signed-current and marked-phase reads fixed for the theorem are the baseline for the deletion and reversal controls.
+PHOTON-FOUR-SITE-VACUUM-SPECTRA	PHOTON-WINDOW-COORDINATES	REQUIRES	Half the exact five-vector fixes the microscopic plaquette weight with normalized Haar sums.
+PHOTON-FOUR-SITE-VACUUM-SPECTRA	DEF-ACTION-LAYERS	REQUIRES	The spectral support and the two normalized transfer observables are restricted to L4.
+H3-REFERENCE-CIRCULATION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the complete C then B dynamics, matching bit and accounts on the supplied torus.
+H3-RECIPROCAL-AXIS-PHASE-CONTROL	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Use the same guarded law and accounts in part 1 on the supplied square torus.
+H3-RECIPROCAL-AXIS-PHASE-CONTROL	H3-REFERENCE-CIRCULATION	REQUIRES	Use the two-matching identity with a constant offset and the signed phase sum, with a separate guard proof on the square.
+H3-C-CONTACT-CURRENT-QUANTIZATION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Only the C matching, its admission rule and the exact accounts in part 1 enter the head gain.

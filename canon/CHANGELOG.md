@@ -1,11 +1,26 @@
 # Canon changelog (public series)
 
-## Public Canon v119
+## Public Canon v120
 
 <!-- BEGIN GENERATED CURRENT COUNTS -->
-Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 O, 19 F; 25 live H/O.
+Registry snapshot: 654 claims; 0 T-LOCK, 495 T, 62 D, 53 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 46.
 <!-- END GENERATED CURRENT COUNTS -->
+
+Add three L1 theorems for the supplied H3 law. Each ordered C contact
+transfers a multiple of five in the scalar account. On a prepared 4 by 2
+torus a change of relative phase reverses the full-period current at
+equal launch accounts. For the specified 4 by 4 baseline launches each
+full-period cut total is four times the integrated gain on one bond.
+Two matched three-tick changes show influence between the axes. Either
+modified launch is considered only for those three ticks.
+The L4 computation gives two magnetic vacuum spectra on 4 by 1 by 1
+with positive contact weights. The live obligations and gates are unchanged.
+
+## Public Canon v119
+
+Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
 
 Add four L1 theorems and one finite computation. A fixed passive linear
 reader reaches its final equality partition on a synchronized U sheet
