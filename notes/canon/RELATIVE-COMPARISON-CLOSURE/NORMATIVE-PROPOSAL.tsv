@@ -1,0 +1,5 @@
+item_id	item_type	claim_id	status	layer	gate_ids	statement_source
+RELATIVE-COMPARISON-CLOSURE	THEOREM	RELATIVE-COMPARISON-CLOSURE	T	L1		canon/CANON.md::8. The measure and Born
+SPLIT-PROBE-DIFFERENCES	THEOREM	SPLIT-PROBE-DIFFERENCES	T	L1		canon/CANON.md::8. The measure and Born
+J-SPLIT-PROBE-ORDER	THEOREM	J-SPLIT-PROBE-ORDER	T	L1		canon/CANON.md::8. The measure and Born
+SIGNED-TWENTY-PROBE-ORDER	THEOREM	SIGNED-TWENTY-PROBE-ORDER	T	L1		canon/CANON.md::8. The measure and Born

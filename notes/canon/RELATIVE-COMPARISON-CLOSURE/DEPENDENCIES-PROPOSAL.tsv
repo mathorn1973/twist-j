@@ -1,0 +1,8 @@
+item_id	depends_on	relation	basis
+RELATIVE-COMPARISON-CLOSURE	DEF-ARCHITECTURE	REQUIRES	Declares only the L1 setting of the phase carriers.
+SPLIT-PROBE-DIFFERENCES	DEF-ARCHITECTURE	REQUIRES	States the L1 scope of the abstract comparison test.
+J-SPLIT-PROBE-ORDER	AXIOM-J	REQUIRES	Fixes the step J and the fifth root.
+J-SPLIT-PROBE-ORDER	J-UNIT	REQUIRES	Gives the inverse of the marked update on the five-phase ring.
+J-SPLIT-PROBE-ORDER	SPLIT-PROBE-DIFFERENCES	REQUIRES	Uses the third-difference and form arguments.
+SIGNED-TWENTY-PROBE-ORDER	SPLIT-PROBE-DIFFERENCES	REQUIRES	Uses the two-coset specialization and the form arguments.
+SIGNED-TWENTY-PROBE-ORDER	RELATIVE-COMPARISON-CLOSURE	REQUIRES	Uses the query and coefficient statements for the endpoint expansion.
