@@ -1,11 +1,27 @@
 # Canon changelog (public series)
 
-## Public Canon v120
+## Public Canon v121
 
 <!-- BEGIN GENERATED CURRENT COUNTS -->
-Registry snapshot: 654 claims; 0 T-LOCK, 495 T, 62 D, 53 C, 2 H, 23 O, 19 F; 25 live H/O.
+Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 46.
 <!-- END GENERATED CURRENT COUNTS -->
+
+Two L1 computations and two L1 theorems concern the native H3 rule.
+For the specified signed odd inputs at one site, a free-rail
+certificate decides the first active meeting. Two 3131-tick histories
+distinguish a cleared balance, a later temporary record and the first
+transverse transfer. The matched family stays within five edges of the
+source. Two tori with different graph diameters give the same entire
+active record under one fixed bijection when unused edges are omitted.
+On general states a balanced sum with the stated extra data fails to
+determine the next addressed reading. All live obligations and gates
+are unchanged.
+
+## Public Canon v120
+
+Registry snapshot: 654 claims; 0 T-LOCK, 495 T, 62 D, 53 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
 
 Add three L1 theorems for the supplied H3 law. Each ordered C contact
 transfers a multiple of five in the scalar account. On a prepared 4 by 2

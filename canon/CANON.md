@@ -1,6 +1,6 @@
-# TWIST-J Public Canon v120
+# TWIST-J Public Canon v121
 
-**Release identity.** Public Canon v120. Normative authority and activation
+**Release identity.** Public Canon v121. Normative authority and activation
 state are declared exclusively by [STATUS.md](../STATUS.md). An identical
 tree on any other ref is a release candidate, not a second authority.
 
@@ -19251,6 +19251,191 @@ These interventions concern only three ticks. Neither modified launch
 inherits a period or winding. All these L1 results assume the site
 torus and initial stock. They supply no preparation mechanism, physical
 space, electromagnetic dictionary or occurrence law.
+
+### H3-ONE-SEED-MEETING [C]
+
+Two inputs in one occupied cell suffice for the first active collision
+to occur elsewhere. Use the [native H3 law](#1-the-whole-native-state-and-its-exact-law)
+on an even torus of width nx and height ny, both at least two. The
+graph, rail directions and initial matching bit p are supplied. Put
+(16u,0,8v,0) at (0,0) with u,v signed odd integers. All other words
+are zero. A meeting means a nonidentity B. Cut t is the state after B
+and the bit flip in tick t, with cut zero the initial state. We also
+distinguish the intermediate state after C.
+
+Write kappa=1-rho, E=1-rho^2, D=rho E=rho-j, V=(2+rho)E, M=2JE and
+R=2E. For ny at least six a meeting occurs exactly when |u|=|v|.
+For p=0 the neighbour (0,1) already receives 8u kappa and 4v kappa
+on r0 and CLK in tick 1. Their norm ratio is rational, while T and
+its inverse are irrational. B is inactive. In the matched case the
+first meeting is a single B2 at that neighbour in tick 11, with
+
+    (uM,0,vR,0) -> (uV,uD,vV,-vD).
+
+The new r2 and CORR words are opposite for u=v and identical for u=-v.
+For initial p=1 reflect both coordinates. Heights two and four have
+no meeting in this family.
+
+Up to and including C before a first active B, only r0 and CLK
+can be nonzero and both stay in column zero. Each signed odd multiplier
+preserves the parity test and scales the C output. For the two free
+rails started at 16 and 8, take even nonzero words a,b at the same
+site after C. The two guards respectively require
+
+    (v/u)^2 h(b) = T h(a)    or    (v/u)^2 h(b) = T^(-1) h(a).
+
+The [free-rail certificate](../probes/P-H3-ONE-SEED-MEETING-1/EXPECTED.txt)
+uses complete first returns including the bit. The two distances are
+the greatest distances reached by the respective free rails. The last
+column totals the sizes of the Cartesian products of the two norm
+sets at each site and tick parity before testing either guard.
+
+| Height | Period from 16 | Period from 8 | Distances | Norm pairs |
+|---|---:|---:|---|---:|
+| 6 | 426578 | 11858 | 3, 3 | 2400 |
+| 8 | 5458 | 338 | 4, 3 | 468 |
+| 16 | 5458 | 338 | 4, 3 | 468 |
+
+Each period pair has gcd two. Two free samples can therefore recur
+simultaneously exactly when their ticks have the same parity. In each
+guard a nonzero coordinate of h(b) fixes the possible rational ratio.
+Cross multiplication checks equality in all four coordinates. The
+positive ratios whose reduced numerator and denominator are odd
+squares yield only |v/u|=1. This exhausts possible first meetings
+without assuming a period for the coupled motion.
+
+At height 16 the free supports stay within [-4,4] and [-3,3].
+An exterior zero paired with an endpoint must stay zero after C,
+so that pair is unchanged. For all even heights at least ten, the
+interior matchings agree in signed coordinates. At height ten the
+two sites 5 and -5 coincide. Only one of (4,5) and (5,-4) is paired
+per tick, and each agrees with its unchanged boundary pair at height
+16. Induction transfers both free paths. At heights two and four
+separate complete ten-tick returns verify a=2b throughout at unit
+input. This proportionality needs its own check because doubling can
+change parity admission. The scaled norm ratio is again rational
+where defined, excluding either guard.
+
+The verified prefix through tick 11 supplies the first time, site
+and incident words. Given those words, B2 takes half-differences
+uJE,vE to uE,vJE, which gives the displayed output. More generally
+scaling the matter and radiation sectors separately by signed odd
+u,v with equal squares preserves both parity tests and both norm
+guards. The branch maps are linear within each sector, so the scaling
+commutes with every step. Reflection exchanges matchings because C
+commutes with pair reversal and B acts sitewise.
+
+### H3-ONE-SEED-TRANSVERSE [C]
+
+Fix p=0. Compare the 4 by 12 torus with u=v=9 and the 12 by 12 torus
+with u=v=1. Their scalar accounts are 51840 and 640. Through tick
+3131 the nonzero sites agree in signed coordinates after each C and
+each B, with every word on the smaller board nine times its counterpart.
+The bits and all 139 active B events agree in time, site and branch.
+
+B1 clears the opposite pair at (0,1) in tick 12. The first active B
+at (0,-1) and (0,2) occurs at ticks 217 and 290 respectively. A
+different pair at (0,-1) keeps its values at the nine consecutive
+cuts 917 through 925. On the smaller board they are
+
+    r2 = (18,0,18,9),    CORR = (9,18,0,18) = -rho r2.
+
+Each costs 810. Their sum is nonzero. Both words vanish at cut 926.
+This temporary memory is equality of sampled words at a fixed site.
+
+The first active B at the origin is B1 in tick 3112. At unit scale it
+writes CORR from zero to 2rho. In tick 3113 the next horizontal C sends
+(2rho,0) to (J rho,kappa rho) on the edge from (0,0) to (1,0). This
+is the first off-column transfer. The opposite side first receives a
+word at (-1,0) in tick 3122. Only CORR is occupied outside the seed
+column. These [two histories](../probes/P-H3-ONE-SEED-MEETING-1/RESULT.md)
+end at tick 3131. Interventions omitting a collision use a different
+rule and supply no further native history.
+
+### H3-ONE-SEED-METRIC-AMBIGUITY [T]
+
+For the single seed (16u,0,8v,0) with signed odd u,v of equal
+magnitude, every occupied site stays within graph distance five of
+the origin on every even torus, for either initial bit, after both C
+and B at all times. Distance counts nearest-neighbour edges without
+regard to schedule. The proof uses the native law alone.
+
+Put delta=1+2(j+j^(-1)). Direct reduction gives
+
+    delta^2 = 5,    kappa^2 = delta (1+j^(-1)),    h(1+j^(-1)) T = 1.
+
+Thus 1+j^(-1) is a unit and (kappa^4)=(5) as ideals. For m>=1 the
+ideal kappa^m O contains 5^m, which is coprime to 2. Hence taking an
+exact integral half preserves membership in that ideal.
+
+At distance r each word belongs to kappa^r O. Initially this holds
+by construction. At r>=1 both inputs to an incident C belong to
+kappa^(r-1) O. Its change is zero or plus or minus kappa times an
+exact half-difference. Adding that change preserves kappa^r O.
+B uses local sums, admitted halves and integral multipliers, proving
+the induction at both stages.
+
+Start with u=v=1. Since B fixes a blank site, the first entry at
+distance six or more would require C from distance five into a zero
+word. Admission requires an even nonzero sender x. Then
+x/2 belongs to kappa^5 O = 5 kappa O, so x=10z with nonzero z in
+kappa O. Both real images of the total Hermitian account equal 320.
+Every contribution is nonnegative in each image. Thus the two
+positive images a,b of h(z) each satisfy a,b <= 320/100 = 16/5.
+
+Reduction modulo kappa sets j=1 and gives the field of five elements,
+since rho generates O and Phi_5(1)=5. For z=sum_i c_i j^i with five
+integral coefficients, 5 divides sum_i c_i. Hence
+
+    2q(z) = 5 sum_i c_i^2 - (sum_i c_i)^2,    a+b = q(z) in 5Z.
+
+Also ab is the field norm of z, a positive multiple of five because
+the norm of kappa is five. Now a+b <= 32/5 < 10 forces a+b=5.
+Then ab <= 25/4 < 10 forces ab=5. The larger root (5+sqrt(5))/2
+exceeds 16/5, a contradiction. The sector scaling proved directly
+from the guards extends the bound to every matched signed odd pair.
+
+Compare 12 by 24 with 16 by 18 at the same seed and bit. Each torus
+has 288 sites. Since each side is at least twelve, the radius-five
+balls have the same signed coordinates, interior edges and matching
+colours. Every nonidentity C changes both endpoints. Each must be
+nonzero before or after C, so both belong to the ball. Pairs crossing
+the boundary leave both words unchanged. Identify the balls by coordinates
+and extend once by any bijection of their always blank complements.
+Induction now matches every word at every stage, the bit, all nonzero
+C transfers with their endpoints and every active B with its branch.
+
+The graph diameters are 6+12=18 and 8+9=17. Thus this entire record
+under one fixed site bijection cannot determine the ambient graph
+metric. The observation excludes unused adjacencies, dimensions and
+independently supplied distances. The [confinement proof](../probes/P-H3-ONE-SEED-MEETING-1/PROOF.md#3-confinement-and-an-ambiguity-in-the-complete-record)
+requires no trajectory samples.
+
+### H3-BALANCED-PAIR-PROJECTION [T]
+
+For general H3 states retain the bit, the four global accounts and,
+at each fixed address, r0, CLK, r2+CORR and each word's h, q and
+residue modulo two. Equal observations can have different next
+observations, even when r2+CORR vanishes everywhere.
+
+On a 2 by 2 board place A=(V,D,V,-D) and A'=(V,-D,V,D) on opposite
+diagonal sites, leaving the other two blank. Exchange A and A' for
+the second board. Both have Qm=Qr=2V and Q=120, and Qh agrees by
+permutation. Sign reversal preserves h, q and residues modulo two.
+The initial observations agree site by site for either common bit.
+
+Both V=(4,1,3,2) and D=(0,-1,1,0) are nonzero modulo two, so C
+against zero is refused in either matching. Since V-D=2E and
+V+D=2JE, B1 sends A to (M,0,R,0) and B2 sends A' to (R,0,M,0).
+At the same address the next r0 and CLK differ because M differs
+from R. Both sums remain zero. Dropping addresses would give the
+same multiset of successor readings in this example. The
+[diagonal witness](../probes/P-H3-ONE-SEED-MEETING-1/PROOF.md#4-a-zero-sum-can-lose-information-used-at-the-next-step)
+assumes no reachability from the single seed.
+
+These results concern L1 on a supplied graph with two prepared inputs.
+They establish neither a mechanism for generating spatial axes nor
+a permanent archive or a physical reading.
 
 ## 3. The kernel and the census
 
