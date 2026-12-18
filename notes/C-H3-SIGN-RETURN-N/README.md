@@ -6,6 +6,8 @@ An input sign change and the same change one tick later generally give different
 
 A separate two-tick experiment singles out one of ten signed phases. Its least account is **29**, or **30** with vanishing total pair sums, in the interface below. At cost 30, changing a reference phase switches the word period between 9 and 17. The difference matters for any attempt to forget the input sign.
 
+A related [single-site experiment](RECEIVER.md) starts with an empty receiver. Across all minimum-cost launches its shortest sufficient CLK window has 271 values. The [continuation check](QUOTIENTS.md) shows why this empirical alphabet cannot simply be a size-271 arithmetic memory. Both questions use the same unmodified transport and both active branches.
+
 [Cost proof and complete preparations](COST.md) · [Exact checks](check.py) · [Public Canon v121, H3](https://github.com/mathorn1973/twist-j/blob/fa807cea2a5ebf4053099dbc54c0878595465a00/canon/CANON.md#L18578-L18613)
 
 ## 1. Two orders of a sign change
