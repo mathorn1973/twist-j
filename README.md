@@ -35,3 +35,27 @@ documentation corrections do not create a new Canon.
 - Canon landing page: [twistj.com/canon](https://twistj.com/canon/)
 - Research record: [ORCID 0009-0008-5463-278X](https://orcid.org/0009-0008-5463-278X)
 - Updates: [@amthorn73 on X](https://x.com/amthorn73)
+
+## Contributing
+
+This project has a rigorous contribution process to maintain the integrity of the Public Canon. Before contributing:
+
+1. **Read the governance files**: `STATUS.md`, `POLICY.md`, `AGENTS.md`, and `CLAUDE.md` define the authority, policy, and operating procedures.
+
+2. **Run the verification checks**: From the repository root, run:
+   ```bash
+   python3 tools/check_policy.py
+   python3 tools/check_ledger.py
+   python3 tools/check_canon.py
+   ```
+   All checks must pass before proposing changes.
+
+3. **Fork and branch**: Fork the repository, create a branch from `main` following the naming convention `doc/...` or `fix/...`.
+
+4. **Make your changes**: Keep changes small and single-purpose. Reference claim IDs (see `canon/REGISTRY.tsv`) where applicable.
+
+5. **Submit a Pull Request**: Follow the [pull request template](.github/pull_request_template.md). Ensure all checklist items are addressed.
+
+6. **Pass CI**: The GitHub Actions workflow will run architecture checks and verification. All jobs must succeed.
+
+See `.github/workflows/policy.yml` for the full CI configuration.
