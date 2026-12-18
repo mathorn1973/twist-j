@@ -1,0 +1,7 @@
+synthetic first-star energies ordered by ratios 0.395 > 0.381 > 0.19
+synthetic neutral s=6 purity 0.851675375
+first-line fraction 0.0000; all five vacuum moments and polynomial admitted
+first-line fraction 0.0001; all five vacuum moments and polynomial admitted
+affine endpoint checks cover every first-line fraction from 0 to 0.0001
+two lowest levels can both be dark; synthetic neutral purity 0.789112757
+both first-line fractions can vary independently from 0 through 0.0001

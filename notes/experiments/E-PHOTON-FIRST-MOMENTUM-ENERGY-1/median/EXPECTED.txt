@@ -1,0 +1,7 @@
+L4 p0(128)·Cvac(0) lower = 0.4596417807
+L4 thermal cubic upper = 0.000261779206
+L4 equal-time fraction at E <= 1.22 is at most 0.4533753840
+L6 equal-time fraction at E < 1.19 is at least 0.5186952006
+L6 equal-time fraction at E < 1.13 is at least 0.5214773545
+L6 equal-time fraction at E < log(4) is at least 0.7621107382
+Conditional half-weight energy: E50(6) < 1.13 < 1.22 < E50(4)

@@ -1,0 +1,5 @@
+0.77870 including_elastic {'long': 0.00360904, 'joined': 0.00178471, 'pooled': 0.00562045}
+0.88000 positive {'long': 0.27944196, 'joined': 0.31878834, 'pooled': 0.33419775}
+0.97505 positive {'long': 0.49592534, 'joined': 0.54563572, 'pooled': 0.55486654}
+1.092848 positive {'long': 0.64150232, 'joined': 0.67181137, 'pooled': 0.67595657}
+0.77870 positive {'long': -0.00417506, 'joined': -0.00350996, 'pooled': -0.00183818}
