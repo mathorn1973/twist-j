@@ -1,0 +1,9 @@
+# Ordinary aperture flux has surface-area variance
+
+Status: T within the preregistered static finite-volume scope, proposed for review. The proof and all four formal controls passed. No falsifier fired.
+
+At the fixed four-dimensional Born weight, the variance of net signed integer current through a spatial cubic aperture of side L in one time slice lies between $(6c/25)L^2$ and $(6/25)L^2$. No restriction is imposed on the rest of the periodic lattice. Here $c=50/[3750\,2^{21}(2^{21}+256)]>0$ is explicit and conservative. The root-mean-square fluctuation has order L. A completely closed periodic cross-section instead has zero net current.
+
+The proof gives the uniform covariance floor for all plaquette tests simultaneously. The exact current pairing then gives $c\|df\|^2/25\le\operatorname{Var}\langle f,j\rangle\le\|df\|^2/25$. It applies to arbitrary mixed polarisations and all momenta, with the expected longitudinal nullspace. The real physical angle shift $t\,df/(5L)$ measures the characteristic function of the normalised aperture current. Its quadratic response remains bounded away from zero in a volume-independent weak-source window. The aperture and spanning results extend the separated-insertion lemma and the selected axial bounds already present in Canon v119. These are static fluctuation and response statements; the isotropic photon mass and dispersion pole remain open.
+
+Two Linux architectures returned identical bytes. On the auxiliary 31-face complex, eight of nine admissible exteriors prohibited an empty block, yet the averaged conditional covariance bound passed. An independent physical Haar sum in the isolated-cap control gave curvature $1/1192327$, equal to its directly enumerated integer-current variance. The test also audited every anchor on both short periodic geometries and 512 exact Fourier cases. These finite controls have their own carriers; the general all-volume estimate follows from the proof.
