@@ -1365,3 +1365,13 @@ keep the rejected predecessor separate and preserve the frontier, gates,
 core selection and 46 reproduction directories. The expected result is
 280/280. These checks audit custody and scope. The architecture jobs run
 the scientific programs separately.
+
+## Public Canon v121, two inputs at one H3 site
+
+The v121 checks reconstruct the exact v120 inputs before running the
+280 historical checks. Four further checks bind the two computations
+and two theorems to their L1 statements, sole native-law premise,
+complete six-file probe and scope history. The live frontier, selection
+and gates remain unchanged. The expected result is 284/284. The separate
+probe replay checks the finite evidence. The metric argument and the
+addressed observation counterexample have direct proofs.

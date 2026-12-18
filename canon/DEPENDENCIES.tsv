@@ -1275,3 +1275,7 @@ H3-REFERENCE-CIRCULATION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the 
 H3-RECIPROCAL-AXIS-PHASE-CONTROL	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Use the same guarded law and accounts in part 1 on the supplied square torus.
 H3-RECIPROCAL-AXIS-PHASE-CONTROL	H3-REFERENCE-CIRCULATION	REQUIRES	Use the two-matching identity with a constant offset and the signed phase sum, with a separate guard proof on the square.
 H3-C-CONTACT-CURRENT-QUANTIZATION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Only the C matching, its admission rule and the exact accounts in part 1 enter the head gain.
+H3-ONE-SEED-MEETING	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The matching and ordered guards of the native H3 law in part 1 determine the two free rails and the first collision.
+H3-ONE-SEED-TRANSVERSE	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The finite histories use the native step, inverse and complete accounts of part 1 on each specified board.
+H3-ONE-SEED-METRIC-AMBIGUITY	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Only the arithmetic, matching, guards and conserved Hermitian account in part 1 enter the confinement and graph argument.
+H3-BALANCED-PAIR-PROJECTION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the parity test, ordered site update and accounts for the two diagonal inputs.

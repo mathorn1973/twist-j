@@ -1,5 +1,5 @@
 TWIST-J theorem/dictionary separation audit
-historical guards: exact reconstructed v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v120
+historical guards: exact reconstructed v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v121
 exact algebra and finite computations remain distinct from physical readings
 
 PASS 01 COUNTS     registry and companion-ledger counts match Public Canon v85
@@ -282,5 +282,9 @@ PASS 277 V120-PRIOR-BYTES the inverse edits reconstruct all v119 inputs for 276 
 PASS 278 V120-CLAIM-LEDGERS three L1 theorems and one finite L4 computation extend the old ledgers
 PASS 279 V120-EVIDENCE four complete source bundles and the separate rejected comparison remain pinned
 PASS 280 V120-BOUNDARY the frontier, gates, core selection and reproduction set are unchanged
+PASS 281 V121-PRIOR-BYTES the inverse edits reconstruct all v120 inputs for 280 historical guards
+PASS 282 V121-CLAIM-LEDGERS two L1 computations and two L1 theorems extend the prior ledgers
+PASS 283 V121-EVIDENCE all four declarations bind the same complete six-file probe and proof
+PASS 284 V121-BOUNDARY only the native H3 premise is used and the live frontier and gates persist
 
-RESULT 280/280 ALL PASS
+RESULT 284/284 ALL PASS
