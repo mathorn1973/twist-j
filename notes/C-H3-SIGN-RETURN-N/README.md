@@ -4,6 +4,8 @@
 
 An input sign change and the same change one tick later generally give different answers. On the unchanged integer H3 law their discrepancy has order **one or five**, on every even torus. A two-site preparation makes the five possible phases readable at successive admitted contacts. There the effect of comparing the two sign operations also occurs after two actual returns, up to a specified projection.
 
+At a single active collision, the [two signs of a change](SIGNS.md) can be solved for exactly. The square of the signed CORR change admits four ordered radiation transitions, two orientations in each of two branches. A product with one conjugation separates the branches. The 30 nonzero signed increments also label, one for one, the 30 records lost on forgetting time order in the receiver experiment.
+
 A separate two-tick experiment singles out one of ten signed phases. Its least account is **29**, or **30** with vanishing total pair sums, in the interface below. At cost 30, changing a reference phase switches the word period between 9 and 17. The difference matters for any attempt to forget the input sign.
 
 A related [single-site experiment](RECEIVER.md) starts with an empty receiver. Across all minimum-cost launches its shortest sufficient CLK window has 271 values. The [continuation check](QUOTIENTS.md) shows why this empirical alphabet cannot simply be a size-271 arithmetic memory. Both questions use the same unmodified transport and both active branches.

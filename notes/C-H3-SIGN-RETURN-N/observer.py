@@ -125,12 +125,40 @@ def single_rail_memory(pairs):
     print("previous-word conflict edges, minimum marks:", len(edges), 3)
 
 
+def two_signs(records):
+    # The positive generator here is a branch label, not a time order
+    # imposed on arbitrary samples. Work inside a single active B.
+    by_square, by_h, by_delta = (defaultdict(set) for _ in range(3))
+    for tag, delta, f, g in records:
+        r = mul(law.bar(law.rho), delta)
+        require((f, g) == ((mul(J, r), r) if tag == 1 else (neg(r), neg(mul(J, r)))))
+        require(mul(f, g) == mul(J, mul(r, r)))
+        signed = mul(g, law.bar(f))
+        require(signed == mul(law.bar(J) if tag == 1 else J, h(delta)))
+        require(add(signed, law.reduce5(law.bar(signed))) == mul(T, h(delta)))
+        require(h(delta) == (h(g) if tag == 1 else h(f)))
+        require(h(delta) != (h(f) if tag == 1 else h(g)))
+        require((tag, neg(delta), neg(f), neg(g)) in records)
+        require((3-tag, neg(delta), g, f) in records)
+        by_square[mul(delta, delta)].add((tag, delta))
+        by_h[h(delta)].add((tag, delta))
+        by_delta[delta].add(tag)
+    expected = {mul(x, mul(G, law.K)) for x in law.roots for G in (I, one, J)}
+    require(set(by_delta) == expected and all(v == {1, 2} for v in by_delta.values()))
+    require(len(by_square) == 15 and all(len(s) == 4 for s in by_square.values()))
+    require(len(by_h) == 3 and all(len(s) == 20 for s in by_h.values()))
+    require({d for d in by_delta if q(d) == q(mul(J, d))} ==
+            {mul(x, law.K) for x in law.roots})
+    print("nonzero changes, squares, Hermitian values, signed branches:",
+          len(by_delta), len(by_square), len(by_h), len(records))
+
+
 def histories(exhaustive=False):
     words = defaultdict(set)
     side = defaultdict(set)
     scalar = defaultdict(set)
     pairs = {}
-    modes = set()
+    modes, active = set(), set()
     projections = [defaultdict(set) for _ in range(5)]
     ledger = {}
     n = 0
@@ -155,6 +183,12 @@ def histories(exhaustive=False):
                 bit = update(bit, y)
                 require(bit == local_mode(y, eta) == (bool(tag) and idx >= 100))
                 verify_answer(y, bit, tag, delta)
+                if t in (19, 29, 39, 49):
+                    pre_x, _ = law.collision(X)
+                    require(tag == 0 and y == zero and w[0] != zero)
+                    require(sub(pre_x[2], cuts[t-2][0][2]) == w[0])
+                if idx < 100 and t in (2, 8):
+                    require(tag == 1 and sub(*w) == delta)
                 response = tag, delta
                 words[y].add(response)
                 side[y, eta].add(response)
@@ -167,7 +201,11 @@ def histories(exhaustive=False):
                     projections[i+1][signature[:i]+signature[i+1:]].add(w)
                 sample.append((y, tag, delta, k))
                 if tag:
-                    # Both post-B half-differences exist in these cuts.
+                    pre, inverse_tag = law.collision(Y)
+                    f = half(sub(pre[2], pre[3]))
+                    g = half(sub(Y[2], Y[3]))
+                    require(inverse_tag == 3-tag and sub(f, g) == delta)
+                    active.add((tag, delta, f, g))
                     m, d = real_coords(h(half(sub(Y[0], Y[1]))))
                     u, v = real_coords(h(half(sub(y, Y[3]))))
                     require((1 if d > v else 2) == tag and d != v)
@@ -185,6 +223,7 @@ def histories(exhaustive=False):
     print("seed/bit runs:", n, "current, +bit, +scalar:", results)
     print("full signature, omit Y, X, eta, matching:", loss)
     single_rail_memory(pairs)
+    two_signs(active)
     return tuple(ledger[k] for k in sorted(ledger)), pairs
 
 

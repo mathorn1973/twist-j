@@ -3,7 +3,7 @@
 """NON-CANONICAL. Exact return profiles, with a separate one-run test."""
 from collections import Counter, defaultdict
 
-from check import add, mul, require, roots, zero
+from check import add, mul, sub, require, roots, zero, K, J, I, one
 from observer import histories
 
 
@@ -84,6 +84,21 @@ def forget_order(pairs, P, D, right):
     split = {x: sum((x in right[w]) != (x in right[w[::-1]]) for w in swaps)
              for x in universe}
     require(split[zero] == 30 and Counter(split.values()) == {30: 1, 1: 40, 0: 50})
+
+    # Orient each doubleton by the availability of a zero successor.
+    extra = {w: sub(*w) for w in pairs if w[0] != w[1]
+             and w[::-1] in pairs and zero in right[w]}
+    pulses = {d for tag, d in pairs.values() if tag}
+    require(len(extra) == len(pulses) == 30 and set(extra.values()) == pulses)
+    for G in (J, I, one):
+        orbit = {mul(mul(G, K), e) for e in roots}
+        group = {w: a for w, a in extra.items() if a in orbit}
+        require(len(group) == 10)
+        if G == one:
+            require(all(pairs[w] == (1, a) for w, a in group.items()))
+        else:
+            require(all(w == (a, zero) and pairs[w] == (0, zero) for w, a in group.items()))
+    print("doubletons matched to nonzero signed changes:", len(extra))
 
     def sq(w):
         value, = {k*k % 5 for k in P[w]}

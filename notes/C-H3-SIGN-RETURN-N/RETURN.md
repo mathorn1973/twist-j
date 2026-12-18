@@ -84,6 +84,20 @@ There is a second, simultaneous solution. For each w the square $\sigma=\kappa^2
 
 All 221 sums together with their attained square values give 271 distinct records. Each two-valued row forces a different separation. This is one instance where the lost sign of a square root can safely be forgotten for a specified question. Elsewhere in this same experiment, the first-change profile needs the full phase.
 
+### Exactly which thirty records restore order?
+
+There is a bijection with the entire [alphabet of nonzero signed changes](SIGNS.md). For each nontrivial reversal pair choose its unique orientation $(a,b)$ admitting a zero successor. Map it to the actual CLK loss $a-b$. The three rows follow from the [trace table](RECEIVER.md).
+
+| Selected orientation, up to a common signed phase | Loss orbit | Where the CLK loss goes |
+|---|---|---|
+| J train, $(A,B)$ as above | $\mu_{10}K$ | CORR at Y through B1 |
+| Exit from a J-type idle block, $(J u_4,0)$ | $\mu_{10}JK$ | CLK at X through C |
+| Exit from an I-type idle block, $(I u_4,0)$ | $\mu_{10}IK$ | CLK at X through C |
+
+In the first row $A-B=(J-1)K=\rho K$. In the other two $u_4=-\rho^{-1}K$. All three orbits have size ten and distinct Hermitian values. In the idle rows the local B increment at Y is zero. The outgoing transport equals a change attainable on an active B elsewhere in the family. This is equality of signed words, not identification of the events.
+
+Retain the sole order where there is just one, and the order without a zero successor for each doubleton. Those representatives account for the 241 unordered records. The remaining 30 now carry exactly the 30 distinct losses in the table. The decomposition is equivariant under common signed phase. It supplies a reason for the difference of the counts within this experiment, with no arithmetic identification of the underlying sets.
+
 ### Why 241 does not force a field operation
 
 The unordered pair is also equivalent on this domain to its sum together with the flag that at least one word is zero. The verifier counts 241 such combinations. The 240 nonzero unordered pairs form 24 free orbits under the signed phases. A labelling equivariant for any fixed embedding of these phases into $\mathbb F_{241}^\times$ is therefore possible in $24!\,10^{24}$ ways. This is substantial freedom.

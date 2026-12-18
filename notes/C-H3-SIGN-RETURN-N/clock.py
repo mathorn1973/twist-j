@@ -137,6 +137,16 @@ def observations():
     require(len(edges) == 20)
     require(size(classes(range(10))) == (480, 20))
     require(size(classes(range(11))) == (500, 0))
+    first = {}
+    for n in range(1, 12):
+        for values in classes(range(n)).values():
+            if len(values) == 1:
+                first.setdefault(next(iter(values)), n)
+    require(len(first) == len(fields) == 500)
+    require(all(n == (2 if t < 10 else 11-t % 10) for (t, beta), n in first.items()))
+    require(size(classes(range(50))) == (500, 0))
+    print("first sufficient lengths:",
+          [(n, list(first.values()).count(n)) for n in range(2, 12)])
     two = [d for d in range(1, 26) if size(classes((0, d)))[1] == 0]
     given = [d for d in range(1, 26) if size(classes((0, d), True))[1] == 0]
     require(two == list(range(11, 26, 2)) and given == list(range(10, 26)))

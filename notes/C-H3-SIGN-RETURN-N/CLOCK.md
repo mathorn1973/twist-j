@@ -95,6 +95,12 @@ The factor on the right is nonzero. Thus the first change determines $\beta$ uni
 
 In an ordered record with unknown start and no pairing bit, eleven consecutive observations of $(x,y)$ always suffice. They include a change of A, and two successive fast phases give the matching by whether they advance or repeat. Ten do not suffice. The ten cuts 10 through 19 at $\beta=1$ agree in both sums with cuts 40 through 49 at $\beta=\rho$. They have different outer digits. This ambiguity survives provision of the bit.
 
+The calculation gives the first sufficient length for each unknown start. Here sufficiency means predicting all later pairs of site sums without further input. With no matching bit given, for $t=10a+i$ it is
+$
+L(t)=\begin{cases}2&a=0,\\11-i&a\ne0.\end{cases}
+$
+Indeed $q(A)=32$ exactly at $a=0$, in which case $A=R$. Two neighboring samples fix the matching and one never does. At nonzero a the alternative with $\beta\rho^a$ above survives up to the first change in A. The next altered sums must differ since the reconstruction formula would otherwise give equal launch phases. Thus the change is the first sufficient observation in precisely this case. The 500 possibilities for time and radiation orientation yield 140 starts requiring two samples and 40 for each length from three through eleven. The two gains G remain indistinguishable from these sums, even with their entire history.
+
 Two observations spaced eleven ticks apart also suffice. The change in k is five or six steps, which gives the starting parity. The starting inner cut then fixes the number $d=1$ or 2 of outer advances. Replace $\rho$ by $\rho^d$ in the last identity. A gap of ten can miss parity, as at starts 1 and 2. With the bit given, a gap of ten suffices. These statements concern the phase and the radiation orientation. The two sums alone suppress G and the material orientation throughout.
 
 ## 5. What an untimed return forgets

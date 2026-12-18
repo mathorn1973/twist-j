@@ -2,7 +2,7 @@
 
 **NON-CANONICAL · L1 · [#2378](https://github.com/mathorn1973/twist-j/issues/2378)**
 
-[Receiver and launch family](RECEIVER.md) · [First nonzero response](RETURN.md) · [Exact checks](observer.py)
+[Two signs inside B](SIGNS.md) · [Receiver and launch family](RECEIVER.md) · [First nonzero response](RETURN.md) · [Exact checks](observer.py)
 
 A record can determine which change took place even when its time order is undecidable. In the H3 family considered here two successive CLK words determine the signed answer in either presentation order. **Five** successive CLK words are necessary and sufficient to distinguish a forward record from a reversed one in every case. A simultaneous local reading offers another way to find the answer.
 
