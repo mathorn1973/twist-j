@@ -8,6 +8,8 @@ A separate two-tick experiment singles out one of ten signed phases. Its least a
 
 A related [single-site experiment](RECEIVER.md) starts with an empty receiver. Across all minimum-cost launches its shortest sufficient CLK window has 271 values. The [continuation check](QUOTIENTS.md) shows why this empirical alphabet cannot simply be a size-271 arithmetic memory. Both questions use the same unmodified transport and both active branches.
 
+The [receiver readout](OBSERVER.md) separates a change of a named role from a choice of time direction. Forgetting the order of the two samples leaves 241 records, all with definite signed answers. A [single continuation question](RETURN.md) restores all 271. The same records are distinguished by the position of the two current clocks and the set of possible first nonzero responses. A single realized response is weaker.
+
 [Cost proof and complete preparations](COST.md) · [Exact checks](check.py) · [Public Canon v121, H3](https://github.com/mathorn1973/twist-j/blob/fa807cea2a5ebf4053099dbc54c0878595465a00/canon/CANON.md#L18578-L18613)
 
 ## 1. Two orders of a sign change

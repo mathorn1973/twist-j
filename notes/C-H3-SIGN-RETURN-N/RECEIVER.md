@@ -4,6 +4,8 @@
 
 What can the incoming radiation rail at an initially blank receiver tell us about the receiver's *own* signed collision? For the least-cost one-site launches giving an immediate hit there are **91** possible current CLK words. Thirty have conflicting answers. With the preceding CLK word included there are **271** different records and no conflicting answers. This is the shortest sufficient consecutive window for the specified question.
 
+Two extensions address [what a local memory needs](OBSERVER.md) and [which records can be distinguished by their returns](RETURN.md). A bit from the current material state suffices alongside CLK. A different test, preserving the signed change and the possibility of each next two-word observation, requires all 271 classes.
+
 The modulus of a reusable arithmetic reading is a separate issue. The [quotient test](QUOTIENTS.md) finds sharp minima 341 and 451 for two different continuation requirements. No modulus is used to generate the histories.
 
 The first-activation question, the chosen rail, the observation cut and the comparison of both launch branches matter. The experiment is retrospective. A single-site example and a target number were known before the broader family was examined. This note makes no prospective significance claim.

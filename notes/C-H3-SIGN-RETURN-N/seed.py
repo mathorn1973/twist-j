@@ -39,7 +39,7 @@ def transport(g, nx, ny, p, back=False):
     return tuple(map(tuple, rows))
 
 
-def trace(src, nx=4, ny=4, p=0):
+def trace(src, nx=4, ny=4, p=0, cuts=None):
     start = (src,) + (blank,)*(nx*ny-1)
     g = start
     ledger = law.accounts(g)
@@ -57,6 +57,8 @@ def trace(src, nx=4, ny=4, p=0):
                 if row != blank:
                     a, b = divmod(idx, ny)
                     support.add((a if a <= nx//2 else a-nx, b if b <= ny//2 else b-ny))
+        if cuts is not None:
+            cuts.append((out[0], out[y], bit ^ p))
         records.append((out[y][2], hits[y], sub(out[y][3], mid[y][3]), mid[y][2]))
         g = out
         if g == start and t % 2 == 0:

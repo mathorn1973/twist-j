@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+"""NON-CANONICAL. Information available at and around the H3 receiver."""
+import argparse
+from collections import Counter, defaultdict
+from itertools import product
+from pathlib import Path
+import runpy
+
+import check as law
+from check import (require, add, sub, mul, neg, half, even, q, h, zero, one,
+                   power_j, J, I, T)
+from seed import trace, minimum
+
+
+def signs():
+    states = list(product((-1, 1), repeat=2))
+
+    def read(u, v):
+        x, y = u
+        a, b = v
+        return (a*x+b*y)//2, (a*x-b*y)//2
+
+    def z(u):
+        x, y = u
+        return complex((x+y)//2, (x-y)//2)
+
+    for u, v in product(states, repeat=2):
+        c, s = read(u, v)
+        p = u[0]*u[1]
+        require(z(v)*z(u) == complex(p*c, s))
+        require(z(v)*z(u).conjugate() == complex(c, p*s))
+        require(read(v, u) == (c, s) == read(neg(u), neg(v)))
+        require(read(u[::-1], v[::-1]) == (c, -s))
+        require(read(u, neg(v)) == (-c, -s))
+        if p == -1:
+            require((c, s) == (z(u).imag*z(v).imag, z(u).imag*z(v).real))
+        for w in states:
+            a, b = read(v, w)
+            require(read(u, w) == (c*a+s*b, c*b+s*a))
+    for domain, size in [(states, 4), ([s for s in states if sum(s) == 0], 2)]:
+        require(len({tuple(read(u, v)[1] for v in states) for u in domain}) == size)
+
+
+def real_coords(x):
+    # x = m - d*(j + j^-1) = (m+d) + d*j^2 + d*j^3.
+    a, b, c, e, f = x
+    require(b == f == 0 and c == e)
+    return a-c, c
+
+
+def feedback():
+    for m, d in product(range(-50, 51), repeat=2):
+        x = m+d, 0, d, d, 0
+        u, v = real_coords(mul(T, x))
+        require((u, v) == (m+d, d+(m+d)))
+        require(u*v-m*d == d*d+u*u)
+        require((u*v > m*d) == bool(m or d))
+        require(real_coords(mul(h(I), x)) == (2*m-d, d-m))
+
+
+def ell(w):
+    return -sum(i*a for i, a in enumerate(w)) % 5
+
+
+def phase(x, y):
+    # k read on the two CLK rails. Division here is only modulo five.
+    require(sum(x) % 5 and not sum(y) % 5)
+    k = ell(y)*pow(sum(x), -1, 5) % 5
+    require(mul(add(x, y), power_j(2*k)) == sub(x, y))
+    return k
+
+
+def local_mode(w, eta):
+    if q(w) <= 10:
+        return False
+    if even(w):
+        return eta
+    if q(w) == 15:
+        return not eta
+    require(q(w) in (20, 25))
+    return q(w) == 20
+
+
+def update(bit, w):
+    if q(w) <= 10:
+        return False
+    if not even(w) and q(w) == 20:
+        return True
+    return bit
+
+
+def verify_answer(w, bit, tag, delta):
+    if q(w) <= 10:
+        require(tag == 0 and delta == zero)
+        return
+    g = I if bit else J
+    if even(w):
+        require(tag == (2 if bit else 1))
+        require(delta == mul(sub(g, one), half(w)))
+    else:
+        require(tag == (1 if bit else 2))
+        require(mul(add(one, g), delta) == mul(sub(one, g), w))
+
+
+def mark(w):
+    if w == zero:
+        return 0
+    if even(w):
+        return 1 + ell(w) % 2
+    return 1 + int(q(w) == 15)
+
+
+def single_rail_memory(pairs):
+    by_current = defaultdict(dict)
+    for (x, y), response in pairs.items():
+        by_current[y][x] = response
+    edges = {tuple(sorted((x, z))) for line in by_current.values()
+             for x, z in product(line, repeat=2) if line[x] != line[z]}
+    triangle = (zero, (-4, -2, -2, -2, 0), (-2, -2, -4, -2, 0))
+    require(all(tuple(sorted((x, y))) in edges
+                for x, y in product(triangle, repeat=2) if x != y))
+    require(len(edges) == 60 and all(mark(x) != mark(y) for x, y in edges))
+    require({mark(w) for w in by_current} == {0, 1, 2})
+    print("previous-word conflict edges, minimum marks:", len(edges), 3)
+
+
+def histories(exhaustive=False):
+    words = defaultdict(set)
+    side = defaultdict(set)
+    scalar = defaultdict(set)
+    pairs = {}
+    modes = set()
+    projections = [defaultdict(set) for _ in range(5)]
+    ledger = {}
+    n = 0
+    for idx, src in enumerate(minimum()):
+        if not exhaustive and (idx//10) % 10:
+            continue
+        for p in ((0, 1) if exhaustive else (0,)):
+            cuts = []
+            seq = trace(src, p=p, cuts=cuts)
+            require(len(seq) == len(cuts) == 50)
+            key = idx//100, idx % 10
+            bit = False
+            sample = []
+            for t, ((_, tag, delta, _), (X, Y, matching)) in enumerate(zip(seq, cuts), 1):
+                y, x, a = Y[2], X[2], Y[0]
+                w = (seq[t-2][0], y)
+                require(y == seq[t-1][0])
+                k = phase(x, y)
+                require(k == ((t+1)//2) % 5)
+                require((2*k + matching - 1 - t) % 5 == 0)
+                eta = real_coords(h(a))[1] < 0
+                bit = update(bit, y)
+                require(bit == local_mode(y, eta) == (bool(tag) and idx >= 100))
+                verify_answer(y, bit, tag, delta)
+                response = tag, delta
+                words[y].add(response)
+                side[y, eta].add(response)
+                scalar[y, q(a)].add(response)
+                modes.add((y, bit))
+                require(pairs.setdefault(w, response) == response)
+                signature = y, x, eta, matching
+                projections[0][signature].add(w)
+                for i in range(4):
+                    projections[i+1][signature[:i]+signature[i+1:]].add(w)
+                sample.append((y, tag, delta, k))
+                if tag:
+                    # Both post-B half-differences exist in these cuts.
+                    m, d = real_coords(h(half(sub(Y[0], Y[1]))))
+                    u, v = real_coords(h(half(sub(y, Y[3]))))
+                    require((1 if d > v else 2) == tag and d != v)
+                    require((m*d > u*v) == (tag == 1))
+            require(not bit and ledger.setdefault(key, tuple(sample)) == tuple(sample))
+            n += 1
+    def stats(g):
+        return len(g), sum(len(s) > 1 for s in g.values())
+    results = [stats(g) for g in (words, side, scalar)]
+    require(results == [(91, 30), (121, 0), (111, 10)] and len(modes) == 121)
+    require(sum(map(len, words.values())) == 121 and len(ledger) == 20)
+    loss = [stats(g) for g in projections]
+    require(loss == [(410, 0), (190, 140), (162, 81), (370, 40), (330, 80)], loss)
+    require(len(pairs) == 271)
+    print("seed/bit runs:", n, "current, +bit, +scalar:", results)
+    print("full signature, omit Y, X, eta, matching:", loss)
+    single_rail_memory(pairs)
+    return tuple(ledger[k] for k in sorted(ledger)), pairs
+
+
+def timeseries(streams, pairs):
+    def summary(sequences, n):
+        pool = {tuple(row[(t+i) % len(row)] for i in range(n))
+                for row in sequences for t in range(len(row))}
+        return len(pool), sum(w[::-1] in pool for w in pool)
+    rows = [tuple(v[0] for v in r) for r in streams]
+    forward = [summary(rows, n) for n in range(1, 6)]
+    require(forward == [(91, 91), (271, 101), (390, 80), (420, 40), (450, 0)])
+    require(summary(rows, 43)[0] == 990 and summary(rows, 44)[0] == 1000)
+    controls = []
+    for fn, limit in [(lambda a: min(a[0], neg(a[0])), 5),
+                      (lambda a: h(a[0]), 43), (lambda a: q(a[0]), 47),
+                      (lambda a: a[1:3], 43)]:
+        r = {tuple(fn(v) for v in seq) for seq in streams}
+        require(summary(r, limit-1)[1] and not summary(r, limit)[1])
+        controls.append(limit)
+    tags = {tuple(v[1] for v in r) for r in streams}
+    require(summary(tags, 50) == (100, 100))
+    require(all(pairs[w] == pairs[w[::-1]] for w in pairs if w[::-1] in pairs))
+    print("length 1..5: windows and reversible observations:", forward)
+    print("thresholds without sign, with h, with q, with response:", controls)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--all", action="store_true")
+    parser.add_argument("--canon", type=Path, help="v121 h3-referenced-record/verify.py")
+    args = parser.parse_args()
+    if args.canon:
+        law.baseline = runpy.run_path(str(args.canon))
+    signs()
+    feedback()
+    streams, pairs = histories(args.all)
+    timeseries(streams, pairs)
+    print("OK")
+
+
+if __name__ == "__main__":
+    main()
