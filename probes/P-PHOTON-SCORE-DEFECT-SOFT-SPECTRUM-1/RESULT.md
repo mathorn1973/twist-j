@@ -1,0 +1,7 @@
+# Result
+
+**Theorem candidate, L4.** For the existing native score defect `H=dX`, its complete four-dimensional Euclidean covariance has a uniform positive lower bound in each of the three transverse polarizations at every nonzero lattice momentum. The quadratic scale is fixed by the lattice derivative. The longitudinal current is identically zero. This two-sided estimate passes to every weak local limit. It complements the known upper covariance bound and integer-plus-branch identity.
+
+The actual single-slab variance stays positive at zero spatial momentum. In the true vacuum, for a time-crossing defect insertion the propagated spectral norm above `r>1−ε` is bounded by `ε[ε/√(2−ε)+g/√2]²`, with g the length of the spatial curl symbol for its two electric components. Along a low-momentum sequence with ε of order |k| this weight is at most of order |k|³. The equal-time contact and the two-step reflected current correlation are different observables. The estimate permits a soft mode with sufficiently small spectral weight.
+
+Both Linux architectures passed all registered exact controls. The verifier counted 42 unordered admissible face profiles covering 3125 oriented configurations, checked 625 Hodge matrices and 30 local color classes, then compared ten exact projected transfer windows in two momenta of a native reduced true vacuum. No registered falsifier fired. Temporal dispersion, the phase criterion and a normative Canon fold are outside the conclusion.
