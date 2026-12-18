@@ -50,7 +50,7 @@ Normalize both phases to 1. Put $u_k=1-\rho^k$, $v_k=1+\rho^k$ and $c_G=1+G$. Th
 
 Here $1\le k\le4$. X has the same form with $v_k$ in place of $u_k$. Begin at the even row with $k=0$. In the next transport the vertical half-differences rotate by $\rho$, giving the next k. The active B exchanges the norm contributions and yields the odd row. On the intervening matching the occupied vertical words meet blank sites and cannot move because they are nonzero modulo two. In particular $G,1-G,1+G$ are units modulo two and $1\pm\rho^k\ne0$ there for these k. The horizontal CORR comparison is likewise blocked whenever the word is nonzero here. B reverses, giving the even row. At tick 9 the receiver clears. At tick 3 its material word was already $1-\rho^2=JK$, with no supplied second seed.
 
-The remaining CLK trace in either mode, from ticks 9 through 50 inclusive, is
+The [full-field induction](CLOCK.md) derives the remaining cuts and the two coupled return phases. The remaining CLK trace in either mode, from ticks 9 through 50 inclusive, is
 $$
 0,\ 0,\ W(J),\ W(-j^3 I),\ W(-j^4 I),\ W(j^3 J),
 $$

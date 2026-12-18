@@ -2,14 +2,14 @@
 
 **NON-CANONICAL · L1 · [#2378](https://github.com/mathorn1973/twist-j/issues/2378) · exploratory, with prior exposure to the numbers**
 
-[Preparation and exact law](RECEIVER.md) · [Reading a change](OBSERVER.md) · [Verifier](returns.py)
+[Preparation and exact law](RECEIVER.md) · [Two coupled clocks](CLOCK.md) · [Reading a change](OBSERVER.md) · [Verifier](returns.py)
 
 A receiving site Y starts empty. On the minimum-cost immediate-hit orbits, keep a record of **two consecutive post-B CLK words** at Y. Two pieces of information separate every such record.
 
 1. Which relative positions of the source and receiver clocks are possible now?
 2. Which signed CORR changes are possible at the first strictly later active collision at Y?
 
-The relative position comes from the current two CLK rails, including their common part. All five positions are needed in this comparison. A single realization of the two readings fails the same reconstruction test. The distinction between a set of possible continuations and an observed one is essential.
+The [complete orbit formula](CLOCK.md) explains how a slower phase distinguishes two cuts that have the same untimed returns. The relative position comes from the current two CLK rails, including their common part. All five positions are needed in this comparison. A single realization of the two readings fails the same reconstruction test. The distinction between a set of possible continuations and an observed one is essential.
 
 ## 1. A phase in the actual state
 
