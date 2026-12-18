@@ -1,0 +1,3 @@
+Exact spectral rank tests passed, including both cutoff conventions and even/odd prefixes.
+Leading coefficient optimized by square completion; permitted strict jumps cost a factor of at least five.
+RH branch, one million Li coefficients: permitted denominator at least 610351562500.
