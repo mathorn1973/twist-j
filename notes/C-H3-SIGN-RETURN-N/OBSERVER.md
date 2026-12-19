@@ -43,6 +43,8 @@ $$
 $$
 They form a group of four elements. Flipping the first and then the second role gives the same endpoints as the opposite order. A memory of which role changed need not be a memory of the order of events. This elementary calculation imposes no evolution law on H3.
 
+The [unrestricted local calculation](LOCAL.md) applies these signs to a source residue, including an exact bit stored in the other pair of rails. The [smallest moving preparations](MINIMUM.md) show when three successive local digits suffice to orient a record even though the sign trajectory alone is reversible as an observation.
+
 ## 2. How much of a past does the H3 receiver need?
 
 Use the full [minimum-Q family](RECEIVER.md), with $G=J$ or $I=J^{-1}$. Read the receiving CLK $w$ after B. The answer is the branch and the change $\delta$ of CORR **during B**. Here are three different interfaces.
