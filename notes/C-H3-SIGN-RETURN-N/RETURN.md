@@ -103,9 +103,9 @@ Retain the sole order where there is just one, and the order without a zero succ
 The unordered pair is also equivalent on this domain to its sum together with the flag that at least one word is zero. The verifier counts 241 such combinations. The 240 nonzero unordered pairs form 24 free orbits under the signed phases. A labelling equivariant for any fixed embedding of these phases into $\mathbb F_{241}^\times$ is therefore possible in $24!\,10^{24}$ ways. This is substantial freedom.
 
 An additive origin rule gives an obstruction even without assuming linearity in the two words. Let F be symmetric and odd under common sign reversal, with values in an abelian group in which doubling is injective. Suppose a common shift by c changes F by $L(c)$ independent of the starting pair whenever both endpoints occur as unordered pairs. Shifting by $-(a+b)$ gives $(-b,-a)$, an available pair, hence
-$
+$$
 2F(a,b)=-L(-a-b).
-$
+$$
 Then the sum alone determines F. Ten sums carry different answers. For instance $(1,-2,-2,-2)$ is the sum at the idle window ending at tick 23 in the normalized J run and at the active window ending at tick 1 in the I run with $\beta=-j^3$. No such odd symmetric code over the field can even read the current branch. The argument leaves the nonlinear sum-and-flag construction intact.
 
 Another tempting equality fails a direct check. In the [linear search at index 271](QUOTIENTS.md) exactly one direction reaches 241 occupied codes. It is $5a(187)+b(187)\bmod271$, up to a nonzero scalar. Ten of its codes mix different answers. The true 241 unordered records have no such conflict.

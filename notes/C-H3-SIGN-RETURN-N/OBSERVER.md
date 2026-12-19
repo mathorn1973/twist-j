@@ -30,9 +30,9 @@ This concerns endpoints. Multiple intervening flips can cancel. When the initial
 A common change of sign at both cuts preserves both readings. An independent sign change at one cut reverses both. A consistent exchange of the roles reverses S. A bare count of one sign on each side has forgotten the reference. Exchanging the cuts preserves C and S, while $\Omega=\operatorname{Im}(z_1\overline{z_0})=pS$ changes sign. In particular $\Omega^2=S^2$. A nonzero $\Omega$ reads the sense of a given ordered turn. It cannot choose which sample to call the past without a convention or constraint.
 
 Write $H_i=(1-x_i y_i)/2$. This is one for opposite signs and zero otherwise. Since $S^2=(1-x_0y_0x_1y_1)/2$,
-$
+$$
 S\Omega=H_1-H_0 .
-$
+$$
 This is the only integer-valued reading of two endpoints up to scale that is invariant under common sign reversal and exchange of roles and changes sign under exchange of endpoints. Indeed, with equal H the two states agree or are opposite, so the reversed record is equivalent and the reading vanishes. With H changing from zero to one the two symmetries reduce the record to $(+,+),(-,+)$. Reversal fixes the value in the remaining case. Hence all such readings telescope to zero on every return.
 
 With exactly one sign changing at each step, keeping the sign of $\Omega$ constant is equivalent to alternating the changing role. In that case the state two steps later is the negative of the present one. The [active receiver section](EVENTS.md) realizes this rule on a pair of derived signs. The direction convention still depends on the order of the two roles.

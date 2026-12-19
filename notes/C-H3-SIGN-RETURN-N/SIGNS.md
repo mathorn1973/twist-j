@@ -63,9 +63,9 @@ The idle answer contributes one more. This gives $61=1+15\cdot2\cdot2$ without a
 ### When does the same alphabet bound another experiment?
 
 Suppose the material half-difference of an active B, both before and after that B, has Hermitian value in
-$
+$$
 \{T^e h(K):-1\le e\le2\}.
-$
+$$
 Then the two values are $h(\delta),T h(\delta)$ by the swap of the two accounts and the identities above. They occupy successive levels, so $h(\delta)=T^e h(K)$ for $e=-1,0,1$. Conversely each of these lower levels occurs in the launch family.
 
 To get the exact possible words, reduce modulo $(K)$. The quotient is $\mathbb F_5$ with $j=1$ and conjugation acts trivially. Hence $\delta\bar\delta=0$ there implies $K\mid\delta$. The word $\delta/(J^e K)$ is integral and has Hermitian value 1. Its scalar cost is 2, whose entire shell consists of the ten signed phases. Thus the three orbits bound every experiment meeting this hypothesis. Whether it realizes all orientations and both branches requires a separate check.

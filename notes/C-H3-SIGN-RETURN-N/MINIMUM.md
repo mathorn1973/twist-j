@@ -86,13 +86,13 @@ Fix the moving rail and axis size. Supply neither the initial matching nor the s
 At Q=12 the unchanged mate $-\gamma$ in transit is an explicit reference. The other pair determines G and $\eta$, so even one observation fixes k. On an axis of size two that is enough. On a longer axis a single in-transit observation cannot distinguish the first from the second copy. The next observation settles that question.
 
 At Q=14 the mate is zero. While W stays fixed and k is nonzero there is an alternative
-$
+$$
 (\gamma,k)\longleftrightarrow(\rho^k\gamma,5-k)
-$
+$$
 with exactly the same four local words. These two possibilities predict different results at the first advance. On that cut the new sum satisfies
-$
+$$
 W'-\rho W=(1-\rho)\gamma .
-$
+$$
 Thus **the first change of the local sum is both necessary and sufficient** from any in-transit start in this family. It determines $\gamma$, then k. The observed change fixes the position within a repeated pair as well. This is the one-site counterpart of [the two-site reference test](CLOCK.md). No stored copy of the launch sum has been supplied.
 
 The counts below use all 200 choices of $(G,\gamma,\eta)$ and all cyclic starting positions, for one specified moving rail. Matching choices giving identical local histories are counted once.

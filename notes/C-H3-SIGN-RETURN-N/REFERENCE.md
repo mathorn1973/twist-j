@@ -97,9 +97,9 @@ Each separate binary question “is the gain this one?” has three successful d
 ### Why five joint answers force all sixty inputs apart at the minimum
 
 Put $H(z)=1$ for imaginary z and zero for real z. A direct multiplication gives
-$
+$$
 \Delta H=H(z(f))-H(z(v))=S\Omega .
-$
+$$
 Exchanging the two roles changes the signs of both S and $\Omega$, so it preserves $\Delta H$. The pair with common f in section 1 has different $\Delta H$ as well. At the marked 41 exactly two directions suffice for $\Delta H$ alone, namely $w+18c$ and $w+35c$ evaluated at 16. Neither is the direction c forced by S. One of them is also the complete clock of [the 41-cycle](ORBIT41.md).
 
 For a linear code into a field of characteristic other than two or five with j of order five, consider the images of the three gain groups. They are scalar multiples of $K(U\cup JU)$ for the group U of ten signed phases. A decoder of the joint answer must distinguish the gains, since it can recover $\Omega$. Within the J and I groups it must also distinguish the two cosets by S. Hence J is outside U and neither opening multiplier can vanish. The multiplier for gain one cannot vanish either. That would mean using c alone, which makes the two opening groups intersect at $KU$ up to the common scale. All three nonzero multipliers therefore give disjoint sets of size twenty. **Any such field code for the five joint answers is injective on the full sixty-pair input.** At either prime minimum in the table this applies to every minimizing kernel. With translations alone the witness below is injective, while its lower bound already follows from $\Omega$.
