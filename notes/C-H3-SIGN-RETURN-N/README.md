@@ -8,6 +8,8 @@ An input sign change and the same change one tick later generally give different
 
 At a single active collision, the [two signs of a change](SIGNS.md) can be solved for exactly. The square of the signed CORR change admits four ordered radiation transitions, two orientations in each of two branches. A product with one conjugation separates the branches. The 30 nonzero signed increments also label, one for one, the 30 records lost on forgetting time order in the receiver experiment.
 
+The [change question](QUESTIONS.md) allows every yes/no question about which local words changed. Exactly one, up to reversal of the answers, supports a nonconstant local label updated from just that answer across all minimum launches. It asks whether CORR changed.
+
 The [event clock](EVENTS.md) gives four phases directly from the two radiation words at active B. Requiring the label to remain readable through silence leaves two. Advancing it on every tick from the current site alone leaves one. Two ordered CLK samples recover parity. Forgetting their order preserves the signed answer and loses even that clock.
 
 The [arithmetic test](EVENT-CODES.md) gives the three smallest full-domain codes of the four phases. A single unrotated difference on an immediate forward return selects one and fixes the exponent of the difference. The resulting discrepancy has index 41 and occurs also as a factor of the unique lossless time code of index 451. At tick 8 the simultaneous pair coincides with the next tick's two-time record, although only the former is active.

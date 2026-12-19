@@ -6,6 +6,8 @@
 
 On the Q=56 family, the two radiation words at Y support a **four-state cycle** when sampled at each active B. Require the same value to be readable through every intervening idle tick and only two states survive. Require a new autonomous step on every tick and the local snapshot supports just one state, even with both material rails. All three conclusions use the same trajectories.
 
+In the [change question](QUESTIONS.md), the observer is allowed to choose an input bit about the change of local words. This gives a separate criterion selecting the active section.
+
 ## 1. What the label has to do
 
 The observer gets a specified reading at a cut, with no launch or time label. An autonomous label is a function of this reading for which the next label is determined by the present label alone. No assumption is made about an arithmetic, ordering, cardinality or invertibility of the label set. We keep the **finest** such label, identifying only what every such function must identify. It may discard information about the current answer.
