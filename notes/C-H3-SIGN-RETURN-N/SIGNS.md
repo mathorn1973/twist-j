@@ -41,6 +41,8 @@ Also $J+\bar J=h(J)=T$. The two cross terms add to $T h(\delta)$ and $\{h(f),h(g
 
 The two cuts in this section bracket **one B**. Two successive full-tick samples generally have an intervening transport. The [named-sign detector](OBSERVER.md) and the [time order of CLK histories](RETURN.md) have other observation contracts.
 
+An alternative branch reading uses the [third relative digit](DEPTH.md) of the post-B half-differences. It yields an all-pairs expression on coefficients, with a sharp two-digit obstruction.
+
 ## 3. What actually occurs
 
 In the [active table](RECEIVER.md) $u_k=1-\rho^k$ runs through $K,JK$ and their phase multiples for $k=1,\ldots,4$. The odd signed increment is $\beta(1-G)u_k$ and the even one its opposite. Since $1-J=-\rho$ and $1-I=\rho I$, the possible nonzero changes form the three disjoint orbits

@@ -4,6 +4,8 @@
 
 Start with [two local rows](LOCAL.md). A single bit of an earlier balanced orientation survives in a pair of radiation words after both material outputs have become identical. The least active scalar account is 10 per site. The complete two-cycle has no detectable time direction. [Minimum moving records](MINIMUM.md) give sharp costs 12 with a second occupied site and 14 from one occupied site. At the latter cost the first change of a local sum recovers a missing phase reference.
 
+The [third relative digit](DEPTH.md) recovers the branch sign from a known active output. At that first sufficient precision, forgetting signed phases while keeping the two gains distinguishable selects a unique minimum partition of the word units. Its five values have an explicit all-pairs formula. The extra-digit and inactive controls give separate limitations.
+
 An input sign change and the same change one tick later generally give different answers. On the unchanged integer H3 law their discrepancy has order **one or five**, on every even torus. A two-site preparation makes the five possible phases readable at successive admitted contacts. There the effect of comparing the two sign operations also occurs after two actual returns, up to a specified projection.
 
 At a single active collision, the [two signs of a change](SIGNS.md) can be solved for exactly. The square of the signed CORR change admits four ordered radiation transitions, two orientations in each of two branches. A product with one conjugation separates the branches. The 30 nonzero signed increments also label, one for one, the 30 records lost on forgetting time order in the receiver experiment.

@@ -73,6 +73,8 @@ In the middle row both possible active images of the same residue row must agree
 
 If a single autonomous map is required only across **whole ticks**, with no B input, the maximum is still 475. Indeed $D(B(w))$ for a local label D must be constant in w on every residue class by freedom of C. Call that value $R([w])$. Autonomy at inputs $B(w)$ gives $R([B(w)])=F(R([w]))$. An idle lift forces F to fix every R value. Thus R identifies each U orbit and $D(B(w))=R([B(w)])$. Since B is onto, D is exactly a coarsening of the last partition. No such whole-tick label advances anywhere on the unrestricted domain.
 
+[The third-digit test](DEPTH.md) makes the two material outputs agree while matching the first two digits of **all four** words. It also shows how the next digit of a known active row recovers the branch.
+
 ## 4. Scope
 
 A site initially blank retains four zero residues forever. Its active collisions may be nonzero in O and invisible here. The [four-state receiver cycle](EVENTS.md) uses the next digit on a restricted family and samples at hits. It is not a counterexample to the all-configuration result. A source with nonzero material residue already has a branch-sensitive four-state reading without restricting the orbit. These are different local mechanisms.
