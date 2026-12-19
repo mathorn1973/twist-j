@@ -112,15 +112,40 @@ def unmarked(data):
         print("without block equality",("S","Omega")[ix-2],[(n,len(v)) for n,v in found.items()])
 
 
+def joint(data):
+    # Delta H = S * Omega. Asking for S and Delta H determines Omega.
+    hsteps = {pair:s*o for pair,(_,_,s,o) in data.items()}
+    both = {pair:(s,s*o) for pair,(_,_,s,o) in data.items()}
+    require(len(set(both.values()))==5)
+    for pair, (v,f,s,o) in data.items():
+        pre = int(ell(v)%5 in (2,3))
+        post = int(ell(f)%5 in (2,3))
+        require(post-pre==hsteps[pair] and s*(post-pre)==o)
+    for a,b in [(1,i) for i in range(5)]+[(0,1)]:
+        require(decode(hsteps.values(),[(a*ell(w)+b*ell(c))%5 for w,c in data]) is None)
+    for n,num in [(11,48),(16,17),(31,128),(41,168),(61,248)]:
+        options = list(inert(data,2) if n==16 else split(data,n))
+        H = sweep(hsteps,options,num)
+        J0 = sweep(both,options,num)
+        full = sweep({pair:pair for pair in data},options,num)
+        require(set(full)==set(J0))
+        require((len(H),len(J0))=={41:(10,0),61:(36,14)}.get(n,(0,0)))
+        if n==61:
+            require((9,1,6) in full)
+        if n==41:
+            require({k for k in H if k[0]==16}=={(16,1,18),(16,1,35)})
+    print("Delta H, five joint answers, full pair: unmarked minima 41, 61, 61")
+
+
 def directions(data,base,primes):
     for p in primes:
         r = pow(base,3,p)
         require(pow(r,2,p)==base%p and pow(r,5,p)==1 and r!=1)
-        ready = {k:[] for k in ("S","Omega","both","exact","B1","B2","zero")}
+        ready = {k:[] for k in ("S","Omega","DeltaH","both","exact","B1","B2","zero")}
         for a,b in [(1,i) for i in range(p)]+[(0,1)]:
             code = [(a*ev(w,r,p)+b*ev(c,r,p))%p for w,c in data]
             for k in ready:
-                labels = [{"S":s,"Omega":o,"both":(s,o),"exact":pair,
+                labels = [{"S":s,"Omega":o,"DeltaH":s*o,"both":(s,s*o),"exact":pair,
                            "B1":o==-1,"B2":o==1,"zero":o==0}[k]
                           for pair,(_,_,s,o) in data.items()]
                 lut = decode(labels,code)
@@ -128,6 +153,7 @@ def directions(data,base,primes):
                     ready[k].append((a,b,len(lut)))
         if p==primes[0]:
             require(ready["S"]==[(0,1,31)] and not ready["Omega"])
+            require(ready["DeltaH"]==[(1,18,40),(1,35,40)])
             require(all(len(ready[k])==3 for k in ("B1","B2","zero")))
             # Multiplying the difference by I or J permutes two cosets.
             mu = {ev(x,r,p) for x in roots}
@@ -222,6 +248,7 @@ def main():
     base,primes = size_from_blocks()
     unmarked(data)
     directions(data,base,primes)
+    joint(data)
     balanced(data)
     translations(data)
     other_inputs(base,primes)

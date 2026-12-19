@@ -4,14 +4,14 @@
 
 [Two sign roles](OBSERVER.md) · [The two launches](ONE-RUN.md) · [The block calculation](ORBIT41.md) · [Receiver preparation](RECEIVER.md)
 
-A receiver can retain the reference for a comparison in the present centre of two words. On the same sixty inputs we can ask **which sign changed** or **in which sense the ordered pair turned**. Both answers take three values. Their least arithmetic memories differ.
+A receiver can retain the reference for a comparison in the present centre of two words. On the same sixty inputs we can ask **which sign changed** or **in which sense the ordered pair turned**. Each answer takes three values. Their product is the signed change of relative harmony $\Delta H=S\Omega$. Asking for both S and $\Delta H$ is equivalent to asking for both S and $\Omega$, since $S\Delta H=\Omega$. Their joint answer takes five values.
 
-| Operations and identifications required on the code | Change S | Ordered turn $\Omega$ |
-|---|---:|---:|
-| Just the requested answer | 3 | 3 |
-| All translations and common J | 16 | 41 |
-| All translations and the four centre comparisons below | 41 | 123 |
-| All translations, common J and the centre comparison | **41** | **271** |
+| Required on the code | Change S | $\Delta H$ | Turn $\Omega$ | S and $\Delta H$ | Exact pair |
+|---|---:|---:|---:|---:|---:|
+| Just the answer | 3 | 3 | 3 | 5 | 60 |
+| Translations and common J | 16 | 41 | 41 | 61 | 61 |
+| Translations and four centre comparisons | 41 | 41 | 123 | 123 | 123 |
+| Translations, J and centre comparison | **41** | **41** | **271** | **271** | **271** |
 
 The last row even holds with just **one** of the four comparisons. They come from a different, independently specified minimum-cost experiment. Equating its accumulated centre with the next centre is a hypothesis. It is essential. None of the answers measures the size of a physical memory installed by H3.
 
@@ -94,6 +94,16 @@ is the evaluation of $w+\rho^2 c$. It passes the centre comparison and separates
 
 Each separate binary question “is the gain this one?” has three successful directions at the marked 41. One shared arithmetic label deciding all three is a stricter demand. No lower bound of 271 applies to one yes/no test.
 
+### Why five joint answers force all sixty inputs apart at the minimum
+
+Put $H(z)=1$ for imaginary z and zero for real z. A direct multiplication gives
+$
+\Delta H=H(z(f))-H(z(v))=S\Omega .
+$
+Exchanging the two roles changes the signs of both S and $\Omega$, so it preserves $\Delta H$. The pair with common f in section 1 has different $\Delta H$ as well. At the marked 41 exactly two directions suffice for $\Delta H$ alone, namely $w+18c$ and $w+35c$ evaluated at 16. Neither is the direction c forced by S. One of them is also the complete clock of [the 41-cycle](ORBIT41.md).
+
+For a linear code into a field of characteristic other than two or five with j of order five, consider the images of the three gain groups. They are scalar multiples of $K(U\cup JU)$ for the group U of ten signed phases. A decoder of the joint answer must distinguish the gains, since it can recover $\Omega$. Within the J and I groups it must also distinguish the two cosets by S. Hence J is outside U and neither opening multiplier can vanish. The multiplier for gain one cannot vanish either. That would mean using c alone, which makes the two opening groups intersect at $KU$ up to the common scale. All three nonzero multipliers therefore give disjoint sets of size twenty. **Any such field code for the five joint answers is injective on the full sixty-pair input.** At either prime minimum in the table this applies to every minimizing kernel. With translations alone the witness below is injective, while its lower bound already follows from $\Omega$.
+
 ## 4. Removing the assumptions
 
 ### Restrict the initial reference to one type
@@ -104,7 +114,7 @@ Keep the centre comparison, all translations and J. If v ranges only over $K\mu$
 
 The only possible nontrivial module sizes up through 41 are $5,11,16,25,31,41$ by [the simple-factor argument](EVENT-CODES.md). At five all the inputs vanish. At 25 the image of $\pi M$ is zero or a line of order five. Each gain group can then produce only zero or all four nonzero values on that line, so three disjoint supports are impossible.
 
-The finite check covers all directions over the fields of sizes 11, 16, 31 and 41, including every choice of root. At 11 neither sign can be recovered. At 16, CORR modulo two suffices for S. For $\Omega$ nothing succeeds through 31. At 41 the two solutions are $w(10)+8c(10)$ and $w(18)+20c(18)$. Neither root is 16.
+The finite check covers all directions over the fields of sizes 11, 16, 31 and 41, including every choice of root. At 11 neither sign can be recovered. At 16, CORR modulo two suffices for S. For $\Omega$ nothing succeeds through 31. At 41 the two solutions are $w(10)+8c(10)$ and $w(18)+20c(18)$. Neither root is 16. For $\Delta H$ the index-25 digit test and the smaller fields all fail, while ten directions at 41 work. There is no joint direction at 41. Between 41 and 61 the only additional possible module size is $5\cdot11$, whose factor of order five vanishes on the inputs. At 61 the direction $w(9)+6c(9)$ separates the sixty pairs. Fourteen directions work in total there.
 
 ### Drop J, retain all four block comparisons
 
@@ -126,7 +136,7 @@ The extra discrepancy $1-\rho$ has norm five, coprime to $11\,111$. Its multiple
 
 ### Keep only the raw answer
 
-Without arithmetic constraints there are three answers for either sign. The number 271 also counts [ordered two-time windows of CLK](RECEIVER.md) in a different question. The same formula $w+\rho^2c$ applied to those windows gives only 131 different residues modulo 271, with 40 residues carrying incompatible answers. The two occurrences of 271 do not furnish an encoding of one by the other.
+Without arithmetic constraints there are three answers for either sign and five for both together. The number 271 also counts [ordered two-time windows of CLK](RECEIVER.md) in a different question. The same formula $w+\rho^2c$ applied to those windows gives only 131 different residues modulo 271, with 40 residues carrying incompatible answers. The two occurrences of 271 do not furnish an encoding of one by the other.
 
 ## Replay
 
