@@ -138,6 +138,8 @@ The extra discrepancy $1-\rho$ has norm five, coprime to $11\,111$. Its multiple
 
 Without arithmetic constraints there are three answers for either sign and five for both together. The number 271 also counts [ordered two-time windows of CLK](RECEIVER.md) in a different question. The same formula $w+\rho^2c$ applied to those windows gives only 131 different residues modulo 271, with 40 residues carrying incompatible answers. The two occurrences of 271 do not furnish an encoding of one by the other.
 
+A [further selection experiment](SELECTION.md) permits two counts to be chosen from equality of local rows and finds separate return quotients. The marked 31 used there suffices for S on the full family under its eight-count comparison. In section 4 the example of size 31 uses only one initial type and forgets the whole centre. These are different codes and different questions.
+
 ## Replay
 
 ~~~sh

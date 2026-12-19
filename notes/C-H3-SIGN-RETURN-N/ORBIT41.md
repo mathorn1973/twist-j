@@ -100,6 +100,8 @@ The factors have norms 41 and 271 respectively. The cube of $L'$ is 2 in the fir
 
 [The minimum sign memories](REFERENCE.md) derive 271 in a second sense. With the stated calibration on the centre alone, it is the least number of arithmetic labels deciding one specified three-valued sign over the receiver family. Neither this question nor the calibration is forced by an unobserved run.
 
+The [two-clock test](SELECTION.md) removes the preset count. With a common return order and the finest quotients it selects one clock counting every tick and one counting equality with the row two ticks earlier. Both use this orbit. The calibration itself remains a stated condition.
+
 ## Replay
 
 ~~~sh
