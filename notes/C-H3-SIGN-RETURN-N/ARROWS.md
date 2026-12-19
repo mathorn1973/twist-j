@@ -6,7 +6,7 @@
 
 **No.** The two ends of a ten-row record already decide its direction. No sum is required. A minimum joint code for the two receiver signs even supports this test with unknown initial signed phases while making **nine** copies of the contrast equivalent to its successor.
 
-A different question does select the ten-count comparison, up to reversal. Look for the first agreement of two adjacent sums of unequal duration. Require a consistent order of the lengths, a second pair of endpoint values witnessing it, and the ability to read direction from the endpoints at that lag wherever sampling starts. Minimizing the size of the arithmetic image gives the split and the count. These criteria were explored with the earlier numbers known. This is a conditional result, without a claim that the update law chooses those criteria.
+The following conditional minimum gives the ten-count comparison up to reversal. We chose the additional requirements with the target in view. They supply no independent physical selection rule. Look for the first agreement of two adjacent sums of unequal duration. Require a consistent order of the lengths, a second pair of endpoint values witnessing it, and the ability to read direction from the endpoints at that lag wherever sampling starts. Minimizing the size of the arithmetic image gives the split and the count. These criteria were explored with the earlier numbers known. This is a conditional result, without a claim that the update law chooses those criteria.
 
 ## 1. Two readings of a single history
 

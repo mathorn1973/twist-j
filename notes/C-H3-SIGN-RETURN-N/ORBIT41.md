@@ -1,8 +1,10 @@
 # What can keep time when the site itself returns?
 
-**NON-CANONICAL · L1 · [#2378](https://github.com/mathorn1973/twist-j/issues/2378) · [verifier](orbit41.py)**
+**NON-CANONICAL · L1 · calibration explored after observing 41 and 271 · [#2378](https://github.com/mathorn1973/twist-j/issues/2378) · [verifier](orbit41.py)**
 
 [The one-run minima](ONE-RUN.md) · [The four event phases](EVENTS.md) · [Codes on the two radiation words](EVENT-CODES.md) · [The sign comparison](REFERENCE.md)
+
+We knew the factorization used below when we considered this calibration. The calibration is an extra condition on codes. Its consequences do not establish which observable an H3 site selects.
 
 The least-cost example with two opposite pasts and both exact local returns takes 41 ticks to repeat the local word sequence. Its present row cannot keep even a two-state autonomous clock that advances on each tick. Nine rows recover the entire phase. Ten tell whether an ordered record is being played forward or backward. The material sign alone can recover the phase after twenty forward samples, but even its whole cycle can be read backward.
 

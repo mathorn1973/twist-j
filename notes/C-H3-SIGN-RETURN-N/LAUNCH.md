@@ -4,7 +4,7 @@
 
 A single launch and a single site suffice for a conditional minimization. Use the same finite arithmetic for two purposes. At launch it must say whether the first B at the occupied site fires, allowing every CLK word of the same scalar price. When the centre first changes, require some split of the observed contrast record into consecutive unequal lengths with equal sums in this arithmetic. The smallest image has 271 elements. It selects the full first hold against one observation of the next phase. None of the candidate split positions receives priority.
 
-The two requirements are choices. In particular, determining the time direction does not imply the second requirement. Even at fixed price, requiring the transfer decision as well as the B decision gives a different answer.
+We chose the two requirements with prior knowledge of 271. We use the resulting minimum only to compare the specified tests. In particular, determining the time direction does not imply the second requirement. Even at fixed price, requiring the transfer decision as well as the B decision gives a different answer.
 
 ## 1. Start, stop and alternative inputs
 

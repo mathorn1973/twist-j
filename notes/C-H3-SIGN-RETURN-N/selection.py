@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
+# NON-CANONICAL · L1 · exploratory check with prior result exposure.
 """Select the two counts from actual row equalities, with failure controls."""
 import argparse
 from fractions import Fraction

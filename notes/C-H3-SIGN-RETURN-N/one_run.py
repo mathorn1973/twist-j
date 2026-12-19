@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
+# NON-CANONICAL · L1 · exploratory check with prior result exposure.
 """Two histories of one material pair in one run of H3. Python 3.10+."""
 import argparse
 from collections import Counter, defaultdict

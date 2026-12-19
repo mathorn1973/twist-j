@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
+# NON-CANONICAL · L1 · exploratory check with prior result exposure.
 """Finite quotient tests for the ordered CLK histories in seed.py."""
 from itertools import product
 from math import isqrt

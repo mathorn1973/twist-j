@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
+# NON-CANONICAL · L1 · exploratory check with prior result exposure.
 """Direction, endpoint observations and first unequal adjacent sums. Python 3.10+."""
 import argparse
 from collections import Counter

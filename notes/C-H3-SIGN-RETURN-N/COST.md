@@ -36,7 +36,7 @@ In particular the material cost is at least 16 and the radiation difference at Y
 
 ## 2. Paying for the radiation arriving at Y
 
-The following enumeration works backwards through the actual edges, not arbitrary transfers of total energy. At the cut just before the second B write the radiation words at Y as $z+f,z-f$. They cost $2q(z)+10$. The remaining radiation budget is at most $4-2q(z)$. Only four other radiation words can affect the two sites in the inverse C. They are CLK and CORR at X, and the two horizontal CORR partners of X and Y. These four slots are distinct on every allowed torus, including width two. All remote words have nonnegative cost.
+The following enumeration works backwards through the actual edges and tracks the scalar account at each step. At the cut just before the second B write the radiation words at Y as $z+f,z-f$. They cost $2q(z)+10$. The remaining radiation budget is at most $4-2q(z)$. Only four other radiation words can affect the two sites in the inverse C. They are CLK and CORR at X, and the two horizontal CORR partners of X and Y. These four slots are distinct on every allowed torus, including width two. All remote words have nonnegative cost.
 
 For each $f$ and $q(z)\le2$ enumerate those four words under the remaining budget and reverse the three C edges (one vertical and two horizontal). Require an integral radiation half-difference $f_X$ at X just after the first B with $h(f_X)=h(x)$. No other constraints are needed to get the following necessary list. The horizontal partners are zero after the reverse calculation. Write $v$ for any signed phase.
 
