@@ -110,6 +110,8 @@ The same map T uses 50 values on the sixty active pairs, and they recover all fo
 
 **Even exact words cannot always supply the roles.** At tick 8 the active pair is $(w_8,0)$. At tick 9 the ordered CLK record is exactly $(w_8,0)$ and the answer is idle. These ten possibilities, $w_8\in2\mu_{10}K$, exhaust the intersection of the two raw alphabets. A single decoding rule distinguishing active from idle on both domains must be told something about the roles. A one-bit choice of interface suffices. No additional precision on the two words can supply it.
 
+The [one-run calculation](ORBIT41.md) gives a different reason to compare this alphabet with 41. A simultaneous reading on a cheaper orbit occupies all forty nonzero codes exactly once, then returns to zero. [The two reference signs](REFERENCE.md) separate the cost of deciding an ordered turn from the cost of deciding which position changed.
+
 ## Reproduction and limits
 
 Run `python3 -B event_codes.py` here. Run `python3 -B packing.py` for the lower bounds on the temporal code, and [the event checks](EVENTS.md#replay) for direct comparison against the H3 implementation. The tests are exploratory and were written after the examples were known. The single-difference question, the restriction to the active section and the arithmetic continuations are declared choices. The calculation supplies no reason why a physical process must pose all of them together.

@@ -14,6 +14,8 @@ Use the unmodified H3 map on an even torus of both sizes at least two. Count Q o
 
 Both moving minima admit an actual direction test from **one site**. Three successive readings of the local digit below suffice for every starting cut. The two signs of the same local pair, even if observed for a whole period, can repeat in reverse order. The lower bounds concern active orbits. A transport without B can move at lower cost.
 
+The stronger requirement of opposite pasts at the same material pair within **one orbit** leads to [the separate minima 20 and 36](ONE-RUN.md).
+
 ## 1. The gap above ten
 
 At any active B the two centres $m,a$ and half-differences $d,f$ are integral. The local contribution is
