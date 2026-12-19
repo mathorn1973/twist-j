@@ -33,11 +33,23 @@ def signs():
         require(read(v, u) == (c, s) == read(neg(u), neg(v)))
         require(read(u[::-1], v[::-1]) == (c, -s))
         require(read(u, neg(v)) == (-c, -s))
+        omega = p*s
+        require(s*omega == (p-v[0]*v[1])//2)
+        orbit = {(a, b) for a, b in ((u, v), (neg(u), neg(v)),
+                                      (u[::-1], v[::-1]), (neg(u[::-1]), neg(v[::-1])))}
+        if s == 0:
+            require((v, u) in orbit)
+        elif p == 1:
+            require(((1, 1), (-1, 1)) in orbit)
+        else:
+            require(((-1, 1), (1, 1)) in orbit)
         if p == -1:
             require((c, s) == (z(u).imag*z(v).imag, z(u).imag*z(v).real))
         for w in states:
             a, b = read(v, w)
             require(read(u, w) == (c*a+s*b, c*b+s*a))
+            if s and b:
+                require((omega == v[0]*v[1]*b) == (b == -s) == (w == neg(u)))
     for domain, size in [(states, 4), ([s for s in states if sum(s) == 0], 2)]:
         require(len({tuple(read(u, v)[1] for v in states) for u in domain}) == size)
 

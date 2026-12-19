@@ -6,6 +6,10 @@ An input sign change and the same change one tick later generally give different
 
 At a single active collision, the [two signs of a change](SIGNS.md) can be solved for exactly. The square of the signed CORR change admits four ordered radiation transitions, two orientations in each of two branches. A product with one conjugation separates the branches. The 30 nonzero signed increments also label, one for one, the 30 records lost on forgetting time order in the receiver experiment.
 
+The [event clock](EVENTS.md) gives four phases directly from the two radiation words at active B. Requiring the label to remain readable through silence leaves two. Advancing it on every tick from the current site alone leaves one. Two ordered CLK samples recover parity. Forgetting their order preserves the signed answer and loses even that clock.
+
+The [arithmetic test](EVENT-CODES.md) gives the three smallest full-domain codes of the four phases. A single unrotated difference on an immediate forward return selects one and fixes the exponent of the difference. The resulting discrepancy has index 41 and occurs also as a factor of the unique lossless time code of index 451. At tick 8 the simultaneous pair coincides with the next tick's two-time record, although only the former is active.
+
 A separate two-tick experiment singles out one of ten signed phases. Its least account is **29**, or **30** with vanishing total pair sums, in the interface below. At cost 30, changing a reference phase switches the word period between 9 and 17. The difference matters for any attempt to forget the input sign.
 
 A related [single-site experiment](RECEIVER.md) starts with an empty receiver. Across all minimum-cost launches its shortest sufficient CLK window has 271 values. The [continuation check](QUOTIENTS.md) shows why this empirical alphabet cannot simply be a size-271 arithmetic memory. Both questions use the same unmodified transport and both active branches.

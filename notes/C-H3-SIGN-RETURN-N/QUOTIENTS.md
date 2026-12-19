@@ -59,4 +59,6 @@ In particular the small simple sizes besides 5 below 61 are 11, 16, 31 and 41. N
 
 The checker tests whether each equal code gives one answer and separately whether all codes on W differ. The successful 341 directions over the two prime factors are $(r,c)=(4,2),(16,11)$ and $(4,10),(4,5)$ respectively. For 451 the sole direction pair is $(4,6),(18,20)$. The Chinese remainder theorem gives the displayed codes. This finite proof uses only the declared output domain and continuation set. It says nothing about an H3 mechanism implementing these codes.
 
+The [event code comparison](EVENT-CODES.md) identifies the lossless kernel as reduction of $x+(2+j)y$ modulo $K^3-2$ and tests that very form on simultaneous radiation words.
+
 Run `python3 -B packing.py` in this directory. It generates W afresh from the integer law.
