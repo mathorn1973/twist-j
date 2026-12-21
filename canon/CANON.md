@@ -1,6 +1,6 @@
-# TWIST-J Public Canon v121
+# TWIST-J Public Canon v122
 
-**Release identity.** Public Canon v121. Normative authority and activation
+**Release identity.** Public Canon v122. Normative authority and activation
 state are declared exclusively by [STATUS.md](../STATUS.md). An identical
 tree on any other ref is a release candidate, not a second authority.
 
@@ -24546,8 +24546,9 @@ on the trace and conformal directions and 1 on the spatial base, with
 3/4 = d/(d + 1) (MEASURE-SPATIAL-ONLY [T]). STRONG-SEED [D] reads
 these weights as coupling roots on the spatial gauge sector:
 alpha* = 1/p and the strong root is 1 x 3/4 x 1 = 3/4; the seed
-ratio EM to strong is 15 : 4. Dark
-energy w = -14/15. Running and scheme are frontier rows
+ratio EM to strong is 15 : 4. The register form w = -14/15 survives
+at COSMOLOGY-REGISTER [D]. Its constant empirical reading failed
+(DE-W-CONSTANT [F]). Running and scheme are frontier rows
 (ALPHA-S-RUNNING, SCHEME-DICTIONARY).
 
 ### RAMIFIED-AREA-WEYL-COVARIANCE [T]
@@ -24624,11 +24625,23 @@ mu_tau = 3477 + 240 (89/5) alpha^2    (-0.011 sigma)      [measured comparison]
 exchange identity: delta mu_tau + 240 delta mu_mu = 0     [T, exact in Q]
          (MU-EXCHANGE-IDENTITY)
 mu_p   = 6 pi^5 (1 + alpha^2 / 3)     the single bare pi^5, an odd carrier
+         m_p/m_e, -1.074 ppm (about -61,650 u)          [measured comparison]
+         source SRC-CODATA-2022-PROTON
 mu_n   = mu_p + deg_v / chi - Delta_EM;  a numerical comparison is not
          retained until deg_v / chi and Delta_EM are public;
          Delta_EM stays open (NEUTRON-DELTA-EM)
 the electron at the Dirac step:  det = 1 + m_D^2 = 5 = p
 ```
+
+The proton witness compares the dimensionless mass ratio with CODATA
+2022, m_p/m_e = 1836.152673426 with standard uncertainty u = 0.000000032.
+Using ALPHA-FORM [D] within the ALPHA-VALUE-DIGITS [C] enclosure gives
+mu_p about 1836.150700637. The signed difference (form minus measured
+central value) is about -0.001972789. Divide it by the measured central
+value and multiply by one million for ppm, or divide by u for the quoted
+count of measurement uncertainties. This count assigns no uncertainty
+to the form and sets no decision threshold. It is outside
+PROTON-RESIDUAL-IS-QCD [O].
 
 PROTON-RESIDUAL-IS-QCD [O] is only a typed future residual between the
 registered formal proton expression and a future QCD dynamics output. It
@@ -24641,8 +24654,8 @@ exhibited derivation. It closes negatively only by an exact theorem
 `Der_QCD = empty`, equivalently by proving that every admissible derivation
 violates a named frozen law. Failure of one proposed derivation is STOP, not
 negative. The row is STOP while any part of the schema is incomplete.
-Empirical comparison would require a separately registered source,
-comparison window, and inference rule.
+An empirical decision on that residual would require a separately
+registered source, comparison window, and inference rule.
 
 The parity law (PARITY-LAW) [T] lives in a formal observable register,
 not under ordinary complex conjugation. Let
@@ -24659,7 +24672,8 @@ algebra automorphism, and a monomial `c pi^k u`, with `u` in `A`, has
 eigenvalue `(-1)^k`. This is a formal grading operation; it is not
 complex conjugation on the complex numbers, which fixes the real number
 pi. At this public scope, thirteen named entries are even and delta
-free: alpha^-1, sin^2 theta_W, w = -14/15, L, Omega_b = pi^2/200, the
+free: alpha^-1, sin^2 theta_W, w = -14/15 (formal parity only,
+see DE-W-CONSTANT [F] for the failed constant reading), L, Omega_b = pi^2/200, the
 slip X, mu_mu, mu_tau, G, PMNS, the dark matter ratio, the zeta_K
 residue, and the neutrino register 341/10. Three odd delta carriers sit
 at degrees pi^1, pi^3, and pi^5: the capacity 2 pi/phi^2, the Kahler
@@ -29890,9 +29904,10 @@ permits induced tensor power at quadratic field order
 (TT-QUADRATIC-INDUCED) [D]; a numerical r_T(k) is supplied separately by the adopted complete
 TT-VECTOR-STATE-NORMALIZATION [D] witness below. Its planar induced
 field and scalar-clock context differ from the isotropic linear-zero
-reading above. Dark
-energy w = -14/15; Omega_b = pi^2 / 200; Omega_DM / Omega_b =
-18 p^3 ln^2(phi) / pi^4, and the dark matter ratio 5 : 1 follows from
+reading above. The register retains w = -14/15 as a form. Its constant
+empirical reading failed (DE-W-CONSTANT [F]). The other forms include
+Omega_b = pi^2 / 200 and Omega_DM / Omega_b = 18 p^3 ln^2(phi) / pi^4.
+The dark matter ratio 5 : 1 follows from
 Thue-Morse pair statistics (COSMOLOGY-REGISTER at D, the committed
 forms with fenced comparisons). For DE-CONFORMAL-WEIGHT [O], its
 `w = -14/15` entry is only a committed target and consistency witness.
