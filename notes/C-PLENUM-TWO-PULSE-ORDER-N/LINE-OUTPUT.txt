@@ -1,0 +1,14 @@
+comparison_pairs 144
+individual_histories 288
+clock_ticks_per_history 8192
+raw_full_field_ticks 2359296
+poststep_hold_boundaries_relative 7169 8192
+fixed_even_sites -6 -4 -2 0 2 4 6
+pair_site_comparisons 1008
+histories_holding_MP 31
+histories_holding_MM 180
+passive_hit_sites 11
+passive_hit_pairs 11
+launch_and_endpoint_accounts_all_histories ((-8, -2, -4, -6), (86, 0, 52, 52), 120)
+order_qualified_pairs 0
+full_witness_rewinds 22
