@@ -468,13 +468,106 @@ class ArchitectureMapReportTests(unittest.TestCase):
         for owner in ("QDD-INSTRUMENT-APPARATUS", "QUADRATIC-MEMORY-NATIVE-CONTACT"):
             self.assertEqual(registry[owner]["status"], "O")
 
+    def test_v120_current_and_vacuum_boundaries(self) -> None:
+        def keyed(name, fields, key="claim_id"):
+            return {
+                row[key]: row for row in architecture.read_tsv(ROOT / "canon" / name, fields)
+            }
+
+        normative = keyed("NORMATIVE.tsv", architecture.NORMATIVE_FIELDS, "item_id")
+        registry = keyed("REGISTRY.tsv", architecture.REGISTRY_FIELDS)
+        evidence = keyed("EVIDENCE.tsv", architecture.EVIDENCE_FIELDS)
+        requires = architecture.dependency_graph(
+            normative, architecture.read_tsv(
+                ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+            ), "REQUIRES",
+        )
+        law = "H3-FUNDED-LONGWAVE-SECTOR"
+        loop = "H3-REFERENCE-CIRCULATION"
+        spectra = "PHOTON-FOUR-SITE-VACUUM-SPECTRA"
+        expected = {
+            "H3-C-CONTACT-CURRENT-QUANTIZATION": (
+                {law}, "P-H3-NATIVE-CLOSED-FLOW-1", ("5Z", "Refused"),
+            ),
+            loop: ({law}, "P-H3-REFERENCE-CIRCULATION-2", ("14,12,12", "-5,+5")),
+            "H3-RECIPROCAL-AXIS-PHASE-CONTROL": (
+                {law, loop}, "P-H3-RELATIONAL-SUPPORT-1", ("4W", "three-tick", "No later"),
+            ),
+            spectra: (
+                {"PHOTON-WINDOW-COORDINATES", "DEF-ACTION-LAYERS"},
+                "P-PHOTON-FOUR-SITE-VACUUM-SPECTRA-1",
+                ("4 by 1 by 1", "contact at zero", "19 for pi/2", "23 for pi"),
+            ),
+        }
+        for claim, (premises, probe, markers) in expected.items():
+            with self.subTest(claim=claim):
+                layer, status = ("L4", "C") if claim == spectra else ("L1", "T")
+                self.assertEqual(normative[claim]["layer"], layer)
+                self.assertEqual(normative[claim]["status"], status)
+                self.assertEqual(normative[claim]["gate_ids"], "")
+                self.assertEqual(registry[claim]["status"], status)
+                self.assertEqual(requires[claim], premises)
+                for marker in markers:
+                    self.assertIn(marker, registry[claim]["scope"])
+                self.assertEqual(registry[claim]["evidence"], f"probes/{probe}/RESULT.md")
+                self.assertEqual(evidence[claim]["evidence_kind"], "PUBLIC_PROBE")
+                self.assertEqual(evidence[claim]["architecture_requirement"], "two-architecture")
+                self.assertNotIn(claim, self.report.dependency_terminals)
+        for owner in ("PHOTON-MASSLESS-PHASE", "QDD-INSTRUMENT-APPARATUS"):
+            self.assertEqual(registry[owner]["status"], "O")
+
+    def test_v121_one_seed_and_observation_boundaries(self) -> None:
+        def keyed(name, fields, key="claim_id"):
+            return {
+                row[key]: row for row in architecture.read_tsv(ROOT / "canon" / name, fields)
+            }
+
+        normative = keyed("NORMATIVE.tsv", architecture.NORMATIVE_FIELDS, "item_id")
+        registry = keyed("REGISTRY.tsv", architecture.REGISTRY_FIELDS)
+        evidence = keyed("EVIDENCE.tsv", architecture.EVIDENCE_FIELDS)
+        requires = architecture.dependency_graph(
+            normative, architecture.read_tsv(
+                ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+            ), "REQUIRES",
+        )
+        expected = {
+            "H3-ONE-SEED-MEETING": ("C", ("signed odd", "|u|=|v|", "tick 1 ", "tick 11")),
+            "H3-ONE-SEED-TRANSVERSE": (
+                "C", ("nonzero sum", "917 through 925", "3113", "Through tick 3131"),
+            ),
+            "H3-ONE-SEED-METRIC-AMBIGUITY": (
+                "T", ("after every C and B", "one fixed site bijection", "unused adjacencies"),
+            ),
+            "H3-BALANCED-PAIR-PROJECTION": (
+                "T", ("general H3 states", "fixed address", "Q=120", "Both sums remain zero"),
+            ),
+        }
+        source = "probes/P-H3-ONE-SEED-MEETING-1/RESULT.md"
+        self.assertEqual(
+            {claim for claim, row in registry.items() if row["evidence"] == source},
+            set(expected),
+        )
+        for claim, (status, markers) in expected.items():
+            with self.subTest(claim=claim):
+                self.assertEqual(normative[claim]["layer"], "L1")
+                self.assertEqual(normative[claim]["status"], status)
+                self.assertEqual(normative[claim]["gate_ids"], "")
+                self.assertEqual(registry[claim]["status"], status)
+                self.assertEqual(requires[claim], {"H3-FUNDED-LONGWAVE-SECTOR"})
+                self.assertEqual(evidence[claim]["evidence_kind"], "PUBLIC_PROBE")
+                self.assertEqual(evidence[claim]["architecture_requirement"], "two-architecture")
+                for marker in markers:
+                    self.assertIn(marker, registry[claim]["scope"])
+                self.assertNotIn(claim, self.report.dependency_terminals)
+                self.assertNotIn(claim, self.report.transitive_architecture_dependents)
+
     def test_current_counts_match_the_public_summary(self) -> None:
         # audit(ROOT) reads this checkout, not the historical v10 map note.
-        # v119 adds four L1 theorems and one bounded computation.
-        self.assertEqual(self.report.claims, 650)
+        # v121 adds two L1 computations and two L1 theorems.
+        self.assertEqual(self.report.claims, 658)
         self.assertEqual(
             self.report.status_counts,
-            {"C": 52, "D": 62, "F": 19, "H": 2, "O": 23, "T": 492},
+            {"C": 55, "D": 62, "F": 19, "H": 2, "O": 23, "T": 497},
         )
         self.assertEqual(
             self.report.evidence_counts,
@@ -482,7 +575,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
                 "none": 209,
                 "one-architecture": 9,
                 "recorded-audit": 31,
-                "two-architecture": 401,
+                "two-architecture": 409,
             },
         )
         self.assertFalse(self.report.count_mismatches)
@@ -490,7 +583,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
     def test_architecture_is_a_hub_not_the_only_non_algebraic_root(self) -> None:
         self.assertEqual(len(self.report.direct_architecture_requires), 204)
         self.assertEqual(
-            len(self.report.transitive_architecture_dependents), 393
+            len(self.report.transitive_architecture_dependents), 394
         )
         self.assertEqual(len(self.report.dependency_terminals), 95)
         # v95 adds ten inline theorems (architecture_requirement=none).
