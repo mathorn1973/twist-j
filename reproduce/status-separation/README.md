@@ -1375,3 +1375,14 @@ complete six-file probe and scope history. The live frontier, selection
 and gates remain unchanged. The expected result is 284/284. The separate
 probe replay checks the finite evidence. The metric argument and the
 addressed observation counterexample have direct proofs.
+
+## Public Canon v122, proton witness and dark-energy references
+
+The four additional checks restore the complete v121 inputs for the 284
+earlier guards, compare every registry field and dependency endpoint, verify
+the three reading boundaries and reproduce the proton comparison from
+`data/EXTERNAL_SOURCES.tsv`. The last check uses exact fractions, the
+published nine-place reciprocal-alpha enclosure and Machin's formula with
+alternating-series bounds. The measurement uncertainty is the CODATA
+standard uncertainty on the ratio alone. No claim threshold is inferred.
+The expected result is 288/288.
