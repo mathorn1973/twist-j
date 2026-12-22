@@ -1,11 +1,138 @@
 # Canon changelog (public series)
 
-## Public Canon v113
+## Public Canon v122
+
+No live row moved. All 658 claim statuses and all 28 gates are unchanged.
+Section 7 records the signed proton mass-ratio discrepancy against CODATA
+2022 as a measured witness outside the open QCD residual. Sections 5, 7
+and 13 and the cosmology register now point directly to the failed
+constant dark-energy reading. The dependency explanations reflect that
+result. The mathematical forms and the open density question stand.
 
 <!-- BEGIN GENERATED CURRENT COUNTS -->
+Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+<!-- END GENERATED CURRENT COUNTS -->
+
+## Public Canon v121
+
+Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+
+Two L1 computations and two L1 theorems concern the native H3 rule.
+For the specified signed odd inputs at one site, a free-rail
+certificate decides the first active meeting. Two 3131-tick histories
+distinguish a cleared balance, a later temporary record and the first
+transverse transfer. The matched family stays within five edges of the
+source. Two tori with different graph diameters give the same entire
+active record under one fixed bijection when unused edges are omitted.
+On general states a balanced sum with the stated extra data fails to
+determine the next addressed reading. All live obligations and gates
+are unchanged.
+
+## Public Canon v120
+
+Registry snapshot: 654 claims; 0 T-LOCK, 495 T, 62 D, 53 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+
+Add three L1 theorems for the supplied H3 law. Each ordered C contact
+transfers a multiple of five in the scalar account. On a prepared 4 by 2
+torus a change of relative phase reverses the full-period current at
+equal launch accounts. For the specified 4 by 4 baseline launches each
+full-period cut total is four times the integrated gain on one bond.
+Two matched three-tick changes show influence between the axes. Either
+modified launch is considered only for those three ticks.
+The L4 computation gives two magnetic vacuum spectra on 4 by 1 by 1
+with positive contact weights. The live obligations and gates are unchanged.
+
+## Public Canon v119
+
+Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+
+Add four L1 theorems and one finite computation. A fixed passive linear
+reader reaches its final equality partition on a synchronized U sheet
+within two transitions. At an inert prime the reduced unit J generates
+the whole absolute norm-one kernel exactly for primes 2 and 3. The
+five-slot contact has conditional coherent-state channel minimax error
+15/16 on unbounded integral preparations, with a separate exact optimum
+for the calibrated pair. In the fixed H3 receiver, one marked word reads
+fifteen intake/phase pairs. The next one-edge read has sharp capacity
+six. The registered computation covers the baselines, controls and
+two-tick reversals of sixty prepared fields.
+
+## Public Canon v118
+
+Registry snapshot: 645 claims; 0 T-LOCK, 488 T, 62 D, 51 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 45.
+
+Add five L1 theorems and one bounded H3 computation. Four-slot linear
+contacts have an exact dyadic depth and the stated free-product
+presentation. Total guarded contacts on finite paths have only the
+fifth-power and disjoint-commutation relations. The denominator-two
+classification counts phased matchings and determines the stabilizers
+and transporters of their congruence lattices. The five-slot
+leading-residue criterion obstructs cyclic identities with at most one
+bad transfer. An isolated bad transfer loses exactly one denominator
+level, while the displayed contextual word loses two. For odd chains of at least three slots, the spectrum splits over the dyadic field exactly at 3, 5, 15 and 17 slots.
+The fixed p=7 receiver reads 30 prepared fields, passes 500 funded
+substitutions and has the specified beta=8 collision.
+
+## Public Canon v117
+
+Registry snapshot: 639 claims; 0 T-LOCK, 483 T, 62 D, 50 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 45.
+
+Add one finite L1 computation and four L1 theorems. The frozen H3
+station recovers three silent fresh positive intact packets at the
+row-0 port. Exact pair interventions localize the five logical levels
+of the isometric QDD preparation at one cut when the pair graph is
+connected. The quadratic theorems give a source reflection obstruction,
+an affine-alternative count with an abstract continuation, and a
+native-word count on full ready slices. The two counts carry exact
+reproduction bundles. The 25 live owners retain their registered scopes.
+
+## Public Canon v116
+
+Registry snapshot: 634 claims; 0 T-LOCK, 479 T, 62 D, 49 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 43.
+
+Add two finite H3 computations at L1 on the unchanged rank-43 trajectory.
+The first census records individual transfers to cell 3 and disjoint
+site-2 readiness among deliveries from B1 and B2. The continuation
+extends the scan to tick 1073741824. New B1 reads give zero compatible
+pairs against the fixed, historical or full successful B2 pools. Q9
+remains open.
+
+## Public Canon v115
+
+Registry snapshot: 632 claims; 0 T-LOCK, 479 T, 62 D, 47 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 43.
+
+Add two finite H3 computations at L1. The first census records one
+matched two-transfer pair with a locally repeated B2 source and a
+native B1 comparator. It also records that the original functional
+renewals at writer 28 give no downstream material transfers within the
+registered windows. The extended rank-43 search finds a matched
+two-transfer pair with two locally repeated B2 sources beyond the
+earlier horizon. Q9 remains open.
+
+## Public Canon v114
+
+Registry snapshot: 630 claims; 0 T-LOCK, 479 T, 62 D, 45 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 43.
+
+Add one finite-volume equilibrium theorem and two finite H3 computations.
+The variance bound applies to the all-sector measure on the stated labeled
+periodic lattice. The H3 results record an autonomously restored second
+write in three prepared launches and a word-dependent branch at matched
+receiver readiness. All earlier scopes, statuses and open obligations
+retain their previous meanings. The physical coupling selection stays open.
+
+## Public Canon v113
+
 Registry snapshot: 627 claims; 0 T-LOCK, 478 T, 62 D, 43 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 43.
-<!-- END GENERATED CURRENT COUNTS -->
 
 Adopt the weighted scalar incidence support dictionary at L4. Close
 PHOTON-CONE-CONVERGENCE at D for its complete selected incidence class and
