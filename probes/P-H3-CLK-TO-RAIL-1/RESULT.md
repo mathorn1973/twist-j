@@ -1,6 +1,6 @@
 # CLK parity produces distinct fresh words; the clock loses its clearing collision
 
-**Finite L1 result.** One H3 clock, one receiver and identical paid stock across inputs gave two different reversible writes on the same physical \(R_0\) rail. Across all 85 fresh inputs only 44 and 4 wrote. The equal-energy CLK control removed the distinction. In an uninterrupted run the open and supported receivers lost the held word at ticks 192 and 208, respectively. Both already display the same word after different last qualified phases within the first 697 ticks. [Preregistration](PREREG.md) · [Primary output](EXPECTED.txt) · [Run records and full-period search transcripts](RUN.md).
+**Candidate C, finite L1 computation, negative hold result.** One H3 clock, one receiver and identical paid stock across inputs gave two different reversible writes on the same physical \(R_0\) rail. Across all 85 fresh inputs only 44 and 4 wrote. The equal-energy CLK control removed the distinction. In an uninterrupted run the open and supported receivers lost the held word at ticks 192 and 208, respectively. Both already display the same word after different last qualified phases within the first 697 ticks. [Preregistration](PREREG.md) · [Primary output](EXPECTED.txt) · [Run records and full-period search transcripts](RUN.md).
 
 ## The phase changes an actual native collision
 
