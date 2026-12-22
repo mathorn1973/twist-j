@@ -1,6 +1,6 @@
 # CORR restores the head radiation and exposes a material limit on hold
 
-**Finite L1 result.** A funded horizontal CORR contact distinguishes phases 44 and 4 on one receiver rail and restores both radiation rails of the head on the work tick. Every other fresh input leaves the receiver word untouched through that tick. The best of the three relay preparations holds the phase-4 word through tick 11. Its native upper matter contact changes the word on tick 12, and two different last phases give exactly the same word at the same age on tick 337. A reusable phase register on this rail therefore fails for these preparations. [Protocol](PREREG.md) · [exact primary output](EXPECTED.txt) · [execution and replay](RUN.md).
+**Candidate C, finite L1 computation.** A funded horizontal CORR contact distinguishes phases 44 and 4 on one receiver rail and restores both radiation rails of the head on the work tick. Every other fresh input leaves the receiver word untouched through that tick. The best of the three relay preparations holds the phase-4 word through tick 11. Its native upper matter contact changes the word on tick 12, and two different last phases give exactly the same word at the same age on tick 337. A reusable phase register on this rail therefore fails for these preparations. [Protocol](PREREG.md) · [exact primary output](EXPECTED.txt) · [execution and replay](RUN.md).
 
 ## What the second tick writes
 
