@@ -1,6 +1,6 @@
-# TWIST-J Public Canon v119
+# TWIST-J Public Canon v122
 
-**Release identity.** Public Canon v119. Normative authority and activation
+**Release identity.** Public Canon v122. Normative authority and activation
 state are declared exclusively by [STATUS.md](../STATUS.md). An identical
 tree on any other ref is a release candidate, not a second authority.
 
@@ -19114,6 +19114,329 @@ In the fifteen preparations above, replay the original field and three changes s
 
 [Complete control replay](../reproduce/h3-signed-current-phase-read/README.md)
 
+### H3-C-CONTACT-CURRENT-QUANTIZATION [T]
+
+Use the L1 H3 law and accounts in part 1 of the native-law subsection.
+Orient an edge by increasing coordinate, including the wrap. Its current
+is the head gain in a C contact. For an admitted pair a=m+u, b=m-u in
+O, the head becomes m-rho u. Put z=m(1-conj(rho))conj(u). Expanding
+h gives head gain z+conj(z), hence scalar gain Tr(z). The reduction
+j -> 1 in F_5 kills z. In the basis 1,j,j^2,j^3 this says sum z_i is
+zero modulo five. As Tr(z)=5z_0-sum z_i, the scalar gain belongs to 5Z.
+A refusal fixes both words and has zero gain. A different gain on any
+legal pair refutes this statement. The formula concerns C only.
+
+### H3-REFERENCE-CIRCULATION [T]
+
+Use all four rails and the matching bit of the L1 H3 law above. At every
+site supply (r0,r2)=(d,-d), with d in {1,J^2,I^2}, I=J^(-1).
+Write s=(1,0,-1,0), r=rho^k with k modulo five and p in {0,1}.
+On the 4 by 2 torus put CLK=-2s_x on both rows. Set CORR=2s_x r on
+row zero and zero on row one. For each d call the five fields ready,
+allowing either bit at a full tick boundary.
+
+The first positive ready hit sends (k,p) to (e,p+A_e mod 2), where
+e=k+1 mod 5 and A_e indicates a nonzero entry in the tag column at e.
+It takes 2+A_e ticks. The table gives second-tick B tags at both peaks,
+least complete period P, scalar stock Q and full-period scalar gain W
+on each horizontal bond of row zero. The two lists have indices 0 to 4.
+For initial p=1 negate W. All vertical and row-one currents vanish.
+
+| d | Tags by e | P | Q | W by initial k at p=0 |
+|---|---|---|---|---|
+| 1 | 0,1,2,2,1 | 14 | 80 | 5,-5,5,-5,5 |
+| J^2 | 0,2,0,0,2 | 12 | 160 | -5,5,5,5,-5 |
+| I^2 | 0,0,1,1,0 | 12 | 160 | 15,15,-15,15,15 |
+
+Here and below the same two-contact identity applies to any travelling
+loop c+z(2,0,-2,0) with z a power of rho. Put D=1-rho and
+epsilon=(-1)^p. The first matching gives c+z(J,epsilon D,-J,-epsilon D),
+and the complementary matching gives c+rho z(2,0,-2,0). This follows
+by substituting in the midpoint rotation, using J^2-D^2=4rho.
+Both matchings admit, since the four mixed deviations agree modulo two.
+For the unshifted row the first B is idle because its odd moving words
+meet even CLK. The other row has radiation half-gap zero or a signed
+unit of norm one, which never resonates for these d.
+
+At the second C cut the two peaks have half-gaps f=+/-(1+rho^e).
+Write T=h(J)=2-phi. The five values of h(f) are
+4,T,T^(-1),T^(-1),T. For h(d)=T^a with a=0,2,-2 respectively, B1
+requires T^(a+1) and B2 requires T^(a-1). The comparison gives the
+tags above. The other row-zero sites have zero gap. On an active peak
+both half-gaps change by nonzero residues modulo two. Indeed O/2 is
+F_16 since 2 has order four modulo five, J and I differ from one
+there, and neither active gap vanishes there. Thus all four words at
+the peak change parity. The next C refuses on each incident matched
+pair and fixes every remaining pair. B then undoes the exchange.
+This proves the extra tick and bit change. Neither a mixed row nor
+an active material cut is ready. The five ready phases are distinct.
+The three materials give four, two and two delays per round. Each count
+is even, proving the least complete returns.
+
+For c=0 each of the four bonds gains epsilon (2+phi) in h over the two
+matchings, by h(D)=2+phi and h(J)=2-phi. Its scalar gain is 5 epsilon,
+since Tr(2+phi)/2=5. Recovery adds zero.
+Starting with p=0,k=0 the block-start bits are 01010, 01110, 00100
+respectively. Rotate the word by k and complement when its first bit
+differs from p. Summing the five signed gains gives W. Both linear
+sector sums are zero and Qh=24+16h(d), giving the displayed Q. For
+d=J^2,p=0 the launches k=0,1 preserve every initial slot h and q and
+residue modulo two and 1-j, since the changed even words rotate by rho.
+Their complete accounts agree while W changes from -5 to +5. Any
+incorrect ready cut, tag, stock, return, bond gain or matched input
+refutes the corresponding assertion.
+
+### H3-RECIPROCAL-AXIS-PHASE-CONTROL [T]
+
+On the supplied 4 by 4 torus use the same material, phases and bit with
+
+    CLK  = -2s_x     + 2s_y rho r,
+    CORR = -2s_y rho + 2s_x r.
+
+The same ready map, tags on x+y odd, periods and W table hold. Each
+horizontal CORR bond and vertical CLK bond contributes W over a whole
+period, so either complete cut carries 4W. Material gives no C current.
+The two linear sums vanish. Each radiation rail contributes 64 to Qh
+by cancellation of its mixed term. Hence Qh=128+32h(d), respectively
+160, 288-96phi and 192+96phi. The Q values are 320,480,480.
+
+Apply the loop identity above to each column and row. After first C the
+radiation residues modulo two are rho r J and r J respectively, so B is
+idle. After second C the local half-gap is
+(s_y rho-s_x)(1+rho^e). At odd x+y its norm gives the same tags as for
+the two peaks above. At odd-odd sites the gap vanishes. At even-even
+sites the extra factor in its norm is T or 2+phi. The latter has real
+quadratic norm five. Multiplying either factor by 4 has norm 16 or 80.
+The remaining products have norm five or are even powers of T, so none
+can be a required odd power of T. In an active block every matched
+pair now joins a changed site to an unchanged one. All C contacts
+refuse and B restores the field. The mixed and active cuts exclude
+earlier returns as before.
+
+A constant offset c on a loop adds c conj(delta)+conj(c) delta to
+each unshifted h gain, where delta is the linear head increment.
+For either bit, the four increments over the two matchings in source
+order are D z (1,1,-1,-1), by the displayed loop identity. They sum
+to zero **on each bond over five blocks** since z traverses all fifth
+roots. This cancellation need not hold on a single block.
+For example at d=J^2,k=p=0 the first C across x=0 to x=1 has
+delta=D on each row. The offsets -2s_y rho add 10s_y to the scalar
+gain. In row order the gains are 15,5,-5,5, totalling 20, whereas
+the full-period sum across that cut is -20.
+
+Fix d=J^2,k=p=0. In launch H multiply just the CORR row y=1 by rho^2.
+In a separate launch V multiply just the CLK column x=1 by rho^2.
+Each modified loop has zero offset and sum zero. The rotations retain
+each slot norm and both residues, both linear sums, Qh and Q. In H all
+vertical inputs agree with the base. In V all horizontal inputs agree.
+First-tick radiation residues still differ on the changed sites
+(rho^2 versus rho in H, rho^3 versus 1 in V, times J).
+Through second C the observed rails therefore agree with the base.
+
+At (0,1) in H and (1,0) in V the second C half-gaps are respectively
+-(1+rho^3) and rho(1+rho^3), replacing the corresponding factors
+1+rho. Their norms change from T to T^(-1). B2 becomes B0 while
+(0,0) stays at B0. The third C in the base refuses both observed
+contacts. In H the vertical CLK pair from (0,0) to (0,1) now has inputs
+(-2+2rho^2,-2). Its head increment rho^2-rho^3 is purely imaginary
+with norm 2+phi, giving scalar gain +5. In V the horizontal CORR pair
+from (0,0) to (1,0) has inputs (0,-2rho). The head becomes -J rho,
+giving scalar gain -5. With B removed the rails evolve separately,
+so the respective gains are +5 in both horizontal-perturbation runs
+and -5 in both vertical-perturbation runs. An unmatched preparation,
+wrong native or control gain, or failed baseline period, account or
+bond table refutes the indicated claim.
+
+These interventions concern only three ticks. Neither modified launch
+inherits a period or winding. All these L1 results assume the site
+torus and initial stock. They supply no preparation mechanism, physical
+space, electromagnetic dictionary or occurrence law.
+
+### H3-ONE-SEED-MEETING [C]
+
+Two inputs in one occupied cell suffice for the first active collision
+to occur elsewhere. Use the [native H3 law](#1-the-whole-native-state-and-its-exact-law)
+on an even torus of width nx and height ny, both at least two. The
+graph, rail directions and initial matching bit p are supplied. Put
+(16u,0,8v,0) at (0,0) with u,v signed odd integers. All other words
+are zero. A meeting means a nonidentity B. Cut t is the state after B
+and the bit flip in tick t, with cut zero the initial state. We also
+distinguish the intermediate state after C.
+
+Write kappa=1-rho, E=1-rho^2, D=rho E=rho-j, V=(2+rho)E, M=2JE and
+R=2E. For ny at least six a meeting occurs exactly when |u|=|v|.
+For p=0 the neighbour (0,1) already receives 8u kappa and 4v kappa
+on r0 and CLK in tick 1. Their norm ratio is rational, while T and
+its inverse are irrational. B is inactive. In the matched case the
+first meeting is a single B2 at that neighbour in tick 11, with
+
+    (uM,0,vR,0) -> (uV,uD,vV,-vD).
+
+The new r2 and CORR words are opposite for u=v and identical for u=-v.
+For initial p=1 reflect both coordinates. Heights two and four have
+no meeting in this family.
+
+Up to and including C before a first active B, only r0 and CLK
+can be nonzero and both stay in column zero. Each signed odd multiplier
+preserves the parity test and scales the C output. For the two free
+rails started at 16 and 8, take even nonzero words a,b at the same
+site after C. The two guards respectively require
+
+    (v/u)^2 h(b) = T h(a)    or    (v/u)^2 h(b) = T^(-1) h(a).
+
+The [free-rail certificate](../probes/P-H3-ONE-SEED-MEETING-1/EXPECTED.txt)
+uses complete first returns including the bit. The two distances are
+the greatest distances reached by the respective free rails. The last
+column totals the sizes of the Cartesian products of the two norm
+sets at each site and tick parity before testing either guard.
+
+| Height | Period from 16 | Period from 8 | Distances | Norm pairs |
+|---|---:|---:|---|---:|
+| 6 | 426578 | 11858 | 3, 3 | 2400 |
+| 8 | 5458 | 338 | 4, 3 | 468 |
+| 16 | 5458 | 338 | 4, 3 | 468 |
+
+Each period pair has gcd two. Two free samples can therefore recur
+simultaneously exactly when their ticks have the same parity. In each
+guard a nonzero coordinate of h(b) fixes the possible rational ratio.
+Cross multiplication checks equality in all four coordinates. The
+positive ratios whose reduced numerator and denominator are odd
+squares yield only |v/u|=1. This exhausts possible first meetings
+without assuming a period for the coupled motion.
+
+At height 16 the free supports stay within [-4,4] and [-3,3].
+An exterior zero paired with an endpoint must stay zero after C,
+so that pair is unchanged. For all even heights at least ten, the
+interior matchings agree in signed coordinates. At height ten the
+two sites 5 and -5 coincide. Only one of (4,5) and (5,-4) is paired
+per tick, and each agrees with its unchanged boundary pair at height
+16. Induction transfers both free paths. At heights two and four
+separate complete ten-tick returns verify a=2b throughout at unit
+input. This proportionality needs its own check because doubling can
+change parity admission. The scaled norm ratio is again rational
+where defined, excluding either guard.
+
+The verified prefix through tick 11 supplies the first time, site
+and incident words. Given those words, B2 takes half-differences
+uJE,vE to uE,vJE, which gives the displayed output. More generally
+scaling the matter and radiation sectors separately by signed odd
+u,v with equal squares preserves both parity tests and both norm
+guards. The branch maps are linear within each sector, so the scaling
+commutes with every step. Reflection exchanges matchings because C
+commutes with pair reversal and B acts sitewise.
+
+### H3-ONE-SEED-TRANSVERSE [C]
+
+Fix p=0. Compare the 4 by 12 torus with u=v=9 and the 12 by 12 torus
+with u=v=1. Their scalar accounts are 51840 and 640. Through tick
+3131 the nonzero sites agree in signed coordinates after each C and
+each B, with every word on the smaller board nine times its counterpart.
+The bits and all 139 active B events agree in time, site and branch.
+
+B1 clears the opposite pair at (0,1) in tick 12. The first active B
+at (0,-1) and (0,2) occurs at ticks 217 and 290 respectively. A
+different pair at (0,-1) keeps its values at the nine consecutive
+cuts 917 through 925. On the smaller board they are
+
+    r2 = (18,0,18,9),    CORR = (9,18,0,18) = -rho r2.
+
+Each costs 810. Their sum is nonzero. Both words vanish at cut 926.
+This temporary memory is equality of sampled words at a fixed site.
+
+The first active B at the origin is B1 in tick 3112. At unit scale it
+writes CORR from zero to 2rho. In tick 3113 the next horizontal C sends
+(2rho,0) to (J rho,kappa rho) on the edge from (0,0) to (1,0). This
+is the first off-column transfer. The opposite side first receives a
+word at (-1,0) in tick 3122. Only CORR is occupied outside the seed
+column. These [two histories](../probes/P-H3-ONE-SEED-MEETING-1/RESULT.md)
+end at tick 3131. Interventions omitting a collision use a different
+rule and supply no further native history.
+
+### H3-ONE-SEED-METRIC-AMBIGUITY [T]
+
+For the single seed (16u,0,8v,0) with signed odd u,v of equal
+magnitude, every occupied site stays within graph distance five of
+the origin on every even torus, for either initial bit, after both C
+and B at all times. Distance counts nearest-neighbour edges without
+regard to schedule. The proof uses the native law alone.
+
+Put delta=1+2(j+j^(-1)). Direct reduction gives
+
+    delta^2 = 5,    kappa^2 = delta (1+j^(-1)),    h(1+j^(-1)) T = 1.
+
+Thus 1+j^(-1) is a unit and (kappa^4)=(5) as ideals. For m>=1 the
+ideal kappa^m O contains 5^m, which is coprime to 2. Hence taking an
+exact integral half preserves membership in that ideal.
+
+At distance r each word belongs to kappa^r O. Initially this holds
+by construction. At r>=1 both inputs to an incident C belong to
+kappa^(r-1) O. Its change is zero or plus or minus kappa times an
+exact half-difference. Adding that change preserves kappa^r O.
+B uses local sums, admitted halves and integral multipliers, proving
+the induction at both stages.
+
+Start with u=v=1. Since B fixes a blank site, the first entry at
+distance six or more would require C from distance five into a zero
+word. Admission requires an even nonzero sender x. Then
+x/2 belongs to kappa^5 O = 5 kappa O, so x=10z with nonzero z in
+kappa O. Both real images of the total Hermitian account equal 320.
+Every contribution is nonnegative in each image. Thus the two
+positive images a,b of h(z) each satisfy a,b <= 320/100 = 16/5.
+
+Reduction modulo kappa sets j=1 and gives the field of five elements,
+since rho generates O and Phi_5(1)=5. For z=sum_i c_i j^i with five
+integral coefficients, 5 divides sum_i c_i. Hence
+
+    2q(z) = 5 sum_i c_i^2 - (sum_i c_i)^2,    a+b = q(z) in 5Z.
+
+Also ab is the field norm of z, a positive multiple of five because
+the norm of kappa is five. Now a+b <= 32/5 < 10 forces a+b=5.
+Then ab <= 25/4 < 10 forces ab=5. The larger root (5+sqrt(5))/2
+exceeds 16/5, a contradiction. The sector scaling proved directly
+from the guards extends the bound to every matched signed odd pair.
+
+Compare 12 by 24 with 16 by 18 at the same seed and bit. Each torus
+has 288 sites. Since each side is at least twelve, the radius-five
+balls have the same signed coordinates, interior edges and matching
+colours. Every nonidentity C changes both endpoints. Each must be
+nonzero before or after C, so both belong to the ball. Pairs crossing
+the boundary leave both words unchanged. Identify the balls by coordinates
+and extend once by any bijection of their always blank complements.
+Induction now matches every word at every stage, the bit, all nonzero
+C transfers with their endpoints and every active B with its branch.
+
+The graph diameters are 6+12=18 and 8+9=17. Thus this entire record
+under one fixed site bijection cannot determine the ambient graph
+metric. The observation excludes unused adjacencies, dimensions and
+independently supplied distances. The [confinement proof](../probes/P-H3-ONE-SEED-MEETING-1/PROOF.md#3-confinement-and-an-ambiguity-in-the-complete-record)
+requires no trajectory samples.
+
+### H3-BALANCED-PAIR-PROJECTION [T]
+
+For general H3 states retain the bit, the four global accounts and,
+at each fixed address, r0, CLK, r2+CORR and each word's h, q and
+residue modulo two. Equal observations can have different next
+observations, even when r2+CORR vanishes everywhere.
+
+On a 2 by 2 board place A=(V,D,V,-D) and A'=(V,-D,V,D) on opposite
+diagonal sites, leaving the other two blank. Exchange A and A' for
+the second board. Both have Qm=Qr=2V and Q=120, and Qh agrees by
+permutation. Sign reversal preserves h, q and residues modulo two.
+The initial observations agree site by site for either common bit.
+
+Both V=(4,1,3,2) and D=(0,-1,1,0) are nonzero modulo two, so C
+against zero is refused in either matching. Since V-D=2E and
+V+D=2JE, B1 sends A to (M,0,R,0) and B2 sends A' to (R,0,M,0).
+At the same address the next r0 and CLK differ because M differs
+from R. Both sums remain zero. Dropping addresses would give the
+same multiset of successor readings in this example. The
+[diagonal witness](../probes/P-H3-ONE-SEED-MEETING-1/PROOF.md#4-a-zero-sum-can-lose-information-used-at-the-next-step)
+assumes no reachability from the single seed.
+
+These results concern L1 on a supplied graph with two prepared inputs.
+They establish neither a mechanism for generating spatial axes nor
+a permanent archive or a physical reading.
+
 ## 3. The kernel and the census
 
 F_5^6, 15625 checkpoint states; the Klein-100 typology; 313
@@ -24223,8 +24546,9 @@ on the trace and conformal directions and 1 on the spatial base, with
 3/4 = d/(d + 1) (MEASURE-SPATIAL-ONLY [T]). STRONG-SEED [D] reads
 these weights as coupling roots on the spatial gauge sector:
 alpha* = 1/p and the strong root is 1 x 3/4 x 1 = 3/4; the seed
-ratio EM to strong is 15 : 4. Dark
-energy w = -14/15. Running and scheme are frontier rows
+ratio EM to strong is 15 : 4. The register form w = -14/15 survives
+at COSMOLOGY-REGISTER [D]. Its constant empirical reading failed
+(DE-W-CONSTANT [F]). Running and scheme are frontier rows
 (ALPHA-S-RUNNING, SCHEME-DICTIONARY).
 
 ### RAMIFIED-AREA-WEYL-COVARIANCE [T]
@@ -24301,11 +24625,23 @@ mu_tau = 3477 + 240 (89/5) alpha^2    (-0.011 sigma)      [measured comparison]
 exchange identity: delta mu_tau + 240 delta mu_mu = 0     [T, exact in Q]
          (MU-EXCHANGE-IDENTITY)
 mu_p   = 6 pi^5 (1 + alpha^2 / 3)     the single bare pi^5, an odd carrier
+         m_p/m_e, -1.074 ppm (about -61,650 u)          [measured comparison]
+         source SRC-CODATA-2022-PROTON
 mu_n   = mu_p + deg_v / chi - Delta_EM;  a numerical comparison is not
          retained until deg_v / chi and Delta_EM are public;
          Delta_EM stays open (NEUTRON-DELTA-EM)
 the electron at the Dirac step:  det = 1 + m_D^2 = 5 = p
 ```
+
+The proton witness compares the dimensionless mass ratio with CODATA
+2022, m_p/m_e = 1836.152673426 with standard uncertainty u = 0.000000032.
+Using ALPHA-FORM [D] within the ALPHA-VALUE-DIGITS [C] enclosure gives
+mu_p about 1836.150700637. The signed difference (form minus measured
+central value) is about -0.001972789. Divide it by the measured central
+value and multiply by one million for ppm, or divide by u for the quoted
+count of measurement uncertainties. This count assigns no uncertainty
+to the form and sets no decision threshold. It is outside
+PROTON-RESIDUAL-IS-QCD [O].
 
 PROTON-RESIDUAL-IS-QCD [O] is only a typed future residual between the
 registered formal proton expression and a future QCD dynamics output. It
@@ -24318,8 +24654,8 @@ exhibited derivation. It closes negatively only by an exact theorem
 `Der_QCD = empty`, equivalently by proving that every admissible derivation
 violates a named frozen law. Failure of one proposed derivation is STOP, not
 negative. The row is STOP while any part of the schema is incomplete.
-Empirical comparison would require a separately registered source,
-comparison window, and inference rule.
+An empirical decision on that residual would require a separately
+registered source, comparison window, and inference rule.
 
 The parity law (PARITY-LAW) [T] lives in a formal observable register,
 not under ordinary complex conjugation. Let
@@ -24336,7 +24672,8 @@ algebra automorphism, and a monomial `c pi^k u`, with `u` in `A`, has
 eigenvalue `(-1)^k`. This is a formal grading operation; it is not
 complex conjugation on the complex numbers, which fixes the real number
 pi. At this public scope, thirteen named entries are even and delta
-free: alpha^-1, sin^2 theta_W, w = -14/15, L, Omega_b = pi^2/200, the
+free: alpha^-1, sin^2 theta_W, w = -14/15 (formal parity only,
+see DE-W-CONSTANT [F] for the failed constant reading), L, Omega_b = pi^2/200, the
 slip X, mu_mu, mu_tau, G, PMNS, the dark matter ratio, the zeta_K
 residue, and the neutrino register 341/10. Three odd delta carriers sit
 at degrees pi^1, pi^3, and pi^5: the capacity 2 pi/phi^2, the Kahler
@@ -25622,6 +25959,84 @@ limit, projective closure, broader action class, domination, comparison,
 blocking, RG or universality bridge. It proves no Gibbs state, thermodynamic
 limit, roughening, Coulomb or massless phase, propagator, continuum limit or
 physical photon.
+
+### PHOTON-FOUR-SITE-VACUUM-SPECTRA [C]
+
+On periodic spatial size 4 by 1 by 1 take normalized Haar sums over
+Z/5 link fields and the product over plaquette curls s of
+w0(s) = 1 + cos(2 pi s/5). This is half the five-vector of
+PHOTON-WINDOW-COORDINATES. A constant factor per plaquette cancels in
+normalized expectations. Take periodic Euclidean time length to infinity
+at fixed lag. Retain the distinct links in the two length-one directions.
+
+For u_x the y link at site x, put b_x = sin(2 pi (u_(x+1)-u_x)/5) and
+O_k = sum_x exp(i k x) b_x / 2. Add the autocorrelations of its real and
+imaginary parts to obtain C_k. Normalize by the full C_k(0), including
+the kernel of the transfer. Each integer a denotes the open interval
+(a,a+1) divided by the column scale. Weights follow increasing transfer
+ratio, with the contact at ratio zero first.
+
+| k | Positive ratios, scale 10^12 | Weights, scale 10^10 |
+|---|---|---|
+| pi/2 | 12907615297, 21249525425, 261904368638 | 173124118, 18351985, 116529310, 9691994585 |
+| pi | 7266328986, 168629038340 | 221979511, 5008492, 9773011996 |
+
+The xy and yt plaquettes see the spatial and temporal differences of u.
+The z ring, xt integral and constant yz factors cancel from these ratios.
+On the active ring put W(u) = product_x w0(u_(x+1)-u_x) and
+K(u,v) = 5^(-4) product_x w0(v_x-u_x). The transfer sqrt(W) K sqrt(W)
+has strictly positive entries and is positive semidefinite. The one-site
+Fourier multipliers are (1,1/2,0,0,1/2). Its simple Perron vacuum is
+translation invariant, even under charge conjugation and invariant under
+a common spin shift. The last symmetry is preserved by each insertion.
+On supported neutral Fourier modes e in {-1,0,1}^4, sum e_x = 0 leaves
+19 modes. The fixed-point counts for powers 0 through 3 of translation R
+are (19,1,3,1), and with charge conjugation applied they are (1,3,9,3).
+Projecting onto even zero momentum, the odd pi/2 pair and odd pi gives
+ranks 5,6,2. The middle sector consists of conjugate rank-three blocks.
+
+Use the real sources O = sum c_x b_x with c = (2,-3,-2,3) and
+(-7,7,-7,7), respectively. In the first plane each spectral Gram matrix
+is symmetric and commutes with the quarter turn, hence scalar. In the
+first source 2(b_0-b_2)-3(b_1-b_3) the squared coefficients sum to 13,
+while the two components of O_(pi/2) contribute 1/4 each. The second
+source equals -14 O_pi. Thus C_k is 1/26 or 1/196 of the real-source
+correlation, respectively. These factors cancel on normalization.
+
+Form the supported neutral compressions M, A, B of 256 W K, 256 W (2iO) K and
+256 W (2iO)^2 K. Square the source before compression. In the neutral
+sector unsupported columns vanish because K acts first, so cyclic trace
+products reduce to this support. The vacuum limit selects neutrality.
+
+Projected power traces and Newton identities give the polynomials below
+per complex momentum, in the same sector order.
+
+    P0(t) = t^5 - 655t^4 + 48124t^3 - 1005552t^2 + 6642624t - 9123840
+    P1(t) = t^3 - 170t^2 + 3040t - 13600
+    P2(t) = t^2 - 101t + 404
+
+Unit sign brackets with left endpoints (1,9,18,51,574), (7,12,150)
+and (4,96) exhaust the degrees. The supported matrix is similar to
+a positive definite Hermitian matrix. For root x in the relevant sector
+take its projector by restricting the polynomial
+(P(t)-P(x))/(t-x) at t=M to that sector and dividing by P'(x).
+Write V for the projector of the largest P0 root alpha and S for that
+of an odd root beta, including the conjugate partner where needed.
+In the periodic trace the equal-time and separated numerators use
+B M^(N-1) and A M^(d-1) A M^(N-d-1) with the same factor -1/4.
+Taking N to infinity gives, for d >= 1,
+
+    C_k(d)/C_k(0) = tr(A M^(d-1) A V) / (alpha^d tr(B V)),
+    r = beta/alpha,   weight(r) = tr(A S A V) / (beta tr(B V)).
+
+The remaining weight is 1 minus the positive-ratio sum. The frozen
+rational interval calculation gives the stated strictly positive cells
+and no further visible atom. Direct powers at d=19 for pi/2 and d=23
+for pi agree with the corresponding spectral sums in overlapping
+enclosures of combined width below 10^(-32). A rank, polynomial, root,
+atom, cell or lag failure on this carrier refutes the computation.
+This fixed-volume L4 result does not adopt a dispersion reading or
+take a thermodynamic limit. PHOTON-MASSLESS-PHASE remains open.
 
 ### Photon global support and the separate phase question
 
@@ -29489,9 +29904,10 @@ permits induced tensor power at quadratic field order
 (TT-QUADRATIC-INDUCED) [D]; a numerical r_T(k) is supplied separately by the adopted complete
 TT-VECTOR-STATE-NORMALIZATION [D] witness below. Its planar induced
 field and scalar-clock context differ from the isotropic linear-zero
-reading above. Dark
-energy w = -14/15; Omega_b = pi^2 / 200; Omega_DM / Omega_b =
-18 p^3 ln^2(phi) / pi^4, and the dark matter ratio 5 : 1 follows from
+reading above. The register retains w = -14/15 as a form. Its constant
+empirical reading failed (DE-W-CONSTANT [F]). The other forms include
+Omega_b = pi^2 / 200 and Omega_DM / Omega_b = 18 p^3 ln^2(phi) / pi^4.
+The dark matter ratio 5 : 1 follows from
 Thue-Morse pair statistics (COSMOLOGY-REGISTER at D, the committed
 forms with fenced comparisons). For DE-CONFORMAL-WEIGHT [O], its
 `w = -14/15` entry is only a committed target and consistency witness.
