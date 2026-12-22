@@ -1,11 +1,23 @@
 # Canon changelog (public series)
 
-## Public Canon v121
+## Public Canon v122
+
+No live row moved. All 658 claim statuses and all 28 gates are unchanged.
+Section 7 records the signed proton mass-ratio discrepancy against CODATA
+2022 as a measured witness outside the open QCD residual. Sections 5, 7
+and 13 and the cosmology register now point directly to the failed
+constant dark-energy reading. The dependency explanations reflect that
+result. The mathematical forms and the open density question stand.
 
 <!-- BEGIN GENERATED CURRENT COUNTS -->
 Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 46.
 <!-- END GENERATED CURRENT COUNTS -->
+
+## Public Canon v121
+
+Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
 
 Two L1 computations and two L1 theorems concern the native H3 rule.
 For the specified signed odd inputs at one site, a free-rail

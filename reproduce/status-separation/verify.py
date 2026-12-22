@@ -3490,6 +3490,193 @@ V112_STANDALONE_SOURCES = frozenset(('notes/canon/METRO-ENC4-CLOSURE-2026-11-13.
 
 
 
+# Invert only the v122 reference and witness edits. All older hashes remain binding.
+V122_DELTA = {'canon/CANON.md': (1691033,
+                    '77c920b667ed99210766ece2883de8a7e756f893628afae4ef501343f4999e2c',
+                    [(0,
+                      3,
+                      '# TWIST-J Public Canon v121\n'
+                      '\n'
+                      '**Release identity.** Public Canon v121. Normative authority and '
+                      'activation\n'),
+                     (24548,
+                      24551,
+                      'ratio EM to strong is 15 : 4. Dark\n'
+                      'energy w = -14/15. Running and scheme are frontier rows\n'),
+                     (24627, 24629, ''),
+                     (24634, 24644, ''),
+                     (24656,
+                      24658,
+                      'Empirical comparison would require a separately registered source,\n'
+                      'comparison window, and inference rule.\n'),
+                     (24674,
+                      24676,
+                      'free: alpha^-1, sin^2 theta_W, w = -14/15, L, Omega_b = pi^2/200, the\n'),
+                     (29906,
+                      29910,
+                      'reading above. Dark\n'
+                      'energy w = -14/15; Omega_b = pi^2 / 200; Omega_DM / Omega_b =\n'
+                      '18 p^3 ln^2(phi) / pi^4, and the dark matter ratio 5 : 1 follows from\n')]),
+ 'canon/CHANGELOG.md': (229402,
+                        'bce58c2db937d467399e746efd0eaa9f44f299e9ce05ce0445937cfebdc0c2ee',
+                        [(2, 10, '## Public Canon v121\n'), (15, 20, '')]),
+ 'canon/CORE.md': (17207,
+                   'b6fa2d7f72b001bfd6841026a0c6eb799955e0cf49aea0b5280b677a2bc79b41',
+                   [(2,
+                     3,
+                     '**Release identity:** Public Canon v121. Authority and activation are '
+                     'declared\n'),
+                    (12, 13, 'Public Canon v121 also declares a discrete architecture.\n')]),
+ 'canon/DEPENDENCIES.tsv': (212913,
+                            'baf50b3c6a20e2f94e6cd4a6ae18eaf309830e3037c1e603f2d33f436d6b7f60',
+                            [(643,
+                              644,
+                              'COSMOLOGY-REGISTER\tDE-W-CONSTANT\tBOUNDED_BY\tthe committed '
+                              'dark-energy form is additionally armed as a live empirical row\n'),
+                             (645,
+                              646,
+                              'DE-CONFORMAL-WEIGHT\tDE-W-CONSTANT\tBOUNDED_BY\tthe armed reading '
+                              'supplies no source, no typed dictionary, and no selection premise, '
+                              'and the CIRCULAR clause rejects any closure that assumes w = '
+                              '-14/15\n')]),
+ 'canon/HISTORY.tsv': (555896,
+                       'a31257a7f0809d7fd7bb3feb4b89eede6e2ba51209c785d70112a2e902ca8a16',
+                       [(1210, 1211, '')]),
+ 'canon/REGISTRY.tsv': (639957,
+                        'f54fdb4b3a53db94e315b458e053d7acdf4b8b40307e83052050919dbd7cb988',
+                        [(181,
+                          182,
+                          'COSMOLOGY-REGISTER\tD\tthe committed register forms on the observable '
+                          'list: w = -14/15, Omega_b = pi^2/200, Omega_DM/Omega_b = 18 p^3 '
+                          'ln^2(phi)/pi^4 with the 5 : 1 reading equal to (1 - f_00)/f_00 exactly, '
+                          'and the tilt form n_s - 1 = -5 alpha with NS-TILT live; every form pi '
+                          'even and delta free; N is the cosmic clock at its committed labels; the '
+                          'measured comparisons stay fenced and no value is claimed beyond the '
+                          'committed forms\t13. Gravity and cosmology\t'
+                          'reproduce/cosmology-register\t\n')]),
+ 'canon/SHA256SUMS': (415,
+                      'de0dfeef712cee59e86d61fe549c9bc9f4c549b470f9c086c9a30ca14aa1ce1f',
+                      [(0,
+                        2,
+                        '5a37cf9bc8dceb293cf9fa82d92a4ebc5a6456f765f18036e55033cea57d72f8  '
+                        'canon/CANON.md\n'
+                        'f64deda15b9d61341567b0c6b39d5bcd6cd77a32869bc89f2735908df51acca8  '
+                        'canon/CORE.md\n'),
+                       (3,
+                        5,
+                        'f4c4f7d8fbbc3f5366f0b27fd7224cfd0c85e3aee80791aa59667799b82a5f0d  '
+                        'canon/REGISTRY.tsv\n'
+                        'dbb866c382be76dcc99b63872e8108be3711727cc2fda3e35f75e0ce6ef77f2e  '
+                        'canon/CHANGELOG.md\n')])}
+
+V122_CHECKS = (
+    ('V122-PRIOR-BYTES', 'all v121 inputs restored for 284 historical guards'),
+    ('V122-STATUS', 'only the registry pointer and edge explanations change, with identical statuses and endpoints'),
+    ('V122-READINGS', 'failed constant w, live tilt and open density and QCD residual remain distinct'),
+    ('V122-PROTON', 'the fenced proton mass-ratio discrepancy rounds to -1.074 ppm and about -61650 measurement uncertainties'),
+)
+
+
+@lru_cache(maxsize=1)
+def v122_current_inputs():
+    """Bind the current files before reconstructing the prior release."""
+    current, previous = {}, {}
+    try:
+        for relative, old in V119_INPUT_PATCH.items():
+            v120 = V120_DELTA.get(relative, (old['current_bytes'], old['current_sha256'], ()))
+            size, digest, _ = V121_DELTA.get(relative, v120)
+            length, expected, edits = V122_DELTA.get(relative, (size, digest, ()))
+            data = v117_exact_path(ROOT / relative)
+            if len(data) != length or hashlib.sha256(data).hexdigest() != expected:
+                return None
+            prior = v111_restore_bytes(data, {
+                'restore': edits, 'prior_bytes': size, 'prior_sha256': digest,
+            })
+            if prior is None:
+                return None
+            current[relative], previous[relative] = data, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v122_proton_witness():
+    """Interval arithmetic for the measured witness, independent of any QCD map."""
+    from fractions import Fraction as Q
+
+    def atan_bounds(q):
+        # Successive partial sums of the alternating series enclose atan(1/q).
+        lower = sum(Q((-1)**k, (2*k+1)*q**(2*k+1)) for k in range(16))
+        return lower, lower + Q(1, 33*q**33)
+
+    a, b = atan_bounds(5)
+    c, d = atan_bounds(239)
+    pi_lo, pi_hi = 16*a - 4*d, 16*b - 4*c
+    sources = v117_exact_path(ROOT / 'data/EXTERNAL_SOURCES.tsv').decode('utf-8')
+    row, = [r for r in csv.DictReader(io.StringIO(sources), delimiter='\t')
+            if r['source_id'] == 'SRC-CODATA-2022-PROTON']
+    measured, u = Q(row['value']), Q(row['uncertainty'])
+    if (measured, u) != (Q('1836.152673426'), Q('0.000000032')):
+        return False
+    if row['DOI_or_record'] != 'https://physics.nist.gov/cuu/pdf/all.pdf#page=3':
+        return False
+    if b'both ends read 137.035999190' not in v117_exact_path(
+            ROOT / 'reproduce/alpha-value/EXPECTED.txt'):
+        return False
+    # The form increases in pi and decreases in inverse alpha.
+    for pi, inverse in ((pi_lo, Q('137.0359991905')), (pi_hi, Q('137.0359991895'))):
+        mass = 6*pi**5 * (1 + 1/(3*inverse**2))
+        delta = mass - measured
+        if not (round(mass, 9) == Q('1836.150700637')
+                and round(delta, 9) == Q('-0.001972789')
+                and round(delta*1000000/measured, 3) == Q('-1.074')
+                and round(delta/u) == -61650):
+            return False
+    return True
+
+
+def v122_current_checks():
+    failed = [(tag, desc, False) for tag, desc in V122_CHECKS]
+    inputs = v122_current_inputs()
+    if inputs is None:
+        return failed
+    current, previous = inputs
+    try:
+        reg, deps = 'canon/REGISTRY.tsv', 'canon/DEPENDENCIES.tsv'
+        pointer = b' (constant empirical reading: DE-W-CONSTANT [F])'
+        old_edges, new_edges = [
+            [line.split(b'\t', 3)[:3] for line in data[deps].splitlines()]
+            for data in (previous, current)
+        ]
+        preserved = (
+            current[reg].count(pointer) == 1
+            and current[reg].replace(pointer, b'') == previous[reg]
+            and old_edges == new_edges
+            and all(current['canon/' + file] == previous['canon/' + file] for file in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'STATUS_COUNTS.tsv',
+                'NORMATIVE.tsv', 'EVIDENCE.tsv', 'GATES.tsv',
+            ))
+        )
+        rows = {r[0]: r for r in (line.split(b'\t') for line in current[reg].splitlines())}
+        canon = current['canon/CANON.md']
+        separated = (
+            pointer in rows[b'COSMOLOGY-REGISTER'][2]
+            and all(rows[key][1] == status for key, status in (
+                (b'COSMOLOGY-REGISTER', b'D'), (b'DE-W-CONSTANT', b'F'),
+                (b'DE-CONFORMAL-WEIGHT', b'O'), (b'NS-TILT', b'H'),
+                (b'MASS-LADDER-FORMS', b'D'), (b'PROTON-RESIDUAL-IS-QCD', b'O'),
+            ))
+            and all(b'DE-W-CONSTANT [F]' in canon.split(b'\n## %d. ' % n)[1].split(b'\n## ')[0]
+                    for n in (5, 7, 13))
+            and b'SRC-CODATA-2022-PROTON' in canon
+        )
+        proton = v122_proton_witness()
+    except (OSError, ValueError, ArithmeticError, KeyError, IndexError, TypeError):
+        return failed
+    return [(tag, desc, ok) for (tag, desc), ok in
+            zip(V122_CHECKS, (True, preserved, separated, proton))]
+
+
 # Restore the exact v120 inputs before applying any older inverse edits.
 V121_DELTA = {'canon/CANON.md': (1690035,
                     '5a37cf9bc8dceb293cf9fa82d92a4ebc5a6456f765f18036e55033cea57d72f8',
@@ -3582,7 +3769,10 @@ V121_CHECKS = (
 
 @lru_cache(maxsize=1)
 def v121_current_inputs():
-    """Bind all current inputs and recover the v120 view without using Git."""
+    """Recover v120 from the byte-checked v121 view without using Git."""
+    latest = v122_current_inputs()
+    if latest is None:
+        return None
     current, previous = {}, {}
     try:
         for relative, old in V119_INPUT_PATCH.items():
@@ -3590,7 +3780,7 @@ def v121_current_inputs():
                 relative, (old['current_bytes'], old['current_sha256'], ())
             )
             size, digest, edits = V121_DELTA.get(relative, (prior_size, prior_hash, ()))
-            data = v117_exact_path(ROOT / relative)
+            data = latest[1][relative]
             if len(data) != size or hashlib.sha256(data).hexdigest() != digest:
                 return None
             prior = v111_restore_bytes(data, {
@@ -33369,9 +33559,10 @@ def run():
     checks.extend(v119_current_checks())
     checks.extend(v120_current_checks())
     checks.extend(v121_current_checks())
+    checks.extend(v122_current_checks())
 
     print("TWIST-J theorem/dictionary separation audit")
-    print("historical guards: exact reconstructed v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v121")
+    print("historical guards: exact reconstructed v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v122")
     print("exact algebra and finite computations remain distinct from physical readings")
     print()
     passed = 0
