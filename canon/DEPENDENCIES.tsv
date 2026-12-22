@@ -641,9 +641,9 @@ DQRC-ORIGIN-NONSELECTION	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the origin witness bl
 DQRC-MAXIMAL-SECTOR-FIELD-BOUNDARY	DQRC-INTEGER-CENSUS-ARITHMETIC	REQUIRES	the maximal-locus slope and S_inf formulas are specializations of the exact DQRC arithmetic
 DQRC-MAXIMAL-SECTOR-FIELD-BOUNDARY	DEGREES-BY-PRIME	REQUIRES	the DQRC field application uses the registered separation of the zeta_5 and zeta_8 place fields
 DQRC-MAXIMAL-SECTOR-FIELD-BOUNDARY	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the field boundary neither selects a physical place assignment nor supplies a Bell source, apparatus, event law, or causal account; the separately adopted ETH-QDD-2 contract does not promote this earlier formal result to a physical account
-COSMOLOGY-REGISTER	DE-W-CONSTANT	BOUNDED_BY	the committed dark-energy form is additionally armed as a live empirical row
+COSMOLOGY-REGISTER	DE-W-CONSTANT	BOUNDED_BY	the constant empirical reading of the register form failed under DE-W-CONSTANT [F]
 DE-W-CONSTANT	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: every downstream statement is conditional on the declared architecture
-DE-CONFORMAL-WEIGHT	DE-W-CONSTANT	BOUNDED_BY	the armed reading supplies no source, no typed dictionary, and no selection premise, and the CIRCULAR clause rejects any closure that assumes w = -14/15
+DE-CONFORMAL-WEIGHT	DE-W-CONSTANT	BOUNDED_BY	the failed reading in DE-W-CONSTANT [F] supplies no source, no typed dictionary, and no selection premise, and the CIRCULAR clause rejects any closure that assumes w = -14/15
 PENTAGON-ONLY-DILATIONS	J-LI-PENTAGON-DILATION-DEFICIENCY	REQUIRES	the falsification of the pentagon-tower dilation route is exactly the constant positive deficiency theorem; the route returns only if that computation is exactly refuted
 KERNEL-SUBSET-LANDSCAPE	KERNEL-CONNECT-ALL-K	REQUIRES	the subset-generic lemma chain is inherited from the public all-k proof, which uses only that the letters are affine involutions and the two-way CSUM ring transvections are present
 KERNEL-SUBSET-LANDSCAPE	KERNEL-WEDGE-AFFINITY	REQUIRES	the verbatim affine letter matrices and translations audited on all 15625 states are the registered kernel census data
@@ -1245,3 +1245,37 @@ METRO-ENC4-TRANSLATED-BOX	METRO-COMMON-BLOCKING	REQUIRES	The already proved poin
 METRO-ENC4-NORMALIZATION	METRO-ENC4-TRANSLATED-BOX	REQUIRES	The exact common ENC4 decision, total tagged result and uniform effective modulus provide the mathematical source of this adopted L5-to-L6 dictionary.
 METRO-ENC4-NORMALIZATION	DEF-ACTION-LAYERS	REQUIRES	The complete raw L5 stream and dimensionless tagged L6 endpoint retain their distinct protocol types.
 METRO-ADMISSIBILITY-DIM	METRO-ENC4-TRANSLATED-BOX	BOUNDED_BY	The exact common ENC4 theorem delimits the discharged subdomain C_ENC4; the open obligation retains only C_dim minus that subdomain and keeps the full C_dim for R1/R6 ownership.
+QUADRATIC-L5-SOURCE-SYMMETRY	DEF-QUADRATIC-MEMORY-L5	REQUIRES	The registered carrier, Gram reading and target specify the transition equation.
+QUADRATIC-L5-SOURCE-SYMMETRY	QUADRATIC-L5-INITIALIZED-CAPACITY	REQUIRES	The scalar-equivariant lift attains the established minimum reachable cardinality.
+QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT	DEF-QUADRATIC-MEMORY-L5	REQUIRES	The registered Gram reading and target specify agreement on the ready layer.
+QUADRATIC-L5-NATIVE-WORD-COUNT	DEF-QUADRATIC-MEMORY-L5	REQUIRES	The registered Gram reading and target specify the ready-slice equation.
+QUADRATIC-L5-NATIVE-WORD-COUNT	DEF-RESIDUAL-CONTACT-ARCHITECTURE	REQUIRES	The native alphabet and registered C specify the fixed words and full radical slices.
+QUADRATIC-L5-NATIVE-WORD-COUNT	KERNEL-WEDGE-AFFINITY	REQUIRES	The single-cell kernel generators supply their exact affine maps.
+QUADRATIC-L5-NATIVE-WORD-COUNT	KERNEL-WEDGE-COUPLING	REQUIRES	The registered two-cell couplings supply the exact maps P and Q.
+QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-SOURCE-SYMMETRY	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-NATIVE-WORD-COUNT	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The admitted named contact supplies the exact linear map in the declared slot carrier.
+RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The total parity-guarded pair law supplies admission, integrality, reversal and fifth powers.
+C-H3-P7-QUINTIC-MATERIAL-READER-N	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The shared native law and exact accounts in its subsection specify the H3 step and conserved quantities used by the finite experiment.
+RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The admitted pair formula gives every parity-block numerator in the literal slot basis.
+RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT	RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION	REQUIRES	The parity-frame leading residue characterizes a bad transfer and supplies the rank-one top residue of the tail ending in its only half block.
+RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The integral guard fixes each branch action and the parity class of each compatible input.
+U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	the indexed native dynamics reach the stated full affine sheet at each synchronized counter
+U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON	DEF-KERNEL-GENERATORS	REQUIRES	the exact native generator formulas give the signed identity and signed simultaneous mirror swap on within-sheet differences
+U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON	DEF-ARCHITECTURE	REQUIRES	the native selector and origin-zero Thue-Morse counter fix branch choices and force the first swap
+J-INERT-NORM-ORDER	J-UNIT	REQUIRES	The cyclotomic unit and its norm specify the reduction.
+J-INERT-NORM-ORDER	J-RESIDUE-PERIOD	REQUIRES	The residue-period identity relates the Fibonacci period to the order of the reduced unit.
+J-INERT-NORM-ORDER	J-BINARY-NORM-INDEX	REQUIRES	The binary norm-one endpoint fixes the characteristic-two case.
+H3-SIGNED-CURRENT-PHASE-READ	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The shared native law and exact accounts in its subsection specify the H3 matching and collision law used in the proof.
+H3-SIGNED-CURRENT-PHASE-CONTROLS	H3-SIGNED-CURRENT-PHASE-READ	REQUIRES	The fifteen preparations, native cuts and signed-current and marked-phase reads fixed for the theorem are the baseline for the deletion and reversal controls.
+PHOTON-FOUR-SITE-VACUUM-SPECTRA	PHOTON-WINDOW-COORDINATES	REQUIRES	Half the exact five-vector fixes the microscopic plaquette weight with normalized Haar sums.
+PHOTON-FOUR-SITE-VACUUM-SPECTRA	DEF-ACTION-LAYERS	REQUIRES	The spectral support and the two normalized transfer observables are restricted to L4.
+H3-REFERENCE-CIRCULATION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the complete C then B dynamics, matching bit and accounts on the supplied torus.
+H3-RECIPROCAL-AXIS-PHASE-CONTROL	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Use the same guarded law and accounts in part 1 on the supplied square torus.
+H3-RECIPROCAL-AXIS-PHASE-CONTROL	H3-REFERENCE-CIRCULATION	REQUIRES	Use the two-matching identity with a constant offset and the signed phase sum, with a separate guard proof on the square.
+H3-C-CONTACT-CURRENT-QUANTIZATION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Only the C matching, its admission rule and the exact accounts in part 1 enter the head gain.
+H3-ONE-SEED-MEETING	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The matching and ordered guards of the native H3 law in part 1 determine the two free rails and the first collision.
+H3-ONE-SEED-TRANSVERSE	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The finite histories use the native step, inverse and complete accounts of part 1 on each specified board.
+H3-ONE-SEED-METRIC-AMBIGUITY	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Only the arithmetic, matching, guards and conserved Hermitian account in part 1 enter the confinement and graph argument.
+H3-BALANCED-PAIR-PROJECTION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the parity test, ordered site update and accounts for the two diagonal inputs.
