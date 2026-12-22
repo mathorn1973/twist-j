@@ -7,7 +7,7 @@
 | Two CLK shifts computed from the six-word sum | 85 | 64 | 3 | 0, 22, 43 |
 | Four original CLK inputs routed with constant offsets | 85 | 4 | 3 | 0, 22, 43 |
 
-For the four-wire preparation the fourth source event occurs on input 64. It does not restore the material word at 157 B. Both preparations begin from exactly the same physical field on input 43. Their agreement there confirms reproducibility of that field. Their differing source counts on other inputs show the dependence on launch preparation.
+For the four-wire preparation the fourth source event occurs on input 64. It does not restore the material word at 157 B. The two preparations give exactly the same physical field on inputs 0, 1, 22, 43 and 64, so the 170 launches contain 165 distinct fields. All three working inputs are among these five. The three worker writes in the second row are therefore the same three launches as in the first row, already known from the two-CLK run before the pin, and add no separate evidence. On the other 80 inputs the fields differ, and the differing source counts show the dependence on launch preparation.
 
 ## What the stored word does
 
@@ -32,6 +32,6 @@ The literal 32-site field was found by designing around a known event on input 4
 | 2 | 8 | (1,0,2,3) |
 | 3 | 31 | (0,1,0,1) |
 
-All 85 input fields are distinct and retain their six original CORR words. Other rails differ from the bare clock circuit, including the matter at the four source-CLK sites on input 43. Native generation of this initial preparation and renewal of the consumed word for a later autonomous write remain open. The experiment establishes a downstream material operation on three input phases through 164 B, with all 85 tested. It does not establish a periodic controller or an exclusive detector of phase 43.
+All 85 input fields are distinct and retain their six original CORR words. Other rails differ from the bare clock circuit, including the matter at the four source-CLK sites on input 43. Native generation of this initial preparation remains open. Renewal of the consumed word lies outside this experiment; the later probe [P-H3-SECOND-WRITE-1](../P-H3-SECOND-WRITE-1/RESULT.md) starts from the same four-wire launches and finds the next qualifying write at 181 B on inputs 0, 22 and 43. The experiment establishes a downstream material operation on three input phases through 164 B, with all 85 tested. It does not establish a periodic controller or an exclusive detector of phase 43.
 
 The C++ and Python dynamics agree on every one of the 170 instrumented rows. Both C and B preserve M=(−9,2,−2,−3), U=(19,7,5,19), H=(463,0,152,152) and Q=774. A separate forward loop driven only by the field and bit reproduces all three actual worker cuts on input 43, then the complete 164-tick inverse recovers all 128 rail words and the launch bit for every start. [Execution record](RUN.md).
