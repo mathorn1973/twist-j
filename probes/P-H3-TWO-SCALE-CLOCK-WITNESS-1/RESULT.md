@@ -1,8 +1,10 @@
-# Five local donors sustain a signed offset through B29
+# With five local donors both source signs give a one-fifth-turn offset at B19 and B29
 
 Status: C. Finite L1 computation on the frozen station and roster.
 
-On the negative-bias active station both receiver cells were ahead of their free reference by one fifth of a turn for source sign −1, and behind by one fifth for sign +1. They held these offsets at B19 and B29 while continuing the registered turns after the repair. The period is ten ticks measured from B9.
+On the negative-bias active station both receiver cells were ahead of their free reference by one fifth of a turn for source sign −1, and behind by one fifth for sign +1, at both B19 and B29. Turns are the summed signed phase steps of a cell's material gap since launch.
+
+The donor bank is needed only for sign −1. With the bank parked, the two receiver cells stall for sign −1 at 11/5 and 9/5 turns, while for sign +1 the parked-bank arms show the same one-fifth offset at B19 and B29. For sign −1 both cells first have the offset of +1/5 turn at C14, the last step of the repair at C12 to C14; for sign +1 both have the offset of −1/5 turn from B9 and no repair occurs. The free reference gap repeats every ten ticks, which is two turns.
 
 | Source at negative bias | Receiver turns at B19 | Receiver turns at B29 | Reference turns at B19, B29 | Active cases |
 |---|---:|---:|---|---:|
@@ -13,4 +15,4 @@ The negative-bias bank occupies distances 1 and 2 on the anchor and 1, 2 and 3 o
 
 The two negative-bias active rows account for 12 of the 72 cases. The other 60 are the 24 negative-bias parked-bank or source-off controls and all 36 positive-bias comparisons. Every case satisfied its prescribed path. The verifier reads actual material gaps after C and B, compares each signed increment and full gap against the forecast, and checks conservation and stepwise inversion. Active twins first differed at the partner at C11. All registered checks passed. [Protocol and failure conditions](PREREG.md) · [Exact local output](EXPECTED.txt) · [Run record](RUN.md)
 
-This gives a constructive upper bound for the stated five-donor, radius-three class with two positive scales. The formal replay used the six previously studied gains with open labels. A global minimum, the separate lower-bound enumeration and any physical interpretation require their own evidence.
+This is one explicit witness whose active donor bank has stock 1,892,346. No minimization problem is defined here and no lower bound is proved, so the stock is not shown to be minimal. The witness and its six gains were known before the pin, so the run is an open replay and not a blind prediction. The registered comparison ends at B29. Later ticks, other stations and any physical interpretation require their own evidence. The public claim record [#2385](https://github.com/mathorn1973/twist-j/issues/2385) was opened in review, after the pin and the run.
