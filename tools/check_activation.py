@@ -17,8 +17,10 @@ import sys
 
 try:
     from generate_canon_views import generated_views
+    from check_public_privacy import private_platform
 except ModuleNotFoundError:  # imported as tools.check_activation in tests
     from tools.generate_canon_views import generated_views
+    from tools.check_public_privacy import private_platform
 
 
 EMPTY_SHA256 = hashlib.sha256(b"").hexdigest()
@@ -163,7 +165,7 @@ def validate_record(
     for field, value in exact.items():
         if fields[field] != value:
             blockers.append(f"{relative_record} {field} mismatch")
-    if not fields["platform"] or re.search(r"jas|twister", fields["platform"], re.IGNORECASE):
+    if not fields["platform"] or private_platform(fields["platform"]):
         blockers.append(f"{relative_record} platform is not neutral")
     if not fields["python"]:
         blockers.append(f"{relative_record} has empty Python version")
