@@ -9,6 +9,11 @@ from pathlib import Path
 import re
 import subprocess
 
+try:
+    from check_public_privacy import private_platform
+except ModuleNotFoundError:
+    from tools.check_public_privacy import private_platform
+
 
 ROOT = Path(__file__).resolve().parents[1]
 EMPTY_SHA256 = hashlib.sha256(b"").hexdigest()
@@ -161,7 +166,7 @@ def main() -> None:
             fail(f"{record.relative_to(ROOT)} expected hash mismatch")
         if fields["command"] != f"python3 {verifier.as_posix()}":
             fail(f"{record.relative_to(ROOT)} command mismatch")
-        if re.search(r"jas|twister", fields["platform"], re.IGNORECASE):
+        if private_platform(fields["platform"]):
             fail(f"{record.relative_to(ROOT)} platform is not neutral")
         if not fields["platform"] or not fields["python"]:
             fail(f"{record.relative_to(ROOT)} has empty platform metadata")

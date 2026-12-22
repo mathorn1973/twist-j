@@ -7,12 +7,14 @@ import subprocess
 
 try:  # pragma: no cover - import shim, see check_ledger.py
     from tools import probe_records as _records
+    from tools.check_public_privacy import file_problem
     from tools.policy_file_rules import (
         is_forbidden_repository_file,
         public_transcript_integrity_problem,
     )
 except ImportError:  # pragma: no cover
     import probe_records as _records
+    from check_public_privacy import file_problem
     from policy_file_rules import (
         is_forbidden_repository_file,
         public_transcript_integrity_problem,
@@ -20,7 +22,6 @@ except ImportError:  # pragma: no cover
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MAX_BYTES = 5 * 1024 * 1024
 
 ALLOWED_ROOT = {
     ".gitattributes", ".github", ".gitignore", "AGENTS.md", "CITATION.cff",
@@ -69,8 +70,9 @@ for path in sorted(ROOT.iterdir()):
 
 for path in tracked_files():
     relative = path.relative_to(ROOT)
-    if path.stat().st_size > MAX_BYTES:
-        fail(f"file exceeds 5 MiB: {relative}")
+    privacy_problem = file_problem(path, relative.as_posix())
+    if privacy_problem is not None:
+        fail(f"public privacy: {privacy_problem}")
     if is_forbidden_repository_file(relative):
         fail(f"forbidden file: {relative}")
     transcript_problem = public_transcript_integrity_problem(path, relative)

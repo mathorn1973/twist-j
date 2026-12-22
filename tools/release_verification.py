@@ -53,6 +53,7 @@ CONTROLS = {
     "tools/check_verifier.py", "tools/check_reproduce.py",
     "tools/probe_replay_context.py", "tools/probe_replay_contexts.json",
     "tools/probe_records.py", "tools/policy_file_rules.py",
+    "tools/check_public_privacy.py",
 }
 SHA40 = re.compile(r"[0-9a-f]{40}")
 SHA256 = re.compile(r"[0-9a-f]{64}")

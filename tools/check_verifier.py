@@ -30,7 +30,6 @@ except ImportError:  # pragma: no cover
 ROOT = Path(__file__).resolve().parents[1]
 PROBES = ROOT / "probes"
 EMPTY_SHA256 = hashlib.sha256(b"").hexdigest()
-RUN_MACHINE_NICKNAMES = ("JAS 2", "TWISTER")
 LOCAL_LEG_FIELDS = (
     "platform",
     "architecture",

@@ -52,6 +52,29 @@ class StatusLabelGateTests(unittest.TestCase):
             ("O",),
         )
 
+    def test_label_immediately_after_punctuation_starts_a_new_sentence(self) -> None:
+        for separator in (".", "!", "?", "!\n  "):
+            with self.subTest(separator=separator):
+                problem, = findings(f"EXACT-ONE{separator}[T].", CLAIMS)
+                self.assertEqual(problem.sentence, "[T].")
+                self.assertEqual(problem.registry_ids, ())
+
+    def test_large_registry_preserves_boundaries_and_reporting_order(self) -> None:
+        claims = {f"ID-{i}": "T" for i in range(700)}
+        claims["ID-5"] = "O"
+        claims["A+B"] = "D"
+        text = "ID-5 [O].\nID-650 ID-1 A+B X-ID-5 ID-5-X ID-51 [O, D, T]."
+        problem, = findings(text, claims)
+        self.assertEqual(problem.line, 2)
+        self.assertEqual(problem.registry_ids, ("ID-1", "ID-51", "ID-650", "A+B"))
+        self.assertEqual(problem.missing_statuses, ("O",))
+
+    def test_shorter_id_does_not_match_longer_token(self) -> None:
+        for word in ("XEXACT-ONE", "EXACT-ONE-2", "EXACT-ONE9"):
+            with self.subTest(word=word):
+                problem, = findings(f"{word} [T].", CLAIMS)
+                self.assertEqual(problem.registry_ids, ())
+
 
 if __name__ == "__main__":
     unittest.main()

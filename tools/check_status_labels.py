@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from bisect import bisect_right
 import csv
 from dataclasses import dataclass
 from pathlib import Path
@@ -46,22 +47,28 @@ def line_number(text: str, offset: int) -> int:
     return text.count("\n", 0, offset) + 1
 
 
-def sentence_span(text: str, start: int, end: int) -> tuple[int, int]:
-    left = 0
-    for match in SENTENCE_BOUNDARY.finditer(text, 0, start):
-        left = match.end()
+def sentence_span(
+    text: str, start: int, end: int, ends: list[int]
+) -> tuple[int, int]:
+    # Markers begin on a non-space. A search truncated at start also treats
+    # adjacent punctuation as end of string, even without following space.
+    if start and text[start - 1] in ".!?":
+        left = start
+    else:
+        left = ends[bisect_right(ends, start) - 1]
     right_match = SENTENCE_BOUNDARY.search(text, end)
     right = right_match.end() if right_match else len(text)
     return left, right
 
 
-def exact_token(text: str, token: str) -> bool:
-    return re.search(
-        rf"(?<![A-Z0-9-]){re.escape(token)}(?![A-Z0-9-])", text
-    ) is not None
+def token_pattern(token: str) -> re.Pattern[str]:
+    return re.compile(rf"(?<![A-Z0-9-]){re.escape(token)}(?![A-Z0-9-])")
 
 
 def findings(text: str, claims: dict[str, str]) -> list[Finding]:
+    # The registry exceeds re's cache. Keep patterns for one scan in registry
+    # order and use a cheap literal test before checking both token boundaries.
+    patterns = [(claim, token_pattern(claim)) for claim in claims]
     result: list[Finding] = []
     markers: list[tuple[int, int, str, tuple[str, ...]]] = []
     for match in STATUS_GROUP.finditer(text):
@@ -74,10 +81,13 @@ def findings(text: str, claims: dict[str, str]) -> list[Finding]:
         statuses = tuple(status for status in match.groups() if status)
         markers.append((match.start(), match.end(), match.group(0), statuses))
 
+    ends = [0]
+    ends.extend(match.end() for match in SENTENCE_BOUNDARY.finditer(text))
     for start, end, label, statuses in sorted(markers):
-        left, right = sentence_span(text, start, end)
+        left, right = sentence_span(text, start, end, ends)
         sentence = " ".join(text[left:right].split())
-        ids = tuple(claim for claim in claims if exact_token(sentence, claim))
+        ids = tuple(claim for claim, pattern in patterns
+                    if claim in sentence and pattern.search(sentence))
         covered = {claims[claim] for claim in ids}
         missing = tuple(status for status in statuses if status not in covered)
         if missing:
