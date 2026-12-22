@@ -8,14 +8,13 @@ no measurement. Neither option below has been adopted or run as a formal gate.
 
 | Decision | Single deciding observation | Consequence if adopted |
 |---|---|---|
-| **A · prospective** | Corrected CMB-SPA with the first DESI DR3 five-year BAO release | Keep H pending that comparison. Disclose today's adverse comparison. |
+| **A · prospective** | Corrected CMB-SPA with the first DESI DR3 five-year BAO publication, through 31 December 2028 UTC | One opportunity. Close A unresolved if that release cannot supply the test or misses the deadline. |
 | **B · retrospective** | Corrected CMB-SPA with DESI DR2 BAO, Table VI below | The lower bound already exceeds the bar. Record F for this conditional reading in a separate reviewed fold. |
 
-**Recommendation.** Use A for a prospective test. Its cost is real. The exact
-joint summary might never be published, and the DR3 data overlap DR2. If the
-owner wants a disposition on existing evidence, B is decidable now. The choice
-of combination and bar for B follows exposure to the result. It cannot count
-as a blind prediction. Neither choice tests an entire primordial cosmology.
+**Recommendation.** Use A to make a prospective commitment with a fixed end.
+The DR3 data overlap DR2. The required joint summary might never appear.
+B is decidable now, but both the combination and the threshold were chosen
+after the result was known. Neither option tests an entire primordial cosmology.
 
 ## Common contract to insert in section 13
 
@@ -67,19 +66,39 @@ Choose **one** together with the common contract. Preserve the algebraic form.
 
 ### A · prospective only
 
-> Live under the section 13 base LambdaCDM contract. Test only the first
-> official DESI DR3 (five-year) BAO cosmological-parameters publication,
-> version 1 and its simultaneous baseline parameter tables, released after
-> public freeze. Use the unique full CMB-SPA (Camphuis v2) + DESI DR3 BAO
-> column for n_s. Fire iff min |(m - (1 - 5 alpha))/s| >= 322/125.
-> CMB-only and all DR2 summaries are diagnostics. STOP if the named joint
-> result is unavailable, nonunique or outside the contract.
+> Under the section 13 base LambdaCDM contract, test only the first official
+> DESI DR3 (five-year) BAO cosmological-parameters publication, version 1
+> with its simultaneous baseline tables. It must first appear strictly after
+> public freeze and before 2029-01-01T00:00:00Z. Use the unique full CMB-SPA
+> (Camphuis v2) + DESI DR3 BAO column for n_s. Fire iff
+> min |(m - (1 - 5 alpha))/s| >= 322/125. CMB-only and DR2 are diagnostics.
+> Close A unresolved at the first ineligible release or at expiry without
+> a release. No extension, replacement column or automatic switch to B.
 
-Freeze the above before access to the new result. Use the DESI collaboration's
-[publication index](https://data.desi.lbl.gov/doc/papers/) to identify that
-specific release. A later public dump of DR2 does not qualify. Pin the exact
-paper, table, column and digest before evaluation. The existence of a matching
-DR3 column is a condition, not a forecast.
+**Why this cutoff.** [Berkeley Lab](https://newscenter.lbl.gov/2026/08/10/scientists-release-biggest-2d-map-of-the-universe/)
+expected the first five-year results in 2027. The proposed window allows
+one further calendar year. That forecast does not specify this particular
+column. As of 22 December 2026 the [DESI publication index](https://data.desi.lbl.gov/doc/papers/)
+listed no qualifying result. Recheck at adoption.
+
+1. **At adoption**, record the public freeze commit and UTC time before
+   access to the result. Identify the first release by the collaboration's
+   publication record, independently of its columns. Never skip a first
+   paper to pick a later match. STOP on prior exposure, a tie with the freeze,
+   or uncertainty about order. Use the first public availability of the
+   official paper, even if the index lists it later.
+2. **At first publication**, pin the v1 paper, simultaneous files, UTC
+   publication evidence and digests. Select the table and column by the
+   contract before scoring. Evaluate once if exactly one qualifies. A missing
+   or ambiguous column, model mismatch or numerical STOP closes A unresolved
+   immediately. A later revision, new analysis or DR2 data dump cannot rescue it.
+3. **At the cutoff**, if no first publication occurred in the window, record
+   expiry and close A unresolved. Publication time governs even if the audit
+   runs later. Archive the release search or the failed eligibility check.
+   Expiry or STOP supplies no evidence for H or F. Retire this test and
+   return the unresolved H to the owner for a reviewed disposition before
+   another test. Only a fresh prospective contract on unexposed data could
+   reopen prospective testing. No clock restarts on this release.
 
 ### B · include the exposed combination now
 
@@ -88,6 +107,15 @@ DR3 column is a condition, not a forecast.
 > n_s = 0.9726 +/- 0.0028. The minimum absolute distance over the alpha
 > enclosure is 12452136221803/3837007977334 > 322/125. Table I is control only.
 > This disposes only of the literal conditional scalar-tilt reading.
+
+**Why the choice matters.** Adding BAO raises the reported mean by 0.0047
+and narrows the quoted halfwidth from 0.0033 to 0.0028. The authors discuss
+[CMB and BAO consistency in section VII C, Fig. 25](https://arxiv.org/pdf/2506.20707v2#page=46).
+Their discrepancy concerns the joint matter-density and distance-scale
+constraints. Correlations in LambdaCDM can shift the inferred tilt when the
+data are combined. The two tilt estimates share CMB data. Their difference
+is neither an independent detection nor a direct measurement of a shift in
+the primordial spectrum. This caveat does not veto a result after the fact.
 
 For B use this sentence only in an owner-approved H-to-F disposition. Remove
 `NS-TILT` from the live scheduler and regenerate the frontier. Reconcile the
@@ -118,4 +146,6 @@ It checks the six numerical records in
 [EXTERNAL_SOURCES.tsv](../../../data/EXTERNAL_SOURCES.tsv), including the
 two historical context rows from Planck and P-ACT. For each it prints the
 exact signed fraction at rounded A, the absolute bounds using the alpha
-enclosure, and the wider bounds. These checks carry no formal status.
+enclosure, and the wider bounds. Synthetic cases check the publication
+window separately. They do not select a real release or evaluate A.
+These checks carry no formal status.

@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """NON-CANONICAL. Check the proposed witness on published decimal summaries."""
 import csv
+from datetime import datetime, timedelta, timezone
 from fractions import Fraction as Q
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 BAR = Q(322, 125)
+CUTOFF = datetime(2029, 1, 1, tzinfo=timezone.utc)  # Exclusive, for A only.
 A = Q("137.035999190")
 DA = Q("0.0000000005")
 N0 = 1 - 5 / A
@@ -35,6 +37,54 @@ def compare(lo, hi):
     return "AT_OR_ABOVE" if lo >= BAR else "BELOW" if hi < BAR else "STOP"
 
 
+def window(freeze, checked, first_release=None, matches=0):
+    """A only. Supply the first official v1, even if it has zero usable columns.
+
+    None means a verified absence through 'checked'. Publication identity,
+    timestamps, prior exposure and column eligibility require a source audit.
+    """
+    times = (freeze, checked) if first_release is None else (freeze, checked, first_release)
+    if any(t.utcoffset() is None for t in times):
+        raise ValueError("timestamps must include a UTC offset")
+    if checked < freeze or type(matches) is not int or matches < 0:
+        raise ValueError("invalid observation record")
+    if first_release is None and matches:
+        raise ValueError("columns without a publication")
+    if first_release is not None and first_release > checked:
+        raise ValueError("publication later than observation")
+    if freeze >= CUTOFF:
+        return "STOP"
+    if first_release is None:
+        return "WAIT" if checked < CUTOFF else "EXPIRED"
+    if first_release >= CUTOFF:
+        return "EXPIRED"
+    if first_release <= freeze or matches != 1:
+        return "STOP"
+    return "EVALUATE"
+
+
+def check_window():
+    # Illustrative instants only. No real DR3 value is accessed.
+    second = timedelta(seconds=1)
+    freeze = datetime(2027, 1, 1, tzinfo=timezone.utc)
+    last = CUTOFF - second
+    cases = (
+        (last, None, 0, "WAIT"),
+        (CUTOFF, None, 0, "EXPIRED"),
+        (CUTOFF, CUTOFF, 1, "EXPIRED"),
+        (CUTOFF, last, 1, "EVALUATE"),
+        (last, freeze - second, 1, "STOP"),
+        (last, freeze, 1, "STOP"),
+        (last, freeze + second, 1, "EVALUATE"),
+        (last, last, 0, "STOP"),
+        (last, last, 2, "STOP"),
+    )
+    for checked, release, matches, expected in cases:
+        if window(freeze, checked, release, matches) != expected:
+            raise ArithmeticError("prospective publication window")
+    print("A synthetic window checks", len(cases), "PASS | exclusive cutoff", CUTOFF.isoformat())
+
+
 def main():
     if (compare(BAR, BAR), compare(0, BAR), compare(0, BAR / 2)) != (
         "AT_OR_ABOVE", "STOP", "BELOW"
@@ -48,6 +98,7 @@ def main():
     with (ROOT / "data/EXTERNAL_SOURCES.tsv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
     print("NON-CANONICAL | no status decision | bar", BAR)
+    check_window()
     print("n_star", LO, HI)
     for key, (version, mean, width, role) in ROWS.items():
         row, = [r for r in rows if r["source_id"] == "SRC-NS-" + key]
