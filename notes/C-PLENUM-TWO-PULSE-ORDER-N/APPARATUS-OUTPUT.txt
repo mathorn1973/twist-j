@@ -1,0 +1,14 @@
+Basis=(1,rho,rho^2,rho^3) ring=32 horizon=13
+B init=0 order=+- bits@3,6,11=(1, 0, 1) read@11,+1=(1, 1, 0, 0) spent@13=((1, 1, 0, 0), (0, -2, 0, 0), (1, 1, 0, 0)) spent_refs@13=()
+B init=0 order=-+ bits@3,6,11=(0, 1, 1) read@11,+1=(2, 0, 0, 0) spent@13=((-1, -1, 0, 0), (1, 1, 0, 0), (2, 0, 0, 0)) spent_refs@13=()
+B init=0 equal_launch S=(0, -2, 0, 0) H=(5, 0, -1, -1) Q=11
+B init=1 order=+- bits@3,6,11=(1, 0, 1) read@11,+1=(1, 1, 0, 0) spent@13=((2, 0, 0, 0), (0, -2, 0, 0), (1, 1, 0, 0)) spent_refs@13=()
+B init=1 order=-+ bits@3,6,11=(0, 1, 1) read@11,+1=(2, 0, 0, 0) spent@13=((0, -2, 0, 0), (1, 1, 0, 0), (2, 0, 0, 0)) spent_refs@13=()
+B init=1 equal_launch S=(1, -3, 0, 0) H=(8, 0, 0, 0) Q=16
+C init=0 order=+- bits@3,6,11=(1, 0, 1) read@11,+1=(2, 1, 1, 0) spent@13=((2, 1, 1, 0), (1, -3, -2, 0), (2, 1, 1, 0)) spent_refs@13=((3, 1, 0, 0), (0, 3, 1, 0), (3, 1, 0, 0))
+C init=0 order=-+ bits@3,6,11=(0, 1, 1) read@11,+1=(3, 1, 0, 0) spent@13=((0, -3, -1, 0), (2, 1, 1, 0), (3, 1, 0, 0)) spent_refs@13=((0, 3, 1, 0), (3, 1, 0, 0), (3, 1, 0, 0))
+C init=0 equal_launch S=(3, 1, 0, 0) H=(21, 0, -9, -9) Q=51
+C init=1 order=+- bits@3,6,11=(1, 0, 1) read@11,+1=(2, 1, 1, 0) spent@13=((3, 1, 0, 0), (1, -3, -2, 0), (2, 1, 1, 0)) spent_refs@13=((3, 1, 0, 0), (0, 3, 1, 0), (3, 1, 0, 0))
+C init=1 order=-+ bits@3,6,11=(0, 1, 1) read@11,+1=(3, 1, 0, 0) spent@13=((1, -3, -2, 0), (2, 1, 1, 0), (3, 1, 0, 0)) spent_refs@13=((0, 3, 1, 0), (3, 1, 0, 0), (3, 1, 0, 0))
+C init=1 equal_launch S=(4, 1, -1, 0) H=(25, 0, -11, -11) Q=61
+8/8 PASS; 104 forward full ticks; 104 inverse full ticks; all ledgers and inverse states exact.
