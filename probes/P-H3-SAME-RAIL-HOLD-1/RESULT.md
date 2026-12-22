@@ -1,6 +1,6 @@
 # The first handoff held, then the second clear failed
 
-**Finite L1 result.** The new common-branch stock held the phase-44 word on the physical upper receiver rail from tick 75 through the read at 190. Phase 4 changed that same rail at tick 191. The head failed to clear at 191, and the next unsolicited upper-rail write occurred at 193. The proposed uninterrupted schedule and full return were falsified. All native accounts and inverse-step checks passed. [Exact output](EXPECTED.txt) · [Preregistration](PREREG.md) · [Run record](RUN.md).
+**Candidate C, finite L1 computation, negative result.** The new common-branch stock held the phase-44 word on the physical upper receiver rail from tick 75 through the read at 190. Phase 4 changed that same rail at tick 191. The head failed to clear at 191, and the next unsolicited upper-rail write occurred at 193. The proposed uninterrupted schedule and full return were falsified. All native accounts and inverse-step checks passed. [Exact output](EXPECTED.txt) · [Preregistration](PREREG.md) · [Run record](RUN.md).
 
 | Event from one preparation | Tick | Exact upper rail in the \(j\) basis | Half-trace |
 | --- | ---: | --- | ---: |
