@@ -13,7 +13,7 @@ The 128-tick window on each of 85 starts gave 170 B2 emissions at A from 17 rank
 | 3 | 0 | 0, 0 | 0 | 0 |
 | 4 | 0 | 0, 0 | 0 | 0 |
 
-The four westward arrivals compare a refused actual edge with an admitted comparison edge. All four gaps were nonzero in both arms. Actual-minus-comparison local contact phase was −2 fifth-turns in all four cases, because the actual gap was fixed and the comparison gap rotated by +2 fifth-turns. This measures the phase of each ordered contact gap in the specified embedding. The sign is independent of compass direction.
+The four westward arrivals compare a refused actual edge with an admitted comparison edge. All four gaps were nonzero in both arms. Actual-minus-comparison local contact phase was −2 fifth-turns in all four cases, because the actual gap was fixed and the comparison gap rotated by +2 fifth-turns. This value follows by definition from a refused actual and an admitted comparison contact; it restates the suppression and is not a separate measurement. The sign is independent of compass direction.
 
 At each of the four recipients the actual B changed the matter pair and produced a contrast relative to the arm with the source B2 undone. Both CORR and matter remained distinct at the recipient after both C and B of the next tick in 4/4 cases. The original signed CORR difference persisted in 0/4, and the literal matter pairs were retained in 0/4. These are responses to suppressed transport at the earliest contact. Later, reflected or off-front natural effects were not counted.
 
