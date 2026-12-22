@@ -1,0 +1,7 @@
+# Five-slot linear leading directions
+
+**Status: NON-CANONICAL, L1.** The preregistered comparisons and controls passed. The exact matrix, projective-direction and transfer calculations agreed on all 28,848 alternating words through three blocks. A single half block kills its designated incoming direction while its operator retains the leading term. [Frozen argument and corpus](PREREG.md) · [Exact output and full witness](EXPECTED.txt) · [Local run](RUN.md)
+
+Among the 1,408 cyclic control words, 1,241 had zero bad half-to-half transfers, 60 had one and 107 had at least two. Every prescribed cut in the first two classes had full possible denominator depth. The commuting A,D commutator represented the identity with four cyclic bad transfers. A 22-block word had a single bad linear transfer. Its 13-block subword on zero-based indices 4 through 16 lost one denominator level when evaluated alone. The full word lost two levels.
+
+At arbitrary length the pinned proof identifies the leading matrix with a two-dimensional operator between parity frames. Its image has rank two until the first half block. After that block a single direction suffices while the leading term survives. With at most one bad cyclic transfer a rotation has full depth, proving nonidentity. The unrestricted linear five-slot presentation remains open. The odd-chain spectral qualification includes the splitting at 15 slots over the dyadic field.

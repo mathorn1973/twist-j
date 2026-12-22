@@ -2,18 +2,18 @@
 
 ```text
 STATE:          ACTIVE
-CANON:          Public Canon v100
+CANON:          Public Canon v122
 AUTHORITY:      mathorn1973/twist-j main
 CUTOVER:        2026-08-21
-TAG:            canon-v100
-CONTENT_COMMIT:  a4cc9666662967527abe711441833ff600c00337
-CANON_SHA256:    5e4de2da8d57ff2f7e4b873e6236b0695677e20d173d894ee70562c1389648c4
-CANON_BYTES:     980212
+TAG:            canon-v122
+CONTENT_COMMIT: 64a08203836e8f81d76befd5fa0781ce027f15bd
+CANON_SHA256:   77c920b667ed99210766ece2883de8a7e756f893628afae4ef501343f4999e2c
+CANON_BYTES:    1691033
 ```
 
-Public Canon v100 is the normative public ledger of TWIST-J. Authority begins
+Public Canon v122 is the normative public ledger of TWIST-J. Authority begins
 only when this activation form is merged into public `main` and the merge
-commit is published under the tag `canon-v100`; the same form on any other
+commit is published under the tag `canon-v122`; the same form on any other
 branch is an activation candidate, not an activation.
 
 ## Independent archival

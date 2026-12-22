@@ -1,0 +1,8 @@
+Q=45 on both inputs and outputs; matched five slot norms, sum and marked residues
+masks and moving edges 0011 / 1011; both literal endpoints and inverses verified
+ports 1,3; squared gap 10-4sqrt(5) -> 20-4sqrt(5); increment 10 at 4 embeddings
+conditional light-only contrast <1/3, target >5/8; sharp pair loss >1/4
+16 distinct unitary branches; 64 prefix cuts; 16 distinct images on the fixed sum-zero ray
+120 positive gap norms; B=224250 T=7176000 seed squared bound=120
+320 integral cluster controls; k=16 finite lower certificate >15/16-2^-30
+unrestricted-account conditional minimax 15/16: limiting lower bound and uniform mixture
