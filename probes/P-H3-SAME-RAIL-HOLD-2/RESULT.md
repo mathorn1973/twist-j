@@ -1,6 +1,6 @@
 # A renewable same-rail counter and its phase ambiguity
 
-**Finite L1 result.** In a single native H3 circuit the upper rail held the phase-44 write from tick 75 through the next read at tick 190, took a second value at the phase-4 write at 191, and remained fixed between every subsequent pair of writes. All 85 fresh trials, full accounts, inverse steps, ten-transfer schedule and complete period passed. Both preregistered tests of absolute phase identification were falsified. [Exact output](EXPECTED.txt) · [Execution record](RUN.md) · [Preregistration](PREREG.md).
+**Candidate C, finite L1 computation.** In a single native H3 circuit the upper rail held the phase-44 write from tick 75 through the next read at tick 190, took a second value at the phase-4 write at 191, and remained fixed between every subsequent pair of writes. All 85 fresh trials, full accounts, inverse steps, ten-transfer schedule and complete period passed. Both preregistered tests of absolute phase identification were falsified. [Exact output](EXPECTED.txt) · [Execution record](RUN.md) · [Preregistration](PREREG.md).
 
 ## What the receiver holds
 
