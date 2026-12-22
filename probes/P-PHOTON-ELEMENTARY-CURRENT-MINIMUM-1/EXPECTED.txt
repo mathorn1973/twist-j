@@ -1,0 +1,6 @@
+G1 PASS 341 oriented cup fields; full integer boundaries, projections and sizes
+G2 PASS periods=(3, 3, 3, 3) plane=(0, 1); 626 local stars, unique equality, four caps
+G2 PASS periods=(3, 4, 3, 5) plane=(0, 3); 626 local stars, unique equality, four caps
+G2 PASS periods=(4, 4, 4, 4) plane=(1, 2); 626 local stars, unique equality, four caps
+G3 PASS negative cap signs and the incomplete seventeen-face shell are rejected
+The minimum is 21 with one oriented minimizer; the proof covers all fields in the stated domains.
