@@ -1319,3 +1319,70 @@ full B2 pools. That scope excludes old B1 reads paired with new B2 reads.
 
 The adapter reads the frozen records and checks their custody and stated
 boundaries. The separate architecture jobs run the scientific verifiers.
+
+## Public Canon v117 intervention and quadratic contact bounds
+
+The v117 adapter reconstructs the exact v116 inputs for all 262 historical
+guards. Six additional guards check the four L1 theorems and one finite L1
+computation, the reviewed source pins, the dependency edges and the 45
+reproduction directories. The partition is T483/D62/C50/H2/O23/F19,
+totalling 639 claims. The 25 live H/O scopes and the gate ledgers persist.
+
+The frozen H3 transcript distinguishes three rescued fresh intact
+positives from their three exchanged copies and records silent controls.
+The two new reproduction bundles independently replay the finite
+ingredients of the affine and native-word counts. Their boundaries
+distinguish the affine construction's reachable occupied continuation
+from the native lower bound on full ready slices.
+
+
+## Public Canon v118 L1 fold
+
+The v118 adapter reconstructs exact v117 inputs for all 268 historical
+guards. Four additional guards check that the new declarations have their
+own correctly located Canon headings, extend the ledgers without rewriting
+prior rows, and pin the reviewed public source bytes. The live-owner,
+gate-ledger and reproduction boundaries remain fixed. The adapter reads
+sealed evidence and checks custody. The public architecture jobs replay the
+scientific verifiers separately.
+
+
+## Public Canon v119 L1 fold
+
+The v119 adapter reconstructs exact v118 inputs for all 272 historical
+guards. Four additional guards verify the five correctly located Canon
+headings, the unchanged prior claim rows, the declared evidence and
+lifecycle records, and the unchanged live Frontier and gate ledgers.
+The new H3 reproduction is included in the 46-directory inventory and
+excluded from the historical inventory. The current registry has 650
+claims and 25 live H/O rows. The expected result is 276/276.
+
+## Public Canon v120, prepared currents and fixed-volume spectra
+
+The v120 checks restore all v119 inputs before running the 276 historical
+guards. They bind each RESULT.md entry to its entire public probe bundle,
+keep the rejected predecessor separate and preserve the frontier, gates,
+core selection and 46 reproduction directories. The expected result is
+280/280. These checks audit custody and scope. The architecture jobs run
+the scientific programs separately.
+
+## Public Canon v121, two inputs at one H3 site
+
+The v121 checks reconstruct the exact v120 inputs before running the
+280 historical checks. Four further checks bind the two computations
+and two theorems to their L1 statements, sole native-law premise,
+complete six-file probe and scope history. The live frontier, selection
+and gates remain unchanged. The expected result is 284/284. The separate
+probe replay checks the finite evidence. The metric argument and the
+addressed observation counterexample have direct proofs.
+
+## Public Canon v122, proton witness and dark-energy references
+
+The four additional checks restore the complete v121 inputs for the 284
+earlier guards, compare every registry field and dependency endpoint, verify
+the three reading boundaries and reproduce the proton comparison from
+`data/EXTERNAL_SOURCES.tsv`. The last check uses exact fractions, the
+published nine-place reciprocal-alpha enclosure and Machin's formula with
+alternating-series bounds. The measurement uncertainty is the CODATA
+standard uncertainty on the ratio alone. No claim threshold is inferred.
+The expected result is 288/288.

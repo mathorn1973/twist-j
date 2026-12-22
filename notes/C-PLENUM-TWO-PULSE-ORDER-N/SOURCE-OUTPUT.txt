@@ -1,0 +1,4 @@
+published contact source blob bea7b4aba4623d5970db49abeceabebed70e77ed
+checked paired cases 144 histories 288
+passive-hit arms 22 actual later changes 19
+first changed absolute boundaries in frozen pair and arm order 21601 20833 9209 10953 34889 None 18121 17207 13665 10361 26777 17721 11577 51961 11575 None 17465 11575 15159 19255 13625 None
