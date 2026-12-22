@@ -1,6 +1,6 @@
 # The delayed two-edge receiver
 
-**Candidate C, finite native H3 computation, L1.** A natural source contact changed a receiver two horizontal spacings away in one of 170 matched emission trials. The first difference was ten ticks after emission. The actual incoming edge refused a transfer that the comparison admitted. The radiation difference survived the next complete tick unchanged. Neither arm wrote matter at that receiver. [Preregistration](PREREG.md) · [Exact records](EXPECTED.txt) · [Replay](RUN.md).
+**Candidate C, finite native H3 computation, L1.** In one of 170 matched emission trials the state of a receiver two horizontal spacings away depended on a natural source B2. The live receiver stayed zero on all four rails; the comparison receiver, with that B2 undone, acquired a nonzero CORR value. The first difference was ten ticks after emission. The actual incoming edge refused a transfer that the comparison admitted. The radiation difference survived the next complete tick unchanged. Neither arm wrote matter at that receiver. [Preregistration](PREREG.md) · [Exact records](EXPECTED.txt) · [Replay](RUN.md).
 
 ## All natural emissions
 
