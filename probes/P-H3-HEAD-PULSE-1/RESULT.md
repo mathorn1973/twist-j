@@ -1,6 +1,6 @@
 # A native auxiliary interrupts the returning head
 
-**Finite L1 result.** The same auxiliary collision fires just after both target writes. On raw 4 the receiver's CLK feedback keeps that collision from reversing, so the next head–auxiliary upper contact refuses. On raw 44 the collision reverses and the head continues. This is a phase-conditioned change in the native work path, produced with fixed initial stock and the existing update. The active collision delays the first loss of the raw-4 word from 12 C to 28 C. The held words still coincide across phases. [Preregistration](PREREG.md) · [primary transcript](EXPECTED.txt) · [execution records](RUN.md).
+**Finite L1 result.** The same auxiliary collision fires just after both target writes. On raw 4 the receiver's CLK feedback keeps that collision from reversing, so the next head–auxiliary upper contact refuses. On raw 44 the collision reverses and the head continues. This is a phase-conditioned change in the native work path, produced with fixed initial stock and the existing update. The active collision delays the first loss of the raw-4 word from 12 C to 28 C. It also brings the first loss of the raw-44 word forward from 12482 C to 5184 C; losses beyond tick 3110 come from the C++ supplement. The held words still coincide across phases. [Preregistration](PREREG.md) · [primary transcript](EXPECTED.txt) · [execution records](RUN.md).
 
 ## Fresh input and causal cuts
 
