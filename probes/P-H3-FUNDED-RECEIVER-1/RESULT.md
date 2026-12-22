@@ -4,7 +4,7 @@
 
 ## One physical preparation for every rank
 
-Use the (1,j,j²,j³) basis, with J=1+j². Put t=−j⁴=(1,1,1,1) and w=Jt=(1,0,1,1). Recipe 324 reduces to the following single operation for all 85 inputs.
+Use the (1,j,j²,j³) basis, with J=1+j². Put t=−j⁴=(1,1,1,1) and w=Jt=(1,0,1,1). The frozen selection rule took recipe 300 as the representative of the directly funded family, recipes 300–363. Recipe 324 was singled out after the census: on raw 43 it has the same launch and the same held event, and it reduces to the following single operation for all 85 inputs.
 
 | Site | At launch |
 | --- | --- |
@@ -30,7 +30,7 @@ In recipe 324 there were 124 source B2 events across 17 of the 85 inputs. Of the
 
 Absolute tick 157 selects the westward (0,3) to (7,3) CORR edge. In the actual arm the donor (6,2,2,4) has different parity from j, so the transport is refused. In the comparison arm the donor (4,1,2,4) and recipient j have equal parity, so the contact changes CORR. B1 in the actual arm sees matter half-gap t and radiation half-gap w=Jt. The comparison radiation half-gap is nonintegral. On the following transport the actual CLK changes from 2t to w, while both matter rails stay fixed. Since w has odd coefficients and CORR is zero, the next B cannot reverse the write. The first and last edge directions are west; intermediate paths over 32 ticks were not identified.
 
-The receptor is initialized with (w,−w). It already carries another word by the time the signal arrives. The established operation is therefore a source-controlled return to a stored word with exact retention through the next tick. The registered test did not require a blank launch receiver, a never-before-seen output, a universal write across ranks, or a full clock-cycle hold.
+The receptor is initialized with (w,−w). It already carries another word by the time the signal arrives. Both arms still hold (w,−w) at 156 C and lose it to a local B2 at 156 B. The established operation is therefore a source-controlled return to a stored word with exact retention through the next tick: the source decides whether the return happens at 157 B or, in the comparison, at 165 B. The registered test did not require a blank launch receiver, a never-before-seen output, a universal write across ranks, or a full clock-cycle hold.
 
 ## Family census
 
@@ -62,4 +62,4 @@ A post-run analysis replayed recipe 324 for all 85 inputs in Python. All 124 eve
 | 303, 327 | 106 east | 152 B | 159 B | 161 B |
 | 306, 330 | 106 east | 134 B | 141 B | 152 B |
 
-For the fixed recipe 324, the live receiver had first left its launch pair at 9 B. Across the interval from 157 B through 165 C inclusive, the restored word remained exact and distinguishable from the comparison. At 165 B the comparison caught up. The actual word stayed exact through 166 C. The listed cuts are first losses; the records allow subsequent recurrence.
+For the fixed recipe 324, the live receiver on raw 43 first left its launch pair at 9 B. Before 157 B a local B2 removed the pair 13 times, the last time at 156 B, and a local B1 restored it one tick later each time. The write at 157 B is the thirteenth of these restorations. Across the interval from 157 B through 165 C inclusive, the restored word remained exact and distinguishable from the comparison. At 165 B the comparison caught up. The actual word stayed exact through 166 C. The listed cuts are first losses; the records allow subsequent recurrence.
