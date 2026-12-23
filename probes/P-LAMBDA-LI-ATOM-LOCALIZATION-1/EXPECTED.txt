@@ -1,0 +1,5 @@
+G01 exact Li basis 17; Cayley evaluations 85; disjoint quadratures 5+5 PASS
+G02 infinite-law moments and independent tail brackets; 9 strict localizers PASS
+G03 inverse-square law; 12 products equal independent factorial expressions PASS
+G04 all 36 ordered grid-depth pairs; rational, irrational and nonnested controls PASS
+G05 positive atom substitutions; original nodes removed; 3 unweighted mass brackets PASS
