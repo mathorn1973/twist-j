@@ -1,4 +1,6 @@
-# Sharp finite-period inference agrees with the native winding experiment
+# Sharp finite-period two-moment band bound and the native one-site winding control
+
+**Status: non-canonical; no Canon status is claimed.** No registered falsifier fired. Scope: finite nonzero positive semidefinite transfers with integer period N≥4, a Hermitian or reflection-symmetrized observable with nonzero equal-time value, its normalized moments at time separations one and two, and an open band 0<a<r<b<1 of eigenvalue ratios. The extremizers are auxiliary systems and are not claimed to be native gauge observables. The general formula rests on the written proof; the verifier checks fixed examples. The native one-site torus is a control, not a test of dynamics.
 
 Given two normalized thermal correlation moments, the [finite-period moment graph and its explicit cases](PREREG.md) determine the greatest universal lower bound on equal-time spectral weight in an energy band. The extremizers are concrete positive finite transfer systems. Both directions in periodic time enter the graph, including possible static transitions and zero-eigenvalue contacts.
 
