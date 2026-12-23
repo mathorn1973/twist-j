@@ -1,0 +1,4 @@
+Full primitive clock sector with both mixed orientations: 390625 fields, axial sign and transverse order 718701
+Rotated trace order at four- and six-period Fourier characters with degenerate and null sectors
+Compact native Gauss-law state: 13 ternary links, opposite charge-five sources, nonzero score insertion
+Four exact projector orders and explicit displaced free-boundary form determinant -11
