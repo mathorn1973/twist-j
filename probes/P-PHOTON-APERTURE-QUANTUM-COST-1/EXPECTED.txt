@@ -1,0 +1,3 @@
+G1 full clock group versus closed flows and simultaneous scalar subtractions (205, 5, Fraction(244564801938, 1))
+G2 native three-plaquette source patch, signed quanta and all exterior-free fillings (55, 82, 30313, (3, 2))
+G3 integer coefficient controls and different allowed absolute costs (30, '3/2 and 2; matched variances 1/8')
