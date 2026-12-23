@@ -1,5 +1,5 @@
 TWIST-J theorem/dictionary separation audit
-historical guards: exact reconstructed v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v119
+historical guards: exact reconstructed v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v122
 exact algebra and finite computations remain distinct from physical readings
 
 PASS 01 COUNTS     registry and companion-ledger counts match Public Canon v85
@@ -278,5 +278,17 @@ PASS 273 V119-PRIOR-BYTES the pinned reverse fold reconstructs exact v118 inputs
 PASS 274 V119-CLAIM-LEDGERS four L1 theorems and one finite computation have their own Canon headings and preserve prior rows
 PASS 275 V119-EVIDENCE the new evidence and lifecycle rows bind the exact source and reproduction bytes
 PASS 276 V119-BOUNDARY the 25 live owners and gate ledgers persist with the declared edges and one new reproduction
+PASS 277 V120-PRIOR-BYTES the inverse edits reconstruct all v119 inputs for 276 historical guards
+PASS 278 V120-CLAIM-LEDGERS three L1 theorems and one finite L4 computation extend the old ledgers
+PASS 279 V120-EVIDENCE four complete source bundles and the separate rejected comparison remain pinned
+PASS 280 V120-BOUNDARY the frontier, gates, core selection and reproduction set are unchanged
+PASS 281 V121-PRIOR-BYTES the inverse edits reconstruct all v120 inputs for 280 historical guards
+PASS 282 V121-CLAIM-LEDGERS two L1 computations and two L1 theorems extend the prior ledgers
+PASS 283 V121-EVIDENCE all four declarations bind the same complete six-file probe and proof
+PASS 284 V121-BOUNDARY only the native H3 premise is used and the live frontier and gates persist
+PASS 285 V122-PRIOR-BYTES all v121 inputs restored for 284 historical guards
+PASS 286 V122-STATUS only the registry pointer and edge explanations change, with identical statuses and endpoints
+PASS 287 V122-READINGS failed constant w, live tilt and open density and QCD residual remain distinct
+PASS 288 V122-PROTON the fenced proton mass-ratio discrepancy rounds to -1.074 ppm and about -61650 measurement uncertainties
 
-RESULT 276/276 ALL PASS
+RESULT 288/288 ALL PASS
