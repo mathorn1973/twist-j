@@ -326,7 +326,8 @@ class ReplayContextTests(unittest.TestCase):
         self.context_failure("registered regular Git blob")
 
     def test_unlisted_paths_commands_and_traversal_are_rejected(self) -> None:
-        for bad_path in ("../STATUS.md", "/STATUS.md", "C:/STATUS.md", "tools/injected.py",
+        drive_path = "C:" + "/STATUS.md"
+        for bad_path in ("../STATUS.md", "/STATUS.md", drive_path, "tools/injected.py",
                          "canon/../STATUS.md", "canon\\CANON.md"):
             with self.subTest(path=bad_path):
                 self.entry["context_files"][bad_path] = blob_spec(b"payload")
