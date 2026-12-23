@@ -1,6 +1,6 @@
 # Relative probability cost of k quanta through an aperture
 
-**Passed within the registered scope.** In the full four-dimensional Born measure, take the signed integer current through one L³ spatial cube at a single time. Each spatial period exceeds L and the surrounding torus is freely summed. If $P_k=\nu(J_L=k)$ and $U_L(k)=-\log(P_k/P_0)$, then
+**Status: non-canonical, L6; no Canon status is claimed.** The statements rest on the written proof. All three formal controls passed and no registered falsifier fired. In the full four-dimensional Born measure, take the signed integer current through one L³ spatial cube at a single time. Each spatial period exceeds L and the surrounding torus is freely summed. If $P_k=\nu(J_L=k)$ and $U_L(k)=-\log(P_k/P_0)$, then
 
 $$U_L(1)\asymp L^{-2},\qquad U_L(k)/U_L(1)=k^2[1+O(k^2/L^2)]\quad (1\le |k|=o(L)).$$
 
