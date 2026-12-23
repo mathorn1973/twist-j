@@ -13,6 +13,11 @@ import re
 import subprocess
 import sys
 
+try:
+    from check_public_privacy import private_platform
+except ModuleNotFoundError:
+    from tools.check_public_privacy import private_platform
+
 
 ROOT = Path(__file__).resolve().parents[1]
 EMPTY_SHA256 = hashlib.sha256(b"").hexdigest()
@@ -74,7 +79,7 @@ def neutral_platform() -> str:
     }
     name = names.get(system, fields.get("NAME", platform.system()))
     value = f"{name} {version}".strip()
-    if not value or re.search(r"jas|twister", value, re.IGNORECASE):
+    if not value or private_platform(value):
         fail("platform name is not neutral")
     return value
 

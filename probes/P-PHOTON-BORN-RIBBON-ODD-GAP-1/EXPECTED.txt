@@ -1,0 +1,6 @@
+G1 PASS exact Born character coefficients, gauge fibres and kinetic incidence
+G2 PASS m=1 T=3 scaled_Z=36048 scaled_odd=80 connected_sets=7
+G2 PASS m=2 T=3 scaled_Z=162956288 scaled_odd=392192 connected_sets=51
+G2 PASS m=2 T=4 scaled_Z=88944484352 scaled_odd=24215552 connected_sets=167
+G3 PASS all disconnected masks tested with a nonlinear odd row observable
+The uniform 3/4 odd spectral ratio follows from the proof for all lengths.
