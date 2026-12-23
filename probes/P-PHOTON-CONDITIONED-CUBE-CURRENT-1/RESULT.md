@@ -1,0 +1,9 @@
+# Conditioned charge around the time circle
+
+**Status: non-canonical, L6; no Canon status is claimed.** No registered falsifier fired. N is the number of time steps. The shell fixes the exterior plaquette coefficients next to one spatial unit cube at every time step, and T is the charged transfer matrix; both are defined in [the preregistration](PREREG.md). Apart from the probability of the shell itself, every probability below is conditional on this shell.
+
+The original positive Born Fourier ensemble on a spatial rectangular torus with each side at least four admits both charged and neutral interior histories on the specified shell. All eight alternating temporal currents wind throughout the same circle with probability 1/[1+(33/512)^N/Tr(T^N)] conditional on that shell. In the two-time case the fraction is 54016/54027. At one time step the eight temporal cells are self-loops and the corresponding fraction is 144/145. For every fixed N the shell itself has probability at least 2^(−112N) uniformly in the spatial size.
+
+A reading of one internal spacetime face identifies the branch, charged or neutral, once the shell is known. A spatial face of the cube does not. Two bounded real gauge-invariant functions of the original primary link angles independently express the same ensemble fraction by an exact expectation ratio. In the charged branch, as N→∞, the centered time correlation of the missing-bond indicator of one internal spacetime face decays with rate log[(134+4√931)/(44+2√163)] per time step. These results quantify the selected history and its local dynamics. The unconditioned long-loop population and its vacuum excitation spectrum remain open.
+
+Both Linux runs passed the complete native integer-boundary construction, all 531441 temporal labelings and 729 spatial labelings, the transfer and visible eigenvalue, and the fifteen exact source-filter identities. Output was identical on both architectures.
