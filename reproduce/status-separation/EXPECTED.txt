@@ -1,5 +1,5 @@
 TWIST-J theorem/dictionary separation audit
-historical guards: exact reconstructed v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v116
+historical guards: exact reconstructed v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v122
 exact algebra and finite computations remain distinct from physical readings
 
 PASS 01 COUNTS     registry and companion-ledger counts match Public Canon v85
@@ -264,5 +264,31 @@ PASS 259 V116-EVIDENCE the two declarations bind distinct sealed public probes a
 PASS 260 V116-BOUNDARY the v115 Frontier, dependency and gate bytes and all 43 reproduction directories are preserved
 PASS 261 V116-H3-RELAY the original interval has individual third-cell deliveries, two fixed refusals and zero compatible pairs
 PASS 262 V116-H3-CONTINUATION the later interval preserves the fixed positive B2, zero reference readiness and zero pairs with a new B1
+PASS 263 V117-PRIOR-BYTES the pinned reverse fold reconstructs exact v116 inputs before all 262 historical guards
+PASS 264 V117-CLAIM-LEDGERS four L1 theorems and one finite L1 computation extend 634 prior registry rows unchanged
+PASS 265 V117-EVIDENCE the five declarations bind the reviewed source bytes, inline scopes and both promoted exact verifiers
+PASS 266 V117-BOUNDARY the 25 live owners and gate ledgers persist, with ten explicit edges and two additional reproduction directories
+PASS 267 V117-H3-PULSE-RETURN the frozen fresh transcript distinguishes three intact rescues from their three exchanged copies and silent controls
+PASS 268 V117-QUADRATIC-COUNTS the promoted finite checks distinguish affine occupied continuation from the ready-slice native word bound
+PASS 269 V118-PRIOR-BYTES the pinned reverse fold reconstructs exact v117 inputs before all 268 historical guards
+PASS 270 V118-CLAIM-LEDGERS the declared L1 rows have their own Canon headings and preserve all prior registry and normative rows
+PASS 271 V118-EVIDENCE the declared evidence and history rows bind the reviewed public source bytes
+PASS 272 V118-BOUNDARY the live owners, gate ledgers and reproduction inventory persist, with only the declared dependency additions
+PASS 273 V119-PRIOR-BYTES the pinned reverse fold reconstructs exact v118 inputs before all 272 historical guards
+PASS 274 V119-CLAIM-LEDGERS four L1 theorems and one finite computation have their own Canon headings and preserve prior rows
+PASS 275 V119-EVIDENCE the new evidence and lifecycle rows bind the exact source and reproduction bytes
+PASS 276 V119-BOUNDARY the 25 live owners and gate ledgers persist with the declared edges and one new reproduction
+PASS 277 V120-PRIOR-BYTES the inverse edits reconstruct all v119 inputs for 276 historical guards
+PASS 278 V120-CLAIM-LEDGERS three L1 theorems and one finite L4 computation extend the old ledgers
+PASS 279 V120-EVIDENCE four complete source bundles and the separate rejected comparison remain pinned
+PASS 280 V120-BOUNDARY the frontier, gates, core selection and reproduction set are unchanged
+PASS 281 V121-PRIOR-BYTES the inverse edits reconstruct all v120 inputs for 280 historical guards
+PASS 282 V121-CLAIM-LEDGERS two L1 computations and two L1 theorems extend the prior ledgers
+PASS 283 V121-EVIDENCE all four declarations bind the same complete six-file probe and proof
+PASS 284 V121-BOUNDARY only the native H3 premise is used and the live frontier and gates persist
+PASS 285 V122-PRIOR-BYTES all v121 inputs restored for 284 historical guards
+PASS 286 V122-STATUS only the registry pointer and edge explanations change, with identical statuses and endpoints
+PASS 287 V122-READINGS failed constant w, live tilt and open density and QCD residual remain distinct
+PASS 288 V122-PROTON the fenced proton mass-ratio discrepancy rounds to -1.074 ppm and about -61650 measurement uncertainties
 
-RESULT 262/262 ALL PASS
+RESULT 288/288 ALL PASS
