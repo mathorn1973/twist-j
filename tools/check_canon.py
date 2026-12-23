@@ -10,6 +10,7 @@ import re
 import subprocess
 
 from check_status_labels import findings as status_label_findings
+from check_public_privacy import private_canon
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,6 +46,9 @@ REGISTRY_FIELDS = (
 )
 STATUSES = {"T-LOCK", "T", "D", "C", "H", "O", "F"}
 CLAIM_ID = re.compile(r"^[A-Z][A-Z0-9-]*$")
+# A valid id occurs with both required boundaries exactly when it is a
+# maximal run of this alphabet. Build each document's index once.
+ID_RUN = re.compile(r"[A-Z0-9-]+")
 CLAIM_TOKEN = re.compile(r"\b(?:T-LOCK|T|D|C|H|O|F)-[A-Z0-9][A-Z0-9-]*\b")
 PLACEHOLDER_FALSIFIERS = (
     "none armed",
@@ -63,8 +67,6 @@ FORBIDDEN_CANON_PHRASES = (
     "carried forward",
     "internal extraction",
     "synthesis surface",
-    "JAS 2",
-    "TWISTER",
 )
 PRIVATE_AUTHORITY_WORD = re.compile(
     r"\b(?:sealed|internal|private|hidden|unpublished)\b", re.IGNORECASE
@@ -96,11 +98,6 @@ def status_fields() -> dict[str, str]:
         if match:
             fields[match.group(1)] = match.group(2)
     return fields
-
-
-def exact_token(text: str, token: str) -> bool:
-    pattern = rf"(?<![A-Z0-9-]){re.escape(token)}(?![A-Z0-9-])"
-    return re.search(pattern, text) is not None
 
 
 fields = status_fields()
@@ -167,11 +164,15 @@ core_versions = set(re.findall(r"Public Canon v([1-9][0-9]*)", core))
 if core_versions != {version}:
     fail("CORE.md contains a stale or mixed Public Canon version")
 
+lower_canon = canon.lower()
 for phrase in FORBIDDEN_CANON_PHRASES:
-    if phrase.lower() in canon.lower():
+    if phrase.lower() in lower_canon:
         fail(f"CANON.md contains internal-history phrase: {phrase}")
+if private_canon(canon):
+    fail("CANON.md contains a private label")
 
 registry_path = CANON_DIR / "REGISTRY.tsv"
+canon_tokens = set(ID_RUN.findall(canon))
 with registry_path.open(encoding="utf-8", newline="") as handle:
     reader = csv.DictReader(handle, delimiter="\t")
     if tuple(reader.fieldnames or ()) != REGISTRY_FIELDS:
@@ -208,7 +209,7 @@ for number, row in enumerate(rows, start=2):
                 fail(f"{claim} falsifier is a placeholder: {phrase}")
         if len(falsifier) < 20:
             fail(f"{claim} falsifier is too short to be a condition")
-    if not exact_token(canon, claim):
+    if claim not in canon_tokens:
         fail(f"{claim} is absent from CANON.md")
 
     evidence = (row.get("evidence") or "").strip()
@@ -238,7 +239,7 @@ for text_name, text in (("CORE.md", core), ("FRONTIER.md", frontier)):
         if token not in claims:
             fail(f"{text_name} references unregistered claim: {token}")
 
-frontier_claims = {claim for claim in claims if exact_token(frontier, claim)}
+frontier_claims = claims.keys() & set(ID_RUN.findall(frontier))
 expected_frontier = {
     claim for claim, row in claims.items() if row["status"].strip() in {"H", "O"}
 }
