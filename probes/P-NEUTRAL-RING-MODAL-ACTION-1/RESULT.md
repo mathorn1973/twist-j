@@ -1,7 +1,8 @@
-# Result
+# Modal energy and a discrete action for the declared integral contact
 
 Status: C / NON-CANONICAL / L1, with analytical candidates pending review.
 Disposition: completed exact finite audit; no registered finite falsifier fired.
+The contact, its slot frame and the account Q are declared model premises.
 
 The first execution at pin
 6c0520e77d5bdb98a3e3834977b27c442ec63651
@@ -38,8 +39,9 @@ path computations alone do not prove the general statement.
 
 ACTION.md constructs a primitive integral symplectic form and explicit
 rational generating action for the admitted difference step d->j^2 d.
-It also proves the scoped constant-rational-form obstruction to making
-that step an autonomous Q-flow, and gives positive real alternatives.
+It also derives, outside the finite audit, the scoped
+constant-rational-form obstruction to making that step an autonomous
+Q-flow, and gives positive real alternatives.
 No universal action-impossibility theorem is claimed.
 
 The reversible work extension transfers 10lambda for either tested
