@@ -1,4 +1,85 @@
 item_id	depends_on	relation	basis
+TRC1-CALIBRATION-IDENTIFIABILITY	DECODER-RESERVOIR-RECORD-ACCOUNTING	REQUIRES	the cold coupling, positive energy balance, signed tape and once-per-ordinal threshold emission composed end to end
+TRC1-CALIBRATION-IDENTIFIABILITY	DECODER-RESERVOIR-QUADRATIC-PARTITION	REQUIRES	the first-origin response coefficients and deposit forms used by the equal-calibration witness
+TRC1-CALIBRATION-IDENTIFIABILITY	DECODER-RESERVOIR-QDD-POSTPROCESSING-OBSTRUCTION	REQUIRES	the inherited pointwise obstruction to state-independent nonnegative LOW/HIGH processing, retained under ensemble averaging
+TRC1-CALIBRATION-IDENTIFIABILITY	POINTED-DECODER-PREFIX-CONSISTENCY	REQUIRES	exact unique prefix-consistent outputs of the pointed head under autonomous U without feedback
+TRC1-CALIBRATION-IDENTIFIABILITY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	no physical preparation law, port, clock or observable identification, fresh cold slot or contract-conforming reset is supplied
+TRC1-CALIBRATION-IDENTIFIABILITY	QDD-TERMINAL-EVENT-SEMANTICS	BOUNDED_BY	a selected preparation mixture and exact pushforward supply no independent occurrence law or frequency convergence
+REGISTRATION-PAIR-RECOVERY-INVERSE	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	renewal transforms and their counterexamples calibrate no detector, admit no measurement payload and supply no native source, coupling or record map
+REGISTRATION-PAIR-RECOVERY-INVERSE	QDD-TERMINAL-EVENT-SEMANTICS	BOUNDED_BY	all-pairs weights, first-gap laws and hazards are different objects; no physical registration semantics is selected
+RECORD-LOADER-RETENTION-CLASS	DECODER-RESERVOIR-RECORD-ACCOUNTING	REQUIRES	the existing zero-batch versus readback account with its persistent signed tape and once-per-ordinal threshold emission
+RECORD-LOADER-RETENTION-CLASS	BINARY-RECORD-VALUATION-NONSELECTION	REQUIRES	the reversible blank-cell symbolic writer and its declared fresh-cell resources
+RECORD-LOADER-RETENTION-CLASS	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	loader classification, fresh-space embedding and the finite bank supply no physical occupancy carrier, passive query, persistence or reset law
+OCCURRENCE-ADDRESS-AND-LOG-EQUALITY	U-FINITE-READER-INDEPENDENCE-OBSTRUCTION	REQUIRES	the native length-L window bound and bounded-gap recurrence applied to identity readers
+OCCURRENCE-ADDRESS-AND-LOG-EQUALITY	RELATIONAL-GROWTH-SATURATION-BOUNDARY	REQUIRES	the explicit integer lift whose tagged hexagonal balls are serialized
+OCCURRENCE-ADDRESS-AND-LOG-EQUALITY	QDD-TERMINAL-EVENT-SEMANTICS	BOUNDED_BY	address quotients, log congruences and emission budgets choose no physical event equality or emission law
+OCCURRENCE-ADDRESS-AND-LOG-EQUALITY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	counter labels and list positions supply no physical write, persistence or reset
+U-FINITE-READER-INDEPENDENCE-OBSTRUCTION	DEF-AUTONOMOUS-STATE	REQUIRES	the unchanged origin-zero native carrier, unbounded counter and deterministic update
+U-FINITE-READER-INDEPENDENCE-OBSTRUCTION	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	the synchronized chart labels and exact clock coding of every actual trajectory
+U-FINITE-READER-INDEPENDENCE-OBSTRUCTION	U-FINITE-HISTORY-CLOCK-PHASE	REQUIRES	phase recovery from a fixed-length legal driver window and bounded-gap recurrence of legal windows
+U-FINITE-READER-INDEPENDENCE-OBSTRUCTION	QDD-TERMINAL-EVENT-SEMANTICS	BOUNDED_BY	the fixed finite-window class bounds an accepted language; it selects no physical event reader, trial semantics or comparison horizon
+U-FINITE-READER-INDEPENDENCE-OBSTRUCTION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	no reader resources, preparation, memory or acquisition schedule is physically supplied
+RELATIONAL-GROWTH-SATURATION-BOUNDARY	BINARY-RECORD-VALUATION-NONSELECTION	REQUIRES	injection-stable equality-pattern valuations whose tagged accumulation is computed
+RELATIONAL-GROWTH-SATURATION-BOUNDARY	FIRED-COMMUTATOR-NOGO	REQUIRES	the registered 25 fiber translations, displayed fired commutators and silent control of the finite native carrier
+RELATIONAL-GROWTH-SATURATION-BOUNDARY	TRACEKERNEL-CURVATURE-FORCING	BOUNDED_BY	no carrier, intrinsic radius, limit regime or geometric bridge is selected; the same-carrier curvature bridge remains open
+RECORD-OCCURRENCE-SELECTION-CRITERIA	BINARY-RECORD-VALUATION-NONSELECTION	REQUIRES	the already classified pair carrier and branch labels whose cardinalities are turned into occurrences
+RECORD-OCCURRENCE-SELECTION-CRITERIA	QDD-INCIDENCE-FIRST-HIT-CLASSIFICATION	REQUIRES	the registered separation of full-cycle incidence ratios from chronological first-hit protocols
+RECORD-OCCURRENCE-SELECTION-CRITERIA	QDD-TERMINAL-EVENT-SEMANTICS	BOUNDED_BY	cycle balance, invariant ensembles and finite independent horizons are mathematical conditions, not a physically realized event or trial law
+RECORD-OCCURRENCE-SELECTION-CRITERIA	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	no ready selection, symmetry action, autonomous update or accepted-event map is physically supplied
+BINARY-RECORD-VALUATION-NONSELECTION	QDD-CONDITIONAL-INCIDENCE-AND-SYMBOLIC-RECORD	REQUIRES	the adopted four-coordinate integer source and its channel cardinalities A=s^2, B=5(4Q-s^2) as the fixed comparison class
+BINARY-RECORD-VALUATION-NONSELECTION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	equality-only valuations, symbolic writers and scalar reading families supply no physical apparatus, complete-incidence law or occurrence law
+U-NATIVE-COMMON-READY-SOURCE-RETENTION	DEF-AUTONOMOUS-STATE	REQUIRES	the exact origin-zero native carrier and deterministic update
+U-NATIVE-COMMON-READY-SOURCE-RETENTION	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	synchronized sheet bijections, conserved chart and initial phase inverses
+U-NATIVE-COMMON-READY-SOURCE-RETENTION	U-NATIVE-APPARATUS-HISTORY-FACTOR	REQUIRES	the complete common-ready apparatus table and its separate port boundary
+U-NATIVE-COMMON-READY-SOURCE-RETENTION	QDD-DIRECT-RECORD-E-NONCONGRUENCE	REQUIRES	complete original QDD equality is exactly common piston-sign equality
+U-NATIVE-COMMON-READY-SOURCE-RETENTION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	full-state recovery and regenerated history are not physical preparation or material recording
+QDD-INCIDENCE-FIRST-HIT-CLASSIFICATION	QDD-CONDITIONAL-INCIDENCE-AND-SYMBOLIC-RECORD	REQUIRES	the fixed four-coordinate source, complete Cartesian slot map and exact A/D comparison
+QDD-INCIDENCE-FIRST-HIT-CLASSIFICATION	U-FINITE-HISTORY-CLOCK-PHASE	REQUIRES	native chronological use of the fixed calendar has the inherited exact phase address
+QDD-INCIDENCE-FIRST-HIT-CLASSIFICATION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	complete common-onset nonselection and conditional permutation counts neither exclude nor realize the complete physical apparatus class
+QDD-MIXED-CHANNEL-ATTENUATION-RIGIDITY	QDD-COMMUTATOR-READOUT-EQUALITY-FORK	REQUIRES	the registered L4 moving support and exact compressed motor, without assuming its pure-class selection conclusion
+QDD-MIXED-CHANNEL-ATTENUATION-RIGIDITY	QDD-INSTRUMENT-NONSELECTION	REQUIRES	the registered L4 effect/support setting and distinction between reduced post-state and complete apparatus selection
+QDD-MIXED-CHANNEL-ATTENUATION-RIGIDITY	QDD-TERMINAL-EVENT-SEMANTICS	BOUNDED_BY	preservation of the three attenuation observables is not physically derived by this theorem; ETH-QDD-1 separately adopts it as CH-ATTENUATION, without supplying the stronger target-independent terminal justification
+QDD-MIXED-CHANNEL-ATTENUATION-RIGIDITY	QDD-INSTRUMENT-CLASS-COMPLETENESS	BOUNDED_BY	pointwise CP channel completeness is not completeness of physical memory families or their equality
+QDD-MIXED-CHANNEL-ATTENUATION-RIGIDITY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the mathematical reduced-channel selector supplies no physical effects or occurrence, preparation, persistence or reset law
+QDD-STABILIZER-UNCOMPUTE-POSTSTATES	QDD-J-AFFINE-APPARATUS-NONSELECTION	REQUIRES	the construction uses the registered L4 rational simplex and stabilizer support with the rank-one/rank-three split; its retained-path mixed instrument lies outside the earlier restricted pure affine class
+QDD-STABILIZER-UNCOMPUTE-POSTSTATES	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the chosen finite circuit and coarse post-state maps identify no physical apparatus, select no unique architecture, establish no complete physical class and supply no occurrences, sampling or physical reset
+QDD-STABILIZER-COMMON-LATTICE-OBSTRUCTION	QDD-STABILIZER-UNCOMPUTE-POSTSTATES	REQUIRES	the obstruction uses the two default E circuits on the fixed carrier and their path-zero flag-minus reflection restrictions
+QDD-STABILIZER-COMMON-LATTICE-OBSTRUCTION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	failure of a common lattice for two fixed settings on the specified carrier is not nonexistence of all physical apparatuses or realizations on different carriers
+RAPIDITY-GOLDEN-LADDER	J-IDEAL-RAPIDITY-CHARACTER-LIFT	REQUIRES	registered integral Laurent local factors supply the diagonal evaluations
+RAPIDITY-GOLDEN-LADDER	ARITHMETIC-RAPIDITY-DECOMPOSITION	REQUIRES	registered O_F unit group and signed norm/Pell identities supply the integrality classification
+RAPIDITY-GOLDEN-LADDER	J-IDEAL-COUNT-QUADRATIC-CHARACTER	REQUIRES	registered ideal-count local values identify the sigma_3 anchor
+RAPIDITY-TARGET-RECONSTRUCTION	RAPIDITY-GOLDEN-LADDER	REQUIRES	only the finite arithmetic corollary uses the registered split-count polynomial and golden-rung source identification; polynomial proof is self-contained
+POINTED-DECODER-PREFIX-CONSISTENCY	DEF-ARCHITECTURE	REQUIRES	the registered autonomous U and five affine generators define the actual checkpoint input independently of all readouts
+POINTED-DECODER-PREFIX-CONSISTENCY	ALGEBRAIC-DMATTER	BOUNDED_BY	the theorem is conditional on the explicitly displayed mathematical choice and does not derive or promote the dictionary: agreement is with the registered five-field direct write on K_QDD only; the arbitrary-counter anchor remains a conditional choice
+POINTED-DECODER-PREFIX-CONSISTENCY	DEF-QDD-DIRECT-WRITE	REQUIRES	the registered direct-write definition supplies the exact five-field comparison rule without consuming factor-side constructions
+POINTED-DECODER-PREFIX-CONSISTENCY	CODEC-TR4	REQUIRES	the actual checkpoint supplies the registered piston-sum covector in the linear leg
+POINTED-DECODER-PREFIX-CONSISTENCY	METRO-TICK	REQUIRES	the clock uses the registered counter-to-cycle coordinate without SI identification
+POINTED-DECODER-PREFIX-CONSISTENCY	PHOTON-SPATIAL-TEMPORAL-TRANSFER	BOUNDED_BY	the theorem is conditional on the explicitly displayed mathematical choice and does not derive or promote the dictionary: only the selected homogeneous scalar stencil and pair recurrence are restricted to rational finite support; no physical photon realization is used
+POINTED-DECODER-PREFIX-CONSISTENCY	MAXWELL-BIANCHI	REQUIRES	the tesseract injection uses the registered integer coboundary and its square-zero identity
+POINTED-DECODER-PREFIX-CONSISTENCY	MAXWELL-AMPERE-CHAIN	REQUIRES	the distinct torus injection uses the registered chain boundary and conserved zero-winding face-boundary current
+POINTED-DECODER-PREFIX-CONSISTENCY	J-COINCIDENCE-CARTESIAN-GRAM-SEAM	REQUIRES	the complete marked-cell Cartesian population and its reduced-fibre cardinality supply the conditional atomic batch
+DECODER-RETARDED-LOCAL-ENERGY-TRANSPORT	PHOTON-SPATIAL-TEMPORAL-TRANSFER	BOUNDED_BY	the theorem is conditional on the explicitly displayed mathematical choice and does not derive or promote the dictionary: the fixed five-shell flat scalar stencil is restricted to rational finite support; the forced preparation, energy and readout are explicitly additional mathematical choices
+DECODER-RESERVOIR-RECORD-ACCOUNTING	DECODER-RETARDED-LOCAL-ENERGY-TRANSPORT	REQUIRES	the same fixed wave recurrence, positive two-slice energy and local work identity supply the coupling energy budget
+DECODER-RESERVOIR-QUADRATIC-PARTITION	DECODER-RESERVOIR-RECORD-ACCOUNTING	REQUIRES	linear cold coupling and its exact total-energy ledger supply the finite partition
+DECODER-RESERVOIR-QUADRATIC-PARTITION	DECODER-RETARDED-LOCAL-ENERGY-TRANSPORT	REQUIRES	the actual positive residual-wave quadratic energy and centered source norm supply R_n and G
+DECODER-RESERVOIR-QDD-POSTPROCESSING-OBSTRUCTION	DECODER-RESERVOIR-QUADRATIC-PARTITION	REQUIRES	complete PSD fine partition and retained residual justify the nonnegative postprocessing contradiction
+NIST-LOCAL-OBSERVATION-LOSSLESS	NIST-RAW-PREFIX-CODEC-QUALIFICATION	REQUIRES	the inherited frozen source manifest and candidate codec supply the exact audited row domains
+NIST-LOCAL-OBSERVATION-PREFIX-CAUSALITY	NIST-RAW-PREFIX-CODEC-QUALIFICATION	REQUIRES	the inherited frozen source manifest and candidate codec supply the exact audited row domains
+J-CM-FIBONACCI-BRAID-PROJECTIVE-NONMEMBERSHIP	CM-ALTERNATING-PENCIL	REQUIRES	the exact CM restriction A_CM and its trace and determinant are the registered pencil action
+J-CM-FIBONACCI-BRAID-PROJECTIVE-NONMEMBERSHIP	J-GOLDEN-BRIDGE	REQUIRES	the frozen positive Fibonacci coefficient a=phi^-1 is the registered golden cyclotomic identity
+J-CIRCULAR-FIBONACCI-DETERMINANT-CHARACTER	CM-ALTERNATING-PRIMARY-LATTICE-SEAM	REQUIRES	the full saturated circular primary lattice C_Z and its ordered basis supply the target integral module
+J-CIRCULAR-FIBONACCI-DETERMINANT-CHARACTER	J-TENTH-ROOT	REQUIRES	delta_10=1-J=-zeta_5^2 supplies the exact primitive tenth-root scalar action
+J-CIRCULAR-FIBONACCI-DETERMINANT-CHARACTER	J-GOLDEN-BRIDGE	REQUIRES	the golden coefficient identity fixes the displayed Fibonacci gauge whose generator determinants are compared with delta_10
+J-GALOIS-CIRCULAR-QUOTIENT-SEMIDIRECT-UNITARY	CM-ALTERNATING-PRIMARY-LATTICE-SEAM	REQUIRES	the full H_Z and C_Z intersections and covariant pullback define the integral quotient and its natural circular injection
+J-GALOIS-CIRCULAR-QUOTIENT-SEMIDIRECT-UNITARY	J-CIRCULAR-FIBONACCI-DETERMINANT-CHARACTER	REQUIRES	the marked integral Psi map supplies the O_K coordinates extended rationally to identify the quotient fractional ideal
+J-GALOIS-CIRCULAR-ODD-CHARACTER	J-GALOIS-CIRCULAR-QUOTIENT-SEMIDIRECT-UNITARY	REQUIRES	the exact descended P_L and S_L matrices and forty-element semidirect presentation define the representation whose eigenlines and character are classified
+J-CIRCULAR-QDD-DUAL-SIMPLEX-BRIDGE	J-STEP	REQUIRES	the registered multiplication matrix M_J supplies the independently reconstructed pure L1 motor D=M_J-I and its integral simplex
+J-CIRCULAR-QDD-DUAL-SIMPLEX-BRIDGE	J-GALOIS-CIRCULAR-QUOTIENT-SEMIDIRECT-UNITARY	REQUIRES	the marked quotient L with P_L,S_L and the explicit common G_L form supplies the target metric lattice and its circular injection
+J-CIRCULAR-QDD-SIGNED-AFFINE-PROJECTOR-INTERTWINER	J-CIRCULAR-QDD-DUAL-SIMPLEX-BRIDGE	REQUIRES	the signed marked isometry T and oriented simplex w_x supply the source and target of the affine and projector transport
+J-CIRCULAR-QDD-SIGNED-AFFINE-PROJECTOR-INTERTWINER	J-GALOIS-CIRCULAR-QUOTIENT-SEMIDIRECT-UNITARY	REQUIRES	the full group G_C and primary quotient action provide the ambient central-sign group and the separate L/C_Z seam comparison
+J-COINCIDENCE-CARTESIAN-GRAM-SEAM	J-RESIDUAL-UNIT-NORMAL-FORM	REQUIRES	the two tagged input fibres use the fixed reduced signed ordinal normal form and its absolute cardinality
+J-COINCIDENCE-CARTESIAN-GRAM-SEAM	J-SIMPLEX-TIGHT-FRAME-DILATION	REQUIRES	the full marked-cell copy supplies its exact diagonal coefficient Gram contractions before any simplex compression
+J-COINCIDENCE-CARTESIAN-GRAM-SEAM	J-PLENUM-POLAR-ORBIT-SEPARATION	REQUIRES	the scaling ledger uses the integral-A quadratic multiplier and the distinct raw-J_reg and normalized-U_5 roles
 J-IDEAL-COUNT-QUADRATIC-CHARACTER	J-GOLDEN-BRIDGE	REQUIRES	the quadratic character is the exact projective fixed-line deficit of the registered golden companion action
 J-IDEAL-COUNT-QUADRATIC-CHARACTER	REGULATOR-TWO-LOG-PHI	REQUIRES	the canonical associate domain uses the registered rank-one unit lattice and its exact two-log-phi regulator normalization
 J-IDEAL-COUNT-QUADRATIC-CHARACTER	CYCLOTOMIC-CLASS-NUMBER-ONE	REQUIRES	the ideal-count and unique principal-ideal representatives use the registered class-number-one theorem for the golden field
@@ -61,7 +142,7 @@ QDD-INSTRUMENT-CLASS-COMPLETENESS	QDD-FINITE-MEMORY-O2B-BOUNDARY	REQUIRES	the ph
 QDD-INSTRUMENT-CLASS-COMPLETENESS	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	this is the O2b child of the unchanged parent obligation
 TT-VECTOR-MOMENT-UNDERDETERMINATION	TT-SQUARING-DECODER	BOUNDED_BY	the theorem evaluates the same formal square w=v^2 but does not inherit the lower-status physical decoder reading
 TT-VECTOR-MOMENT-UNDERDETERMINATION	POL-READ	BOUNDED_BY	the plus/cross convention bounds any interpretation of the complex square; no source, propagation, normalization or observable is imported
-TT-VECTOR-MOMENT-UNDERDETERMINATION	TT-VECTOR-STATE-NORMALIZATION	BOUNDED_BY	the theorem constrains admissible state closures but supplies neither a normalization nor a numerical r_T(k)
+TT-VECTOR-MOMENT-UNDERDETERMINATION	TT-VECTOR-STATE-NORMALIZATION	BOUNDED_BY	the theorem constrains admissible state closures but supplies neither a normalization nor a numerical r_T(k); the now-adopted complete normalization is a separate witness and does not follow from this earlier result alone
 QDD-U-INDUCED-CHANNEL	DEF-AUTONOMOUS-STATE	REQUIRES	the formulas are statements about the registered Omega, selector, generators and autonomous update U
 QDD-U-INDUCED-CHANNEL	DEF-QDD-BALANCED-PISTON	REQUIRES	the piston/fiber split and the equality between sum pi mod 5 and the balanced-piston sum are frozen on the public QDD carrier
 QDD-U-INDUCED-CHANNEL	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact algebraic channel structure supplies no independent physical selector, realized event law or sampling map
@@ -140,9 +221,8 @@ DE-TRACE-DENSITY-UNDERDETERMINATION	FRW-CANONICAL-FORM	REQUIRES	the registered h
 DE-CONFORMAL-WEIGHT	DE-TRACE-DENSITY-UNDERDETERMINATION	BOUNDED_BY	FRW continuity alone has at least two exact density-character solutions, so the open dictionary is not derived from that relation
 TM-SYM2-MEASURE	GYRON-DENSITY	REQUIRES	registered measure residual uses rho = 1/6
 MASS-LADDER-FORMS	NEUTRON-DELTA-EM	BOUNDED_BY	neutron comparison remains open
-TT-QUADRATIC-INDUCED	TT-VECTOR-STATE-NORMALIZATION	BOUNDED_BY	normalization remains open
+TT-QUADRATIC-INDUCED	TT-VECTOR-STATE-NORMALIZATION	BOUNDED_BY	the bilinear identity alone does not select a state normalization; the now-adopted complete normalization is a separate witness and does not follow from this earlier result alone
 COSMOLOGY-REGISTER	NS-TILT	BOUNDED_BY	tilt remains a live hypothesis
-CONFORMAL-PREFACTOR	FRW-INHOM	BOUNDED_BY	inhomogeneous action remains open
 CONFORMAL-PREFACTOR	METRO-EDGE-SCALE	BOUNDED_BY	SI clause remains open
 STRONG-SEED	ALPHA-S-RUNNING	BOUNDED_BY	running remains open
 STRONG-SEED	SCHEME-DICTIONARY	BOUNDED_BY	measurement scheme remains open
@@ -277,7 +357,7 @@ SQRT-PHI-TIME-GRAVITY	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: every
 KERNEL-CONNECT-ALL-K	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: every downstream statement is conditional on the declared architecture
 CURVATURE-HISTORICAL-TRACE	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: the frozen historical operator is conditional on the declared checkpoint architecture
 CURVATURE-TRACE-VALUE	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: the falsified historical proposal is conditional on the declared checkpoint architecture
-CURVATURE-OPERATOR-CANONICAL	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: canonical spatial-curvature selection is conditional on the declared architecture
+CURVATURE-OPERATOR-CANONICAL	DEF-ARCHITECTURE	REQUIRES	the complete native-word construction uses the declared checkpoint generators and common-driver selector
 PHOTON-WINDOW-COORDINATES	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: every downstream statement is conditional on the declared architecture
 PHOTON-UNIVERSAL-BIT	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: every downstream statement is conditional on the declared architecture
 MONOPOLE-FIFTHS	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: every downstream statement is conditional on the declared architecture
@@ -323,7 +403,7 @@ ENTROPY-LAYER-BRIDGE	ENTROPY-COMPONENT-NOGO	BOUNDED_BY	the exact zero counts exc
 ENTROPY-LAYER-BRIDGE	ENTROPY-MIRROR-LAW	BOUNDED_BY	the finite mirror law is a compatibility constraint and not a construction of an element of A_A
 CURVATURE-HISTORICAL-GAUSS-SPLIT	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: the frozen historical full-carrier split is conditional on the declared checkpoint architecture
 CURVATURE-HISTORICAL-GAUSS-SPLIT	CURVATURE-HISTORICAL-TRACE	REQUIRES	the ambient member of the split is the previously typed historical operator and retains its exact trace anchor
-CURVATURE-OPERATOR-CANONICAL	CURVATURE-HISTORICAL-GAUSS-SPLIT	BOUNDED_BY	the exact historical equality constrains one declared full-carrier candidate but does not select a canonical operator class
+CURVATURE-OPERATOR-CANONICAL	CURVATURE-HISTORICAL-GAUSS-SPLIT	REQUIRES	the intrinsic historical presentation equals the admitted ambient nonzero witness on the same V
 WALL-LI2-RUNG	J-PROJECTIONS	REQUIRES	the two archimedean channel locations and exact modulus dichotomy are registered here
 WALL-LI2-RUNG	PI-FROM-J	REQUIRES	the principal logarithm fixes the pi normalization and tenth-root branch used in the proof
 PENTAGON-NORMALIZATION	J-GOLDEN-BRIDGE	REQUIRES	the identity j = (J - 1)^3 identifies the fifth-root filter with the J-generated pentagon
@@ -359,8 +439,8 @@ METAL-TRACE-CASCADE	Z2-PLACES-SPLIT	REQUIRES	the discriminants 5 and 8 are place
 METAL-TRACE-CASCADE	J-UNIT	REQUIRES	the golden pure form uses the registered exact norm N(J) = 1
 METAL-TRACE-CASCADE	J-MODULUS-CHORD	REQUIRES	the golden recurrence uses the registered exact phi arithmetic
 POL-READ	TT-SQUARING-DECODER	REQUIRES	the plus/cross components, conjugation parity, and doubled-angle covariance are exact polynomial consequences of the registered complex square; no independent propagation law is introduced
-POL-READ	TT-SOURCE	BOUNDED_BY	the component readout does not construct the still-open emission map
-POL-READ	TT-VECTOR-STATE-NORMALIZATION	BOUNDED_BY	the component readout does not select a state normalization or produce a numerical r_T(k)
+POL-READ	TT-SOURCE	BOUNDED_BY	the component readout alone does not implement the selected isolated source-to-field dictionary or its source-work convention
+POL-READ	TT-VECTOR-STATE-NORMALIZATION	BOUNDED_BY	the component readout does not select a state normalization or produce a numerical r_T(k); the now-adopted complete normalization is a separate witness and does not follow from this earlier result alone
 SQRT-PHI-DIGIT-LIFT	PENTIT-ROOT-FACTS	REQUIRES	the registered F_25 block J = 2, phi = 3, tau^3 = sqrt(phi), and tau of order eight supplies the inherited field input; root uniqueness, the restricted norm, and nonsplitting are proved by this claim
 SQRT-PHI-DIGIT-LIFT	QUBIT-FROM-F5	REQUIRES	the sign quotient supplies the final C4 to C2 projection
 SQRT-PHI-DIGIT-LIFT	RAMIFIED-TM-LIFT	REQUIRES	the binary digit recursion and chronological carry law are lifted through the two square-root branches without adding a physical reading
@@ -399,7 +479,7 @@ TIME-CUT-READING	GYRON-DENSITY	REQUIRES	the matter-channel pair 00 has the regis
 TIME-CUT-READING	FIRED-COMMUTATOR-NOGO	REQUIRES	the spatial channel uses the exact fired-algebra no-go before reading the silent pair
 TIME-CUT-READING	CURVATURE-HISTORICAL-TRACE	REQUIRES	the silent-pair commutator has the registered exact historical trace reading
 TIME-CUT-READING	KERNEL-MACRO-READING	REQUIRES	the spatial dictionary inherits the registered macro-space commutator reading
-TIME-CUT-READING	CURVATURE-OPERATOR-CANONICAL	BOUNDED_BY	the canonical curvature operator remains explicitly open and is not selected by this composition
+TIME-CUT-READING	CURVATURE-OPERATOR-CANONICAL	BOUNDED_BY	the dictionary selects no curvature operator; the declared complete raw class is proved nonunique
 TIME-CUT-READING	METRO-TICK	REQUIRES	the terminal dimensionless proper-time reading is the registered exact tick
 TM-SYM2-MEASURE	DEF-ACTION-LAYERS	REQUIRES	the lane's layer endpoints and both lane gates use the registered six-layer protocol
 TM-SYM2-MEASURE	RAMIFIED-TM-LIFT	REQUIRES	the window carrier reads the registered drive cut and its sign-quotient realization theta_n = s_2(n) mod 2
@@ -435,7 +515,7 @@ TM-SYM2-PHYSICAL-MEASURE	TM-SYM2-SEMILINEAR-TWOFOLD	BOUNDED_BY	Gamma_sl remains 
 TM-SYM2-PHYSICAL-MEASURE	TM-SYM2-REVERSAL-CLOSURE	BOUNDED_BY	R, N, and NR remain drive comparison actions and do not enlarge the postcomposition gauge
 WALL-CIRCLE-LEMMA	J-PROJECTIONS	REQUIRES	the N = 5 corollary uses the registered archimedean J-channel locations
 WALL-CIRCLE-LEMMA	PI-FROM-J	REQUIRES	the principal logarithm fixes the pi normalization and branch used in the proof
-METRO-ADMISSIBILITY	METRO-REDUCTION-CALCULUS	REQUIRES	the exhaustive residual class R1 is defined as U_RF minus the dimensional child and therefore requires the parent's exact U_RF protocol type
+METRO-ADMISSIBILITY	METRO-REDUCTION-CALCULUS	REQUIRES	the exhaustive residual class R1 is U_RF minus the full original dimensional class C_dim, including the adopted common ENC4 part and remaining outside-ENC4 part, and requires the exact U_RF protocol type
 METRO-REDUCTION-CALCULUS	DEF-ARCHITECTURE	REQUIRES	the typed protocol and reduction calculus is conditional on the declared architecture
 METRO-REDUCTION-CALCULUS	METRO-FINITE-STATE-RATIONALITY	REQUIRES	the one-dimensional theorem is a boundary and base dependency only, not a proof of the calculus
 METRO-ADMISSIBILITY-DIM	DEF-ARCHITECTURE	REQUIRES	the child protocol type is conditional on the declared architecture
@@ -452,7 +532,7 @@ C8-BILINEAR-SHADOW	PENTIT-ROOT-FACTS	REQUIRES	the exact F_25 pair model, tau and
 C8-BILINEAR-SHADOW	RAMIFIED-TM-LIFT	REQUIRES	the Theta_n digit recursion, sign quotient, and chronological all-n carry law supply the registered norm channel
 C8-BILINEAR-SHADOW	SQRT-PHI-DIGIT-LIFT	REQUIRES	the two exact Y branches, their projections, and their all-n successor law are the objects whose Frobenius swap and invariant record are proved
 METRO-REDUCTION-ARROWS	DEF-ARCHITECTURE	REQUIRES	the typed finite rational protocol carrier is conditional on the declared public architecture
-METRO-REDUCTION-CALCULUS	METRO-REDUCTION-ARROWS	REQUIRES	obligations A and C are discharged only at the registered computation scope; the parent retains B, D, and E and remains O/STOP
+METRO-REDUCTION-CALCULUS	METRO-REDUCTION-ARROWS	REQUIRES	obligations A and C retain their registered computation scope; the separate common-blocking theorem decides the adopted ENC4 part of D while completeness and unclassified extensions remain open
 DRIFT-IS-THE-READ	BOOST-READING-SPLIT	REQUIRES	the fixed beta_1 coin and its exact rapidity value use the registered parity-resolved Fibonacci/Lucas boost theorem
 DRIFT-IS-THE-READ	BOOST-COUNT-LADDER	BOUNDED_BY	the word read names only the registered count-to-velocity dictionary and does not make that lower-status dictionary a proof premise
 COIN-SELECTION-CONDITIONAL	BOOST-READING-SPLIT	REQUIRES	the complete odd-rung rigidity proof and beta_1/beta_3 values use the exact parity-resolved boost identities
@@ -528,7 +608,7 @@ QDD-QCARRIER-DIAGONAL-BOUNDARY	DEF-QDD-TRANSPOSE	REQUIRES	the second slot
 QDD-INSTRUMENT-APPARATUS	DEF-QDD-PROJECTOR-LOW	REQUIRES	E_low is the first ordered algebraic projector target for a future separately typed physical effect and exact target-comparison relation; projector_id is not effect_id
 QDD-INSTRUMENT-APPARATUS	DEF-QDD-PROJECTOR-HIGH	REQUIRES	E_high is the second ordered algebraic projector target for a future separately typed physical effect and exact target-comparison relation; projector_id is not effect_id
 QDD-INSTRUMENT-APPARATUS	DEF-QDD-GRAM	REQUIRES	the frozen algebraic target comparison uses the Gram form; it does not resolve a physical effect, coupling, reduction, or realization certificate
-QDD-INSTRUMENT-APPARATUS	DEF-DECODER-COMPLETION-CONTRACT	REQUIRES	the transferred physical debt is recorded in the apparatus_manifest; all physical identifier slots remain UNRESOLVED and are not aliases of the algebraic projector targets
+QDD-INSTRUMENT-APPARATUS	DEF-DECODER-COMPLETION-CONTRACT	REQUIRES	the original target-independent complete-family apparatus_manifest retains unresolved physical identifiers distinct from algebraic targets; ETH-QDD-1/2 separately define their selected effective-model fields and do not close that stronger contract
 TM-SHEET-SYNCHRONIZING-GRAPH	KERNEL-Z6-SYNCHRONIZATION	BOUNDED_BY	the sheet pair and its table are re-derived from the same declared generators and selector; the moving-layer theorem is lineage and its exclusion of census meaning for the value pair is inherited unchanged
 TM-SHEET-SYNCHRONIZING-GRAPH	RAMIFIED-TM-LIFT	BOUNDED_BY	clause (viii) quotes the registered phase dictionary Theta_n^2 = (-1)^theta_n as a reading of the standalone congruence 4 + 2 theta = -(-1)^theta mod 5; nothing is inherited as a premise
 TM-SHEET-SYNCHRONIZING-GRAPH	FIELD-ZERO-NONZERO-MULTIPLICATIVE-CUT	BOUNDED_BY	clause (v) states a partition coincidence with the zero orientation of the cut classification; no derivation is claimed in either direction, per the owner ruling of 2026-08-18
@@ -545,36 +625,36 @@ PURE-QUBIT-RELATIONAL-AREA	QPAIR-SYM2-TENSOR-DEFECT	REQUIRES	the external pure-t
 PURE-QUBIT-LOCAL-RELATION-PYTHAGORAS	PURE-QUBIT-RELATIONAL-AREA	REQUIRES	the Pythagoras identity substitutes C^2=4||r||^2 from the pure-state determinant theorem
 PURE-QUBIT-RELATIONAL-CHSH	PURE-QUBIT-RELATIONAL-AREA	REQUIRES	the pure-state CHSH optimization is expressed through the registered norm and standard concurrence
 PURE-QUBIT-RELATIONAL-READING	PURE-QUBIT-RELATIONAL-AREA	REQUIRES	the dictionary reads only the proved pure-state determinant-line norm after the external structure is supplied
-BELL-MAGIC-BOUNDARY	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the finite cyclotomic CHSH functional supplies no source, settings, apparatus, events, probability kernel, premise test, no-signalling test, or causal account
-PURE-QUBIT-RELATIONAL-CHSH	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the optimized standard-QM pure-state value supplies no realized Bell experiment, sampling measure, or causal account
+BELL-MAGIC-BOUNDARY	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the finite cyclotomic CHSH functional supplies no source, settings, apparatus, events, probability kernel, premise test, no-signalling test, or causal account; the separately adopted ETH-QDD-2 contract does not promote this earlier formal result to a physical account
+PURE-QUBIT-RELATIONAL-CHSH	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the optimized standard-QM pure-state value supplies no realized Bell experiment, sampling measure, or causal account; the separately adopted ETH-QDD-2 contract does not promote this earlier formal result to a physical account
 DQRC-INTEGER-CENSUS-ARITHMETIC	DEF-DQRC-INTEGER-CENSUS	REQUIRES	the theorem proves the exact identities of the registered integral comparator census
 DQRC-INTEGER-CENSUS-ARITHMETIC	DEF-ACTION-LAYERS	REQUIRES	the result is confined to L1 exact arithmetic and formal combinatorics and creates no L4 apparatus, L5 event, L6 measure, or cross-layer lift
-DQRC-INTEGER-CENSUS-ARITHMETIC	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the balanced formal margins and inserted parity supply no source, realized settings or outcomes, Bell-premise test, no-signalling intervention test, or causal account
+DQRC-INTEGER-CENSUS-ARITHMETIC	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the balanced formal margins and inserted parity supply no source, realized settings or outcomes, Bell-premise test, no-signalling intervention test, or causal account; the separately adopted ETH-QDD-2 contract does not promote this earlier formal result to a physical account
 DQRC-HORODECKI-REENCODING	DQRC-INTEGER-CENSUS-ARITHMETIC	REQUIRES	the reencoding uses the proved DQRC asymptotic signed-count functional
 DQRC-HORODECKI-REENCODING	PURE-QUBIT-RELATIONAL-CHSH	REQUIRES	the equality target is the already registered externally supplied standard-QM pure-state optimum
-DQRC-HORODECKI-REENCODING	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the exact model-value identity supplies no TWIST-J source, apparatus, realized event stream, sampling law, locality premise, no-signalling test, or causal mechanism
+DQRC-HORODECKI-REENCODING	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the exact model-value identity supplies no TWIST-J source, apparatus, realized event stream, sampling law, locality premise, no-signalling test, or causal mechanism; the separately adopted ETH-QDD-2 contract does not promote this earlier formal result to a physical account
 DQRC-H-COEFFICIENT-NONSELECTION	DQRC-INTEGER-CENSUS-ARITHMETIC	REQUIRES	the nonselection theorem holds fixed the beta-independent integer census identities
 DQRC-H-COEFFICIENT-NONSELECTION	DQRC-HORODECKI-REENCODING	REQUIRES	the coefficient beta=4 is identified only by equality with the already known pure-state target
-DQRC-H-COEFFICIENT-NONSELECTION	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	nonselection of an invariant coefficient supplies neither a Bell model nor a physical mechanism
+DQRC-H-COEFFICIENT-NONSELECTION	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	nonselection of an invariant coefficient supplies neither a Bell model nor a physical mechanism; the separately adopted ETH-QDD-2 contract does not promote this earlier formal result to a physical account
 DQRC-ORIGIN-NONSELECTION	DQRC-INTEGER-CENSUS-ARITHMETIC	REQUIRES	the shifted-origin family preserves the registered exact census identities and asymptotic limit
-DQRC-ORIGIN-NONSELECTION	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the origin witness blocks a finite Bell-data prediction until an intrinsic time address, apparatus, realized-trial map, and sampling law are supplied
+DQRC-ORIGIN-NONSELECTION	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the origin witness blocks a finite Bell-data prediction until an intrinsic time address, apparatus, realized-trial map, and sampling law are supplied; the separately adopted ETH-QDD-2 contract does not promote this earlier formal result to a physical account
 DQRC-MAXIMAL-SECTOR-FIELD-BOUNDARY	DQRC-INTEGER-CENSUS-ARITHMETIC	REQUIRES	the maximal-locus slope and S_inf formulas are specializations of the exact DQRC arithmetic
 DQRC-MAXIMAL-SECTOR-FIELD-BOUNDARY	DEGREES-BY-PRIME	REQUIRES	the DQRC field application uses the registered separation of the zeta_5 and zeta_8 place fields
-DQRC-MAXIMAL-SECTOR-FIELD-BOUNDARY	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the field boundary neither selects a physical place assignment nor supplies a Bell source, apparatus, event law, or causal account
-COSMOLOGY-REGISTER	DE-W-CONSTANT	BOUNDED_BY	the committed dark-energy form is additionally armed as a live empirical row
+DQRC-MAXIMAL-SECTOR-FIELD-BOUNDARY	BELL-CAUSAL-ACCOUNTING	BOUNDED_BY	the field boundary neither selects a physical place assignment nor supplies a Bell source, apparatus, event law, or causal account; the separately adopted ETH-QDD-2 contract does not promote this earlier formal result to a physical account
+COSMOLOGY-REGISTER	DE-W-CONSTANT	BOUNDED_BY	the constant empirical reading of the register form failed under DE-W-CONSTANT [F]
 DE-W-CONSTANT	DEF-ARCHITECTURE	REQUIRES	Canon definition boundary: every downstream statement is conditional on the declared architecture
-DE-CONFORMAL-WEIGHT	DE-W-CONSTANT	BOUNDED_BY	the armed reading supplies no source, no typed dictionary, and no selection premise, and the CIRCULAR clause rejects any closure that assumes w = -14/15
+DE-CONFORMAL-WEIGHT	DE-W-CONSTANT	BOUNDED_BY	the failed reading in DE-W-CONSTANT [F] supplies no source, no typed dictionary, and no selection premise, and the CIRCULAR clause rejects any closure that assumes w = -14/15
 PENTAGON-ONLY-DILATIONS	J-LI-PENTAGON-DILATION-DEFICIENCY	REQUIRES	the falsification of the pentagon-tower dilation route is exactly the constant positive deficiency theorem; the route returns only if that computation is exactly refuted
 KERNEL-SUBSET-LANDSCAPE	KERNEL-CONNECT-ALL-K	REQUIRES	the subset-generic lemma chain is inherited from the public all-k proof, which uses only that the letters are affine involutions and the two-way CSUM ring transvections are present
 KERNEL-SUBSET-LANDSCAPE	KERNEL-WEDGE-AFFINITY	REQUIRES	the verbatim affine letter matrices and translations audited on all 15625 states are the registered kernel census data
 J-TORAL-ENTROPY	J-STEP	REQUIRES	the toral automorphism is induced by the public multiplication-by-J step matrix acting on R^4/Z^4
 J-MAHLER-MEASURE	J-STEP	REQUIRES	the Mahler measure is computed from the public multiplication-by-J step matrix and its characteristic polynomial
-J-MAHLER-MEASURE	ENTROPY-LAYER-BRIDGE	BOUNDED_BY	the arithmetic invariant and the toral entropy carry the same constant; that is a fact about the number phi and not a bridge between layers, and the open obligation governs any dynamical reading
+J-MAHLER-MEASURE	ENTROPY-LAYER-BRIDGE	BOUNDED_BY	the arithmetic invariant and the toral entropy carry the same constant; that is a fact about the number phi and not a bridge between layers, and the whole-class negative disposition now excludes only the registered Route A reading
 REGULATOR-TWO-LOG-PHI	J-PROJECTIONS	REQUIRES	phi is the modulus projection of J registered there; the regulator statement is about the unit lattice of the field that projection lives in
-REGULATOR-TWO-LOG-PHI	ENTROPY-LAYER-BRIDGE	BOUNDED_BY	the field invariant and the toral entropy carry the same constant; no rate of the decoder or of the plenum is asserted and the open obligation governs any such reading
+REGULATOR-TWO-LOG-PHI	ENTROPY-LAYER-BRIDGE	BOUNDED_BY	the field invariant and the toral entropy carry the same constant; no rate of the decoder or of the plenum is asserted and the whole-class negative disposition now excludes only the registered Route A reading
 CYCLOTOMIC-CLASS-NUMBER-ONE	QUARTIC-CYCLOTOMIC-TOTAL-RAMIFICATION-CENSUS	REQUIRES	the discriminant disc(K_5) = 5^3 that the Minkowski bound consumes is the registered census value, recomputed here as the trace-form determinant
 J-TORAL-PERIODIC-POINTS	J-TORAL-ENTROPY	REQUIRES	the fixed-point identity and its witness are registered there; this row adds only the closed forms, the census and the bracket and restates neither
-J-TORAL-PERIODIC-POINTS	ENTROPY-LAYER-BRIDGE	BOUNDED_BY	counting periodic points is not a rate statement; no entropy or measure claim is created and the open obligation keeps its exact scope
+J-TORAL-PERIODIC-POINTS	ENTROPY-LAYER-BRIDGE	BOUNDED_BY	counting periodic points is not a rate statement; no entropy or measure claim is created and the whole-class negative disposition retains the exact registered Route A scope
 METRO-FORBIDDEN-WITNESSES	METRO-REDUCTION-ARROWS	REQUIRES	the four admitted arrows and their exact preconditions are registered there and are used only as the control that exhibits zero obstructions
 METRO-FORBIDDEN-WITNESSES	METRO-REDUCTION-CALCULUS	BOUNDED_BY	the row serves obligation B only, for the five entries section 15 names; obligations D and E are untouched and the parent stays open and STOP
 TRACEKERNEL-RESIDUAL-FORM	DEF-ACTION-LAYERS	REQUIRES	the theorem is confined to exact L1 algebra and creates no lift to the manifold, boundary, support, stream or measure layers
@@ -595,7 +675,7 @@ TRACEKERNEL-F5-AUTOMORPHISM-BOUNDARY	COLOR-CORE-2I	BOUNDED_BY	the Lie algebra sl
 TRACEKERNEL-CURVATURE-FORCING	DEF-ARCHITECTURE	REQUIRES	the obligation asks what the declared public architecture forces and makes no derivation from J alone
 TRACEKERNEL-CURVATURE-FORCING	DEF-EXACT-HODGE-HOME-CLOSURE	REQUIRES	the obligation classifies whether every fully admissible realization satisfies the exact named two-stage predicate
 TRACEKERNEL-CURVATURE-FORCING	TRACEKERNEL-F5-AUTOMORPHISM-BOUNDARY	REQUIRES	the full-equivariance negative route uses the exact registered eight-of-480 block-action boundary
-TRACEKERNEL-CURVATURE-FORCING	CURVATURE-OPERATOR-CANONICAL	REQUIRES	the forcing classification cannot advance until the upstream obligation publishes the carrier and complete admissible L2 operator or commutator class; UNIQUE versus NONUNIQUE does not itself decide the common Hodge-home property
+TRACEKERNEL-CURVATURE-FORCING	CURVATURE-OPERATOR-CANONICAL	REQUIRES	the complete native-word class is public and nonunique, but its V has dimension818; the same-carrier bracket and bridge to W_5 remain required and are not supplied by this raw classification
 QDD-J-AFFINE-APPARATUS-NONSELECTION	QDD-INSTRUMENT-NONSELECTION	REQUIRES	the four-member target-independent affine class is a restricted exact refinement of the registered L4 fixed-effect post-state nonselection boundary
 QDD-J-AFFINE-APPARATUS-NONSELECTION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the restricted affine classification neither derives a physical selector nor supplies realized events or sampling
 QDD-J-CENTRALIZER-NONSELECTION	QDD-INSTRUMENT-NONSELECTION	REQUIRES	the complete affine-stabilizer centralizer class refines the registered L4 fixed-effect post-state nonselection boundary
@@ -632,9 +712,570 @@ CM-RAMIFIED-PFAFFIAN-ROOT	J-GOLDEN-BRIDGE	REQUIRES	the public cyclotomic identit
 CM-RAMIFIED-PFAFFIAN-ROOT	RAMIFIED-TM-SYMPLECTIC-ORIENTATION	REQUIRES	the already registered binary character is identified as the C2 quotient of the marked C4 phase without identifying the carriers
 CM-PERIOD-LATTICE-NONSELECTION	CM-ALTERNATING-PENCIL	REQUIRES	the public integral CM forms, Pfaffian, unimodular locus, Pell shift, J-pullback and root-of-unity kernel are the frozen inputs
 PHOTON-WILSON-VILLAIN-FINITE-COUPLING-NONMEMBERSHIP	PHOTON-WINDOW-COORDINATES	REQUIRES	the exact five-vector and its unnormalised Fourier transform are the fixed algebraic input; this dependency alone does not create a complete L4 action carrier
-PHOTON-CONE-CONVERGENCE	DEF-ACTION-LAYERS	REQUIRES	the two route endpoints and both cross-layer lifts must remain explicitly typed at L2, L4 and L5
-PHOTON-CONE-CONVERGENCE	FCC-WEIGHTED-SHELL-SYMBOL	BOUNDED_BY	the exact weighted-shell theorem supplies one displayed L2 scalar symbol but neither selects its transfer datum nor derives a temporal characteristic
-PHOTON-CONE-CONVERGENCE	CENTRAL-LIFT-PHASE	BOUNDED_BY	the registered L4 normalized Hermitian action constrains the quadratic route but explicitly supplies no Herm2 positive or causal cone
+PHOTON-INCIDENCE-SUPPORT	FCC-WEIGHTED-SHELL-SYMBOL	REQUIRES	consume the L2 spatial shell stencil, independent isotropic weight minimizer and second moment for tangent normalization
+PHOTON-INCIDENCE-SUPPORT	DEF-ACTION-LAYERS	REQUIRES	places the adopted incidence graph in quadratic support at L4
+PHOTON-CONE-CONVERGENCE	PHOTON-INCIDENCE-SUPPORT	REQUIRES	the adopted L4 incidence source and marked graph supply the domain, null subset and literal character equality
+PHOTON-CONE-CONVERGENCE	DEF-ACTION-LAYERS	REQUIRES	the global comparison is a typed L4-to-L5 dictionary with a total character-preserving map
+PHOTON-CONE-CONVERGENCE	CENTRAL-LIFT-PHASE	BOUNDED_BY	the registered normalized Hermitian support action delimits a distinct L4 source and supplies no incidence dictionary
 PHOTON-MASSLESS-PHASE	DEF-ACTION-LAYERS	REQUIRES	the action datum and the massless-phase conclusion require a named typed L4-to-L6 lift
 PHOTON-MASSLESS-PHASE	PHOTON-WINDOW-COORDINATES	REQUIRES	the exact Z_5 five-vector is the algebraic datum whose embedding into a complete L4 action carrier remains to be frozen
 PHOTON-MASSLESS-PHASE	PHOTON-WILSON-VILLAIN-FINITE-COUPLING-NONMEMBERSHIP	BOUNDED_BY	direct finite-coupling nonmembership excludes only the frozen literal Wilson and Villain equality orbit and does not decide broader membership, comparison or a massless phase
+C8-MARKING-RIGIDITY	I-BILOCATED	BOUNDED_BY	the marking J_lambda=2 is consumed as an input at its existing dictionary scope; rigidity of the prime and delivery of the C8 level are conditional on it and do not derive it
+C8-PAULI-QUOTIENT-TRANSPORT	C8-BILINEAR-SHADOW	REQUIRES	the complete already registered multiplicative record, all indices and contexts included, is the exact object whose descent into mu_4 is proved
+C8-PAULI-QUOTIENT-TRANSPORT	I-BILOCATED	BOUNDED_BY	the supplied marking beta_+(2)=i fixes the first extension orbit only; the positive transport is conditional on that dictionary comparison and proves no field embedding or Born norm
+FCC-WEIGHTED-SHELL-REMAINDER	FCC-WEIGHTED-SHELL-SYMBOL	REQUIRES	the displayed shells, positive integral weights and exact moments are the frozen algebraic input; the remainder theorem strengthens the analysis of that one symbol without enlarging the predecessor's evidence or scope
+PHOTON-SPATIAL-TEMPORAL-TRANSFER	DEF-ACTION-LAYERS	REQUIRES	the owner-adopted dictionary has exactly the registered L2-to-L5 endpoints and does not create a physical continuum bridge
+PHOTON-SPATIAL-TEMPORAL-TRANSFER	FCC-WEIGHTED-SHELL-SYMBOL	REQUIRES	the exact shells, W* and moment normalization are consumed mathematical inputs and do not themselves force the owner selection
+PHOTON-SPATIAL-TEMPORAL-TRANSFER	FCC-WEIGHTED-SHELL-REMAINDER	REQUIRES	the global symbol range, zero lattice and spatial remainder are consumed mathematical inputs while carrier, flux and clock remain selected dictionary data
+PHOTON-TEMPORAL-CHARACTERISTIC	PHOTON-SPATIAL-TEMPORAL-TRANSFER	BOUNDED_BY	the theorem is conditional on the complete owner-adopted D tuple and neither derives nor promotes that dictionary choice
+PHOTON-CONE-CONVERGENCE	PHOTON-SPATIAL-TEMPORAL-TRANSFER	REQUIRES	the registered L2-to-L5 source fixes the literal operational character carrier and selected transfer
+PHOTON-CONE-CONVERGENCE	PHOTON-TEMPORAL-CHARACTERISTIC	REQUIRES	the exact L5 characteristic and transfer determinant are the operand for the global comparison on the whole marked character space
+MATTER-SCALAR-TEMPORAL-CHARACTERISTIC	PHOTON-TEMPORAL-CHARACTERISTIC	REQUIRES	the inserted scalar shift extends the exact selected L5 characteristic without reselecting its carrier, symbol or clock
+MATTER-SCALAR-BRANCH-CLASSIFICATION	MATTER-SCALAR-TEMPORAL-CHARACTERISTIC	REQUIRES	the complete branch classification is the exact root and discriminant disposition of the registered scalar temporal polynomial
+MATTER-SCALAR-MASSIVE-GERM	MATTER-SCALAR-TEMPORAL-CHARACTERISTIC	REQUIRES	the massive rescaling consumes the registered discrete scalar characteristic as its source
+MATTER-SCALAR-MASSIVE-GERM	PHOTON-HERM2-TANGENT-GERM	REQUIRES	the massive germ consumes the standard Hermitian carrier and inherited massless tangent remainder without selecting spin or a physical mass
+PHOTON-HERM2-TANGENT-GERM	PHOTON-TEMPORAL-CHARACTERISTIC	REQUIRES	the theorem consumes the exact canonical K_op rescaling and its temporal remainder
+PHOTON-HERM2-SEPARATED-GLOBAL-OBSTRUCTION	PHOTON-SPATIAL-TEMPORAL-TRANSFER	BOUNDED_BY	the emptiness theorem is conditional on the selected T_D3 carrier and normalized s and states nothing about another dictionary
+QDD-DIRECT-RECORD-E-NONCONGRUENCE	DEF-AUTONOMOUS-STATE	REQUIRES	the finite piston block and declared generator e are inherited from the exact autonomous checkpoint state
+QDD-DIRECT-RECORD-E-NONCONGRUENCE	QDD-ALGEBRAIC-FACTORIZATION	REQUIRES	the complete five-field direct-record equivalence and its 313 fibres are consumed exact algebraic inputs
+QDD-DIRECT-RECORD-E-NONCONGRUENCE	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the pointwise L1 noncongruence supplies no physical instrument, contextual record action, event law or apparatus closure
+TM-CHECKPOINT-HULL-STABLE-IMAGE	DEF-KERNEL-GENERATORS	REQUIRES	the five public affine involutions supply the exact checkpoint branches used by the hull skew product and reversor
+TM-CHECKPOINT-HULL-STABLE-IMAGE	DEF-SELECTOR	REQUIRES	the live sheet selector supplies the branch law lifted from the sheet graph to the full checkpoint hull
+TM-CHECKPOINT-HULL-STABLE-IMAGE	TM-SHEET-SYNCHRONIZING-GRAPH	REQUIRES	the invariant sheet graph and sharp nine-step synchronization are the exact inputs lifted to the full checkpoint stable image
+PHOTON-CONE-CONVERGENCE	PHOTON-HERM2-TANGENT-GERM	BOUNDED_BY	the earlier exact local Hermitian germ retains its scope independently of the global scalar incidence dictionary
+PHOTON-CONE-CONVERGENCE	PHOTON-HERM2-SEPARATED-GLOBAL-OBSTRUCTION	BOUNDED_BY	the ordinary single-chart separated vector class remains empty, while the adopted sign-bundle graph lies outside that class
+DEF-NATIVE-WORD-CURVATURE-CLASS	DEF-ARCHITECTURE	REQUIRES	the adopted word group is generated by all five native affine checkpoint maps
+DEF-NATIVE-WORD-CURVATURE-CLASS	CURVATURE-HISTORICAL-TRACE	REQUIRES	the fixed carrier and historical projection are inherited exactly
+CURVATURE-OPERATOR-CANONICAL	DEF-NATIVE-WORD-CURVATURE-CLASS	REQUIRES	the theorem is conditional on the complete adopted class, including zeros and both modes
+CURVATURE-OPERATOR-CANONICAL	CURVATURE-HISTORICAL-TRACE	REQUIRES	the inherited nonzero trace-square separates the admitted historical witness from zero
+DEF-CURVATURE-TRACE-SUBRECORD	DEF-NATIVE-WORD-CURVATURE-CLASS	REQUIRES	the adopted record uses exactly the fixed carrier, basis, Gram and rational trace
+CURVATURE-TRACE-READOUT-UNIQUE	DEF-CURVATURE-TRACE-SUBRECORD	REQUIRES	the failed uniqueness assertion concerns this complete exact scalar subrecord
+CURVATURE-TRACE-READOUT-UNIQUE	CURVATURE-OPERATOR-CANONICAL	REQUIRES	the two admitted raw operators have distinct exact trace-square outputs
+TIME-CUT-READING	CURVATURE-TRACE-READOUT-UNIQUE	BOUNDED_BY	the adopted trace readout is underdetermined and supplies no chosen physical curvature
+U-NATIVE-CHART-AND-QDD-READBACK	KERNEL-Z6-SYNCHRONIZATION	REQUIRES	the conserved chart refines the exact origin-zero synchronized sheets and fixed-time five-to-one fibers
+U-NATIVE-CHART-AND-QDD-READBACK	QDD-DIRECT-RECORD-E-NONCONGRUENCE	REQUIRES	the original complete QDD record has exact piston equality up to common sign
+U-NATIVE-INVARIANT-AND-NOWRITE	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	the complete chart supplies the native synchronized trajectory and distinguishes present-state invariants from saved labels
+U-FINITE-HISTORY-CLOCK-PHASE	U-NATIVE-INVARIANT-AND-NOWRITE	REQUIRES	the finite-window recurrence proof uses the primitive native clock and the complete synchronized invariant fibers
+U-NATIVE-APPARATUS-HISTORY-FACTOR	DEF-ARCHITECTURE	REQUIRES	summing the four piston coordinates and using the five declared generators closes the exact apparatus quotient
+QDD-CONDITIONAL-INCIDENCE-AND-SYMBOLIC-RECORD	QDD-ALGEBRAIC-FACTORIZATION	REQUIRES	the four-coordinate symbolic incidence ratio agrees algebraically with the inherited normalized QDD target; this does not derive its physical occurrence
+QDD-CONDITIONAL-INCIDENCE-AND-SYMBOLIC-RECORD	DEF-QDD-DIRECT-WRITE	REQUIRES	the balanced four-coordinate lift and exact target support are those of the declared direct record
+QDD-CONDITIONAL-INCIDENCE-FINITE-AUDIT	QDD-CONDITIONAL-INCIDENCE-AND-SYMBOLIC-RECORD	REQUIRES	the finite source/address and cell audit checks the separately proved conditional incidence contract
+QDD-CONDITIONAL-INCIDENCE-FINITE-AUDIT	U-FINITE-HISTORY-CLOCK-PHASE	REQUIRES	the finite direct-bit wrapper uses the complete fixed-window phase map after warmup
+DEF-NATIVE-READER-STREAM	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	the projected native trajectory has the exact indexed chart
+DEF-NATIVE-READER-STREAM	U-NATIVE-INVARIANT-AND-NOWRITE	REQUIRES	the fixed instantaneous reader is evaluated on the declared invariant fibers
+DEF-NATIVE-READER-STREAM	U-FINITE-HISTORY-CLOCK-PHASE	REQUIRES	the causal finite-window branch has the proved phase and legal-word domain
+DEF-NATIVE-READER-STREAM	QDD-CONDITIONAL-INCIDENCE-AND-SYMBOLIC-RECORD	REQUIRES	the optional captured-source branch uses the explicit bounded incidence calendar and symbolic cell contract
+DEF-NATIVE-READER-STREAM	DEF-ARCHITECTURE	REQUIRES	the whole projected word is derived from the autonomous origin-zero U orbit without feedback
+U-NATIVE-READER-STREAM-SPECTRA	DEF-NATIVE-READER-STREAM	REQUIRES	all limits concern only the declared complete consecutive mathematical stream and its admitted fixed-reader classes
+U-NATIVE-CHART-AND-QDD-READBACK	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the stated mathematical proof or finite computation supplies no target-independent complete physical apparatus, realized event, occurrence law or physical reset
+U-NATIVE-INVARIANT-AND-NOWRITE	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the stated mathematical proof or finite computation supplies no target-independent complete physical apparatus, realized event, occurrence law or physical reset
+U-FINITE-HISTORY-CLOCK-PHASE	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the stated mathematical proof or finite computation supplies no target-independent complete physical apparatus, realized event, occurrence law or physical reset
+U-NATIVE-READER-STREAM-SPECTRA	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the stated mathematical proof or finite computation supplies no target-independent complete physical apparatus, realized event, occurrence law or physical reset
+U-NATIVE-APPARATUS-HISTORY-FACTOR	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the stated mathematical proof or finite computation supplies no target-independent complete physical apparatus, realized event, occurrence law or physical reset
+QDD-CONDITIONAL-INCIDENCE-AND-SYMBOLIC-RECORD	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the stated mathematical proof or finite computation supplies no target-independent complete physical apparatus, realized event, occurrence law or physical reset
+QDD-CONDITIONAL-INCIDENCE-FINITE-AUDIT	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the stated mathematical proof or finite computation supplies no target-independent complete physical apparatus, realized event, occurrence law or physical reset
+DEF-K1-LINEAR-METRIC	DEF-ARCHITECTURE	REQUIRES	the complete K1 word packet, unit normalization, marked coordinates, square, recurrence and output are explicit added mathematical choices within the declared architecture; they are not derived from J
+K1-LINEAR-METRIC-COMPLETION	DEF-K1-LINEAR-METRIC	REQUIRES	the theorem is conditional on exactly the fully displayed mathematical input, action and literal output equality
+K1-LINEAR-METRIC-COMPLETION	TT-SQUARING-DECODER	BOUNDED_BY	the local algebraic square is fixed in the definition; its use does not inherit or promote the physical tensor dictionary
+K1-LINEAR-METRIC-COMPLETION	PHOTON-SPATIAL-TEMPORAL-TRANSFER	BOUNDED_BY	the planar L and recurrence are explicit mathematical choices; no physical photon interpretation or additional lift is imported
+K1-LINEAR-METRIC-COMPLETION	TT-SOURCE	BOUNDED_BY	the initial-value theorem does not construct the separate isolated emission reading or a physical source realization
+K1-LINEAR-METRIC-COMPLETION	TT-VECTOR-STATE-NORMALIZATION	BOUNDED_BY	fixed a=1 and a complete finite input law supply no physical scalar comparison, action-unit identification or numerical r_T; the now-adopted complete normalization is a separate witness and does not follow from this earlier result alone
+DEF-K1-HYBRID-FRW-CELL-METRIC	DEF-ARCHITECTURE	REQUIRES	the graph, action, cell-clock bridge and mathematical output are explicit choices within the declared architecture, not consequences of J
+DEF-K1-HYBRID-FRW-CELL-METRIC	DEF-K1-LINEAR-METRIC	REQUIRES	retain the exact ten-word source packet, unit-amplitude local initial squares and rational propagator
+FRW-INHOM	DEF-K1-HYBRID-FRW-CELL-METRIC	REQUIRES	the named L1-to-L2 gate adopts precisely the displayed joint functional, complete first-variation proof and marked metric reading
+FRW-INHOM	K1-LINEAR-METRIC-COMPLETION	REQUIRES	the unchanged conditional L1 all-counter bound ensures Lorentz signature of every marked inhomogeneous matrix under the selected gate
+DEF-K1-ISOLATED-TT-EMISSION	DEF-K1-LINEAR-METRIC	REQUIRES	retain the native ten-word source descriptor, unit initial source squares, planar L and full quadratic constrained action
+DEF-K1-ISOLATED-TT-EMISSION	DEF-K1-HYBRID-FRW-CELL-METRIC	REQUIRES	use only the L1 weighted incidence, local work and auxiliary recipe; no L2 FRW output or dictionary is imported
+TT-SOURCE	DEF-K1-ISOLATED-TT-EMISSION	REQUIRES	adopt exactly the selected L1 descriptor-to-field reading, complete-transfer and sign conventions, isolated onset and literal equality
+TT-SOURCE	TT-SQUARING-DECODER	REQUIRES	the adopted source square uses the existing spin-one to spin-two interpretation without importing outgoing-vector dynamics or a curved source law
+TT-SOURCE	TT-VECTOR-STATE-NORMALIZATION	BOUNDED_BY	the isolated source transfer does not choose an outgoing vector state, fourth moments, action normalization, scalar comparison or numerical r_T; the now-adopted complete normalization is a separate witness and does not follow from this earlier result alone
+TT-NATIVE-FOUR-WORD-LAW	DEF-ARCHITECTURE	REQUIRES	the native driver theta_n=s_2(n) mod 2 is the declared L1 bit sequence
+TT-NATIVE-FOUR-WORD-LAW	DEF-K1-LINEAR-METRIC	REQUIRES	the comparison alphabet W, optional K1 word law and two source coordinates are the displayed mathematical input definitions
+TT-QUADRATIC-SOURCE-CLASSIFICATION	DEF-K1-ISOLATED-TT-EMISSION	REQUIRES	the local degree-two representation class, zero outgoing initial data, K1 radiative channel, complete-transfer condition and separate sign choice are explicit mathematical premises
+TT-ISOLATED-EMISSION-TOTALITY	DEF-K1-ISOLATED-TT-EMISSION	REQUIRES	the five labelled sites, K1 source descriptor, rational planar L, isolated force sequence, zero-start data and literal prefix equality are the complete fixed mathematical inputs
+TT-ISOLATED-EMISSION-WORK-BALANCE	DEF-K1-ISOLATED-TT-EMISSION	REQUIRES	the local energy/current, prescribed isolated source channel and mean-zero auxiliary recipe are explicit mathematical premises at their planar restriction
+TT-ISOLATED-EMISSION-WORK-BALANCE	TT-ISOLATED-EMISSION-TOTALITY	REQUIRES	the exact rational recurrence supplies every source-on and source-off slice for the all-counter local-balance and auxiliary conclusions
+U-GALOIS-FIBER-CODE	DEF-ARCHITECTURE	REQUIRES	the declared generators, selector, counter and actual origin-zero native update
+U-GALOIS-FIBER-CODE	DEF-QDD-GRAM	REQUIRES	the exact rational source trace pairing and its explicitly shifted isometric chart
+U-GALOIS-FIBER-CODE	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the L1 theorem supplies no physical preparation/adoption, actual event, occurrence, persistent record/reset, complete apparatus family or physical layer gate
+U-GALOIS-FIBER-QDD-SPLIT	U-GALOIS-FIBER-CODE	REQUIRES	the specified coherent code, full Gram identity and invertible final map
+U-GALOIS-FIBER-QDD-SPLIT	DEF-QDD-AMPLITUDE-B0	REQUIRES	multiplication by j explicitly shifts the registered source marking
+U-GALOIS-FIBER-QDD-SPLIT	DEF-QDD-PROJECTOR-LOW	REQUIRES	the first algebraic comparison target, not a physical effect
+U-GALOIS-FIBER-QDD-SPLIT	DEF-QDD-PROJECTOR-HIGH	REQUIRES	the complementary algebraic comparison target, not a realized event
+U-GALOIS-FIBER-QDD-SPLIT	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the L1 theorem supplies no physical preparation/adoption, actual event, occurrence, persistent record/reset, complete apparatus family or physical layer gate
+U-POINT-SOURCE-SHARP-READOUT-NOGO	DEF-ARCHITECTURE	REQUIRES	every finite actual native protocol defines a deterministic point map
+U-POINT-SOURCE-SHARP-READOUT-NOGO	DEF-QDD-GRAM	REQUIRES	the five-simplex contrast realization has the registered four-coordinate Gram
+U-POINT-SOURCE-SHARP-READOUT-NOGO	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the L1 theorem supplies no physical preparation/adoption, actual event, occurrence, persistent record/reset, complete apparatus family or physical layer gate
+DEF-QDD-PASSIVE-PARTITION-FAMILY	DEF-QDD-GRAM	REQUIRES	the same exact rational matrix formula is explicitly extended to Q^4 for the new algebraic theorem without extending an existing decoder domain
+DEF-QDD-PASSIVE-PARTITION-FAMILY	DEF-QDD-PROJECTOR-LOW	REQUIRES	the trace atom is literally the existing algebraic LOW projector and is not a physical effect alias
+DEF-QDD-PASSIVE-WEIGHT-RECORD	DEF-QDD-PASSIVE-PARTITION-FAMILY	REQUIRES	partition IDs block order and record tuple lengths are fixed by the declared five-member family
+DEF-QDD-PASSIVE-READING-MAPS	DEF-QDD-DOMAIN-K0	REQUIRES	each fixed-partition readout has exactly the existing pointed orbit domain K_QDD
+DEF-QDD-PASSIVE-READING-MAPS	DEF-QDD-BALANCED-PISTON	REQUIRES	only the existing balanced head vector is read; no phase seed environment or later checkpoint enters
+DEF-QDD-PASSIVE-READING-MAPS	DEF-QDD-PASSIVE-PARTITION-FAMILY	REQUIRES	block projectors and weights use the explicitly chosen three-atom algebra
+DEF-QDD-PASSIVE-READING-MAPS	DEF-QDD-PASSIVE-WEIGHT-RECORD	REQUIRES	all output fields equalities and zero tags have this independent passive record type
+QDD-THREE-ATOM-PARTITION-COMPLETENESS	DEF-QDD-PASSIVE-PARTITION-FAMILY	REQUIRES	the proof classifies only the Boolean algebra generated by the three defined projectors
+QDD-THREE-ATOM-PARTITION-COMPLETENESS	DEF-QDD-PASSIVE-READING-MAPS	REQUIRES	the exact formulas define the totality and refinement identities being proved
+QDD-OBSERVABLE-READING-FAMILY	DEF-ARCHITECTURE	REQUIRES	the family is an owner-selected algebraic reading conditional on the declared architecture not a forcing theorem
+QDD-OBSERVABLE-READING-FAMILY	DEF-QDD-PASSIVE-READING-MAPS	REQUIRES	the dictionary adopts these exact five source-to-record maps and no apparatus profile
+QDD-OBSERVABLE-READING-FAMILY	QDD-THREE-ATOM-PARTITION-COMPLETENESS	REQUIRES	the independent proof audits the adopted total maps and overlaps but does not choose the reading family
+QDD-OBSERVABLE-READING-FAMILY	DEF-QDD-BRANCH-WEIGHT-PAIRING	REQUIRES	PI-TRACE comparison uses the existing algebraic LOW/HIGH weight convention without changing its owner or adopting a Born pairing
+QDD-PASSIVE-QUADRATIC-CALIBRATION	DEF-QDD-PASSIVE-READING-MAPS	REQUIRES	the exact existing passive reading-map definition fixes the five source-to-record maps being classified; owner adoption is acknowledged in the theorem scope and is not a lower-status mathematical premise
+QDD-PASSIVE-QUADRATIC-CALIBRATION	DEF-QDD-PASSIVE-PARTITION-FAMILY	REQUIRES	the exact three-atom projectors, named partitions and block orders define the mathematical reading family used here
+QDD-PASSIVE-QUADRATIC-CALIBRATION	DEF-QDD-PASSIVE-WEIGHT-RECORD	REQUIRES	literal five-field record equality, supported normalization and the explicit zero branch define the retained information
+QDD-PASSIVE-QUADRATIC-CALIBRATION	QDD-THREE-ATOM-PARTITION-COMPLETENESS	REQUIRES	the exact atom forms and coarsening make the finest atom record equivalent to the entire chosen passive family
+QDD-PASSIVE-QUADRATIC-CALIBRATION	DECODER-RETARDED-LOCAL-ENERGY-TRANSPORT	REQUIRES	the unchanged centered five-site source and full five-shell linear scalar wave supply the explicitly reconstructed spatial responses
+QDD-PASSIVE-QUADRATIC-CALIBRATION	DECODER-RESERVOIR-RECORD-ACCOUNTING	REQUIRES	the fixed first cold conductance-one update supplies signed port amplitudes and deposited energies
+QDD-PASSIVE-QUADRATIC-CALIBRATION	DECODER-RESERVOIR-QUADRATIC-PARTITION	REQUIRES	linearity and quadratic energy forms identify all later finite fixed-context mean energies as quadratic ensemble targets
+QDD-PASSIVE-QUADRATIC-CALIBRATION	TRC1-CALIBRATION-IDENTIFIABILITY	REQUIRES	the antecedent finite-ensemble row-space criterion and scalar e0/e1 collision are restated independently and compared with the finer selected family
+QDD-PASSIVE-QUADRATIC-CALIBRATION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	mathematical expectation calibration supplies no physical source, port, clock, accessible observable, preparation law, instrument or complete apparatus family
+QDD-PASSIVE-QUADRATIC-CALIBRATION	QDD-TERMINAL-EVENT-SEMANTICS	BOUNDED_BY	quadratic prediction and conditional threshold calculations supply no independently justified completed physical event or saturation law
+QDD-PASSIVE-THRESHOLD-MOMENT-COMPLETION	DEF-QDD-PASSIVE-READING-MAPS	REQUIRES	the exact existing passive reading-map definition fixes the five source-to-record maps being classified; owner adoption is acknowledged in the theorem scope and is not a lower-status mathematical premise
+QDD-PASSIVE-THRESHOLD-MOMENT-COMPLETION	DEF-QDD-PASSIVE-PARTITION-FAMILY	REQUIRES	the exact three-atom projectors, named partitions and block orders define the mathematical reading family used here
+QDD-PASSIVE-THRESHOLD-MOMENT-COMPLETION	DEF-QDD-PASSIVE-WEIGHT-RECORD	REQUIRES	literal five-field record equality, supported normalization and the explicit zero branch define the retained information
+QDD-PASSIVE-THRESHOLD-MOMENT-COMPLETION	QDD-THREE-ATOM-PARTITION-COMPLETENESS	REQUIRES	the exact atom forms, coherent supported and zero records and coarsening identify the frozen (0,1,5) fibre and every chosen passive view
+QDD-PASSIVE-THRESHOLD-MOMENT-COMPLETION	TRC1-CALIBRATION-IDENTIFIABILITY	REQUIRES	the existing pointed balanced source, complete conditional cold chain and stipulated preparation-ensemble interpretation supply the comparison setting without a physical occurrence law
+QDD-PASSIVE-THRESHOLD-MOMENT-COMPLETION	DECODER-RESERVOIR-RECORD-ACCOUNTING	REQUIRES	the fixed cold origin update, zero initial heat and exact floor threshold retain zero and multiple crossings
+QDD-PASSIVE-THRESHOLD-MOMENT-COMPLETION	DECODER-RESERVOIR-QUADRATIC-PARTITION	REQUIRES	linearity of each fixed cold context makes its finite-horizon energy means quadratic in the source, so equality of raw Sigma fixes every such mean
+QDD-PASSIVE-THRESHOLD-MOMENT-COMPLETION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	exact finite preparation ensembles and a moment repair do not supply physical source or port calibration, an accessible extra observable, post-state/reset, realized occurrence or a complete physical apparatus family
+QDD-PASSIVE-THRESHOLD-MOMENT-COMPLETION	QDD-TERMINAL-EVENT-SEMANTICS	BOUNDED_BY	conditional mathematical threshold counts and archival records are not an independently justified physical completed event or a saturation law
+QDD-PASSIVE-NATIVE-MEMORY	DEF-QDD-PASSIVE-READING-MAPS	REQUIRES	the exact existing passive reading-map definition fixes the five source-to-record maps being classified; owner adoption is acknowledged in the theorem scope and is not a lower-status mathematical premise
+QDD-PASSIVE-NATIVE-MEMORY	DEF-QDD-PASSIVE-PARTITION-FAMILY	REQUIRES	the exact three-atom projectors, named partitions and block orders define the mathematical reading family used here
+QDD-PASSIVE-NATIVE-MEMORY	DEF-QDD-PASSIVE-WEIGHT-RECORD	REQUIRES	literal five-field record equality, supported normalization and the explicit zero branch define the retained information
+QDD-PASSIVE-NATIVE-MEMORY	QDD-THREE-ATOM-PARTITION-COMPLETENESS	REQUIRES	exact atom weights, positivity, zero support and coarsening underlie complete-record equality and finite census keys
+QDD-PASSIVE-NATIVE-MEMORY	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	the five-to-one F_3 fibers, explicit inverse phase maps and bijective synchronized tail give the all-clock factor criterion and initialized recovery construction
+QDD-PASSIVE-NATIVE-MEMORY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	initialized mathematical tags and preparation cardinality optima supply no physical preparation, writing, persistent register, instrument, reset or realized event law
+QDD-PASSIVE-NATIVE-MEMORY	QDD-TERMINAL-EVENT-SEMANTICS	BOUNDED_BY	exact information recovery is not a physical event-completion law or an independent saturation principle
+QDD-NATIVE-POINT-PORT-CAPACITY	U-NATIVE-APPARATUS-HISTORY-FACTOR	REQUIRES	The unchanged native quotient and all-history factor are applied to the encoded point and common source-independent seed.
+QDD-NATIVE-POINT-PORT-CAPACITY	DEF-ARCHITECTURE	REQUIRES	The original native update, selector and common origin-zero counter remain fixed.
+QDD-NATIVE-POINT-PORT-CAPACITY	DEF-QDD-GRAM	REQUIRES	The original supported norm and undefined zero-support branch fix the beta domain.
+QDD-NATIVE-POINT-PORT-CAPACITY	DEF-QDD-PROJECTOR-LOW	REQUIRES	The original balanced-lift LOW target is evaluated before encoding.
+QDD-NATIVE-POINT-PORT-CAPACITY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	This conditional L1 mathematics supplies no physical preparation/adoption, event occurrence, persistent record/reset or complete physical apparatus class.
+U-GALOIS-CPTP-POINT-COMPATIBILITY	U-GALOIS-FIBER-CODE	REQUIRES	The sixteen original addresses, coherent code columns, normalized source coordinate identification and four endpoints are unchanged.
+U-GALOIS-CPTP-POINT-COMPATIBILITY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	This conditional L1 mathematics supplies no physical preparation/adoption, event occurrence, persistent record/reset or complete physical apparatus class.
+U-GALOIS-OPTIMAL-AUXILIARY-DIMENSION	U-GALOIS-CPTP-POINT-COMPATIBILITY	REQUIRES	The universal exact-transfer decomposition, endpoint-coordinate metric and optimal value specify the optimizing class.
+U-GALOIS-OPTIMAL-AUXILIARY-DIMENSION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	This conditional L1 mathematics supplies no physical preparation/adoption, event occurrence, persistent record/reset or complete physical apparatus class.
+J-HODGE-PREDICTIVE-CLOSURE	CARRY-PENTAD	REQUIRES	The marked pentad fixes the integral five-cycle and J conjugacy.
+J-HODGE-PREDICTIVE-CLOSURE	J-STEP	REQUIRES	The regular J multiplication supplies the marked exterior update.
+A4-RAMIFIED-HODGE-TRACEKERNEL	CARRY-PENTAD	REQUIRES	The marked integral A4 carrier and orientation are fixed.
+A4-RAMIFIED-HODGE-TRACEKERNEL	TRACEKERNEL-RESIDUAL-FORM	REQUIRES	The public residual carrier and metric specify the isometry target.
+A4-RAMIFIED-HODGE-TRACEKERNEL	TRACEKERNEL-F5-HODGE-BRACKET	REQUIRES	The public metric-volume bracket fixes the orientation-sensitive comparison.
+J-HODGE-HERM2-LOXODROME	J-HODGE-PREDICTIVE-CLOSURE	REQUIRES	The fixed marked-J F-linear predictive carrier is the comparison domain.
+J-HODGE-HERM2-LOXODROME	J-PROJECTIONS	REQUIRES	The algebraic modulus and phase identify the two characteristic factors.
+J-C5-HODGE-CONIC-ATLAS	J-HODGE-PREDICTIVE-CLOSURE	REQUIRES	The Hodge signs and directed cross images define each fixed-axis chart.
+J-C5-HODGE-CONIC-ATLAS	A4-RAMIFIED-HODGE-TRACEKERNEL	REQUIRES	The marked residual isometry transports the six subgroup labels to the null conic.
+J-C5-HODGE-CONIC-ATLAS	J-HODGE-HERM2-LOXODROME	REQUIRES	The fixed-axis chart signature identifies the mathematical Lorentzian comparison.
+U-J-HODGE-FINITE-READER-BOUNDARY	J-HODGE-HERM2-LOXODROME	REQUIRES	The primary hyperbolic and periodic factors specify the frozen target.
+U-J-HODGE-FINITE-READER-BOUNDARY	J-HODGE-PREDICTIVE-CLOSURE	REQUIRES	The fixed-axis E_+ carrier specifies the restricted rank bound.
+J-HODGE-RATIONAL-CLOSURE	J-HODGE-PREDICTIVE-CLOSURE	REQUIRES	The conjugate fixed-J charts are subspaces of the rational exterior carrier.
+J-HODGE-RATIONAL-CLOSURE	J-HODGE-HERM2-LOXODROME	REQUIRES	The rational primary and periodic projectors fix the intersection statements.
+NATIVE-BC-HODGE-D5-OBSTRUCTION	DEF-ARCHITECTURE	REQUIRES	The canonical native b,c linear parts are unchanged.
+NATIVE-BC-HODGE-D5-OBSTRUCTION	J-HODGE-PREDICTIVE-CLOSURE	REQUIRES	The marked exterior cycle fixes the comparison D5 module.
+NATIVE-LINEAR-HODGE-ORDER5-OBSTRUCTION	DEF-ARCHITECTURE	REQUIRES	All five declared native linear parts generate the complete finite-word class.
+NATIVE-LINEAR-HODGE-ORDER5-OBSTRUCTION	NATIVE-BC-HODGE-D5-OBSTRUCTION	REQUIRES	The marked Hodge cycle and both orientations fix the target Jordan type.
+NATIVE-LINEAR-JHODGE-STEP-OBSTRUCTION	NATIVE-LINEAR-HODGE-ORDER5-OBSTRUCTION	REQUIRES	The same complete native linear group fixes the finite-word class.
+NATIVE-LINEAR-JHODGE-STEP-OBSTRUCTION	J-HODGE-PREDICTIVE-CLOSURE	REQUIRES	The actual exterior J step is reduced modulo five as the target.
+J-HODGE-COUNTER-CARRY-EXPONENT	SQRT-PHI-DIGIT-LIFT	REQUIRES	The finite order-eight and separate positive characteristic-zero lifts fix the two typed specializations.
+J-HODGE-COUNTER-CARRY-EXPONENT	J-HODGE-HERM2-LOXODROME	REQUIRES	Only the hyperbolic exponent is compared; the torsion factor is separately supplied.
+J-HODGE-SEMILINEAR-MEMORY	J-HODGE-PREDICTIVE-CLOSURE	REQUIRES	The fixed-J observation and predictive spaces fix the F-linear minimum.
+J-HODGE-SEMILINEAR-MEMORY	J-HODGE-HERM2-LOXODROME	REQUIRES	The primary and periodic factors fix the sector identities and recurrence.
+U-COUNTER-SEPARABLE-QUOTIENT	DEF-ARCHITECTURE	REQUIRES	The unchanged update and both native selector controls define the whole-Omega edge graph.
+U-COUNTER-REACHABLE-AMPLITUDE-CLASS	DEF-ARCHITECTURE	REQUIRES	The original origin-zero native dynamics fixes the reachable domain.
+U-COUNTER-REACHABLE-AMPLITUDE-CLASS	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	The canonical all-clock chart provides the conserved 3125 labels.
+U-COUNTER-REACHABLE-AMPLITUDE-CLASS	U-NATIVE-COMMON-READY-SOURCE-RETENTION	REQUIRES	The inherited five-head fibres and phase-sheet bijections specify source retention.
+U-COUNTER-REACHABLE-AMPLITUDE-CLASS	U-COUNTER-SEPARABLE-QUOTIENT	REQUIRES	The smaller sign quotient defines the exact separable subclass.
+U-COUNTER-REACHABLE-AMPLITUDE-CLASS	KERNEL-Z6-SYNCHRONIZATION	REQUIRES	The exact phase synchronization fixes the shared tick-three phase and phase-sheet description.
+U-SELECTOR-AMPLITUDE-COMMON-FACTOR	DEF-ARCHITECTURE	REQUIRES	The unchanged phase and selector dynamics determine tick-three synchronization.
+U-SELECTOR-AMPLITUDE-COMMON-FACTOR	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	The canonical chart and phase-sheet fibres fix the source-label product bijection.
+U-SELECTOR-AMPLITUDE-COMMON-FACTOR	U-COUNTER-REACHABLE-AMPLITUDE-CLASS	REQUIRES	The all-time full-checkpoint reader class defines the amplitudes being compared.
+U-SELECTOR-AMPLITUDE-COMMON-FACTOR	KERNEL-Z6-SYNCHRONIZATION	REQUIRES	The exact phase synchronization fixes the shared tick-three phase and phase-sheet description.
+U-COUNTER-ADDITIVE-AMPLITUDE-OBSTRUCTION	DEF-ARCHITECTURE	REQUIRES	The finite native source remains unchanged.
+U-COUNTER-ADDITIVE-AMPLITUDE-OBSTRUCTION	U-COUNTER-REACHABLE-AMPLITUDE-CLASS	REQUIRES	The additional additive premise applies to this declared chart-group amplitude assignment.
+ENTROPY-MEASURABLE-OBSTRUCTION	DEF-ARCHITECTURE	REQUIRES	The exact native generators and selector define F_0,F_1 and their r-coordinate maps.
+ENTROPY-MEASURABLE-OBSTRUCTION	TM-SHEET-SYNCHRONIZING-GRAPH	REQUIRES	Nine-letter constancy forces z=4+2 kappa_-1 for every measurable equivariant reader on an invariant conull set.
+U-STABLE-PAIRED-PORT-TRANSPORT	DEF-ARCHITECTURE	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+U-STABLE-PAIRED-PORT-TRANSPORT	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-UNINTERRUPTED-COARSE-RECORD	U-STABLE-PAIRED-PORT-TRANSPORT	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-UNINTERRUPTED-COARSE-RECORD	U-GALOIS-FIBER-CODE	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-UNINTERRUPTED-COARSE-RECORD	U-GALOIS-FIBER-QDD-SPLIT	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-UNINTERRUPTED-COARSE-RECORD	DEF-QDD-GRAM	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-PORT-QUOTIENT-ORIGIN-BOUNDARY	DEF-ARCHITECTURE	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-PORT-QUOTIENT-ORIGIN-BOUNDARY	U-STABLE-PAIRED-PORT-TRANSPORT	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-PORT-QUOTIENT-ORIGIN-BOUNDARY	QDD-UNINTERRUPTED-COARSE-RECORD	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-PORT-QUOTIENT-ORIGIN-BOUNDARY	QDD-NATIVE-POINT-PORT-CAPACITY	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-ENTRANCE-DEGREE-BOUNDARY	U-STABLE-PAIRED-PORT-TRANSPORT	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-ENTRANCE-DEGREE-BOUNDARY	QDD-UNINTERRUPTED-COARSE-RECORD	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-NATIVE-AFFINE-ENTRANCE-MINIMUM	DEF-ARCHITECTURE	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-NATIVE-AFFINE-ENTRANCE-MINIMUM	QDD-UNINTERRUPTED-COARSE-RECORD	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-NATIVE-AFFINE-ENTRANCE-MINIMUM	QDD-ENTRANCE-DEGREE-BOUNDARY	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-AFFINE-CONTROL-REALIZATION	QDD-NATIVE-AFFINE-ENTRANCE-MINIMUM	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-CLEAN-ENERGY-OBSTRUCTION	QDD-NATIVE-AFFINE-ENTRANCE-MINIMUM	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-CLEAN-ENERGY-OBSTRUCTION	QDD-AFFINE-CONTROL-REALIZATION	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-ION-SIDEBAND-WRITER	U-STABLE-PAIRED-PORT-TRANSPORT	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-ION-SIDEBAND-WRITER	QDD-UNINTERRUPTED-COARSE-RECORD	REQUIRES	The explicit formal definitions and exact earlier identity are used by the self-contained conditional proof; no physical adoption is inferred.
+QDD-SELECTED-INSTRUMENT-LAW	U-GALOIS-FIBER-CODE	REQUIRES	the exact positive source Gram and restricted moving-code preparation/transfer used in the source comparison; the CP attenuation selection is reproved explicitly here
+QDD-SELECTED-INSTRUMENT-LAW	U-GALOIS-FIBER-QDD-SPLIT	REQUIRES	the distinguished LOW/HIGH code split is compared to the marked context-zero projectors; other contexts are explicitly controlled maps
+QDD-SELECTED-ORDERED-HISTORY	QDD-SELECTED-INSTRUMENT-LAW	REQUIRES	the exact reduced sharp coarse instruments and blank-record dilation used at every history node
+QDD-SELECTED-ORDERED-HISTORY	U-GALOIS-FIBER-CODE	REQUIRES	native free waits act as identity on logical source coordinates under the exact moving-code intertwining
+QDD-SELECTED-BIPARTITE-LAW	QDD-SELECTED-INSTRUMENT-LAW	REQUIRES	the local sharp coarse branch maps used in the displayed tensor source and writers
+QDD-SELECTED-BIPARTITE-LAW	QDD-SELECTED-ORDERED-HISTORY	REQUIRES	finite causal CP tree, explicit memory, complete records and full renewal constructions extended to two local factors
+QDD-SELECTED-BIPARTITE-LAW	U-GALOIS-FIBER-CODE	REQUIRES	each factor of the restricted native tensor-code comparison is the existing exact code isometry
+QDD-FIVE-CONTEXT-BELL-SEPARATION	QDD-SELECTED-BIPARTITE-LAW	REQUIRES	the complete marked-pair table and exact fixed local effects whose Bell and CHSH behavior is classified
+QDD-SELECTED-SOURCE	QDD-SELECTED-INSTRUMENT-LAW	REQUIRES	adopt the formal positive source, marked contexts and conditional instrument selection as the selected L4 source/control dictionary
+QDD-SELECTED-SOURCE	QDD-SELECTED-ORDERED-HISTORY	REQUIRES	the specified preparation and control domain supports the exact complete finite-protocol source comparison adopted here
+QDD-SELECTED-SOURCE	U-GALOIS-FIBER-CODE	REQUIRES	the selected physical source has the exact inherited four-column Gram and native free-transfer comparison
+QDD-SELECTED-SOURCE	QDD-MIXED-CHANNEL-ATTENUATION-RIGIDITY	REQUIRES	the L4 attenuation test family is adopted on the selected HIGH support by the explicit isometric metric identification; its preservation is a named physical choice
+QDD-SELECTED-RECORD	QDD-SELECTED-SOURCE	REQUIRES	the selected source, context and CP assumptions are read as the complete controlled event/record domain at L5
+QDD-SELECTED-BORN	QDD-SELECTED-RECORD	REQUIRES	the complete specified L5 ordered record domain receives the declared single-event Born and branch-conditioning law
+QDD-SELECTED-PAIR-SOURCE	QDD-SELECTED-SOURCE	REQUIRES	the two-wing carrier retains the chosen one-system source, context and intervention assumptions
+QDD-SELECTED-PAIR-SOURCE	QDD-SELECTED-BIPARTITE-LAW	REQUIRES	the exact marked tensor preparation and local-operation comparison become the selected L4 two-wing physical source domain
+QDD-SELECTED-PAIR-SOURCE	QDD-FIVE-CONTEXT-BELL-SEPARATION	REQUIRES	the selected fixed source and effect family has the proved complete Bell-premise behavior and independent-setting boundary
+QDD-SELECTED-PAIR-RECORD	QDD-SELECTED-PAIR-SOURCE	REQUIRES	the selected L4 pair preparation and local controls are read as completed local coarse events and complete pair records
+QDD-SELECTED-PAIR-RECORD	QDD-SELECTED-RECORD	REQUIRES	each wing retains the already adopted local record, resource, renewal and passive archive semantics
+QDD-SELECTED-PAIR-LAW	QDD-SELECTED-PAIR-RECORD	REQUIRES	the complete L5 pair records, identifier-based pairing and full renewal receive the exact selected normalized occurrence law
+QDD-SELECTED-PAIR-LAW	QDD-SELECTED-BORN	REQUIRES	the one-system Born and positive-weight conditioning dictionary is retained under the explicit tensor composition and selected control law
+DEF-SELECTED-QDD-MEASUREMENT-MODEL	U-GALOIS-FIBER-CODE	REQUIRES	the inherited four-column Gram and moving native code used by the formal selected model
+DEF-SELECTED-QDD-MEASUREMENT-MODEL	U-GALOIS-FIBER-QDD-SPLIT	REQUIRES	the existing exact context-zero algebraic LOW/HIGH split compared to the formal selected projectors
+DEF-SELECTED-QDD-BIPARTITE-MODEL	DEF-SELECTED-QDD-MEASUREMENT-MODEL	REQUIRES	the two formal source factors, metrics, marked contexts and complete local domains
+DEF-SELECTED-QDD-BIPARTITE-MODEL	QDD-SELECTED-INSTRUMENT-LAW	REQUIRES	the fixed local CP branches and blank-pointer maps tensorized in the formal pair contract
+QDD-SELECTED-INSTRUMENT-LAW	DEF-SELECTED-QDD-MEASUREMENT-MODEL	REQUIRES	the complete formal source, metric, marked contexts and conditional CP attenuation class, prior to physical adoption
+QDD-SELECTED-ORDERED-HISTORY	DEF-SELECTED-QDD-MEASUREMENT-MODEL	REQUIRES	the formal finite source/memory/protocol and exact equality domain, prior to physical occurrence adoption
+QDD-SELECTED-BIPARTITE-LAW	DEF-SELECTED-QDD-BIPARTITE-MODEL	REQUIRES	the exact formal tensor source, marked pair, local control and complete record domains
+QDD-FIVE-CONTEXT-BELL-SEPARATION	DEF-SELECTED-QDD-BIPARTITE-MODEL	REQUIRES	the frozen formal setting/outcome domains, pair preparation and Bell-local comparison class
+TT-SELECTED-OUTGOING-STATE	DEF-SELECTED-TT-OUTGOING-STATE	REQUIRES	The complete finite law, persistent signs and literal tensor recurrence are formal premises, without relying on adoption of a physical state dictionary.
+TT-SELECTED-COMPOSITE-POWER	TT-SELECTED-OUTGOING-STATE	REQUIRES	The complete source and sign law fixes every intensity and tensor moment.
+TT-SELECTED-COMPOSITE-POWER	DEF-SELECTED-TT-OUTGOING-STATE	REQUIRES	The finite intensity readout and common action/Fourier convention are explicit conditional inputs.
+SELECTED-COSMO-SCALAR-TENSOR-TRANSFER	DEF-SELECTED-COSMOLOGICAL-COMPARISON	REQUIRES	All scalar action, initial-data, translation, continuum interface, coordinate, clock and scale conventions are explicit mathematical premises.
+SELECTED-COSMO-SCALAR-TENSOR-TRANSFER	TT-SELECTED-OUTGOING-STATE	REQUIRES	The source law and persistent root-sign construction supply the common initial packet and continued moment convention.
+SELECTED-COSMO-SCALAR-TENSOR-TRANSFER	TT-SELECTED-COMPOSITE-POWER	REQUIRES	The older fixed-origin connected onset intensity I is used only in the exact relation J=I+1/80; its finite ratio is not renamed cosmological r_T.
+SELECTED-COSMO-SCALAR-CLOCK	SELECTED-COSMO-SCALAR-TENSOR-TRANSFER	REQUIRES	The conditional L1 theorem supplies the exact action/background/constraint and clock identities consumed by this explicitly selected L2 reading.
+SELECTED-COSMO-PREPARATION	SELECTED-COSMO-SCALAR-CLOCK	REQUIRES	The selected L2 clock, action and continuum Cauchy surface are the input geometry for the separately chosen L4 joint preparation; the associated formal identities are inherited through that gate, not asserted as a new measured lift.
+SELECTED-COSMOLOGICAL-COMPARISON	SELECTED-COSMO-PREPARATION	REQUIRES	The full joint prepared field/momentum law at the selected geometry is mapped to its common-context theoretical geometric powers; this L4-to-L6 reading does not assert an L5 event or sampled data stream.
+DEF-SELECTED-TT-OUTGOING-STATE	DEF-K1-ISOLATED-TT-EMISSION	REQUIRES	The formal unchanged K1 source and primary recurrence are the input to the explicitly selected root law; no TT-SOURCE dictionary adoption is required by the theorem.
+DEF-SELECTED-COSMOLOGICAL-COMPARISON	DEF-SELECTED-TT-OUTGOING-STATE	REQUIRES	The initial finite source and persistent sign inputs are formally retained, while the continuum scalar/action/interface/translation choices are newly declared.
+ENTROPY-LAYER-BRIDGE	ENTROPY-MEASURABLE-OBSTRUCTION	REQUIRES	The complete all-measurable obstruction satisfies the original negative decision clause before Law_W.
+TT-VECTOR-STATE-NORMALIZATION	SELECTED-COSMOLOGICAL-COMPARISON	REQUIRES	One complete public typed dictionary witness supplies the original existential positive decision; geometry and preparation gates are inherited through its explicit chain.
+BELL-CAUSAL-ACCOUNTING	QDD-SELECTED-PAIR-SOURCE	REQUIRES	The complete selected Bell contract consumes this separately adopted pair dictionary and its explicitly owned layer crossing.
+BELL-CAUSAL-ACCOUNTING	QDD-SELECTED-PAIR-RECORD	REQUIRES	The complete selected Bell contract consumes this separately adopted pair dictionary and its explicitly owned layer crossing.
+BELL-CAUSAL-ACCOUNTING	QDD-SELECTED-PAIR-LAW	REQUIRES	The complete selected Bell contract consumes this separately adopted pair dictionary and its explicitly owned layer crossing.
+COUNTER-BELL-PRICE	QDD-SELECTED-PAIR-LAW	BOUNDED_BY	the numerical target table is fixed input for an independent finite comparison theorem; relaxing its latent comparison class does not modify the adopted physical pair law
+METRO-COMMON-BLOCKING	DEF-ARCHITECTURE	REQUIRES	the typed U_RF finite rational protocol carrier and pointwise L5 stream conventions are the declared mathematical architecture
+METRO-REDUCTION-CALCULUS	METRO-COMMON-BLOCKING	REQUIRES	the explicitly adopted ENC4 common-k fifth arrow and forbidden unconditional rule have exact transport proofs; the parent retains completeness and unclassified extensions
+ZETA5-DEDEKIND-RESIDUE	REGULATOR-TWO-LOG-PHI	REQUIRES	the exact rank-one regulator supplies R_K=2 log phi
+ZETA5-DEDEKIND-RESIDUE	CYCLOTOMIC-CLASS-NUMBER-ONE	REQUIRES	the exact class-number-one theorem supplies h_K=1 and the discriminant input
+ZETA5-DEDEKIND-RESIDUE	J-HARMONIC-SEAM	REQUIRES	the exact unit classification supplies the ten roots-of-unity factor used in the class-number formula
+J-UNIT-STRIP-NORMAL-FORM	J-PROJECTIONS	REQUIRES	the two Galois moduli of J give the exact phi^-4 ratio step
+J-UNIT-STRIP-NORMAL-FORM	J-HARMONIC-SEAM	REQUIRES	the unit group O_K^x=mu_10 x <phi> supplies the ten generator classes modulo <J>
+J-UNIT-STRIP-NORMAL-FORM	CYCLOTOMIC-CLASS-NUMBER-ONE	REQUIRES	class number one makes every nonzero integral ideal principal
+J-SCALAR-CODE-CAPACITY-3125	J-UNIT-STRIP-NORMAL-FORM	REQUIRES	the strip counts the available J orbits under a uniform norm bound
+J-SCALAR-CODE-CAPACITY-3125	U-COUNTER-REACHABLE-AMPLITUDE-CLASS	REQUIRES	the public reachable-reader classification supplies the 3125 conserved labels and U-to-target form
+QDD-GALOIS-SUM-RATIO	QDD-ALGEBRAIC-FACTORIZATION	REQUIRES	the registered Route A cyclotomic write fixes alpha=iota_B0(v) on the balanced piston source
+QDD-GALOIS-SUM-RATIO	J-UNIT-STRIP-NORMAL-FORM	REQUIRES	the complementary ratio reading uses the same two positive Galois magnitudes A and B
+ZETA5-IDEAL-COUNT-LANDAU	ZETA5-DEDEKIND-RESIDUE	REQUIRES	the Landau leading coefficient is the exact Dedekind residue
+J-ENDPOINT-GROWTH	J-PROJECTIONS	REQUIRES	the exact cyclotomic J carrier and its principal modulus supply the contracting embedding; the expanding conjugate and both universal bounds are proved inline
+J-TWO-TRACE-RESIDUE-INVERSE	J-UNIT-STRIP-NORMAL-FORM	REQUIRES	the oriented half-open strip and exact J-unit action normalize every bounded-norm nonzero scalar
+J-TWO-TRACE-RESIDUE-INVERSE	J-PROJECTIONS	REQUIRES	the ordered squared Galois moduli give the two-trace linear inverse and pure-J recurrence
+J-TWO-TRACE-RESIDUE-INVERSE	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	exact scalar inversion supplies no physical acquisition of unbounded traces or residue, apparatus or renewal
+J-OBSERVED-SCALAR-CODE-CAPACITY	J-TWO-TRACE-RESIDUE-INVERSE	REQUIRES	normalization of equal readings and exact norm-941 coefficient box reduce the observed capacity to a complete finite strip census
+J-OBSERVED-SCALAR-CODE-CAPACITY	U-COUNTER-REACHABLE-AMPLITUDE-CLASS	REQUIRES	all 3125 conserved labels occur at every sheet n>=3 and every equivariant reader has the stipulated codebook form
+J-OBSERVED-SCALAR-CODE-CAPACITY	J-SCALAR-CODE-CAPACITY-3125	REQUIRES	the inherited norm-941 scalar alphabet is the frozen capacity budget, with no physical codebook selected
+U-NORMALIZED-SCALAR-READBACK	J-TWO-TRACE-RESIDUE-INVERSE	REQUIRES	the exact inverse returns the chosen normalized codeword and integer exponent with image recognition
+U-NORMALIZED-SCALAR-READBACK	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	the reachable-sheet chart is a bijection with an explicit inverse and retains the original-head merger boundary
+U-NORMALIZED-SCALAR-READBACK	U-COUNTER-REACHABLE-AMPLITUDE-CLASS	REQUIRES	the normalized chosen codebook instantiates the classified pure-J equivariant reader
+U-NORMALIZED-SCALAR-READBACK	J-SCALAR-CODE-CAPACITY-3125	REQUIRES	the complete strip contains enough elements for the explicitly chosen 3125-label injection
+U-NORMALIZED-SCALAR-READBACK	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the mathematical codebook inverse does not derive codebook selection, preparation, source capture or physical measurement
+U-NATIVE-SOURCE-RECEIVER-RECORD	DEF-AUTONOMOUS-STATE	REQUIRES	Uses the registered autonomous native state, common origin and Thue-Morse selector law, with all generator formulas repeated explicitly.
+U-NATIVE-RECORD-CONTINUATION-BOUNDARY	U-NATIVE-SOURCE-RECEIVER-RECORD	REQUIRES	Uses exactly its five occupied preparations, actual prefix, common selected tail and unchanged native law; the positive record is retained rather than replaced by the continuation restriction.
+FIELD-GAUSS-CONTACT-MEMORY	INTEGER-F-JG-INVARIANTS	REQUIRES	Supplies the primitive conserved chi label for the stated F specialization of carrier transport.
+FIELD-EISENSTEIN-RESONANCE	INTEGER-F-JG-INVARIANTS	REQUIRES	Supplies and classifies the selected (A,B,C)=(6,2,-1) carrier form used to compute 18,20,14.
+FIELD-EISENSTEIN-RESONANCE	INTEGER-ENERGY-FUNDED-INVOLUTION	REQUIRES	Supplies the exact reversible six-unit resource release for the declared second reaction.
+FIELD-EISENSTEIN-RESONANCE	FIELD-SHEAR-ENERGY-BOUNDARY	REQUIRES	Supplies the one-triangle pure-cycle field step and its positive conserved energy.
+INTEGER-FINITE-PREACTIVATION-QUOTIENT	INTEGER-F-JG-INVARIANTS	REQUIRES	Supplies F^4=I, hence the common phase modulo four with unchanged carrier identities.
+INTEGER-FINITE-PREACTIVATION-QUOTIENT	FIELD-EISENSTEIN-RESONANCE	REQUIRES	Supplies the complete-shell q=3 conversion for the explicitly conditional field-phase omission.
+FIELD-CHARGED-SEPARATION-BOUND	FIELD-GAUSS-CONTACT-MEMORY	REQUIRES	Supplies the exact active-flux encoding, Gauss constraint, incidence convention and boundary-flux distinction.
+FIELD-CHARGED-SEPARATION-BOUND	FIELD-SHEAR-ENERGY-BOUNDARY	REQUIRES	Supplies strict positivity of the one-triangle block and its nonnegative contribution after separating bridge-edge squares.
+FIELD-CONSERVATIVE-CHAIN-LAW	DEF-FIELD-WORK-RECORD-CHAIN	REQUIRES	Displayed architecture definitions.
+FIELD-CHAIN-FIRST-WORK	FIELD-CONSERVATIVE-CHAIN-LAW	REQUIRES	The complete inline proof of FIELD-CONSERVATIVE-CHAIN-LAW; all use remains at L1.
+FIELD-LOCAL-WORK-RECORD	DEF-FIELD-WORK-RECORD-CHAIN	REQUIRES	Displayed architecture definitions.
+FIELD-LOCAL-WORK-RECORD	FIELD-CONSERVATIVE-CHAIN-LAW	REQUIRES	The complete inline proof of FIELD-CONSERVATIVE-CHAIN-LAW; all use remains at L1.
+FIELD-LOCAL-WORK-RECORD	FIELD-CHAIN-FIRST-WORK	REQUIRES	The complete inline proof of FIELD-CHAIN-FIRST-WORK; all use remains at L1.
+FIELD-PACKET-CONSERVATIVE-TRANSPORT	DEF-FIELD-PACKET-INSTRUMENT	REQUIRES	The displayed complete selected L1 definitions and inline proof; no inference of native or physical realization.
+FIELD-PACKET-FUNDED-RECORD	FIELD-PACKET-CONSERVATIVE-TRANSPORT	REQUIRES	The displayed complete selected L1 definitions and inline proof; no inference of native or physical realization.
+FIELD-CONDITIONAL-POINTER-INSTRUMENT	FIELD-PACKET-CONSERVATIVE-TRANSPORT	REQUIRES	The displayed complete selected L1 definitions and inline proof; no inference of native or physical realization.
+FIELD-CONDITIONAL-POINTER-INSTRUMENT	FIELD-PACKET-FUNDED-RECORD	REQUIRES	The displayed complete selected L1 definitions and inline proof; no inference of native or physical realization.
+FIELD-COHERENT-POINTER-PREPARATION	DEF-FIELD-PACKET-INSTRUMENT	REQUIRES	The displayed complete selected L1 definitions and inline proof; no inference of native or physical realization.
+FIELD-COHERENT-POINTER-PREPARATION	FIELD-CONDITIONAL-POINTER-INSTRUMENT	REQUIRES	The displayed complete selected L1 definitions and inline proof; no inference of native or physical realization.
+FIELD-FETCHED-PROGRAM-CONTROL	FIELD-CONDITIONAL-POINTER-INSTRUMENT	REQUIRES	The displayed complete selected L1 definitions and inline proof; no inference of native or physical realization.
+FIELD-FETCHED-PROGRAM-CONTROL	FIELD-COHERENT-POINTER-PREPARATION	REQUIRES	The displayed complete selected L1 definitions and inline proof; no inference of native or physical realization.
+DEF-U-ION-HODGE-READOUT-DOMAIN	DEF-AUTONOMOUS-STATE	REQUIRES	The original autonomous selector, counter and branch definitions specify the finite passive-archive comparison domain; no later physical ion realization is inferred.
+U-HODGE-FAITHFUL-DIRECT-MEMORY	DEF-U-ION-HODGE-READOUT-DOMAIN	REQUIRES	The complete checkpoint family supplies the occupied-memory collision application; the general factorization proposition states its projection and continuation premises explicitly.
+U-HODGE-FAITHFUL-DIRECT-MEMORY	J-HODGE-SEMILINEAR-MEMORY	REQUIRES	The fixed-direction axial recurrence and the qualified predictive-memory role supply the comparison equations.
+ION-LS-CONNECTED-RESPONSE	DEF-U-ION-HODGE-READOUT-DOMAIN	REQUIRES	The shared seventeen-ion register dictionary identifies M1 and its six R1 partners; the response theorem separately adopts its conditional diagonal-loop model.
+U-ION-HODGE-AFFINE-OBSTRUCTION	DEF-U-ION-HODGE-READOUT-DOMAIN	REQUIRES	The exact seventy-five checkpoints, passive archive and fifty edges fix the finite theorem domain.
+U-ION-HODGE-AFFINE-OBSTRUCTION	ION-LS-CONNECTED-RESPONSE	REQUIRES	The six centered product responses fix the affine decoder class and common normalization.
+U-ION-HODGE-AFFINE-OBSTRUCTION	J-HODGE-HERM2-LOXODROME	REQUIRES	The fixed-direction four-dimensional target has invertible L_H and I-L_H; no physical Hermitian identification is imported.
+U-ION-HODGE-RESPONSE-FIBRE-CLASSIFICATION	DEF-U-ION-HODGE-READOUT-DOMAIN	REQUIRES	The finite horizon supplies the thirteen symbolic response rows and at most nine distinct transition edges.
+U-ION-HODGE-RESPONSE-FIBRE-CLASSIFICATION	ION-LS-CONNECTED-RESPONSE	REQUIRES	Exact equality is taken only in the six fixed normalized connected responses, without extra decoder inputs.
+U-ION-HODGE-RESPONSE-FIBRE-CLASSIFICATION	J-HODGE-HERM2-LOXODROME	REQUIRES	The order-ten periodic and non-root-of-unity axial eigenvalues make every nonzero signed cycle length at most nine obstruct a nonzero assignment.
+U-ION-HODGE-MEAN-SUFFICIENCY	DEF-U-ION-HODGE-READOUT-DOMAIN	REQUIRES	The checkpoint family and boundary labels identify the finite observations; the mean theorem separately declares its enlarged full-simplex mixture domain and score semantics.
+U-ION-HODGE-MEAN-SUFFICIENCY	U-ION-HODGE-AFFINE-OBSTRUCTION	REQUIRES	The full-simplex factorization converts mean-sufficient checkpoint scores into the fixed affine class, yielding the zero-reading corollary only under its profile condition.
+U-ION-HODGE-SCORED-CODE-TRANSPORT	DEF-U-ION-HODGE-READOUT-DOMAIN	REQUIRES	The complete orthogonal checkpoint bases and their two allowed transitions identify the code restriction; measurement and coherent continuation remain separately stated conditional premises.
+U-ION-HODGE-SCORED-CODE-TRANSPORT	ION-LS-CONNECTED-RESPONSE	REQUIRES	The response spectrum and its exact coarse projectors give the declared diagonal score observables.
+U-ION-HODGE-SCORED-CODE-TRANSPORT	J-HODGE-SEMILINEAR-MEMORY	REQUIRES	The fixed-direction four-coordinate target is retained with its original linear-class qualification; the operator statement is restricted to the declared code.
+DEF-QUADRATIC-MEMORY-L5	TRACEKERNEL-F5-HODGE-BRACKET	REQUIRES	use exactly the registered marked h,e,f basis; the displayed L5 remains separately declared target data
+DEF-QUADRATIC-MEMORY-L5	J-HODGE-PREDICTIVE-CLOSURE	REQUIRES	the marked integral five-cycle and exterior action define the algebraic target before any native readout is selected
+DEF-QUADRATIC-MEMORY-L5	A4-RAMIFIED-HODGE-TRACEKERNEL	REQUIRES	the explicit ramified quotient, metric-volume bracket and marked transport derive the exact L5 target
+QUADRATIC-COUPLED-POLYNOMIAL-CLASS	DEF-QUADRATIC-MEMORY-L5	REQUIRES	the fixed source, marked Gram transport and target matrix are explicit premises
+QUADRATIC-L5-FULL-DOMAIN-OBSTRUCTION	DEF-QUADRATIC-MEMORY-L5	REQUIRES	the fixed source, marked Gram transport and target matrix are explicit premises
+QUADRATIC-L5-INITIALIZED-CAPACITY	DEF-QUADRATIC-MEMORY-L5	REQUIRES	the fixed source, marked Gram transport and target matrix are explicit premises
+QUADRATIC-L5-NATIVE-OBSTRUCTIONS	DEF-QUADRATIC-MEMORY-L5	REQUIRES	the fixed source, marked Gram transport and target matrix are explicit premises
+QUADRATIC-MEMORY-NATIVE-CONTACT	DEF-QUADRATIC-MEMORY-L5	REQUIRES	the fixed source, marked Gram transport and target matrix are explicit premises
+QUADRATIC-L5-INITIALIZED-CAPACITY	FINITE-READOUT-INITIALIZED-MEMORY	REQUIRES	sharp initialized orbit-capacity and reachable-domain theorem
+QUADRATIC-L5-INITIALIZED-CAPACITY	QUADRATIC-L5-FULL-DOMAIN-OBSTRUCTION	REQUIRES	one memory state is excluded for every nonzero symmetric form
+QUADRATIC-L5-NATIVE-OBSTRUCTIONS	QUADRATIC-L5-FULL-DOMAIN-OBSTRUCTION	REQUIRES	the same exact scalar quadratic rank certificate delimits affine data outputs
+QUADRATIC-L5-NATIVE-OBSTRUCTIONS	KERNEL-WEDGE-AFFINITY	REQUIRES	registered affine native generators and pair couplings, without arbitrary-permutation controllability
+QUADRATIC-L5-NATIVE-OBSTRUCTIONS	KERNEL-WEDGE-COUPLING	REQUIRES	registered affine native generators and pair couplings, without arbitrary-permutation controllability
+QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-COUPLED-POLYNOMIAL-CLASS	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-INITIALIZED-CAPACITY	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-NATIVE-OBSTRUCTIONS	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+SCALAR-HERMITIAN-NORM-IMAGE	CYCLOTOMIC-CLASS-NUMBER-ONE	REQUIRES	registered arithmetic field, ideal and unit premises; no physical lift
+SCALAR-HERMITIAN-NORM-IMAGE	REGULATOR-TWO-LOG-PHI	REQUIRES	registered arithmetic field, ideal and unit premises; no physical lift
+SCALAR-HERMITIAN-NORM-IMAGE	J-UNIT-STRIP-NORMAL-FORM	REQUIRES	registered arithmetic field, ideal and unit premises; no physical lift
+SCALAR-HERMITIAN-NORM-IMAGE	QUARTIC-CYCLOTOMIC-TOTAL-RAMIFICATION-CENSUS	REQUIRES	registered arithmetic field, ideal and unit premises; no physical lift
+RAMIFIED-HERMITIAN-NORM-OBSTRUCTION	SCALAR-HERMITIAN-NORM-IMAGE	REQUIRES	global prime-parity criterion distinguishes the displayed Q examples
+J-TWO-TRACE-SCALAR-NORM-IMAGE	SCALAR-HERMITIAN-NORM-IMAGE	REQUIRES	pure-J trace identities and scalar norm image with the ramified checksum
+J-TWO-TRACE-SCALAR-NORM-IMAGE	RAMIFIED-HERMITIAN-NORM-OBSTRUCTION	REQUIRES	pure-J trace identities and scalar norm image with the ramified checksum
+J-TWO-TRACE-SCALAR-NORM-IMAGE	J-TWO-TRACE-RESIDUE-INVERSE	REQUIRES	pure-J trace identities and scalar norm image with the ramified checksum
+DEF-RESIDUAL-CONTACT-ARCHITECTURE	DEF-KERNEL-GENERATORS	REQUIRES	the unchanged complete cell maps supplying terminal leaves; W_a,W_b and Ucal are separately declared conditional couplings
+DEF-RESIDUAL-CONTACT-ARCHITECTURE	DEF-PISTON-2X2-RESHAPE	REQUIRES	the fixed four-piston ordering, determinant polarization and source row-column symmetries
+DEF-RESIDUAL-CONTACT-ARCHITECTURE	DEF-QUADRATIC-MEMORY-L5	REQUIRES	the already marked B_read,L5 and Gram target M, retained without reselecting the reading after target matching
+CONTACT-RECORD	DEF-RESIDUAL-CONTACT-ARCHITECTURE	REQUIRES	the full carrier, original cell maps, declared W_b and calibrated Ucal interface; the standalone contact retains both initial eta values and does not require W_a or eta=0
+ALGEBRAIC-RESIDUAL-REALIZATION	DEF-RESIDUAL-CONTACT-ARCHITECTURE	REQUIRES	the frozen determinant Gram, target and full alphabet for CW-ALG-1, with W_a,W_b declared and without reader couplings inside T_alg
+RESIDUAL-STEP-RECORD	CONTACT-RECORD	REQUIRES	the full occupied-reference contact and reader maps, inverse, ready identity and all-input literal-prefix protection of r_x squared
+RESIDUAL-STEP-RECORD	ALGEBRAIC-RESIDUAL-REALIZATION	REQUIRES	the precise Pi_alg atlas, actual CW-ALG-1 lift, global restoration of arbitrary r, full inverse and invariant Omega_alg used by the intervening step
+U-NATIVE-RAW-RESIDUE-READOUT	DEF-AUTONOMOUS-STATE	REQUIRES	the unchanged native origin-zero law and actual counter
+U-NATIVE-RAW-RESIDUE-READOUT	U-NATIVE-APPARATUS-HISTORY-FACTOR	REQUIRES	closed quotient, common-ready receiver tables and their exact source classes
+U-NATIVE-RECEIVER-ONLY-RESIDUE-NOGO	DEF-AUTONOMOUS-STATE	REQUIRES	the fixed origin-zero Thue-Morse trajectory rather than arbitrary control paths
+U-NATIVE-RECEIVER-ONLY-RESIDUE-NOGO	U-NATIVE-APPARATUS-HISTORY-FACTOR	REQUIRES	the five common-ready tick-three classes and their sums
+U-NATIVE-RECEIVER-ONLY-RESIDUE-NOGO	U-NATIVE-INVARIANT-AND-NOWRITE	REQUIRES	every point of the actual synchronized sign fibre recurs arbitrarily late
+U-NATIVE-RAW-RESIDUE-PRESENCE-BOUNDARY	U-NATIVE-APPARATUS-HISTORY-FACTOR	REQUIRES	complete receiver-history equivalence and the 125-element sum fibres
+U-NATIVE-RAW-RESIDUE-PRESENCE-BOUNDARY	U-NATIVE-RAW-RESIDUE-READOUT	REQUIRES	five distinguishable classes at common ready (0,1)
+U-J-POWER-CHECKPOINT-NOGO	DEF-AUTONOMOUS-STATE	REQUIRES	the declared checkpoint projection and recurrence domain beginning at native origin zero
+U-J-POWER-CHECKPOINT-NOGO	CARRY-J-CHECKPOINT	REQUIRES	the universal early checkpoint collision psi4=psi6, separate from its original phase-factor target
+U-J-POWER-CHECKPOINT-NOGO	J-UNIT	REQUIRES	J=1+j^2 is invertible over the cyclotomic integers and every stated quotient
+U-NATIVE-RAW-RESIDUE-READOUT	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	mathematical native-port recovery or its obstruction supplies no complete physical apparatus, readout realization or renewal
+U-NATIVE-RECEIVER-ONLY-RESIDUE-NOGO	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	mathematical native-port recovery or its obstruction supplies no complete physical apparatus, readout realization or renewal
+U-NATIVE-RAW-RESIDUE-PRESENCE-BOUNDARY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	mathematical native-port recovery or its obstruction supplies no complete physical apparatus, readout realization or renewal
+U-RAW-RESIDUE-CONTEXT-BOUNDARY	U-NATIVE-RAW-RESIDUE-READOUT	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+U-RAW-RESIDUE-CONTEXT-BOUNDARY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact mathematical construction or obstruction supplies no complete physical apparatus, detector, independent loading, native admission or renewal
+CONTEXT-COMPLETE-PRODUCT-LIFT-OBSTRUCTION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact mathematical construction or obstruction supplies no complete physical apparatus, detector, independent loading, native admission or renewal
+FIELD-RETAINED-CONTACT-ARCHIVE	FIELD-CONSERVATIVE-CHAIN-LAW	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+FIELD-RETAINED-CONTACT-ARCHIVE	FIELD-LOCAL-WORK-RECORD	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+FIELD-RETAINED-CONTACT-ARCHIVE	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact mathematical construction or obstruction supplies no complete physical apparatus, detector, independent loading, native admission or renewal
+SIGNED-PORT-OCCUPIED-REVERSIBILITY	DECODER-RETARDED-LOCAL-ENERGY-TRANSPORT	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+SIGNED-PORT-OCCUPIED-REVERSIBILITY	DECODER-RESERVOIR-RECORD-ACCOUNTING	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+SIGNED-PORT-OCCUPIED-REVERSIBILITY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact mathematical construction or obstruction supplies no complete physical apparatus, detector, independent loading, native admission or renewal
+FUNDED-CONTACT-INVOLUTION	U-NATIVE-RAW-RESIDUE-READOUT	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+FUNDED-CONTACT-INVOLUTION	SIGNED-PORT-OCCUPIED-REVERSIBILITY	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+FUNDED-CONTACT-INVOLUTION	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact mathematical construction or obstruction supplies no complete physical apparatus, detector, independent loading, native admission or renewal
+U-ORIGIN-AFFINE-COMMON-RESET-BOUND	U-NATIVE-INVARIANT-AND-NOWRITE	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+U-ORIGIN-AFFINE-COMMON-RESET-BOUND	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact mathematical construction or obstruction supplies no complete physical apparatus, detector, independent loading, native admission or renewal
+U-ORIGIN-NONLINEAR-TWO-MESSAGE-READOUT	U-NATIVE-INVARIANT-AND-NOWRITE	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+U-ORIGIN-NONLINEAR-TWO-MESSAGE-READOUT	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact mathematical construction or obstruction supplies no complete physical apparatus, detector, independent loading, native admission or renewal
+U-FIXED-FAMILY-READOUT-COMPLEXITY	U-ORIGIN-NONLINEAR-TWO-MESSAGE-READOUT	REQUIRES	the explicitly named mathematical premise and carrier used in the inline proof; no physical realization is inferred
+U-FIXED-FAMILY-READOUT-COMPLEXITY	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact mathematical construction or obstruction supplies no complete physical apparatus, detector, independent loading, native admission or renewal
+U-ALTERNATIVE-AFFINE-SEMANTIC-READOUT	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	the exact mathematical construction or obstruction supplies no complete physical apparatus, detector, independent loading, native admission or renewal
+U-ALTERNATIVE-AFFINE-SEMANTIC-READOUT	DEF-AUTONOMOUS-STATE	REQUIRES	the unchanged native checkpoint, generators, selector and counter used by the stated alternative preparation and fixed observation
+U-FIELD-RESIDUE-GATE	DEF-AUTONOMOUS-STATE	REQUIRES	the literal native selector, counter and origin-zero orbit
+U-FIELD-RESIDUE-GATE	FIELD-CONSERVATIVE-CHAIN-LAW	REQUIRES	the literal field marking, positive form and exact integer image criterion
+U-FIELD-RESIDUE-GATE	U-NATIVE-INVARIANT-AND-NOWRITE	REQUIRES	the protected-sign invariant on synchronized X14 checkpoints
+U-FIELD-RESIDUE-GATE	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	three-step synchronization and its sheet bijections
+FIELD-UNIT-RESIDUE-CLASSIFICATION	FIELD-CONSERVATIVE-CHAIN-LAW	REQUIRES	the exact A_f,L,H identities and positive integer shell used by the unit-residue proof
+FIELD-NATIVE-BOUNDARY-THREE-MINIMUM	U-FIELD-RESIDUE-GATE	REQUIRES	the zero native boundary-three checkpoint and its marked shell residue
+FIELD-NATIVE-BOUNDARY-THREE-MINIMUM	FIELD-UNIT-RESIDUE-CLASSIFICATION	REQUIRES	global unit-residue injectivity identifies the unique equality case
+U-NATIVE-UNIT-LIFT-OBSTRUCTION	U-FIELD-RESIDUE-GATE	REQUIRES	the unchanged native generators and zero-orbit counter convention
+U-NATIVE-UNIT-LIFT-OBSTRUCTION	FIELD-UNIT-RESIDUE-CLASSIFICATION	REQUIRES	the five fixed shell residues have no energy-one preimages
+U-PREPARED-FAMILY-SHELL-GATES	U-FIELD-RESIDUE-GATE	REQUIRES	the marked native zero predicate and its integer-shell interpretation
+U-PREPARED-FAMILY-SHELL-GATES	U-ORIGIN-NONLINEAR-TWO-MESSAGE-READOUT	REQUIRES	the original preparation, exact 550-point support, prefix and complete tail
+U-PREPARED-FAMILY-SHELL-GATES	U-ALTERNATIVE-AFFINE-SEMANTIC-READOUT	REQUIRES	the alternative preparation, exact 150-point support, prefix and complete tail
+U-PREPARED-FAMILY-SHELL-GATES	U-NATIVE-SOURCE-RECEIVER-RECORD	REQUIRES	the five occupied one-shot preparations, distinct absence and exact ready graph
+U-CONTACT-SOURCE-NONINTERFERENCE	U-NATIVE-APPARATUS-HISTORY-FACTOR	REQUIRES	the closed native quotient and identical controls for common sum and readiness
+U-CONTACT-SOURCE-NONINTERFERENCE	U-ORIGIN-NONLINEAR-TWO-MESSAGE-READOUT	REQUIRES	the original two-message family and common q,r port histories
+U-CONTACT-SOURCE-NONINTERFERENCE	U-ALTERNATIVE-AFFINE-SEMANTIC-READOUT	REQUIRES	the alternative family with message-sensitive initial q,r controls
+U-CONTACT-SOURCE-NONINTERFERENCE	U-NATIVE-SOURCE-RECEIVER-RECORD	REQUIRES	common controls among occupied payloads and the distinct absence prefix
+U-CONTACT-SOURCE-NONINTERFERENCE	SIGNED-PORT-OCCUPIED-REVERSIBILITY	REQUIRES	complete deterministic wave, tape and pointer updates on the rational carrier
+U-CONTACT-SOURCE-NONINTERFERENCE	FUNDED-CONTACT-INVOLUTION	REQUIRES	the retained source encoding and complete resource-guarded contact
+U-CONTACT-SOURCE-NONINTERFERENCE	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	no complete physical apparatus or admitted positive message-source interface is supplied
+FIELD-FIVE-CELL-SHEAR-COMPARISON	FIELD-SHEAR-ENERGY-BOUNDARY	REQUIRES	the electric-first shear, conserved raw energy and positivity boundary
+FIELD-FIVE-CELL-SHEAR-COMPARISON	DEF-FIELD-WORK-RECORD-CHAIN	REQUIRES	the fixed mixed-cell marking used for the comparison with canonical A_f
+INTEGER-JOINT-FUNDED-REALIZATION	INTEGER-JOINT-ACTION-ENERGY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SCALAR-LAPSE-EXACT-WARD-FAMILY	INTEGER-JOINT-ACTION-ENERGY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SCALAR-LAPSE-CUBIC-COMMUTATOR-BOUNDARY	SCALAR-LAPSE-EXACT-WARD-FAMILY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SCALAR-FIXED-DURATION-CLASSIFICATION	SCALAR-LAPSE-EXACT-WARD-FAMILY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+RELATIONAL-STABLE-REST-ORBIT	RELATIONAL-ELLIPTIC-BOUND-PAIR	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+RELATIONAL-DECLARED-BOOST-INERTIA	RELATIONAL-STABLE-REST-ORBIT	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+RELATIONAL-CLOSED-RECOIL-RATIO	RELATIONAL-DECLARED-BOOST-INERTIA	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+INTEGER-PRIMITIVE-SOURCED-METRIC	INTEGER-HERMITIAN-OCCUPIED-SOURCE	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+INTEGER-PRIMITIVE-SOURCED-METRIC	K1-LINEAR-METRIC-COMPLETION	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SELECTED-SPECTRAL-ENERGY-SOURCE	CONTACT-W-SPECTRAL-READING	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+CONTACT-W-BOUND-PAIR-RESPONSE	CONTACT-W-SPECTRAL-READING	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+CONTACT-W-BOUND-PAIR-RESPONSE	SELECTED-SPECTRAL-ENERGY-SOURCE	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+DECLARED-CONTACT-MERIDIAN-ALGEBRA	COLOR-CORE-2I	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+CM5-HECKE-NORMALIZATION	CM5-POLARIZATION-DICTIONARY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+CM5-INTEGRAL-PULLBACK-REACHABILITY	CM5-POLARIZATION-DICTIONARY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+CM5-INTEGRAL-PULLBACK-REACHABILITY	SCALAR-HERMITIAN-NORM-IMAGE	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+CM5-REACHABLE-PRIMITIVE-DENSITY	CM5-INTEGRAL-PULLBACK-REACHABILITY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+CM5-REACHABLE-PRIMITIVE-DENSITY	CM5-POLARIZATION-DICTIONARY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+CM5-PRIME-NORM-FULL-CIRCLE	CM5-POLARIZATION-DICTIONARY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+CM5-PRIME-NORM-FULL-CIRCLE	CM5-HECKE-NORMALIZATION	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-POSITIVE-REFERENCED-READING	JM-RESULTANT-TRACE-SEAM	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-BOUNDED-READOUT-PRECISION	JM-POSITIVE-REFERENCED-READING	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-PREPARATION-MEMORY-SEPARATION	JM-POSITIVE-REFERENCED-READING	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-PREPARATION-MEMORY-SEPARATION	JM-BOUNDED-READOUT-PRECISION	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-HELD-SEAM-DETECTOR	JM-POSITIVE-REFERENCED-READING	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-HELD-SEAM-DETECTOR	JM-BOUNDED-READOUT-PRECISION	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-HELD-SEAM-DETECTOR	JM-PREPARATION-MEMORY-SEPARATION	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-RETAINED-RATIONAL-PAIR-SOURCE	JM-POSITIVE-REFERENCED-READING	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-RETAINED-RATIONAL-PAIR-SOURCE	JM-BOUNDED-READOUT-PRECISION	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-INTEGER-PAIR-INVOLUTION	JM-RETAINED-RATIONAL-PAIR-SOURCE	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-FUNDED-INTEGER-PAIR-SOURCE	JM-INTEGER-PAIR-INVOLUTION	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+JM-FUNDED-INTEGER-PAIR-SOURCE	JM-HELD-SEAM-DETECTOR	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+AUTONOMOUS-SOURCE-WORK-RECORD-CHAIN	DEF-FIELD-WORK-RECORD-CHAIN	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+COMMON-CONTENT-ADDITIVE-ACCOUNT-BOUNDARY	TWO-CONTACT-INTERACTION-ACCOUNT	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+RATIONAL-STAR-PRICE-CAPACITY	TWO-CONTACT-INTERACTION-ACCOUNT	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+COMPLETE-AFFINE-ENDPOINT-WORD	TWO-CONTACT-INTERACTION-ACCOUNT	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+COMPLETE-AFFINE-ENDPOINT-WORD	KERNEL-CONNECT-ALL-K	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+ROLE-CONTACT-GRAPH	TWO-CONTACT-INTERACTION-ACCOUNT	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+ROLE-CONTACT-PRICE-CLASSIFICATION	ROLE-CONTACT-GRAPH	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SOURCE-WORK-SHARP-SIX-DIGIT-REPRESENTATION	AUTONOMOUS-SOURCE-WORK-RECORD-CHAIN	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+RAMIFIED-AREA-WEYL-COVARIANCE	J-PROJECTIONS	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+RAMIFIED-AREA-WEYL-COVARIANCE	J-GOLDEN-BRIDGE	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+RAMIFIED-AREA-WEYL-COVARIANCE	FORCE-WEYL-HOLONOMY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SIGNED-B-FUNDED-MINIMUM	U-NATIVE-UNIT-LIFT-OBSTRUCTION	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SCALAR-LAPSE-QUARTIC-STENCIL-CLOSURE	SCALAR-LAPSE-EXACT-WARD-FAMILY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SCALAR-LAPSE-QUARTIC-STENCIL-CLOSURE	SCALAR-LAPSE-CUBIC-COMMUTATOR-BOUNDARY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SCALAR-LAPSE-FORCED-AFFINE-SHELL	INTEGER-JOINT-ACTION-ENERGY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SCALAR-LAPSE-FORCED-AFFINE-SHELL	SCALAR-LAPSE-EXACT-WARD-FAMILY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+SCALAR-LAPSE-FORCED-AFFINE-SHELL	SCALAR-LAPSE-QUARTIC-STENCIL-CLOSURE	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+FIVE-PHASE-THREE-REFERENCE-RETAINED-RECORD	CONTACT-RECORD	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+COMMON-HISTORY-FUNDED-AREA-RECEIVER	DEF-ARCHITECTURE	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+FIVE-SITE-LOCAL-CONTINUITY-CONSTRAINT	INTEGER-JOINT-ACTION-ENERGY	REQUIRES	The explicit definitions and proved result cited in the complete Canon proof.
+HOMOGENEOUS-CAPTURE-CURRENT-RECORD	CONTACT-W-SPECTRAL-READING	REQUIRES	The fixed branch of the object spectral logarithm in the one-carrier reference generator.
+HOMOGENEOUS-CAPTURE-CURRENT-RECORD	CONTACT-W-BOUND-PAIR-RESPONSE	REQUIRES	The infinite relative-walk bound branch; the new theorem supplies its quantitative continuation and uses a different incoming packet and homogeneous source.
+HOMOGENEOUS-CAPTURE-CURRENT-RECORD	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	Physical preparation, selective finite detector, quantitative retention and occurrence are not implied by the supplied L1 asymptotic model; this open owner is not a premise of the mathematical theorem.
+GOLDEN-CLIFFORD-COIN-IDENTITY	DEF-COHERENT-INTEGER-W	REQUIRES	The carrier, fixed embedding, coin, target contact, routing and clocks are the explicit construction data.
+COHERENT-W-SPATIAL-CLIFFORD-PROPAGATION	DEF-COHERENT-INTEGER-W	REQUIRES	The carrier, fixed embedding, coin, target contact, routing and clocks are the explicit construction data.
+COHERENT-W-LOCALIZED-RING-CLOSURE	DEF-COHERENT-INTEGER-W	REQUIRES	The carrier, fixed embedding, coin, target contact, routing and clocks are the explicit construction data.
+COHERENT-W-LOCAL-NATIVE-NETWORK	DEF-COHERENT-INTEGER-W	REQUIRES	The carrier, fixed embedding, coin, target contact, routing and clocks are the explicit construction data.
+COHERENT-W-NATIVE-FROBENIUS-PROPAGATION	DEF-COHERENT-INTEGER-W	REQUIRES	The carrier, fixed embedding, coin, target contact, routing and clocks are the explicit construction data.
+COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR	DEF-COHERENT-INTEGER-W	REQUIRES	The carrier, fixed embedding, coin, target contact, routing and clocks are the explicit construction data.
+INTEGER-W-SPECTRAL-ENERGY-PULLBACK	DEF-COHERENT-INTEGER-W	REQUIRES	The carrier, fixed embedding, coin, target contact, routing and clocks are the explicit construction data.
+COHERENT-W-SPATIAL-CLIFFORD-PROPAGATION	GOLDEN-CLIFFORD-COIN-IDENTITY	REQUIRES	The exact normalized coin and ordered matrix identities are used.
+COHERENT-W-LOCALIZED-RING-CLOSURE	GOLDEN-CLIFFORD-COIN-IDENTITY	REQUIRES	The numerator has Hermitian Gram matrix 5I.
+COHERENT-W-LOCAL-NATIVE-NETWORK	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	The unchanged native U has the displayed synchronized chart and chart transport; explicit initial antecedents are included in the new proof.
+COHERENT-W-NATIVE-FROBENIUS-PROPAGATION	COHERENT-W-LOCAL-NATIVE-NETWORK	REQUIRES	The exact residual rule B=4Adj, preparation and microscopic clock are the inputs.
+COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR	GOLDEN-CLIFFORD-COIN-IDENTITY	REQUIRES	The full stationary scattering phase is c=(1+2i)/sqrt(5).
+COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR	COHERENT-W-LOCALIZED-RING-CLOSURE	REQUIRES	The localized module and two-sided contact-walk identities are fixed.
+COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR	COHERENT-W-LOCAL-NATIVE-NETWORK	REQUIRES	The same clock-tagged target network and native-chart preparation are used with rho_3.
+INTEGER-W-SPECTRAL-ENERGY-PULLBACK	COHERENT-W-LOCALIZED-RING-CLOSURE	REQUIRES	The raw-to-unitary identity A=5W and nonzero invariant domain are fixed.
+INTEGER-W-SPECTRAL-ENERGY-PULLBACK	COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR	REQUIRES	The retained-phase extension uses A_LC=25c^2W.
+INTEGER-W-SPECTRAL-ENERGY-PULLBACK	CONTACT-W-SPECTRAL-READING	REQUIRES	The specified bounded self-adjoint logarithm H and 0<=H+alpha I<=2pi I are the exact public spectral premise.
+ACTIVE-ISOSPECTRAL-RECORD	HOMOGENEOUS-CAPTURE-CURRENT-RECORD	REQUIRES	the fixed homogeneous U_rec, original receiver calibration and complete all-label memory carrier; the active finite source is supplied separately and does not inherit the incoming-packet probability
+THERMAL-ORIGINAL-PORT-APPARATUS	ACTIVE-ISOSPECTRAL-RECORD	REQUIRES	the exact prepared source isometry, coherent setting phases and three-step fresh-write contrast; the full gate lifts, thermal inventory and physical layout are additional explicit premises
+COMPACT-ACTIVE-RECORD-APPARATUS	ACTIVE-ISOSPECTRAL-RECORD	REQUIRES	the exact source and three-step fresh-write contrast on K_mem; finite-prefix period-15 agreement and the twelve-register construction are separately supplied
+LOCAL-THERMAL-TWO-ATTEMPT	OCCUPIED-RECORD-EXPORT-REUSE	REQUIRES	the N=2 complete joint export/replacement channel identity on arbitrary correlated valid inputs, including occupied outputs and consumed full cartridges
+DIRAC-CONTACT-SOURCE-COHERENCE	DIRAC-CONTACT-COMPLETE-ACCOUNT	REQUIRES	the explicit L=4, mu=2 target, complete five-energy weights and variance 29s-16s^2 used in the covariance, fidelity and finite-moment arguments
+U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS	DEF-ARCHITECTURE	REQUIRES	The unchanged autonomous native selector and origin-zero Thue-Morse counter are the declared architecture; the two admitted trace sheets and whole-sheet translation predicate are defined explicitly.
+U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS	DEF-KERNEL-GENERATORS	REQUIRES	The exact b,d,e maps are the unchanged kernel generators. Their actual selected word and translation are proved directly, without using the finite census as a theorem premise.
+U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS	TT-NATIVE-FOUR-WORD-LAW	REQUIRES	The canonical legal clock language and all-prefix factor frequencies are used at their L1 arithmetic scope; the needed recurrences and dyadic boundary corrections are also given explicitly.
+RELATIVE-CONTACT-INTEGRAL-LAW	J-UNIT	REQUIRES	the integral unit J=1+j^2 makes the exact half-difference admission necessary as well as sufficient
+RELATIVE-CONTACT-FOUR-SLOT-MINIMUM	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	the supplied complete contact, inverse and exact sum, norm and residue accounts define the finite preparation problem
+RELATIVE-CONTACT-RETAINED-BANK-CAPACITY	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	complete residue-histogram conservation and positive trace-account congruence bound every changing auxiliary resource
+RELATIVE-CONTACT-RETAINED-BANK-CAPACITY	RELATIVE-CONTACT-FOUR-SLOT-MINIMUM	REQUIRES	the signed and positive one-shot witnesses give disjoint-copy attainment and the stated positive upper bound
+RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	each complete contact fixes its marked residues while every fixed slot permutation has an input-independent action
+RELATIVE-CONTACT-COMMON-APPARATUS-OPEN	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The common fixed word uses the complete admitted and refused contact branches, exact inverse and conservation identities on the declared carrier
+RELATIVE-CONTACT-COMMON-APPARATUS-OPEN	RELATIVE-CONTACT-FOUR-SLOT-MINIMUM	BOUNDED_BY	Known-input four-slot preparation minima retain their own contract; this different 56-slot prepared-input witness asserts no new minimum and does not reinterpret those minima
+RELATIVE-CONTACT-COMMON-APPARATUS-OPEN	RELATIVE-CONTACT-RETAINED-BANK-CAPACITY	BOUNDED_BY	Funded forward reuse retains records and explicitly keeps spent sources and four used banks; it does not restore every resource while retaining the output
+RELATIVE-CONTACT-COMMON-APPARATUS-OPEN	RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY	BOUNDED_BY	One fixed contact/permutation word acts on all 100 preparations; its five swaps exchange equal residues, so the declared common residue vector is preserved
+RELATIVE-CONTACT-RHYTHM-CLASSIFICATION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	the complete admitted/refused contact, exact inverse and conserved positive trace account define the fixed three-slot dynamics
+RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS	RELATIVE-CONTACT-RHYTHM-CLASSIFICATION	REQUIRES	first-return descent and complete primitive types identify maximal depth and the corresponding least periods
+RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE	RELATIVE-CONTACT-RHYTHM-CLASSIFICATION	REQUIRES	the least-period lift and primitive-cycle classification determine deepest-phase counts and hidden fivefold spacing
+RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	the marked cyclotomic carrier and positive exact half-trace account supply the norm and sum identities used in the collision bound
+RELATIVE-CONTACT-POSITIONAL-BANK-COPY	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The complete parity-guarded contact, global inverse and exact Hermitian, trace, sum and labelled-residue invariants support the local copying identities
+RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	Global contact bijectivity and guard-preserving rho equivariance imply the four-place literal-copy contradiction
+RELATIVE-CONTACT-FINITE-WORKBANK-REUSE	RELATIVE-CONTACT-POSITIONAL-BANK-COPY	REQUIRES	Each actual work record is copied to a fresh archive while the complete source bank is restored before uncomputing the work core
+RELATIVE-CONTACT-FINITE-WORKBANK-REUSE	RELATIVE-CONTACT-COMMON-APPARATUS-OPEN	REQUIRES	The canonical 535-contact read word supplies the proved complete ten-step 31-slot input and output identity on the ten-input family
+RELATIVE-CONTACT-FINITE-WORKBANK-REUSE	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The complete inverse and conservation laws apply to every contact in the fixed mixed word and to its actual occupied checkpoints
+RELATIVE-CONTACT-FINITE-WORKBANK-REUSE	RELATIVE-CONTACT-RETAINED-BANK-CAPACITY	BOUNDED_BY	Work-bank restoration retains records only by using separately funded fresh archives; no complete resource reset with retained output or unlimited finite-stock reuse is inferred
+RELATIVE-CONTACT-FINITE-WORKBANK-REUSE	RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY	BOUNDED_BY	The fixed contact and slot-permutation schedule has no input-dependent address choice and its reloads exchange equal corresponding residues on the stated prepared family
+U-FIRST-TICK-AFFINE-TRACE-TRANSFER	DEF-AUTONOMOUS-STATE	REQUIRES	The unchanged native origin-zero update, declared generators and selector determine the actual first receiver and the closed current-trace maps.
+J-MARKED-CARRY-MIRROR	J-UNIT	REQUIRES	The exact cyclotomic unit J and its inverse define the quotient multipliers and integral carry identities.
+J-MARKED-CARRY-MIRROR	U-FIRST-TICK-AFFINE-TRACE-TRANSFER	REQUIRES	The first receiver supplies b through its fixed affine transfer, and the same native first-step table supplies the second-device character after the declared live write.
+J-FIXED-INPUT-CARRY-PRECISION	J-UNIT	REQUIRES	The exact J and J-inverse expansions at lambda determine the first two carry coefficients in the specified integer digit sections.
+U-CARRY-MIRROR-FINITE-CIRCUIT	U-FIRST-TICK-AFFINE-TRACE-TRANSFER	REQUIRES	The common-ready primary native step supplies the actual low digit from its current receiver on the complete admitted 500-input family.
+U-CARRY-MIRROR-FINITE-CIRCUIT	J-MARKED-CARRY-MIRROR	REQUIRES	The reversible register circuit and separately initialized second native device specify the complete mathematical endpoints compared with the actual compiled word.
+RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The total contact, parity guard, inverse and complete arithmetic invariants define every primitive of the fixed compiler
+RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER	J-UNIT	REQUIRES	The integral inverse of J makes all four common singleton-marker references elements of O
+RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER	RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION	BOUNDED_BY	The finite five-height interface does not extend to a five-periodic clock on the entire affine integer family
+RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER	RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY	BOUNDED_BY	The designated clock seed supplies its required residues and every fixed contact preserves the full labelled residue vector
+RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS	RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER	REQUIRES	The common height compiler reaches the exact prepared clock and its inverse restores the actual translator state after the read core returns
+RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS	RELATIVE-CONTACT-FINITE-WORKBANK-REUSE	REQUIRES	The registered write-copy-uncompute cycle restores the complete read core while copying its two actual records to fresh retained archives
+RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	Every occupied forward and inverse checkpoint obeys the same total contact law and complete invariants
+RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS	RELATIVE-CONTACT-RETAINED-BANK-CAPACITY	BOUNDED_BY	Restoring the reusable core requires separately prepared fresh archives and does not regenerate retained occupied records
+RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS	RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY	BOUNDED_BY	The entire schedule is input independent and every reload swaps corresponding equal-residue inputs
+RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The exact parity admission rule and positive definite arithmetic account imply finite dyadic affine branches and constant bounded outputs
+RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The stated proof uses the declared complete integral contact and accounts
+RECIPROCAL-J-COMMON-PAYER-BOUND	RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT	REQUIRES	The stated construction uses this exact accepted prerequisite at L1
+RECIPROCAL-J-RHO-WORD-OBSTRUCTION	RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT	REQUIRES	The stated construction uses this exact accepted prerequisite at L1
+RECIPROCAL-J-RHO-WORD-OBSTRUCTION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The stated proof uses the declared complete integral contact and accounts
+RECIPROCAL-J-FINITE-STOCK-LADDER	RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT	REQUIRES	The stated construction uses this exact accepted prerequisite at L1
+HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The stated proof uses the declared complete integral contact and accounts
+PLENUM-ALIGNED-ESCAPE-CRITERION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The stated proof uses the declared complete integral contact and accounts
+PLENUM-FULL-CHAIN-FINITE-CERTIFICATE	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The stated proof uses the declared complete integral contact and accounts
+PLENUM-PREPARED-PERMANENT-RECORD	PLENUM-ALIGNED-ESCAPE-CRITERION	REQUIRES	The exact aligned escape implication extends the accepted finite configuration to all future boundaries
+PLENUM-PREPARED-PERMANENT-RECORD	PLENUM-FULL-CHAIN-FINITE-CERTIFICATE	REQUIRES	The specific C consequence depends on the complete computed finite histories and all-intermediate closure premises
+RECIPROCAL-J-SIGN-REMOTE-HOLD	RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT	REQUIRES	The stated construction uses this exact accepted prerequisite at L1
+PLENUM-PREPARED-PERMANENT-RECORD	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	The supplied L1 record does not provide the target-independent complete physical apparatus, active event mechanism or occurrence law owned by this separate obligation
+RECIPROCAL-J-SIGN-REMOTE-HOLD	QDD-INSTRUMENT-APPARATUS	BOUNDED_BY	The supplied L1 record does not provide the target-independent complete physical apparatus, active event mechanism or occurrence law owned by this separate obligation
+COMPLETE-STATE-OBSERVATION-CONTRACT	CYCLOTOMIC-CLASS-NUMBER-ONE	REQUIRES	Optional primitive integral section only; the field chart, generic conjugacy and fixed-reference proof are independent of this arithmetic premise.
+COMPLETE-STATE-OBSERVATION-CONTRACT	J-HARMONIC-SEAM	REQUIRES	Optional primitive integral section only; the field chart, generic conjugacy and fixed-reference proof are independent of this arithmetic premise.
+COMPLETE-STATE-OBSERVATION-CONTRACT	J-UNIT-STRIP-NORMAL-FORM	REQUIRES	Optional primitive integral section only; the field chart, generic conjugacy and fixed-reference proof are independent of this arithmetic premise.
+H3-FINITE-REFERENCED-RECORD	COMPLETE-STATE-OBSERVATION-CONTRACT	REQUIRES	Field-chart reconstruction, exact complete-state conjugacy and fixed-reference projector identities used by the finite audit; no primitive integral section implementation is required.
+METRO-ENC4-TRANSLATED-BOX	DEF-ARCHITECTURE	REQUIRES	The typed U_RF finite digit-word carrier and declared pointwise L5 stream semantics.
+METRO-ENC4-TRANSLATED-BOX	METRO-COMMON-BLOCKING	REQUIRES	The already proved pointwise stream transport for common Pre_blk blocking and initialized MSD augmentation; the other four arrow transports are proved directly here, without relying on their C-grade censuses.
+METRO-ENC4-NORMALIZATION	METRO-ENC4-TRANSLATED-BOX	REQUIRES	The exact common ENC4 decision, total tagged result and uniform effective modulus provide the mathematical source of this adopted L5-to-L6 dictionary.
+METRO-ENC4-NORMALIZATION	DEF-ACTION-LAYERS	REQUIRES	The complete raw L5 stream and dimensionless tagged L6 endpoint retain their distinct protocol types.
+METRO-ADMISSIBILITY-DIM	METRO-ENC4-TRANSLATED-BOX	BOUNDED_BY	The exact common ENC4 theorem delimits the discharged subdomain C_ENC4; the open obligation retains only C_dim minus that subdomain and keeps the full C_dim for R1/R6 ownership.
+QUADRATIC-L5-SOURCE-SYMMETRY	DEF-QUADRATIC-MEMORY-L5	REQUIRES	The registered carrier, Gram reading and target specify the transition equation.
+QUADRATIC-L5-SOURCE-SYMMETRY	QUADRATIC-L5-INITIALIZED-CAPACITY	REQUIRES	The scalar-equivariant lift attains the established minimum reachable cardinality.
+QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT	DEF-QUADRATIC-MEMORY-L5	REQUIRES	The registered Gram reading and target specify agreement on the ready layer.
+QUADRATIC-L5-NATIVE-WORD-COUNT	DEF-QUADRATIC-MEMORY-L5	REQUIRES	The registered Gram reading and target specify the ready-slice equation.
+QUADRATIC-L5-NATIVE-WORD-COUNT	DEF-RESIDUAL-CONTACT-ARCHITECTURE	REQUIRES	The native alphabet and registered C specify the fixed words and full radical slices.
+QUADRATIC-L5-NATIVE-WORD-COUNT	KERNEL-WEDGE-AFFINITY	REQUIRES	The single-cell kernel generators supply their exact affine maps.
+QUADRATIC-L5-NATIVE-WORD-COUNT	KERNEL-WEDGE-COUPLING	REQUIRES	The registered two-cell couplings supply the exact maps P and Q.
+QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-SOURCE-SYMMETRY	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+QUADRATIC-MEMORY-NATIVE-CONTACT	QUADRATIC-L5-NATIVE-WORD-COUNT	BOUNDED_BY	abstract reader/capacity and subclass obstructions leave native admission and full occupied continuation open
+RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The admitted named contact supplies the exact linear map in the declared slot carrier.
+RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The total parity-guarded pair law supplies admission, integrality, reversal and fifth powers.
+C-H3-P7-QUINTIC-MATERIAL-READER-N	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The shared native law and exact accounts in its subsection specify the H3 step and conserved quantities used by the finite experiment.
+RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The admitted pair formula gives every parity-block numerator in the literal slot basis.
+RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT	RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION	REQUIRES	The parity-frame leading residue characterizes a bad transfer and supplies the rank-one top residue of the tail ending in its only half block.
+RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX	RELATIVE-CONTACT-INTEGRAL-LAW	REQUIRES	The integral guard fixes each branch action and the parity class of each compatible input.
+U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON	U-NATIVE-CHART-AND-QDD-READBACK	REQUIRES	the indexed native dynamics reach the stated full affine sheet at each synchronized counter
+U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON	DEF-KERNEL-GENERATORS	REQUIRES	the exact native generator formulas give the signed identity and signed simultaneous mirror swap on within-sheet differences
+U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON	DEF-ARCHITECTURE	REQUIRES	the native selector and origin-zero Thue-Morse counter fix branch choices and force the first swap
+J-INERT-NORM-ORDER	J-UNIT	REQUIRES	The cyclotomic unit and its norm specify the reduction.
+J-INERT-NORM-ORDER	J-RESIDUE-PERIOD	REQUIRES	The residue-period identity relates the Fibonacci period to the order of the reduced unit.
+J-INERT-NORM-ORDER	J-BINARY-NORM-INDEX	REQUIRES	The binary norm-one endpoint fixes the characteristic-two case.
+H3-SIGNED-CURRENT-PHASE-READ	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The shared native law and exact accounts in its subsection specify the H3 matching and collision law used in the proof.
+H3-SIGNED-CURRENT-PHASE-CONTROLS	H3-SIGNED-CURRENT-PHASE-READ	REQUIRES	The fifteen preparations, native cuts and signed-current and marked-phase reads fixed for the theorem are the baseline for the deletion and reversal controls.
+PHOTON-FOUR-SITE-VACUUM-SPECTRA	PHOTON-WINDOW-COORDINATES	REQUIRES	Half the exact five-vector fixes the microscopic plaquette weight with normalized Haar sums.
+PHOTON-FOUR-SITE-VACUUM-SPECTRA	DEF-ACTION-LAYERS	REQUIRES	The spectral support and the two normalized transfer observables are restricted to L4.
+H3-REFERENCE-CIRCULATION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the complete C then B dynamics, matching bit and accounts on the supplied torus.
+H3-RECIPROCAL-AXIS-PHASE-CONTROL	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Use the same guarded law and accounts in part 1 on the supplied square torus.
+H3-RECIPROCAL-AXIS-PHASE-CONTROL	H3-REFERENCE-CIRCULATION	REQUIRES	Use the two-matching identity with a constant offset and the signed phase sum, with a separate guard proof on the square.
+H3-C-CONTACT-CURRENT-QUANTIZATION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Only the C matching, its admission rule and the exact accounts in part 1 enter the head gain.
+H3-ONE-SEED-MEETING	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The matching and ordered guards of the native H3 law in part 1 determine the two free rails and the first collision.
+H3-ONE-SEED-TRANSVERSE	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The finite histories use the native step, inverse and complete accounts of part 1 on each specified board.
+H3-ONE-SEED-METRIC-AMBIGUITY	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Only the arithmetic, matching, guards and conserved Hermitian account in part 1 enter the confinement and graph argument.
+H3-BALANCED-PAIR-PROJECTION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the parity test, ordered site update and accounts for the two diagonal inputs.

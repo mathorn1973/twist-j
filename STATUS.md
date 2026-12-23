@@ -2,18 +2,18 @@
 
 ```text
 STATE:          ACTIVE
-CANON:          Public Canon v72
+CANON:          Public Canon v122
 AUTHORITY:      mathorn1973/twist-j main
 CUTOVER:        2026-08-21
-TAG:            canon-v72
-CONTENT_COMMIT: aac8a3a4aff027beb2b08edbde1ae8e59224914c
-CANON_SHA256:   39ca6e5c49d3ec2b78464045312af75618c4601f87dfa178dfd689d8a4942c70
-CANON_BYTES:    374406
+TAG:            canon-v122
+CONTENT_COMMIT: 64a08203836e8f81d76befd5fa0781ce027f15bd
+CANON_SHA256:   77c920b667ed99210766ece2883de8a7e756f893628afae4ef501343f4999e2c
+CANON_BYTES:    1691033
 ```
 
-Public Canon v72 is the normative public ledger of TWIST-J. Authority begins
+Public Canon v122 is the normative public ledger of TWIST-J. Authority begins
 only when this activation form is merged into public `main` and the merge
-commit is published under the tag `canon-v72`; the same form on any other
+commit is published under the tag `canon-v122`; the same form on any other
 branch is an activation candidate, not an activation.
 
 ## Independent archival
@@ -27,11 +27,11 @@ Archived 2026-07-30 from `https://github.com/mathorn1973/twist-j`. The
 identifiers below are SWHIDs, intrinsic content-addressed identifiers
 standardised as ISO/IEC 18670, and each pins bytes rather than a location:
 
-- the content of `canon/CANON.md` at Public Canon v27 —
+- the content of `canon/CANON.md` at Public Canon v27 â€”
   `swh:1:cnt:99fbf396ad353267c1dae996e47c5562399cf29a`
-- the revision named as the content commit of Public Canon v27 —
+- the revision named as the content commit of Public Canon v27 â€”
   `swh:1:rev:116b62edf505914d96fcd65318d97f3675c53f85`
-- the snapshot of the origin at the archiving visit —
+- the snapshot of the origin at the archiving visit â€”
   `swh:1:snp:735c0fe3dbf7f8fbe3f8559411a5309d1305e9d3`
 
 Software Heritage independently reports the archived `canon/CANON.md` as

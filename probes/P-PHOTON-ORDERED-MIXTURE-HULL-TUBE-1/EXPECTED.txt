@@ -1,0 +1,5 @@
+Gaussian boundary: theta sextic, ordered norm and Sylvester determinants, theta identity and negative exceptional root pass.
+Native five-state Fourier transform multiplies the homogeneous sextic by exactly 125.
+All 78125 physical spin configurations after the common-shift quotient reproduce both n=2 ratios.
+Positive mixtures for the 23 stack: excluded at n=1,2,3; two finite stiffnesses suffice at every n>=4.
+Exact n=1..16 trace signs and the uniform positive-spectrum remainder bound agree.
