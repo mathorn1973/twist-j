@@ -1,16 +1,19 @@
-# Diameter-two obstruction certified for both original sources
+# Conditional diameter-two obstruction for both original sources
 
 **NON-CANONICAL. L1. Conditional finite certificate; external acceptance pending.**
 A. M. Thorn. 2026-10-26. Apache-2.0.
 Reservation: [#1790](https://github.com/mathorn1973/twist-j/issues/1790).
 
-Status: CERTIFIED_OBSTRUCTION
+Status: CERTIFIED_OBSTRUCTION (the preregistered disposition, not a claim
+status; 31 of the 66 cases are certified and 35 are INCONCLUSIVE)
 
 The first publicly pinned execution completed all 66 declared comparisons
 with exit zero, empty stderr and integrity PASS. **Both original source
 settings are CERTIFIED_OBSTRUCTION.** Of the fixed cases, 31 pass the
 strict sufficient threshold and 35 are INCONCLUSIVE. Every case remains
 in the unchanged [EXPECTED.txt](EXPECTED.txt); none was hidden or replaced.
+Fired falsifiers: none. No integrity check failed, and an INCONCLUSIVE case
+is a failed sufficient bound, not a refutation.
 
 ## Complete disposition table
 
@@ -30,7 +33,12 @@ Its dual-vector propagation radius is at most 11+2+4=17; the full declared
 family was nevertheless executed through its maximum radius 25.
 
 The original m=0,a=0 cases remain INCONCLUSIVE and reproduce both exact
-witness norms and the full R10 from PR1789. The present success does not
+witness norms and the full R10 from PR1789. PR1772, PR1777 and PR1789
+were unmerged when this was written. PR1772 nominated the energy
+Q=E0 f(U_rec) with f(exp(-i theta))=theta for 0<=theta<2pi. PROOF.md restates the
+energy function, the source formula, the projection and the dual estimate. It
+takes the step U_rec and the source from PR1777, and the complete
+memory/reference and sum-domain argument from the pinned proof in PR1789. This energy is a declared choice, not derived. The present success does not
 revise either predecessor outcome. All m=0 cases are also inconclusive in
 this larger family; the positive compressed witness update is essential
 to the particular passing certificates reported here.
@@ -38,7 +46,8 @@ to the particular passing certificates reported here.
 ## Earned physical conclusion
 
 For each original sign sigma separately, the printed X,N,B and sharp_R
-values give nonnegative P=B*sharp_R and strictly positive N,X,d,e, where
+values of every certified case give nonnegative P=B*sharp_R and strictly
+positive N,X,d,e, where
 
     t=1/1800,
     d=X²-P-t²N,
@@ -119,4 +128,5 @@ Two other same-session agents checked the complete proof, final program
 and preregistration before pinning. These checks are disclosed authoring
 checks, not independent external scientific acceptance. All 14 proof
 obligations remain available for external review. Only this probe directory
-changes; Public Canon v105 remains the sole authority.
+changes. Public Canon v105 was the authority at the pin; STATUS.md names the
+current one.
