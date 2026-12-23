@@ -14,4 +14,4 @@ The two exterior transverse links of a one-row face become one per face in the t
 
 Both independent Linux runs reproduced the 354-byte output. They checked native incidence for every label on a 2×3 rectangle, the exact radical eigenpair, 24 path lengths, two four-time partition traces and the signed-row involution. On the 2×2×4 cylinder all 37,293 candidate component-deletion inequalities and 167 distinct projected activity bounds passed. No frozen falsifier fired. The spectral inequality is uniform by the written proof; the finite cases audit its premises. [Run and output hashes](RUN.md)
 
-This is a candidate theorem for two spatial rows under review. The higher-width, full cubic, even-sector and PHOTON-MASSLESS-PHASE questions retain their distinct scopes. The unmodified public Canon v119 remains authoritative.
+This is a candidate theorem for two spatial rows under review. The higher-width, full cubic, even-sector and PHOTON-MASSLESS-PHASE questions retain their distinct scopes. The probe was pinned against Public Canon v119 and changes no Canon content or status.
