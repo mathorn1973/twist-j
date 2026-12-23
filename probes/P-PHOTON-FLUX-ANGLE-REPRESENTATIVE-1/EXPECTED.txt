@@ -1,0 +1,5 @@
+G01 Native representatives, edge-centered reflections and 21-face charged witnesses PASS
+G02 Native thin charge probability 133738/46948499 and ordinary coefficients 1298528/9933479 56585/29800437
+G03 Two true harmonics change by the common factor 46814761/46948499 while five values and slopes agree
+G04 Larger thin carrier: five separate native paths, nonzero third harmonic, strict ratio change PASS
+G05 Two complete five-sheet block boundary sums and primary zero-mode subtraction PASS
