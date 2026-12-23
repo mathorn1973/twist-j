@@ -85,7 +85,7 @@ analytical candidates.
 
 ## Absolute scale and physical boundary
 
-The complete absolute probability has not been evaluated. The inherited
+This probe does not evaluate the complete absolute probability. The inherited
 reference bound and the analytical profile imply `P_win(p)>1/10^28`
 throughout the frozen domain. This is a conservative guaranteed lower
 bound, not an estimate of the actual rate. The values near `0.79` in the
