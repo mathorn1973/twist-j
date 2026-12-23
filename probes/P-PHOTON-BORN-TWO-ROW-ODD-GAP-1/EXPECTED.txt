@@ -1,0 +1,5 @@
+G1 native link incidence and both kinds of open boundary: 2x1 and 2x3 rectangles
+G2 three-mask leaf norm, exact Perron eigenpair, 24 path lengths
+G3 2x1 spatial by time 4: exact trace, 167 deletions, 13 projections
+G3 2x2 spatial by time 4: exact trace, 37293 deletions, 167 projections
+G4 whole-row sign pairing exhaustive on the four-time 2x1 cylinder
