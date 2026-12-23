@@ -1,8 +1,58 @@
-# TWIST-J Public Canon v94
+# TWIST-J Public Canon v122
 
-**Release identity.** Public Canon v94. Normative authority and activation
+**Release identity.** Public Canon v122. Normative authority and activation
 state are declared exclusively by [STATUS.md](../STATUS.md). An identical
 tree on any other ref is a release candidate, not a second authority.
+
+**Specified constructions and readings.** An existence theorem states that
+the explicitly defined carrier, source, evolution and reading have the
+claimed properties. The supplied definitions are part of its premises.
+Such a theorem does not require the reading to be the only possible decoder,
+to be forced by J alone, or to be derived from the original map U. A claim
+about one stated model is assessed on that model and its complete proof.
+Relations between distinct models, and identifications with measured physical
+quantities, are separate claims when they are made.
+
+**Reciprocal funding and prepared records.** The conservative two-slot
+contact and the reciprocal four-slot funded contact have different guards
+and invariant constraints. Exact theorems state the latter's full account,
+sharp scoped payer cost, finite-stock limitation and clock-qualified remote
+hold. In a separately specified infinite plenum, a complete finite
+certificate plus an aligned escape proof transfers a persistent pointer
+distinction into a permanently fixed receiver value. That specific result
+retains C status and the phase family 2^18 h+1; it supplies no later active
+reader, physical occurrence law or full native-U realization.
+
+**Conservative known-input preparation.** The declared integral relative
+contact has sharp initial auxiliary trace accounts 12 for the signed target
+and 27 for the positive target, with exactly four auxiliary slots on a
+complete 26-slot carrier. The account is conserved while the ready bank
+changes. Retained-output renewal and common-program residue constraints
+remain explicit. A complete common finite apparatus now processes two
+independently chosen prepared inputs and retains both records on one carrier.
+The same contact also has an exact three-slot rhythm classification. These
+are L1 constructions; their supplied operations and finite resources remain
+part of the claims.
+
+**Restored workspace and retained history.** For every specified finite k,
+one fixed contact/SWAP program now restores the same complete source, clock,
+controls and two working banks after each prepared input. It retains the
+history in 2k separately funded archive banks on 26+25k slots, at conserved
+account 68+74k. This restores workspace, not occupied retained archives.
+A separate native F5 construction transfers the actual first receiver to
+a marked carry circuit. Its exact integral pairing and restricted carry
+reader are proved, and its 62-register compiled realization is finitely
+audited. These carriers have no identified physical interface.
+
+**Residual step with in-machine records.** RESIDUAL-STEP-RECORD [T]
+joins the exact residual readout step and its two one-shot records on one
+complete carrier, under the declared extended architecture and a single
+initial preparation. Its contact and finite-word realization remain
+separate conditional L1 theorems.
+
+**The realization is established by a finite word construction in the
+declared extended alphabet. The complete expansion has not been executed,
+and no physical realization of these primitives is asserted.**
 
 **What TWIST-J is.** TWIST-J tests one risky hypothesis: physical
 reality is a closed, exact, deterministic integer system; continuum,
@@ -10,7 +60,7 @@ geometry, probability, and fields are readings of it. TWIST-J posits
 J = 1 + zeta_5^2 as a primitive axiom. No theorem within TWIST-J is
 presented as deriving or justifying it. Where a well-typed comparison family
 exists, uniform and p = 5-specific content are distinguished for attribution
-only. Public Canon v94 also declares the discrete architecture used to read
+only. Public Canon v109 also declares the discrete architecture used to read
 that axiom. Those architectural definitions
 are inventoried below and are not claimed to be uniquely derived from
 J. The native architecture introduces no fitted dimensionless parameter.
@@ -23,7 +73,7 @@ calibration anchor remains the electron mass m_e.
 algebraic generator is J = 1 + zeta_5^2. The public model has no
 external boundary and no external clock: after the architecture below
 is declared, one state determines its successor by one map U. J is the
-seed of the two algebraic projections. Public Canon v94 does not claim
+seed of the two algebraic projections. Public Canon v109 does not claim
 that the checkpoint space, the five kernel generators, the selector,
 or the decoder interface are uniquely forced by J or M_J.
 
@@ -128,7 +178,7 @@ calibration anchor      m_e only
 This is a definition boundary, not an omitted reduction theorem. Every
 downstream statement is conditional on the declared architecture.
 Restoring a stronger compression slogan requires a public theorem
-deriving the architecture from J; Public Canon v94 contains no such
+deriving the architecture from J; Public Canon v104 contains no such
 theorem.
 
 ---
@@ -1084,6 +1134,39 @@ or conclusion.
 a nonconstant initial record recoverable on one merged fibre; a failed
 specified merger or memory lower-bound witness; or an incorrect
 three/five-label bound, fibre multiplicity, or 6500 maximum.
+
+### U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON [T]
+
+**Statement.** Use the unchanged origin-zero native \(U\) over \(\mathbb F_5\), with \(\theta_n=\operatorname{popcount}(n)\bmod 2\). At each known common counter \(n\ge3\), let \(X_n\) be the full reachable sheet of trace \(4-3\theta_{n-1}\), where \(\tau(a,b,c,d,q,r)=a+b+c+d+q+r\) is the trace. Write \(H=\ker\tau\) and \(S(a,b,c,d,q,r)=(c,d,a,b,q,r)\). A fixed supplied linear map \(R:\mathbb F_5^6\to\mathbb F_5^m\) is read at the starting checkpoint and at every subsequent native tick, with no feedback. Two checkpoints \(x,y\in X_n\) have identical ordered future readings exactly when \(x-y\in H\cap\ker R\cap\ker(RS)\). The first three readings determine this equivalence. Two transitions are necessary in the worst case on each trace.
+
+**Proof.** On \(X_n\), the native selector is \((4-3\theta_{n-1}+2\theta_n)\bmod5\), constant on the sheet. For the bit pairs \(00,01,10,11\) its respective indices are \(4,1,1,3\). On differences, branches 4 and 3 act as \(-I\); branch 1 acts as \(-S\). The indexed trajectory stays on the corresponding reachable sheet at each later counter. After \(j\) transitions the difference is \((-1)^j S^{s_j}(x-y)\), with \(s_j\) the number of clock-bit changes across those transitions. Since \(S^2=I\), every reading difference is a signed copy of either \(R(x-y)\) or \(RS(x-y)\). The first is tested at the start. At an odd counter \(2i+1\), \(\theta_{2i+1}=1-\theta_{2i}\), so among the transitions at \(n,n+1\) at least one uses branch 1. The first such transition tests the other difference.
+
+For sharpness let \(R(x)=a\) and compare \((0,0,0,0,0,z)\) with \((0,0,1,0,0,z-1)\) on each of \((n,z)=(6,4),(8,1)\). The branch pairs are \((4,1),(3,1)\), respectively. The two histories in either case begin \((0,2,2)\) and \((0,2,3)\).
+
+**Equality partitions.** Let \(W=\operatorname{row}(R|_H)\). The initial equality classes are cosets of \(W^\perp\) translated into \(X_n\). Every subspace of \(H^*\) occurs by extending its basis to ambient covectors. Since \(2\) is invertible, \(H\) splits into the \(+1\) and \(-1\) eigenspaces of \(S\), of dimensions \(3\) and \(2\). Indeed, \(a=c,b=d\) gives the single trace constraint \(2a+2b+q+r=0\) in the positive space, and the negative space has \(c=-a,d=-b,q=r=0\). Denote the two projections of \(W\) in the dual splitting by \(P,Q\), with dimensions \(a',b'\), and let \(k=\dim W\). The final row space is \(W+S^*W=P\oplus Q\), by taking half-sums and half-differences. Each resulting class has size \(5^{5-a'-b'}\).
+
+For specified \(k,a',b'\), write \(c'=a'+b'-k\). The projections onto \(P\) and \(Q\) are surjective, so the pure intersections \(W\cap P,W\cap Q\) have codimension \(c'\) in the respective projections. Quotient by these intersections. The resulting subspace is the graph of an isomorphism between the two \(c'\)-dimensional quotients. Conversely such an isomorphism determines \(W\) by inverse image. The exact count is
+\[
+{3\brack a'}_5{2\brack b'}_5{a'\brack c'}_5{b'\brack c'}_5
+\prod_{i=0}^{c'-1}(5^{c'}-5^i)
+\]
+for \(0\le c'\le\min(a',b')\) and zero otherwise. Here \({d\brack j}_5=\prod_{i=0}^{j-1}(5^d-5^i)/(5^j-5^i)\); empty products equal one. The total is the sum over all admissible projection dimensions, the stable column restricts to \(a'+b'=k\), and the full separation column requires \(a'+b'=5\).
+
+| Initial rank | Instantaneous partitions | Stable initially | Eventually separate every checkpoint |
+| ---: | ---: | ---: | ---: |
+| 0 | 1 | 1 | 0 |
+| 1 | 781 | 37 | 0 |
+| 2 | 20306 | 218 | 0 |
+| 3 | 20306 | 218 | 14880 |
+| 4 | 781 | 37 | 744 |
+| 5 | 1 | 1 | 1 |
+| Total | 42176 | 512 | 15625 |
+
+Every split space occurs as a limit and is already stable when supplied as \(W\). Thus there are 512 distinct limits per sheet, and 41664 instantaneous partitions strictly refine. For a three-coordinate reader, the final row span is generated by the coordinate indices selected initially and their images under \(S\). A set of observed indices has full rank on \(H\) exactly when it contains at least five distinct indices, since the total trace is the only ambient coordinate relation. A triple covers five indices exactly when it chooses one from each swap pair \(\{a,c\},\{b,d\}\) and one fixed index from \(\{q,r\}\). This gives eight complete triples of the twenty.
+
+The reader and the common counter are supplied. The result is a statement on one synchronized sheet at a time. Unknown counters, off-phase preparations, nonlinear or adaptive readers and the local physical construction and cost of a reader are outside the contract. The two off-phase control pairs in the probe first separate after three transitions.
+
+[Proof and native audit](../probes/P-U-OBSERVATION-HORIZON-1/RESULT.md)
 
 ### 2. U-NATIVE-INVARIANT-AND-NOWRITE [T]
 
@@ -5254,6 +5337,235 @@ three, all good-ready inverses there, every exceptional conflicting pair,
 and all selected-ready sources at every `n=0,...,64`, including zero.
 The written proof supplies the universal n and archive statements.
 
+### U-NATIVE-RAW-RESIDUE-READOUT [T]
+
+Use the unchanged native U, common origin zero and the prescribed driver
+`theta_n=popcount(n) mod 2`. The source is every four-piston input
+`P=(p1,p4,p1p,p4p) in F5^4`; the receiver is only `C=(q,r)`. Prepare
+`(0;P,0,1)` for every P and put `kappa(P)=p1+p4+p1p+p4p` in F5.
+This preparation supplies the four original coordinates and a common
+receiver; it does not compute kappa before applying U. The reader receives
+only the actual counter and current receiver `(n,q_n,r_n)`.
+
+There is one fixed reader R with
+
+```text
+R(n,q_n,r_n)=PRESENT(kappa(P))  for every P and every n>=3.
+```
+
+**Proof.** The native closed quotient is `(z,q,r)`, where z is the sum
+of all six current checkpoint coordinates (the current piston sum plus
+q+r). The selector chooses `g_(z+2 theta_n mod 5)` from
+`(a,b,c,d,e)`, and its generator maps are
+
+| Generator | New `(z,q,r)` |
+| --- | --- |
+| a | `(z,q,r)` |
+| b | `(-z,-q,-r)` |
+| c | `(2-z,1-q,-r)` |
+| d | `(2-z,1-q,1-r)` |
+| e | `(3-z,2-q,1-r)` |
+
+Thus the complete receiver history depends on the original source only
+through kappa, as in U-NATIVE-APPARATUS-HISTORY-FACTOR. Applying the first
+three driver bits `011` to the common receiver `(0,1)` gives
+
+| kappa | First generator | C1 | C2 | C3 |
+| --- | --- | --- | --- | --- |
+| 0 | b | `(0,4)` | `(0,1)` | `(1,0)` |
+| 1 | c | `(1,4)` | `(0,1)` | `(2,0)` |
+| 2 | d | `(1,0)` | `(4,0)` | `(2,1)` |
+| 3 | e | `(2,0)` | `(3,0)` | `(3,1)` |
+| 4 | a | `(0,1)` | `(1,4)` | `(1,2)` |
+
+Every row represents all 125 sources with that sum. C1 already distinguishes
+all five sums, whereas C2 identifies sums zero and one. At tick three every
+row has z3=1 and the five receiver values are distinct. Subsequent common
+generators act bijectively on the receiver, so they remain distinct at each
+fixed later time. The following formula makes that time-dependent inverse
+one fixed function of its stated inputs.
+
+For nonnegative integers M define the finite integer sum
+
+```text
+S(M)=M-floor(M/2)+floor(M/4)-floor(M/8)+... .
+```
+
+For n>=3 put
+
+```text
+sigma_n=(-1)^(n-3),
+z_n=4+2 theta_(n-1) mod 5,
+N_n=S(floor((n-1)/2))-1,
+qhat=1+sigma_n*(q_n-z_n)+N_n mod 5,
+rhat=sigma_n*r_n-N_n mod 5.
+```
+
+Then `(qhat,rhat)=(q3,r3)` for every admitted source and every n>=3.
+Here is a direct all-time verification. At n=3, `sigma=1,z=1,N=0`,
+so the formula is the identity. For M>=1, the difference
+`S(M)-S(M-1)` is the alternating sum of ones indexed by the powers of two
+dividing M. It is one when `nu_2(M)` is even and zero when it is odd.
+Together with `theta_(2m)=theta_m`, `theta_(2m+1)=1-theta_m` and
+`theta_M=theta_(M-1)+1-nu_2(M) mod 2`, this gives
+
+```text
+delta_n=N_(n+1)-N_n=[theta_n=theta_(n-1)],
+delta_n=1 implies n is even.
+```
+
+For unequal consecutive bits the synchronized quotient step is b,
+`(z,q,r)->(-z,-q,-r)`. For equal bits it is d or e,
+`(z,q,r)->(z,2z-1-q,1-r)`. These formulas also prove the displayed z_n
+recursion from z3=1. When delta is zero, negating sigma and the quotient
+preserves both inverse expressions. When delta is one, sigma changes from
+-1 to 1, N increases by one, and substitution of the d/e formula again
+preserves both expressions. Induction proves the asserted inverse.
+
+Define the five-point table
+
+```text
+d3(1,0)=0, d3(2,0)=1, d3(2,1)=2, d3(3,1)=3, d3(1,2)=4.
+```
+
+Set `R(n,q,r)=BLANK` for n<3; for n>=3 return `PRESENT(d3(qhat,rhat))`
+when the restored pair is in the table, and BLANK otherwise. This defines
+the fixed reader on all `N_0 x F5^2` and proves the claim on its declared
+preparations. BLANK before tick three is a readiness convention, not an
+assertion that no source was present. In particular PRESENT(0) is a distinct
+output.
+
+For decoding at n>=3 the counter can be summarized by
+`T_n^read=(sigma_n,z_n,N_n mod 5)`, with at most `2*2*5=20` possible
+values. This is a sufficient summary, with no minimality claim. It does not
+itself define an autonomous clock: `T_4^read=T_6^read=(-1,4,0)`, but
+`T_5^read=(1,1,0)` and `T_7^read=(1,4,1)`. No deterministic successor
+function of this summary alone generates its actual sequence. The summary
+is defined here only from tick three onward; recognizing the initial
+readiness period must be supplied separately if n is replaced by it.
+
+For `x_P=p1+p4*j+p1p*j^2+p4p*j^3` in `Z[j]/5Z[j]`, evaluation at
+j=1 defines `rho(x_P)=kappa(P)` because Phi5(1)=5. Since `J=1+j^2`,
+rho(J)=2. Thus the defined payload satisfies
+
+```text
+2^n*payload(R(n,C_n(P)))=rho(J^n*x_P),  n>=3.
+```
+
+The restriction n>=3 is essential here because payload is undefined on
+BLANK. This time dressing of a recovered value selects no physical J law.
+
+The native counter already belongs to the full state, so the reader adds
+no native state register. The theorem establishes mathematical readback;
+it does not supply an in-machine implementation, material write, source
+clearing, reset, repeated input protocol or physical measurement. It makes
+no claim that the full unbounded counter is the least extra information
+needed beyond the current receiver.
+
+### U-NATIVE-RECEIVER-ONLY-RESIDUE-NOGO [T]
+
+Keep common origin zero, the prescribed native driver, all 625 sources
+P and the receiver `C=(q,r)`, but allow any common ready
+`C0=(q0,r0)` independent of P. Let `d:F5^2->Y` be one fixed function
+and `F:F5->Y` any proposed original-sum value. If for every P there is
+a finite N_P such that
+
+```text
+d(C_n(P))=F(kappa(P))  for every n>=N_P,
+```
+
+then F is constant. Thus even source-dependent finite waiting times and
+arbitrary nonlinear receiver tables cannot give a nonconstant permanent
+value of the original sum from the current receiver alone.
+
+**Proof.** Write `s=q3+r3` and
+`L_t={(q,r) in F5^2:q+r=t}`. The exact recurrent receiver support of
+each origin-zero trajectory after synchronization is
+
+```text
+C_s=L_s union L_(s+3) union L_(-s) union L_(2-s).
+```
+
+To justify recurrence, not merely controlled reachability, use the actual
+native-orbit support proved in
+`probes/P-U-NATIVE-MEMORY-EVENT-1/MEMORY-PROOF.md`, section 3, with its
+all-prefix clock proof. In the synchronized chart `(z,v,r)`, every point
+with `z in {1,4}`, `v in {v3,-v3}` and `r in F5` recurs with positive
+limiting frequency. The first two components of v are the two piston
+sums, so their total at tick three is `1-s`. Projection to the receiver
+therefore gives exactly the sums `+/-1 +/-(1-s)`. For each such sum, r
+takes every field value. This proves the displayed support and arbitrarily
+late returns to every point in it, including when `v3=0`.
+
+There are just three support types:
+
+| s | Recurrent values of q+r | Number of receiver states |
+| --- | --- | --- |
+| 0 or 2 | `{0,2,3}` | 15 |
+| 1 | `{1,4}` | 10 |
+| 3 or 4 | `{1,2,3,4}` | 20 |
+
+The third type intersects each of the other two. Put `w=q0+r0`.
+The first-three-tick quotient table, for initial z=0,1,2,3,4 respectively,
+gives receiver sums
+
+```text
+w+2, 2-w, 3-w, 4-w, -w.
+```
+
+The last four are distinct, so at least one is 3 or 4. Its recurrent
+support intersects that of every other original-sum class. If d is
+eventually equal to one value on a trajectory, arbitrarily late recurrence
+forces that value at every point of its support. An intersection therefore
+forces equality of the two assigned F values. The displayed common
+intersecting support forces equality across all five source sums, proving
+the theorem.
+
+For the ready `(0,1)`, the finite collision `C7(kappa=0)=C3(kappa=3)=(3,1)`
+already obstructs a fixed reader at those times; recurrence is what excludes
+every later waiting threshold. The theorem proves that extra information
+beyond the current receiver is necessary for nonconstant permanent readout.
+The preceding counter-dependent construction supplies sufficient information.
+It does not prove the necessity of the whole counter, and it does not exclude
+stored histories, extra observed coordinates, changed preparations, feedback
+or additional memory. The earlier five-message construction using receiver
+`(p4,p4p,q,r)` and a different preparation family retains its stated scope.
+
+### U-NATIVE-RAW-RESIDUE-PRESENCE-BOUNDARY [T]
+
+At fixed common origin zero and ready C0, the family of present raw inputs
+already contains every state `(0;P,C0)` with `P in F5^4`. No extra
+preparation with those same counter and receiver values can represent an
+absence distinguishable from all present inputs: it coincides with one
+of their complete initial states. Deterministic evolution then gives the
+same complete trajectory. This obstruction holds even with access to the
+full state or its whole history.
+
+There is a stronger receiver-interface bound after restricting the source
+family. By U-NATIVE-APPARATUS-HISTORY-FACTOR, equal kappa gives identical
+entire receiver histories at every common ready. There are at most five
+such histories, and only four at ready `(3,0)`. Common counter or driver
+inputs and any deterministic processor initialized independently of P do
+not separate identical histories. Consequently five distinguishable
+PRESENT payloads and a sixth ABSENT label cannot all be encoded by pistons
+alone with this same ready and origin, even using the entire receiver
+history.
+
+Removing just one piston input and designating it as absence is insufficient:
+the other 124 inputs with its kappa retain the same receiver history. A
+piston-only reserved absence must exclude every present input with the same
+observable history. In particular it must exclude its whole kappa fibre,
+leaving at most four present sum values; the exceptional ready can require
+further exclusions. Keeping all five present sums requires a preparation
+distinction outside this fixed source/ready/origin contract. Distinctness
+of a proposed larger preparation is necessary and must still be shown
+observable at its declared interface.
+
+The BLANK readiness value in U-NATIVE-RAW-RESIDUE-READOUT, a present zero
+payload, and physical absence are therefore three different notions. This
+bound does not identify an uncomputed reading with absence and does not
+claim an absence detector, invocation mechanism or physical write protocol.
+
 ### QDD-INCIDENCE-FIRST-HIT-CLASSIFICATION [T]
 
 Action layer: L1 exact finite words, combinatorial counts and conditional
@@ -5390,6 +5702,180 @@ wrong extremal address, same-map witness or QDD rational comparison;
 wrong cyclic word/pair count; an admitted nondegenerate Bernoulli mixture;
 or a wrong permutation or ordered-prefix count. A changed observation or
 physical apparatus class is outside scope. Integrity failures are STOP.
+
+### QDD-PAIR-INTERVENTION-LOCALIZATION [T]
+
+Model. The input is C^5 with basis e_0,...,e_4. The physical subsystem P
+contains five corresponding orthonormal levels and may contain more.
+An isometry V: C^5 -> P tensor E represents everything up to one cut,
+with E holding all stocks, all memory and a purification of everything
+discarded. One isometry W: P tensor E -> R tensor F represents everything
+after the cut. J: C^5 -> R is an isometry. The same V, W and J are used
+in every trial. Fix 0<c<1 and s with c^2+s^2=1, s nonzero, and put
+U=cI+isX on C^2, where X exchanges the two coordinates. For a pair
+{a,b} of logical levels let L_ab: C^2 -> C^5 include the ordered pair,
+Q_ab project P onto its two levels, and G_ab act as U on Q_ab P and as
+the identity on the rest of P and on E. The idle trial applies W after
+V. The trial for {a,b} inserts G_ab at the cut. Received channels are
+the partial traces over F on the complete output R, with all coherences,
+leakage levels and loss flags.
+
+Let S be a set of logical pairs. For each pair in S, suppose the idle
+channel on its input equals the isometric channel of J L_ab and the
+intervention channel equals the isometric channel of J L_ab U.
+
+1. If the graph S on the five levels is connected, then V = I_P tensor eta
+   for one unit vector eta in E, where I_P includes the logical levels.
+   The same holds for inputs entangled with a passive reference.
+2. If S is disconnected, the conclusion can fail with every hypothesis
+   holding exactly, even if arbitrary unitaries on each pair of S may be
+   applied repeatedly and all channels are known completely. In
+   particular four pair settings are necessary, and four suffice exactly
+   when they form a spanning tree.
+3. For the star S={{0,k}: k=1,...,4} with c=4/5, s=3/5: if the
+   normalized Choi state of each of the five received channels, idle on
+   C^5 and the four pair settings, is within half trace distance t of
+   its ideal and t <= 1/16000, then some unit eta satisfies
+
+   ```
+   || V - I_P tensor eta ||_op <= sqrt(14160 t) + 1 - sqrt(1 - 2360 t/3).
+   ```
+
+   The interventions G_0k are exact in this statement. An independently
+   bounded pulse error must first be propagated into t. If each matrix
+   unit on an n-dimensional input has output trace-norm error at most
+   epsilon_n, the normalized Choi expansion gives a sufficient half trace
+   distance bound n epsilon_n/2.
+4. Items 1 to 3 hold with the real rotation [[c,-s],[s,c]] in place of U.
+
+**Proof of 1.** A received channel that equals an isometric channel has
+a pure Choi state, so the Choi vector of the complete branch map is a
+product: W V L_ab = J L_ab tensor z_0 and W G_ab V L_ab = J L_ab U tensor
+z_ab for unit vectors z_0, z_ab in F. The idle vector may depend on the
+pair. If the idle hypothesis holds on C^5, all pairs share the same idle
+vector. Put V_ab = V L_ab. Since W is an isometry,
+
+```
+M = V_ab^* G_ab V_ab = (W V_ab)^* (W G_ab V_ab) = lambda U,
+lambda = <z_0, z_ab>.
+```
+
+The Hermitian part of G_ab is cI+(1-c)(I-Q_ab). Taking real traces,
+
+```
+2c + (1-c) || (I-Q_ab) V_ab ||_HS^2 = 2c Re lambda.
+```
+
+As 0<c<1 and |lambda| <= 1, the leakage term vanishes and lambda=1.
+Hence z_ab=z_0, and injectivity of W gives G_ab V_ab = V_ab U. Zero
+leakage puts V e_a and V e_b into span{e_a,e_b} tensor E. A connected
+graph on five vertices has a vertex v on two edges {v,a} and {v,b};
+the two spans meet in e_v tensor E, so V e_v = e_v tensor eta with eta
+a unit vector. If V e_x = e_x tensor eta and {x,y} is in S, the column
+of G_xy V_xy = V_xy U belonging to x reads
+
+```
+(c e_x + i s e_y) tensor eta = c V e_x + i s V e_y,
+```
+
+in either ordering of the pair because X is symmetric. As s is nonzero,
+V e_y = e_y tensor eta. Connectivity carries this to every level. A
+passive reference tensors every operator with an identity.
+
+**Proof of 2.** Let C(j) be the connected component of j and let f_C be
+orthonormal flags in E. Put V e_j = e_j tensor f_C(j), and let W send
+e_j tensor f_C(j) to J e_j tensor g for one unit g. Extend W to an isometry by choosing
+F large enough. Every unitary on a pair of S acts inside one component, so it
+preserves the range of V and acts there as V G, with G the corresponding
+logical unitary. Each received map is therefore J G tensor g exactly,
+for the idle trial and for every finite sequence of such unitaries. Two
+components give two orthogonal flags, so || V - I_P tensor eta ||_op is
+at least 1/sqrt(2) for every eta, by the triangle inequality between
+the two flags. Three or fewer edges on five vertices are disconnected.
+
+**Proof of 3.** Let f=<p,tau p> for the ideal Choi vector p and the
+received Choi state tau of a branch on an n-dimensional input. The
+difference |p><p|-tau is traceless Hermitian with trace norm at most
+2t, so its operator norm is at most t and f >= 1-t. Split the branch
+isometry A = C_z tensor z + C_perp, where z is the unit environment
+direction of the component of the vectorized A along p and C_perp is
+supported on the complement of z. The vectorized C_z has component
+sqrt(f) along p. Its transverse component is (I-|p><p|) tau p divided
+by sqrt(f), so its norm is at most t/sqrt(f). The vectorized C_perp has
+squared norm at most 1-f. Normalized vectorization divides the
+Hilbert-Schmidt norm by sqrt(n), and the parallel error multiplies the
+ideal isometry J_A, whose operator norm is one. Thus
+
+```
+|| C_z - J_A ||_op <= 1 - sqrt(f) + sqrt(n) t / sqrt(f),
+|| C_perp ||_op <= sqrt(n t).
+```
+
+For a pair k let lambda=<z_0,z_k> and h=1-Re lambda. Expanding
+M_k=(W V_k)^*(W G_k V_k) in aligned and perpendicular parts with n=5
+for idle and n=2 for the pair, and using t <= 1/4, the aligned product
+differs from lambda U by at most (2+(sqrt(5)+sqrt(2))/sqrt(3/4)) t. This
+is the sum of the two aligned errors, since each aligned compression and
+each ideal isometry has norm at most one. In either mixed product the
+environment projection onto the other branch's perpendicular space
+has norm sqrt(1-|lambda|^2) <= sqrt(2h). Thus each mixed product is
+bounded by sqrt(2h) sqrt(n t), with n the dimension for its perpendicular
+component. The perpendicular product is at most sqrt(10) t. Using
+sqrt(5)+sqrt(2)<4 gives
+
+```
+|| M_k - lambda U ||_op <= 10 t + 4 sqrt(2 t h).
+```
+
+With l_k = ||(I-Q_k)V_k||_HS^2 the exact real trace identity gives
+c h + (1-c) l_k/2 <= 10 t + 4 sqrt(2 t h). From
+4 sqrt(2 t h) <= (2/5) h + 20 t follows h <= 75 t. As 4 sqrt(150) < 49,
+put a=59 t; then || M_k - lambda U ||_op <= a, l_k <= 10 a, c h <= a,
+and D_k = G_k V_k - V_k U satisfies
+
+```
+|| D_k ||_HS^2 = 4 - 2 Re Tr(U^* M_k) <= 4 h + 4 a <= 9 a.
+```
+
+Write v_rj for the E-component of V e_j at physical level r, v=v_00,
+A_0 for the squared norm of column zero outside row zero, and B for the
+squared norm of the columns k>0 outside rows 0 and k. A wrong logical
+row of column zero is counted in three leakage sums and an extra row in
+four, so 3 A_0 + B <= 40 a. Rows k and 0 of the first column of D_k are
+i s (v - v_kk) and i s (v_k0 - v_0k), so
+
+```
+sum_k ( ||v_kk - v||^2 + ||v_0k||^2 ) <= 2 A_0 + (2/s^2) sum_k ||D_k||_HS^2
+                                      <= 2 A_0 + 200 a.
+```
+
+Adding A_0+B bounds the squared Hilbert-Schmidt error of V - I_P tensor v
+by 240 a = 14160 t. Since ||v||^2 = 1-A_0 >= 1-40a/3 > 0, replacing v by
+eta=v/||v|| costs at most 1-sqrt(1-2360t/3) in operator norm. Operator
+norm is bounded by Hilbert-Schmidt norm, giving the stated estimate.
+Tensoring with the identity on a passive reference preserves the
+operator-norm distance.
+
+**Proof of 4.** For a connected graph choose the two colors of a spanning tree
+and assign the diagonal entries 1 and i of D to its two colors. On P
+extend D by the identity on extra levels. On R take the unitary D_R with
+D_R J = J D and the identity on the orthogonal complement of the range of
+J. The transformed maps are (D tensor I_E) V D^* and
+(D_R tensor I_F) W (D^* tensor I_E). This turns each real rotation on the
+tree into cI+i s X or cI-i s X, according to its ordering. The exact proof
+uses only its Hermitian part and the nonzero coefficient of X, so
+applies with either sign. The disconnected construction works for real
+rotations directly. For the quantitative star take D=diag(1,i,i,i,i)
+with 0 first in each ordered pair. Each real rotation then becomes U.
+These unitary coordinate changes preserve the Choi distances and the
+final operator-norm distance.
+
+The theorem certifies the encoded state at one cut inside this model.
+Physical addressing of the pairs, the shared coordinate frame, the
+common preparation and receiver process, and the identification of any
+apparatus with the model are separate obligations. QDD-INSTRUMENT-APPARATUS,
+QDD-INSTRUMENT-CLASS-COMPLETENESS and QDD-TERMINAL-EVENT-SEMANTICS remain
+open.
 
 ### QDD-MIXED-CHANNEL-ATTENUATION-RIGIDITY [T]
 
@@ -6959,6 +7445,11998 @@ QDD-INSTRUMENT-CLASS-COMPLETENESS remain open at their full registered
 physical scopes. No target-independent complete apparatus family,
 native clock-to-SI law or experimental success is supplied here.
 
+### Native one-shot source transfer and the continuation boundary
+
+These two L1 theorems concern one declared family of preparations under the
+unchanged native law. They prove a transfer across fixed coordinate blocks,
+source clearing and permanent receiver-only readback, together with the
+exact limit of further transfer in this family. They supply no physical
+preparation, spatial metric, apparatus, occurrence law or additional coupling.
+
+**Native conventions.** All coordinates are in F5. Put
+
+```text
+x=(p1,p4,p1p,p4p,q,r),     z(x)=p1+p4+p1p+p4p+q+r,
+theta_n=s2(n) mod 2,      F_t(x)=g_(z(x)+2t mod 5)(x),
+U(n,x)=(n+1,F_(theta_n)(x)),   (g0,g1,g2,g3,g4)=(a,b,c,d,e),
+
+a(x)=(p4,p1,p4p,p1p,q,r),
+b(x)=(-p1p,-p4p,-p1,-p4,-q,-r),
+c(x)=(2-p1p,1-p4p+r,2-p1,1-p4-r,1-q,-r),
+d(x)=(2-p1,1-p4,3-p1p,4-p4p,1-q,1-r),
+e(x)=(2-p1,1-p4,3-p1p,4-p4p,2-q,1-r).
+```
+
+Here s2 is binary digit sum, and the counter is the existing autonomous
+counter of DEF-AUTONOMOUS-STATE. The fixed source is S=(p1,p1p), memory
+M=(p4,p4p), reference C=(q,r), and complete complementary receiver R=(M,C).
+Preparations occur at common counter zero. Input preparation is admitted;
+its production by a preceding native trajectory is not asserted.
+
+#### U-NATIVE-SOURCE-RECEIVER-RECORD [T]
+
+For every lambda in F5 prepare
+
+```text
+x_lambda(0)=(lambda,0,-lambda,0,0,0).
+```
+
+Only S depends on lambda; the entire R is initially identical. The actual
+driver prefix is 011. Direct substitution gives
+
+| n | x_lambda(n) | z | next actual generator |
+| --- | --- | --- | --- |
+| 0 | (lambda,0,-lambda,0,0,0) | 0 | a |
+| 1 | (0,lambda,0,-lambda,0,0) | 0 | c |
+| 2 | (2,1+lambda,2,1-lambda,1,0) | 2 | e |
+| 3 | (0,-lambda,1,3+lambda,1,1) | 1 | b |
+
+These are actual selector choices of U, common to all messages. The first
+step transfers the source-supported difference through a's two exchanges.
+The source is exactly zero at n=1. For z=1, bits 0,1 select b,d; for z=4
+they select e,b. The selected b negates z, while d on z=1 and e on z=4
+preserve it. Thus X14={z in {1,4}} is closed under both bits. On this tail,
+all messages have the same trace and selected branch. Each selected source
+and reference formula depends only on its own preceding block and that
+branch. Induction proves that S is independent of lambda for every n>=1
+and C for every n>=0. Later source states need not be zero.
+
+For R=(u,v,q,r) define one total finite reader by
+
+```text
+B=u+v,       D=u-v-1,       zhat=3B+q+r,
+ready(R)=1 iff B in {2,3} and zhat in {1,4},
+read(R)=BLANK                  if ready(R)=0,
+        PRESENT(3-B*zhat*D)    if ready(R)=1.
+```
+
+BLANK and PRESENT(0) are distinct outputs. The reader receives no source,
+counter, history, saved input or selected invocation time. At n=0,1,2,3,
+respectively, (B,zhat) is (0,0),(0,0),(2,2),(3,1). At n=3,
+D=1-2lambda, so 3-B*zhat*D=lambda. Let A=p1+p1p. At this checkpoint
+A=2B; all selected b,d,e negate A and B, so this relation persists and
+z=A+B+q+r=zhat. The remaining exact transformation table is
+
+| selected branch | B' | D' | z' |
+| --- | --- | --- | --- |
+| b | -B | D | -z |
+| d on z=1, or e on z=4 | -B | -D | z |
+
+Consequently B remains in {2,3}, z in {1,4}, and B*z*D is invariant.
+This proves
+
+```text
+read(R(x_lambda(n)))=BLANK           for 0<=n<3,
+                    PRESENT(lambda) for every n>=3.
+```
+
+The tail proof holds for every future binary word after the actual first
+three steps, in particular the native word; this quantification adds no
+control port. Payload recovery is already possible from u at n=1 and u-1
+at n=2. Three is the latency of this declared persistent completion mark,
+not a minimum transfer time.
+
+For absence prepare the distinct sixth source codeword
+x_empty(0)=(0,0,1,0,0,0), with the same receiver and counter. It starts
+in X14 with B=0. Every selected branch negates B, so its reader remains
+BLANK forever. Occupied zero instead reaches PRESENT(0). No presence
+register is added, but absence is an explicit different source preparation.
+Payload-independent reference histories are asserted over the five occupied
+messages; they need not agree with the absence history.
+
+**Complete ready carrier.** The set Q={R:ready(R)=1} has exactly 100 states.
+Choose B in {2,3}, zhat in {1,4}, r,D in F5 and set
+
+```text
+q=zhat-3B-r,     u=3(B+D+1),     v=3(B-D-1).
+```
+
+This parametrization is bijective. For every B,zhat,r, multiplication by
+B*zhat is invertible, giving exactly twenty states for each of the five
+payloads. This is a carrier count, not an actual-orbit visitation theorem.
+The following invariant graph embeds Q in the original checkpoint:
+
+```text
+p1=1+B+2B*zhat,       p1p=-1+B-2B*zhat.
+```
+
+It contains every x_lambda(3). Here A=2B and
+C_s=p1-p1p-2=4B*zhat. Under b, C_s is fixed while B,zhat both negate;
+under selected d/e, C_s and B negate while zhat is fixed. Hence the graph
+is closed. Its literal receiver restrictions are
+
+```text
+b_R(u,v,q,r)=(-v,-u,-q,-r),
+d_R(u,v,q,r)=(1-u,4-v,1-q,1-r),
+e_R(u,v,q,r)=(1-u,4-v,2-q,1-r).
+```
+
+The selector uses reconstructed zhat and the unchanged native bit. Thus R
+with the existing counter has an induced autonomous update on this graph;
+the payload readout itself is stationary without the counter. Global
+bijectivity of U or of the selected two-sheet map is not asserted.
+
+The reference matters to this fixed interface: actual bits 0,1,0,0 at
+n=3,4,5,6 select b,b,b,e, giving
+M(x_lambda(3))=(-lambda,3+lambda) and
+M(x_lambda(7))=(lambda-1,4-lambda). Message zero at n=3 and message one at
+n=7 therefore both have M=(0,3). No fixed bare-memory reader recovers all
+messages at all admitted times. This is not a minimum-resource theorem for
+other encodings.
+
+The displayed output is not an autonomous factor of the whole writing
+protocol. All five outputs at n=2 are BLANK, with five different successors
+at n=3. No single-valued output update, even a common time-dependent one,
+can realize these successors. The pending complete receiver states already
+differ. On the ready tail the output update is identity. The whole-protocol autonomous-output hypothesis of output-factor theorems
+is therefore not satisfied by this reader.
+Nor is R a closed native factor through writing: its initial openness to S
+permits transfer, whereas identical initial states of a closed deterministic
+factor would remain identical. Finally, U-NATIVE-INVARIANT-AND-NOWRITE
+concerns writing inside already synchronized classes. This preparation uses
+a transient a exchange before synchronization and does not contradict it.
+
+#### U-NATIVE-RECORD-CONTINUATION-BOUNDARY [T]
+
+Continue the same five complete preparations under unchanged U. At every
+n>=1 there is a common sign epsilon_n in {1,-1} such that
+
+```text
+e_M=(0,1,0,-1,0,0),
+x_lambda(n)-x_mu(n)=epsilon_n*(lambda-mu)*e_M.
+```
+
+The first a gives epsilon_1=1; c fixes e_M and e negates it, giving
+epsilon_2=1 and epsilon_3=-1. Subsequently the trace and selected branch
+are common. The linear difference action of b fixes e_M; d and e negate
+it. Induction proves the identity for every later time.
+
+A target T is one fixed subset of the six original raw coordinates.
+Fresh readiness means equality of its complete state for all messages at
+one common time m>=1, not merely a BLANK reader value. If T intersects
+{p4,p4p}, its projection is injective in lambda at every n>=1 because the
+included difference is nonzero for distinct messages. If disjoint, its
+projection is independent of lambda at every n>=1. These alternatives
+exhaust all fixed raw targets, including the empty target. Thus no freshly
+ready target at m>=3 later acquires this message, even if the old record
+may remain. For a disjoint target its entire post-write history is also
+identical, so fixed history readers with common initialization and clock
+inputs cannot distinguish the messages.
+
+For any fixed affine observation H(x)=Lx+c the difference is
+epsilon_n*(lambda-mu)*L(e_M). Independence at one m>=1 forces L(e_M)=0
+and therefore independence at every n>=1. The theorem does not extend to
+arbitrary nonlinear subsystem definitions. For example, the time-independent
+invertible coordinate change y1=p1+(q-1)*p4, keeping all other coordinates,
+has y1(x_lambda(3))=0. The next actual b step gives
+x_lambda(4)=(4,2-lambda,0,lambda,4,4), hence y1=2lambda. This observation
+combines the uninformed p1 with already informed p4 and the common q;
+it does not establish a fresh receiver supported on the original p1 port.
+
+The actual tail remains in X14 and cannot return to the original z=0
+input line. Repeating a at n=3 would change the selector, which then fires
+b. No reset, overwritten state, new input, moving address, message-dependent
+sampling time or added interaction is part of this continuation theorem.
+It classifies neither other initial codebooks nor nonlinear subsystems,
+physical locality or larger coupled architectures. It leaves the proved
+one-shot record intact. Reusable writing, independently variable old memory,
+additional independent messages and a growing archive remain separate tasks.
+Neither theorem supplies QDD event realization, sampling, thermodynamics
+or an L1-to-L6 physical identification.
+
+### Declared integer automata: energy, flux memory and finite certificates
+
+The following eight L1 theorems concern explicitly declared integer
+architectures and general local constructions. Their hypotheses define the
+objects being studied. In particular, the choice of the product F = JG,
+its routing graph, reaction channels, field registers and energy function
+is not derived from the original native U. Mathematical consequences of
+these choices are proved below; adopting them as a physical law is a
+separate question. No neutron or photon identification, lifetime, SI unit,
+Maxwell limit, measurement apparatus or L2--L6 lift is supplied. None of
+these statements changes the status of a parent physical obligation.
+
+#### INTEGER-F-JG-INVARIANTS [T]
+
+On integer coefficient vectors v = (a,b,c,d), declare the matrices
+
+$
+J=\begin{pmatrix}1&0&-1&1\\0&1&-1&0\\1&0&0&0\\0&1&-1&1\end{pmatrix},
+\qquad
+G=\begin{pmatrix}1&0&-1&0\\0&0&-1&1\\0&1&-1&0\\0&0&-1&0\end{pmatrix},
+\qquad F=JG.
+$
+
+The unimodular coordinates and their integer inverse are
+
+$
+x=(b,d-b,-c,c-a),\qquad
+v=(-x_2-x_3,x_0,-x_2,x_0+x_1).
+$
+
+Direct multiplication conjugates F to
+P(x_0,x_1,x_2,x_3) = (x_1,x_2,x_3,x_0). Hence every integer linear
+invariant is an integer multiple of the primitive invariant
+\(\chi(v)=d-a=\sum_i x_i\). Every real homogeneous quadratic invariant
+has exactly the form \(I_K=x^TKx\), where
+
+$
+K=\begin{pmatrix}A&B&C&B\\B&A&B&C\\C&B&A&B\\B&C&B&A\end{pmatrix}.
+$
+
+For q = x_0+x_1+x_2+x_3, w = x_0-x_1+x_2-x_3,
+u = x_0-x_2 and t = x_1-x_3, its complete decomposition is
+
+$
+I_K=\frac{A+2B+C}{4}q^2+
+\frac{A-2B+C}{4}w^2+\frac{A-C}{2}(u^2+t^2).
+$
+
+It is positive definite precisely when A+2B+C, A-2B+C and A-C
+are strictly positive; replacing these by nonnegative inequalities gives
+positive semidefiniteness.
+
+Proof. A linear functional fixed by the four-cycle has all four
+coefficients equal. Unimodularity transfers this full integer
+classification back to v. For symmetric K, the equation
+P^T K P = K says that entries depend only on cyclic index difference;
+symmetry identifies differences one and three. This gives the displayed
+three-parameter family. Its orthogonal subspaces are the constant line,
+the alternating line and the two-dimensional remaining plane, with the
+three displayed eigenvalues. Decomposing x along them proves the identity
+and both definiteness assertions for all real x.
+
+The orbit symmetrization
+\(Q(v)=\sum_{k=0}^3\|F^k v\|^2\) chooses (A,B,C) = (6,2,0).
+It is a legitimate positive invariant, but the invariance condition does
+not privilege this metric. In particular the ordered two-register
+transposition
+\((e_i,-e_{i+2})\leftrightarrow(e_i-e_{i+2},0)\), with phase basis
+vectors e_i and indices modulo four, changes additive I_K by -2C in the
+forward direction. The input costs 2A and the output 2(A-C). Requiring
+that isolated reaction to preserve this additive form, with no other
+energy-bearing state, forces C = 0. Choosing C nonzero requires an
+explicit compensating transfer. These facts classify invariants of this
+F and this reaction; they neither select physical energy nor identify
+chi with measured electric charge.
+
+#### INTEGER-ENERGY-FUNDED-INVOLUTION [T]
+
+Let S be a set, T:S->S an involution and H_0:S->R a chosen function such
+that every difference
+\(\Delta(s)=H_0(Ts)-H_0(s)\) is an integer. With a stored local resource
+n in the nonnegative integers, define
+
+$
+\widehat T(s,n)=
+\begin{cases}
+(Ts,n-\Delta(s)),&n-\Delta(s)\geq0,\\
+(s,n),&n-\Delta(s)<0.
+\end{cases}
+$
+
+This is an involution of S times the nonnegative integers and preserves
+H_0(s)+n exactly. If T and Delta depend on a fixed local neighborhood,
+then so does this lift. A finite ordered composition of such gates has
+the inverse obtained by reversing their order. The gates need not commute.
+
+Proof. Integrality makes every accepted target a state of the same set.
+Since T^2 is the identity, Delta(Ts) = -Delta(s). From an accepted target,
+the reverse resource is (n-Delta(s))+Delta(s) = n >= 0, so the reverse
+branch is accepted and restores both entries. A rejected input is fixed
+and remains rejected on reapplication. This proves involutivity in both
+branches. Adding H_0(Ts) to n-Delta(s) proves energy preservation; the
+rejected branch is immediate. The remaining assertions follow directly
+from dependence on the local input and inversion of a composition.
+
+The integrality hypothesis is essential for an integer resource. H_0
+need not be nonnegative for this theorem; if a globally nonnegative
+energy is desired, that is an additional declared property of the chosen
+H_0. This construction is an exact way of funding a chosen reaction,
+not a derivation or unique selection of its T, its energy or its resource.
+
+#### FIELD-GAUSS-CONTACT-MEMORY [T]
+
+Use an oriented graph incidence D with +1 at an edge's tail and -1 at
+its head. At each node let rho be the sum of transported carrier charges.
+Any node-local operation preserving that sum, followed by actual edge
+transfers, satisfies
+\(\rho'-\rho=-Dj\), where j is signed transported charge. The charge
+chi from INTEGER-F-JG-INVARIANTS supplies one such conserved carrier
+label when the within-step operation is F.
+
+For a tree with a possible additional contact edge h, fix the oriented
+tree path r with Dr = Dh, and store a contact bit sigma, a tree vector b
+and an integer z even when sigma = 0. In the fixed ambient edge space
+of the tree plus h, define
+
+$
+E_T=b-\sigma zr,\qquad E_h=\sigma z.
+$
+
+Then DE = Db. Changing sigma to sigma' at fixed b,z changes the active
+field by the divergence-free vector
+\(k=(\sigma'-\sigma)z(h-r)\). If the subsequent current has tree part
+j_T and contact component j_h, with j_h = 0 when sigma' = 0, the update
+
+$
+b'=b-j_T-j_h r,\qquad z'=z-j_h
+$
+
+gives E' = E+k-j and preserves the entire pointwise defect DE-rho.
+In particular a prepared Gauss constraint DE = rho persists.
+
+Proof. The path identity cancels both z terms in DE. Substitution in the
+new active field gives E'=E+k-j; the condition on j_h is exactly what
+makes this true also when the new contact is absent. Applying D and the
+continuity identity proves defect preservation. For known sigma' and j
+the register update reverses by adding j_T+j_h r to b' and j_h to z'.
+If the matter transport and contact operation have exact inverses and
+recover the same current on reversal, these identities give the inverse
+of the combined field update as well.
+
+The independent coordinate z is retained when its active edge disappears;
+replacing all such states by their active flux alone would identify
+distinct stored z values. The theorem supplies one reversible encoding,
+not a uniqueness theorem for possible encodings. With finitely supported
+flux, summing DE = rho gives total charge zero. Nonzero total charge on
+an infinite graph therefore requires an explicitly specified boundary
+flux or another boundary convention. Finite stored corrections to an
+infinite background are not a proof of finite absolute field energy.
+
+#### FIELD-SHEAR-ENERGY-BOUNDARY [T]
+
+For any finite real m-by-n matrix C, consider the electric-first shear
+step on E in R^m and M in R^n,
+
+$
+E'=E+CM,\qquad M'=M-C^T E'.
+$
+
+It is invertible and preserves
+\(H_f(E,M)=\|E\|^2+\|M\|^2+E^TCM\).
+Its inverse is M = M'+C^T E', followed by E = E'-CM. If C is integer,
+both directions preserve the integer lattice. If DC = 0, the step also
+preserves DE. Moreover
+
+$
+4H_f=\|2E+CM\|^2+M^T(4I-C^TC)M.
+$
+
+Consequently H_f is positive definite on the full real state space if
+and only if the largest singular value of C is strictly below 2. It is
+positive semidefinite if and only if that singular value is at most 2.
+These are conditions on the declared finite incidence and update order.
+
+Proof. Set a = E'. Expressing E as a-CM gives
+\(H_f(E,M)=\|a\|^2+\|M\|^2-a^TCM\). Substituting M'=M-C^Ta in
+H_f(a,M') gives the same expression. The inverse and divergence assertion
+follow from the two shear equations. Completing the square gives the
+displayed identity. For every M one can choose E=-CM/2, so positivity
+of the remaining matrix is necessary as well as sufficient. Its
+eigenvalues are 4 minus the squared singular values of C; the E-only
+subspace has positive norm. This proves both equivalences.
+
+For one oriented triangle, C is a single cycle column c with c^Tc=3.
+Then \(4H_f=\|2E+cM\|^2+M^2\), a strictly positive form. For two
+triangles sharing an edge, take the ordered oriented edges
+0->1, 1->2, 2->0, 1->3, 3->0 and the two cycle columns
+
+$
+C=\begin{pmatrix}1&1\\1&0\\1&0\\0&1\\0&1\end{pmatrix},\qquad
+C^TC=\begin{pmatrix}3&1\\1&3\end{pmatrix}.
+$
+
+Both columns have zero divergence. The Gram eigenvalues are 4 and 2,
+and the nonzero integer state
+M=(2,2), E=(-2,-1,-1,-1,-1) has H_f=0 and DE=0. Every integer multiple
+is another such state. Thus direct replication of this one-triangle
+energy onto adjacent triangles loses positive definiteness even within
+the divergence-free sector. The result does not exclude a different
+multicell energy or update law; it identifies an exact boundary of this
+particular simultaneous shear construction.
+
+#### FIELD-EISENSTEIN-RESONANCE [T]
+
+In the one-triangle pure-cycle sector E=cz, the preceding energy and
+step reduce to
+
+$
+q(z,m)=3z^2+m^2+3zm,\qquad
+T(z,m)=(z+m,-3z-2m).
+$
+
+Here m is the magnetic scalar. Put L=I-T. Then
+
+$
+T^3=I,\qquad L(z,m)=(-m,3z+3m),\qquad
+L^2=-3T,\qquad LT=TL,\qquad q(Lv)=3q(v).
+$
+
+L restricts to a bijection from all integer states of q=1 to all integer
+states of q=3. Each shell has exactly six elements, and every element of
+the second shell admits the integer inverse
+\(L^{-1}(z,m)=(z+m/3,-z)\). No choice of a preferred field phase is
+required for this shell conversion.
+
+Proof. Set a=z, b=z+m, and let omega satisfy omega^2+omega+1=0 with
+complex conjugate omega^2. Then
+\(q=a^2+ab+b^2=N(a-b\omega)\). The step sends (a,b) to (b,-a-b),
+so it multiplies a-b omega by omega; L multiplies by 1-omega.
+Now N(1-omega)=3 and (1-omega)^2=-3 omega, proving all the identities.
+For q=3, reduction modulo three gives m^2=0 modulo three, hence 3
+divides m. The displayed inverse is therefore integral and has norm
+one. Conversely L sends every norm-one state to norm three and is
+injective. Finally 4q=(2a+b)^2+3b^2 shows that the norm-one pairs
+(a,b) are exactly (1,0), (-1,0), (0,1), (0,-1), (1,-1), (-1,1).
+This proves the complete shell counts without extrapolating a search.
+
+There is a concrete conditional energetic application. Choose the
+carrier form (A,B,C)=(6,2,-1) from INTEGER-F-JG-INVARIANTS. For cyclic
+indices define w_i=e_i-e_(i+1)+e_(i+2) and R_i=w_i-e_(i+1). On three
+ordered carrier registers declare the transpositions
+
+$
+(R_i,0,0)\longleftrightarrow
+(e_i,-e_{i+1},e_{i+2}-e_{i+1})\longleftrightarrow
+(w_i,-e_{i+1},0).
+$
+
+Both preserve the full vector sum; their carrier energies are 18, 20
+and 14, respectively. Couple the first forward transposition to L^{-1}
+on the complete q=3 shell and its reverse to L on q=1, fixing all
+other joint states. This is an involution preserving carrier plus field
+energy, since 18+3=20+1. The second transposition can release six units
+to a nonnegative local resource by INTEGER-ENERGY-FUNDED-INVOLUTION.
+With an active contact of cost one and all remaining contributions
+nonnegative, this particular field-funded endpoint has total energy
+at least 22. The direct carrier transition 18->14 remains algebraically
+possible: omitting it and choosing these ordered reaction channels is a
+law-design assumption. This shell resonance proves neither a universal
+above-threshold activation rule nor a waiting time, tunnelling law or
+barrier associated with the prime five.
+
+#### INTEGER-SEPARATED-FACTOR-CERTIFICATE [T]
+
+Let a deterministic evolution on a locally finite graph be a finite
+ordered composition of finite-radius local substeps with a background
+that is quiescent under every individual substep. Assume exact translation
+covariance in the homogeneous regions used below, outside a fixed
+exceptional region. A state admits
+an all-future factor certificate if it has the following exact data.
+There is one bounded complete factor with a closed finite orbit, and
+finitely many complete outgoing factors whose isolated evolutions return
+after finite periods to positive outward translations of themselves.
+A purely translating outgoing register is an allowed factor. Every
+stored variable, including contact, flux memory, magnetic state, resource
+and within-step phase, belongs to a factor or to the common background.
+
+Take a common multiple p of their periods. For every within-step substep
+of the p-step isolated evolutions, require separation sufficient that
+no local update reads nonbackground state from two different factors.
+Require the same for any fixed exceptional region and each moving
+factor. The certified translations must preserve these separations
+under every common-period repetition. One sufficient finite certificate
+on homogeneous rays consists of disjoint full-substep support envelopes with gaps greater than twice
+the maximum local radius, all moving envelopes outside the exceptional
+region, and nondecreasing outward translation per p steps in their
+spatial order on each shared ray. Explicitly, on the same ray measure
+depth from its root: if factor i is closer to the root than factor j,
+their outward displacements satisfy d_i <= d_j.
+
+Under these hypotheses, the full evolution is the union of the isolated
+factor evolutions for every nonnegative time. Any property verified in
+every phase of the complete factors therefore persists for all future
+times, including at within-step stages if those were included in its check.
+
+Proof. During the first common period, no local dependence neighborhood
+contains two nonbackground factors. Quiescence and locality therefore
+make each substep on their union agree with the union of the isolated
+substeps. This proves the assertion through p. At that time each factor
+has returned to its same phase with its certified translation. By the
+assumed preservation of separation, factors cannot begin to interact at
+a later repetition; under the stated finite ray criterion,
+the ordered outward translations cannot decrease any separating gap.
+Moving factors remain in the homogeneous region, where translation covariance
+reproduces the same finite histories. The hypotheses thus hold for the
+next common period. Induction proves the conclusion for every period
+and every intervening substep.
+
+This is a sufficient certificate, not a necessary classification of
+persistent states. It proves the prepared trajectory, not stability
+under perturbations. A finite movie, a repeated matter projection, or
+an orbit obtained by silently deleting outgoing flux or resources does
+not satisfy its hypotheses. The completed step's range cannot be
+inferred from a single elementary gate: the certificate covers its
+ordered substeps or a correctly bounded full-step dependence range.
+
+#### INTEGER-FINITE-PREACTIVATION-QUOTIENT [T]
+
+Fix a finite region containing P distinct carrier ports and k <= P
+nonzero carriers at distinct ports. Before a designated first event,
+assume that each carrier is transformed once per step by the same F
+from INTEGER-F-JG-INVARIANTS; routing only permutes their ports and is
+a deterministic function of current carrier values and positions.
+There is no mixing, creation or deletion of carrier vectors in this
+pre-event sector. All other variables either remain fixed or have
+no effect on routing and on the event predicate. The predicate includes
+first activation and region exit; any competing reaction must either
+be excluded by the sector hypotheses or treated as an additional exit
+from this reduction.
+
+Let m_j be the multiplicities of identical initial carrier vectors.
+Then phase modulo four together with port positions, unordered within
+each identical-vector class, is an exact decision state. Its cardinality
+is at most
+
+$
+Q=4\,\frac{(P)_k}{\prod_j m_j!},\qquad
+(P)_k=P(P-1)\cdots(P-k+1).
+$
+
+If activation or exit occurs, its first occurrence is no later than Q
+steps from an initial nonterminal state. Otherwise a repeated decision
+state certifies absence of both events forever within this sector.
+For a three-arm region of radius R with three ports per node,
+P=3(1+3R). This is a uniform conditional bound, not an estimate of typical
+waiting times or a completed classification of preparations.
+
+Proof. At time t, the vector originally v_i is F^t v_i, determined by
+t modulo four because F^4=I. Equal initial vectors remain equal; hence
+label permutations within their classes contain no decision information.
+There are at most the displayed number of phase-position configurations.
+The hypotheses make the successor and event predicate single-valued
+functions of that configuration. Among Q+1 consecutive nonterminal
+configurations two coincide. Determinism then closes a cycle with no
+first future terminal event. Equivalently a trajectory reaching a first
+terminal event uses at most Q distinct preceding configurations.
+
+The triangular q=3 field can be omitted from this decision state only
+when its phase does not affect routing and the activation uses the
+complete shell conversion of FIELD-EISENSTEIN-RESONANCE. In that case
+all six shell states permit the same carrier activation. Its period
+three need not be an additional waiting condition; a repeat of the
+reduced state is not, by itself, a repeat of the complete field state.
+At fixed P and k, increasing integer carrier amplitudes cannot evade
+this cardinality bound while these same reduction hypotheses remain
+valid. Enlarging the region, adding carriers, introducing another
+reaction or adding a dynamically relevant memory changes the problem.
+No full census of the broader neutral-helper classes is asserted here.
+
+#### FIELD-CHARGED-SEPARATION-BOUND [T]
+
+Consider the tree-plus-one-triangle architecture of
+FIELD-GAUSS-CONTACT-MEMORY with zero asymptotic flux, finite field
+support and Gauss constraint DE=rho. When the contact is active choose
+
+$
+H_f=\|E\|^2+M^2+M c^TE,\qquad c=h-r,\qquad c^Tc=3;
+$
+
+when inactive choose \(H_f=\sum_{e\in T}b_e^2+z^2+M^2\).
+The active triangle has the positive certificate from
+FIELD-SHEAR-ENERGY-BOUNDARY. Hence H_f=0 forces all active field
+coordinates to vanish in either contact state and forces rho=0 at
+every node. If the only nonzero charged carriers are one +q and one
+-q, with q nonzero, they must consequently occupy the same node,
+although they may occupy distinct ports and remain distinct vectors.
+
+More generally suppose the only nonzero net node charges are +q and
+-q. Let L be the number of bridge edges on their connecting route
+outside the possible triangle. Then
+
+$
+H_f\geq q^2L.
+$
+
+If total energy is the sum of nonnegative other terms and kappa H_f,
+where kappa>0, then total energy is at least kappa q^2 L. For the
+unit-charge, unit-weight convention this is H >= L. Thus an isolated
+pair cannot acquire unbounded bridge separation at fixed total energy
+in this architecture.
+
+Proof. The active triangle's completed-square identity is strictly
+positive in its electric coordinates and M. All other edges contribute
+independent squares. The inactive expression is itself a sum of
+squares. This proves the zero-energy assertion, and Gauss then proves
+pointwise neutrality and co-location of an otherwise isolated pair.
+For any bridge separating the two charges, sum DE=rho on the component
+on one side of that cut. Finite field support and zero boundary flux
+leave only the bridge flux, which is +q or -q. Each of the L bridges
+therefore contributes q^2. The triangle's remaining contribution is
+nonnegative, proving the bound. For an infinite component the same
+sum may be performed in a finite exhaustion beyond all nonzero field
+and charge support.
+
+This statement concerns the specified geometry, integer flux norm and
+boundary condition. It does not exclude separated charged objects in a
+different field theory, nor does persistence of two charged port patterns
+establish two independent asymptotic particles.
+
+The numerical prepared trajectories, record waiting times and product
+orbit tables of the research package remain noncanonical engineering
+evidence. They are not premises of these eight proofs and are not
+promoted by this fold. In particular the fold supplies no exhaustive
+666-helper preparation census, decay distribution, perturbation theorem
+or physical interpretation of the transported resource.
+
+### Conservative finite chain and reversible local work record
+
+The field shear is a concrete instance of FIELD-SHEAR-ENERGY-BOUNDARY.
+The positive field cell selected here has a different incidence matrix from
+that theorem's shared-triangle zero-mode example; that obstruction retains
+its stated scope. The funded gate instantiates
+INTEGER-ENERGY-FUNDED-INVOLUTION. The following statements concern the
+complete selected chain and its record extension, with every identity
+needed by their proofs given below.
+
+#### DEF-FIELD-WORK-RECORD-CHAIN
+
+The complete carrier, matrices, literal endpoints, neutral resource weights,
+four-layer schedule, fixed cuts, source preparation, C5 pointer, constant
+pointer energy and local reader in the shared proof below are selected
+architectural definitions. They are not derived from native U or J.
+
+#### FIELD-CONSERVATIVE-CHAIN-LAW [T]
+
+At L1 for every finite N>=2 on the displayed complete 32N-1-coordinate integer carrier, with the selected matter quadratic, four-edge/two-face field, literal ordered R/AM endpoints, exact integral split and L-image admission, funded total G, whole-content neutral swaps and fixed G;A;B;F chronology: every primitive and full step is bijective with the displayed inverse, preserves the full nonnegative energy, spectators, reacting-vector sums and every actual node charge, divergence and Gauss-defect entry, including non-Gauss inputs and occupied channels; omitting both contacts of any one fixed cut retains its channel and the same conclusions; both step directions have dependence radius at most two stored-block edges and depth four; each finite-energy orbit is periodic from its initial state; all matrices, graph, metric and resource weights are chosen definitions, with no native-U/J selection, physical transport or measured energy law.
+
+Proof: shared proof sections 1, 2, 3, 5, 9 below.
+
+#### FIELD-CHAIN-FIRST-WORK [T]
+
+At L1 under FIELD-CONSERVATIVE-CHAIN-LAW, for every finite N>=2 and integer H(w)=1, the displayed zero-spectator preparation with source (R,0,PLw,0), ZM intermediates, ready receiver (R,0,0,0) and zero channels has total energy 41; two resource units first arrive at receiver boundary N-1, first fund its R-to-AM reaction in step N, and its entire original 31-coordinate tuple returns to readiness at boundary N+1 while the two units occupy the last channel; the specified equal-energy offimage source y_minus=(0,0,1,-2) and each individual fixed cut keep the receiver exactly ready for every nonnegative time; this is a quantified theorem for that preparation and chronology, not optimal latency, a physical source-origin certificate, or an arbitrary excited-state no-event assertion.
+
+Proof: shared proof sections 6, 7 below.
+
+#### FIELD-LOCAL-WORK-RECORD [T]
+
+At L1 extend the displayed chain by one neutral receiver p in C5 with chosen constant energy 1, actual accepted R-to-AM predicate e(c), writer Ghat(c,p)=(Gc,p+e(c)) and fixed local reader O(p)=BLANK iff p=0: the complete 32N-coordinate law is bijective with recovered-input inverse (Gc',p'-e(Gc')), every forward and inverse layer projects to the original law, and all original accounts and finite-shell recurrence persist; from p=0 a first accepted receiver event at step j guarantees HIT at boundaries j through j+7, eight boundaries spanning seven elapsed macrosteps; in the positive unit-seed chain j=N and total energy is 42, the old receiver returns at N+1 while HIT persists, and both specified negative families remain BLANK forever; Ghat is not an involution, no first reset at j+8, arbitrary initial pointer guarantee, permanent or perturbation-robust memory, source provenance in p, physical reader, occurrence law or Born law is asserted.
+
+Proof: shared proof sections 4, 5, 6, 7, 8, 9 below.
+
+#### Shared proof 1. Complete carrier, actual charge, and energy
+
+Fix an integer N>=2, with receiver t=N-1. Cell i stores
+
+```text
+ci=(mi,bi,zi,ri),
+mi=(mi0,mi1,mi2) in (Z^4)^3,
+bi=(bi0,bi1,bi2) in (Z^4)^3,
+zi=(Ei,Mi) in Z^4 x Z^2, ri in Z_{>=0}.
+```
+
+The three reacting registers mi are ordered and reside at actual electric
+vertex 0; spectator bij resides at vertex j. Each cell has its own disjoint
+electric vertices. Its ordered edges are (0->1,0->1,0->2,2->1), the first
+two being distinct, and its ordered faces are e0-e1 and -e0+e2+e3.
+The additional neutral integer channels qj>=0, j=0,...,N-2, are stored
+between cells. They are not electric edges or charge currents. In order,
+
+```text
+s=(c0,...,c(N-1),q0,...,q(N-2)) in X_N,
+shat=(s,p) in Xhat_N=X_N x C5, C5=Z/5Z, p in {0,1,2,3,4}.
+```
+
+The pointer p belongs only to the receiver. Literal equality includes every
+ordered register, raw-field component, spectator, resource, old channel
+content, and p. There are 31N+N-1=32N-1 original coordinates: 30N unrestricted
+integers and 2N-1 nonnegative integers. The extension has exactly 32N stored
+coordinates, one restricted to C5. At N=3 these are 95 and 96, respectively.
+There is no extra stored branch bit, clock, counter, or unbounded history.
+
+Use the +tail/-head divergence convention and the following selected forms:
+
+```text
+C=[[1,-1],[-1,0],[0,1],[0,1]],
+D=[[1,1,1,0],[-1,-1,0,-1],[0,0,-1,1]], DC=0,
+K=[[6,2,-1,2],[2,6,2,-1],[-1,2,6,2],[2,-1,2,6]],
+Q(v)=v^t K v, chi(v)=sum_j v_j,
+Hraw(E,M)=E^t E+M^t M+E^t C M,
+Hcell(m,b,z,r)=sum_j Q(mj)+sum_j Q(bj)+Hraw(z)+r,
+H_N(s)=sum_i Hcell(ci)+sum_j qj,
+E_p(p)=1 for every p, Hhat_N(s,p)=H_N(s)+1.
+```
+
+The actual cell charge and Gauss defect, with 3N entries each globally, are
+
+```text
+rho_i=(chi(bi0)+sum_j chi(mij),chi(bi1),chi(bi2)),
+delta_i=D Ei-rho_i.
+```
+
+They are functions of complete stored coordinates; the Gauss subset has
+delta_i=0. Defect preservation will also hold outside that subset. Constant
+pointer energy and its neutral charge are definitions, not measured costs.
+
+K has eigenvalues 9 on the constant vector, 1 on the alternating vector,
+and 7 on their orthogonal complement. Hence Q(v)>=||v||^2. Also
+
+```text
+C^t C=[[2,-1],[-1,3]],
+4Hraw(E,M)=||2E+CM||^2+M0^2+(M0+M1)^2.
+```
+
+Vanishing forces M0=M1=0 and E=0. Hraw and Q are positive definite,
+and all displayed energy accounts are nonnegative integers on the carrier.
+Static fields, spectators, and zero-energy blocks remain stored.
+
+#### Shared proof 2. Exact raw split, image, and field inverse
+
+Write A_f for the active field matrix, avoiding confusion with contact A.
+For y=(a,b,c,d), sigma=(u,v), define
+
+```text
+P(a,b,c,d)=(a-b,-a,b,b,c,d), S(u,v)=(u,u,v,u-v,0,0),
+A_f=[[1,0,1,0],[0,1,0,1],[-2,1,-1,1],[1,-3,1,-2]],
+B_f=[[4,-2,2,-1],[-2,6,-1,3],[2,-1,2,0],[-1,3,0,2]],
+H(y)=y^t B_f y/2
+    =2a^2-2ab+3b^2+c^2+d^2+2ac-ad-bc+3bd,
+L=[[1,-3,-1,-2],[-3,4,-2,1],[0,5,1,2],[5,-5,2,-1]],
+Vinv=[[1,2,1,2],[2,-1,2,-1],[0,-5,1,-3],[-5,5,-3,4]].
+```
+
+Vinv denotes the integer matrix 5 L^-1, distinct from chain length N.
+It is not L inverse on all integer inputs: L inverse over Q is Vinv/5.
+
+Solving z=Py+S sigma over Q gives, uniquely,
+
+```text
+a=(2E0-3E1+E2+E3)/5, b=(-E0-E1+2E2+2E3)/5,
+c=M0, d=M1,
+u=(2E0+2E1+E2+E3)/5, v=(E0+E1+3E2-2E3)/5.
+```
+
+Substituting these formulas in E=(a-b+u,-a+u,b+v,b+u-v) verifies
+both inverse identities. With g=2E0-3E1+E2+E3, their electric numerators
+are g,2g,g,3g modulo 5. Thus the split is integral iff g=0 modulo 5.
+The E2 coefficient makes this residue map surjective, so the split lattice
+has index 5 in the raw lattice. No rounding is admitted. PZ^4 and SZ^2
+are individually saturated: (-E1,E2,M0,M1) is an integer left inverse
+on the rational span of P; a static vector necessarily has E0=E1=u,
+E2=v,E3=u-v,M=0. Their direct sum is nevertheless only the split lattice.
+
+Direct substitution gives
+
+```text
+DP_E=0, C^t S_E=0,
+DS_E(u,v)=(2u+v,-3u+v,u-2v),
+Hraw(Py+S(u,v))=H(y)+3u^2-2uv+2v^2.
+```
+
+The last expression retains the static energy. H is positive definite by
+injectivity of P and positivity of Hraw, and is integer on Z^4.
+
+Define the full raw-field bijection and its inverse by
+
+```text
+T_f(E,M)=(E+CM,M-C^t(E+CM)),
+T_f^-1(E',M')=((I-CC^t)E'-CM',M'+C^t E').
+```
+
+They are inverse integer shears. Setting a0=E+CM shows
+Hraw(E,M)=||a0||^2+||M||^2-a0^t CM
+=Hraw(a0,M-C^t a0); hence energy is preserved. DC=0 gives divergence
+preservation. Substitution yields T_f P=P A_f, T_f S=S and
+A_f^t B_f A_f=B_f. For a finite-order certificate use
+
+```text
+Jcyc=[[0,1,0,0],[0,0,1,-1],[1,-1,0,-1],[0,1,-2,1]],
+Zcyc=[[0,0,0,-1],[1,0,0,-1],[0,1,0,-1],[0,0,1,-1]],
+det Jcyc=-1, A_f Jcyc=Jcyc Zcyc.
+```
+
+Zcyc represents multiplication by t in Z[t]/(1+t+t^2+t^3+t^4), so
+A_f^5=I. Since P and S span the rational raw space, T_f^5=I there
+and hence on all raw integer states, including nonsplit states. This field
+identity is not a period assertion for the coupled chain.
+
+Multiplication of the displayed matrices, or reduction in that polynomial
+quotient, gives
+
+```text
+L=(I-A_f)(I-A_f^2), A_f L=L A_f,
+L^2=5 A_f^3, Vinv=A_f^2 L, Vinv L=L Vinv=5I.
+```
+
+For the B_f adjoint, A_f^*=A_f^-1 and therefore
+L^*=(I-A_f^-2)(I-A_f^-1)=A_f^-3 L=A_f^2 L=Vinv.
+It follows that L^t B_f L=5B_f and H(Lx)=5H(x). This uses the
+energy adjoint, not the ordinary Euclidean transpose.
+
+The complete integer image is certified by
+
+```text
+Vh=[[1,1,1,1],[2,1,2,1],[0,-1,1,0],[-5,-2,-3,-1]], det Vh=1,
+L Vh=[[5,3,0,0],[0,1,0,0],[0,0,5,3],[0,0,0,1]].
+```
+
+Thus det L=25 and
+
+```text
+y=(a,b,c,d) in L Z^4 iff a+2b=0 mod5 and c+2d=0 mod5.
+```
+
+Indeed a-3b and c-3d must be divisible by 5 in the triangular image
+above, and its coefficients ((a-3b)/5,b,(c-3d)/5,d) suffice. On that
+image x=Vinv y/5 is integral and uniquely solves Lx=y; either matrix
+product with L proves the inverse assertion. There are exactly 25 image
+residues among the 625 four-coordinate residues modulo 5. This is a
+residue calculation, not a complete energy-shell claim.
+
+#### Shared proof 3. Literal funded reaction and every rejected branch
+
+Let Z4 be the zero vector and define ordered triples
+
+```text
+R=((1,-2,1,0),Z4,Z4),
+AM=((1,0,0,0),(0,-1,0,0),(0,-1,1,0)),
+ZM=(Z4,Z4,Z4).
+```
+
+Their matter energies are 18,20,0. The complete reacting-vector sums for
+R and AM both equal (1,-2,1,0). Their total charge is zero, but the
+individual register charges change from (0,0,0) to (1,-1,0). All three
+registers share vertex 0, so actual node charge is unchanged. A permuted
+triple is accepted only if it literally equals one of the displayed
+ordered triples; there is no quotient by permutation or phase. ZM is
+not a reaction endpoint.
+
+The following algorithm defines G on every complete local input:
+
+1. Reject and retain the entire input if matter is neither literal R nor AM.
+2. Compute the rational split above. Reject in full if it is not integral.
+3. On R, require both image congruences on y; reject in full if either fails,
+   otherwise set x=Vinv y/5. On AM, set x=y without an image requirement.
+4. Set h=H(x). On R require r+4h-2>=0; on AM require r+2-4h>=0.
+   A failed guard retains the entire input. On acceptance perform exactly
+
+```text
+G(R,b,PLx+S sigma,r)=(AM,b,Px+S sigma,r+4H(x)-2),
+G(AM,b,Px+S sigma,r)=(R,b,PLx+S sigma,r+2-4H(x)).
+```
+
+No proposed change is committed before all relevant guards pass. Spectators
+are arbitrary throughout, including charged and non-Gauss inputs.
+
+Unique split, injective L, and distinct ordered matter labels give disjoint
+endpoint pairs. Each accepted R output has a funded AM inverse because
+(r+4h-2)+2-4h=r>=0, and conversely. The inverse field uses L and its
+admitted exact preimage. Accepted pairs are therefore transpositions;
+rejected inputs are singleton fixed points and cannot be accepted outputs.
+This proves G^2=I on the full local carrier.
+
+The accepted energy identity, with all omitted-looking terms restored, is
+
+```text
+18+5h+sum_j Q(bj)+Hstatic(sigma)+r
+ =20+h+sum_j Q(bj)+Hstatic(sigma)+(r+4h-2),
+Hstatic(u,v)=3u^2-2uv+2v^2.
+```
+
+The AM branch reverses it. At h=0, R needs two stored resource units and
+AM releases two; at h=1, R deposits two and AM needs two. Rejection is
+identity, so conservation and nonnegativity hold on all inputs. G retains
+every spectator and reacting-vector sum. Its field changes only by an
+element of PZ^4, whose electric divergence vanishes. Hence rho_i, DE_i,
+and every delta_i are each separately preserved. Define
+F(ci)=(mi,bi,T_f zi,ri); Shared proof 2 gives the same invariants and its
+integer inverse. A state fixed by G may still change under F or contacts.
+
+#### Shared proof 4. Stored event and its recovered-input inverse
+
+On a complete receiver input put
+
+```text
+e(c)=1 if matter(c)=R and matter(Gc)=AM, otherwise 0,
+Ghat_t(c,p)=(Gc,p+e(c) mod5),
+Ghat_t^-1(c',p')=(Gc',p'-e(Gc') mod5).
+```
+
+Thus e tests the actual accepted R branch, including split, image, and
+funding, not merely a label, arrival, or a command. Every other primitive
+fixes p. Recovering c=Gc' in the inverse gives e(Gc')=e(c), so both
+Ghat_t^-1 Ghat_t=I and Ghat_t Ghat_t^-1=I follow by cancellation in
+C5. This holds for every p and for accepted and rejected inputs, without
+an external forward log.
+
+Ghat_t is not an involution. For an accepted pair c_R,c_A,
+
+```text
+(c_R,p) -> (c_A,p+1) -> (c_R,p+1) -> ... -> (c_R,p+5)=(c_R,p).
+```
+
+The local orbit has exact length 10: matter forces an even return 2a,
+and then the pointer forces a=0 modulo 5. The forward AM branch does
+not subtract the earlier write; only the mathematical inverse does.
+Rejected c retains both c and its old p.
+
+#### Shared proof 5. Four layers, occupied contacts, cuts, and full projection
+
+For every j=0,...,N-2 define complete swaps
+
+```text
+A_j=swap(rj,qj), B_j=swap(qj,r(j+1)).
+```
+
+Both inputs may be occupied. The pair (r,q) becomes (q,r), with energy
+increments (q-r,r-q); all old content survives and nonnegativity is
+preserved. Each swap is an involution. Fields and matter are untouched,
+so every actual charge and defect remains unchanged.
+
+Let Ghat apply G at cells i<t and Ghat_t at t, A apply all A_j,
+B apply all B_j, and F apply all F_i. Supports within each layer are
+disjoint. With rightmost factors acting first,
+
+```text
+forward chronology: Ghat; A; B; F,
+That_N=F B A Ghat,
+inverse chronology: F^-1; B; A; Ghat^-1,
+That_N^-1=Ghat^-1 A B F^-1.
+```
+
+Adjacent inverse factors cancel in either composition. No commutation of
+contacts with reactions is used. Thus every primitive, layer, macrostep,
+and inverse preserves full energy Hhat_N, all spectators, each reacting
+vector sum, all 3N actual charges, all 3N divergences and defects, and
+nonnegative resources. The new pointer's constant energy and neutrality
+make these original accounts unchanged.
+
+For the original law T_N=F B A G and projection pi(s,p)=s, each
+extended primitive projects to its original primitive, including
+pi Ghat_t^-1=G pi. Therefore each forward and inverse layer projects
+exactly and pi That_N^k=T_N^k pi for every integer k. This statement
+holds on the full carrier, not only a successful preparation.
+
+For a fixed cut j, replace both A_j and B_j by identity at every step.
+Keep the stored old qj, now fixed. These omissions give another complete
+bijective law with the same proofs of inverse, invariants and projection
+onto the corresponding original cut law. A cut neither erases qj nor
+changes dynamically in response to a reader.
+
+If rhat_i denotes post-G resources and qj the old channels, uncut contacts
+give the exact resource permutation
+
+```text
+r'_0=q0,
+r'_i=rhat_(i-1) for 1<=i<=N-1,
+q'_j=q_(j+1) for 0<=j<=N-3,
+q'_(N-2)=rhat_(N-1).
+```
+
+The middle channel range is empty at N=2. For N=3 this sends
+(rhat0,rhat1,rhat2,q0,q1)=(a,b,c,u,v) to (u,a,b,v,c).
+For example (0,1,2,3,4) goes to (3,0,1,4,2); no old value is lost.
+Copying into an occupied channel or clearing it is a different, generally
+noninjective operation. Interchanging A and B is also a different law.
+
+On the stored-block path C0--Q0--C1--...--Q(N-2)--C(N-1), Ghat and F
+have radius 0, and A,B are radius-1 matchings. Each complete step, in
+either direction, has dependence radius at most two graph edges. The
+sequential depth is four for every N. This is a support bound on declared
+blocks, not a one-electric-edge implementation or physical speed theorem.
+
+#### Shared proof 6. First arrival, first work, and old-receiver return for every N
+
+For every integer w with H(w)=1 prepare
+
+```text
+c0(0)=(R,0,PLw,0),
+ci(0)=(ZM,0,0,0) for 1<=i<=N-2,
+ct(0)=(R,0,0,0), qj(0)=0 for all j, p(0)=0.
+```
+
+Zeros mean all relevant components, including spectators and raw fields.
+This family is nonempty, e.g. w=(0,0,1,0). The source has energy
+18+5=23 and the ready receiver 18, so H_N=41 and Hhat_N=42 for every
+N. This total energy is independent of distance; the stored dimension
+does grow with N. All actual charges and defects are initially zero.
+
+At step 1 the source's h=1 R branch produces AM, field Pw and resource
+2. ZM intermediates reject. The receiver's h=0 R branch lacks the two
+units and rejects. Contacts move the source's two units into r1 and F
+sends its field to P A_f w. This includes N=2, where cell 1 is already
+the receiver and its G has occurred before arrival.
+
+Inductively, at each boundary 1<=k<=N-1 the complete original state is
+
+```text
+source matter AM, source field P A_f^k w, source resource 0;
+intermediate matter ZM, receiver matter R;
+all other fields and every spectator zero;
+ri=2 exactly when i=k, all other ri and all qj zero.
+```
+
+For k<N-1 the loaded cell is intermediate and ZM cannot react. The
+source's AM branch has H(A_f^k w)=1 and resource 0, so it rejects the
+proposed resource -2. The receiver remains unfunded. The resource
+permutation advances two units to r_(k+1), and F advances the source
+phase. This proves the induction, including repeated field phases. At
+N=2 its induction interval is empty and the initial step already suffices.
+
+Boundary N-1 is the first positive receiver resource, still with matter R.
+In step N its h=0 R branch consumes precisely two units, produces AM
+and resource zero, and increments p to 1. All resources and channels are
+then zero. Its first arrival is N-1 and first reaction/write is N. These
+are exact first times for this preparation and schedule, not optimal times
+over different architectures.
+
+In step N+1 the receiver AM input has zero active field and resource 0.
+Its inverse matter branch gives R and resource 2, with e=0. A never
+touches the last cell's resource; B puts these units in q_(N-2). The
+source's reverse is still unfunded during G. The complete boundary is
+
+```text
+source AM, field P A_f^(N+1) w, resource 0;
+all intermediate ZM and receiver R;
+all other raw fields and spectators zero;
+all cell resources zero;
+q_(N-2)=2, all other channels zero; p=1.
+```
+
+Thus the original receiver's entire 31-coordinate tuple has returned to
+readiness at N+1. Its extended block differs by p=1. This also covers
+N=2, with only q0 present. No closed formula beyond N+1 for every old
+coordinate is needed or asserted; exact base projection continues to hold.
+
+The full energy accounts are initially 23+18+1=42; during transfer
+21+18+2+1=42; at arrival 21+(18+2)+1=42; after paid work 21+20+1=42;
+after the local reversal 21+18+2+1=42, with 2 now in the last channel.
+The pointer's constant unit does not finance receiver work. Positivity,
+divergence-free active fields, and fixed reacting sums preserve all zero
+charges and defects through each primitive.
+
+The same algebra retains arbitrary admitted static fields and spectators.
+For a charged N=3 example use S(1,0),S(1,0),S(0,1) and
+spectators (2e0,-3e0,e0),(2e0,-3e0,e0),(e0,e0,-2e0), respectively.
+Their spectator energies are 84,84,36, static energies 3,3,2, and charges
+(2,-3,1),(2,-3,1),(1,1,-2), equal to their divergences. The original
+energy vectors (H0,H1,H2,q0,q1) through k=3 are
+(110,87,56,0,0), (108,89,56,0,0), (108,87,58,0,0),
+(108,87,58,0,0), each totaling 253; with p they total 254.
+This is retained evidence for the same invariant accounts, not a new
+physical identification or a new general preparation claim.
+
+#### Shared proof 7. All-time equal-energy offimage and every individual cut
+
+Replace only the source active coordinate Lw in the neutral preparation by
+y_minus=(0,0,1,-2). Direct substitution gives H(y_minus)=5, equal to
+H(Lw), but c+2d=-3 is nonzero modulo 5. This is the specified offimage
+control, not a choice among other energy-five vectors.
+
+A_f is an integer automorphism commuting with L; A_f LZ^4=LZ^4 follows
+using A_f^-1=A_f^4 for the reverse inclusion. Thus it also preserves
+the complement. At each later source opportunity A_f^k y_minus remains
+offimage and G rejects. All resources remain zero under contacts, every
+ZM intermediate rejects, and the unfunded receiver R rejects. Therefore
+the receiver and p=0 remain exactly ready for all k>=0. The source field
+may change to P A_f^k y_minus; rejected G is not a fixed macrostep.
+
+For the positive preparation and any one fixed j in 0,...,N-2, the
+cut downstream component consists of cells j+1,...,N-1 and channels
+q_(j+1),...,q_(N-2), with the receiver pointer. Its initial fields,
+spectators, resources, channels and p vanish; intermediate matter is ZM
+and receiver matter R. Every primitive fixes that prepared component:
+ZM rejects, R lacks its h=0 funding, contacts exchange zeros, and F
+fixes zero fields. No remaining contact joins it to the source or qj.
+Induction over primitives, not a finite time search, proves it stays fixed
+forever. The omitted qj remains separately stored and fixed. Empty ranges
+at N=2 or the final cut cause no exception.
+
+These are controls for the declared ready states. Preloading a receiver
+resource can fund work independently of the source; a HIT is an accepted
+local event record, not by itself a certificate of source provenance.
+BLANK does not distinguish a cut from the offimage preparation.
+
+#### Shared proof 8. The fixed reader and the exact retention bound
+
+The local reader is O(p)=BLANK when p=0 and HIT otherwise. Its only
+input is the current receiver p. It receives no macrostep, N, seed,
+configuration, trajectory, or external log.
+
+Start with p=0 and suppose the first accepted receiver R-to-AM event is
+in step j. Before that step the pointer is zero; at j it is 1. After any
+increment matter is AM. Neither contacts nor F change matter, and only
+one Ghat_t occurs in a complete step. Another increment therefore needs
+an intervening accepted AM-to-R step and is at least two steps later.
+Rejections can only delay increments. If n_k is the number of accepted
+R-to-AM events through boundary k, then p_k=n_k modulo 5 and
+
+```text
+1<=n_(j+ell)<=1+floor(ell/2)<=4 for 0<=ell<=7.
+```
+
+Each residue is nonzero. Thus HIT holds at all boundaries j,...,j+7:
+eight boundaries spanning seven elapsed macrosteps. The first possible
+fifth increment cannot precede j+8, but no fifth event or actual reset at
+j+8 is asserted. n_k is a proof device, not a stored counter.
+
+For Shared proof 6 j=N, giving HIT at N,...,N+7 despite the old receiver's
+return at N+1. Shared proof 7 gives BLANK at every nonnegative boundary in
+both negative families. The guarantee assumes p=0 initially and the
+forward law. A preloaded p=4 could become BLANK at the next accepted
+event, and applying the mathematical inverse can undo a write immediately.
+Neither perturbation robustness, permanent memory, nor a reset protocol
+follows from this finite residue argument.
+
+#### Shared proof 9. Finite-energy recurrence and interpretation boundary
+
+For fixed finite N and Hhat_N=E, positivity bounds every Q coordinate
+by E-1. The square identity in Shared proof 1 bounds M0 and M0+M1, hence
+M1, and all components of 2E_i+CM_i, hence every E_i. Every cell and
+channel resource is at most E-1. There are finitely many integer choices
+and only five pointer values. Each energy shell is finite, including the
+empty case, and the conserved-energy bijection restricts to a permutation.
+Every actual orbit is therefore periodic from its initial state with no
+transient, under either the full law or a fixed cut law. In particular
+an orbit initially at p=0 eventually returns to that value. No uniform
+period across N or energy, no chain period 5 or 10, and no preparation's
+exact global period is inferred from the local field or gate cycles.
+
+The fixed metric, graph, endpoints, image predicate, neutral resource
+weights, selected layer schedule, source/receiver roles, ready states,
+five-state degeneracy and reader are assumed definitions. C5 is not
+derived from native J; Hhat_N=H_N+1 is not a measured preparation cost.
+No physical loss bound, SI energy calibration, complete apparatus family,
+native-U compatibility, sampling/Born law, occurrence law, or terminal
+physical event is proved. No QDD or MINIMAL-READ parent is closed.
+
+### Selected packet instrument, finite preparation, and fetched control
+
+#### DEF-FIELD-PACKET-INSTRUMENT
+
+This is a separately selected L1 construction. Its classical packet law,
+complex extension, coherent controls, pure bath supply and initialization
+are definitions, not a derivation from native U or J. The preceding field
+chain remains a different law: its charge/Gauss invariants, coordinate
+count, energy 41/42 and C5 retention do not transfer to this carrier.
+The five theorems below concern the complete definitions and proofs here.
+An amplitude vector, one integer configuration and a measure on integer
+configurations are not identified with each other.
+
+Fix N>=2, t=N-1, T=2N-1, M=1226=2L with L=613. There are N cell slots C_i
+and N-1 channel slots Q_j. Each contains a packet (b,y,r), with b in {0,1},
+y in Z^4 and r a nonnegative integer. Inactive packets retain their y,r.
+Only C_t also has latch l in {0,1} and pointer p in Z/MZ. Complete equality
+includes all ordered slot contents, l and p; there are 12N-4 stored integer
+coordinates with the stated restrictions. Define
+
+```text
+H(y)=2y0^2-2y0*y1+3y1^2+y2^2+y3^2+2y0*y2-y0*y3-y1*y2+3y1*y3,
+E_B=sum_slots(b+H(y)+r)+2l+1,
+C a=(a1,a2-a3,a0-a1-a3,a1-2a2+a3),
+C^-1 y=(2y0-2y1+y2-y3,y0,y0-y1-y3,y0-2y1-y3),
+c(y)=1+(((a0+3)*5+(a1+2))*5+(a2+2))*7+(a3+3), a=C^-1 y.
+```
+
+A packet is supported iff b=1 and H(y)<=5. Present zero is supported and
+differs from the empty packet (0,0,0). The code is used only on supported
+packets. At the receiver define G on every input: unsupported inputs are
+fixed; on supported inputs its action on (r,l,p) is
+
+```text
+l=0,r>=2: (r-2,1,p+c(y) mod M);       l=0,r<2: unchanged;
+l=1:      (r+2,0,p).
+```
+
+An accepted WRITE means the actual first branch; RELEASE means the last.
+A_j swaps the entire packets of C_j,Q_j; B_j swaps Q_j,C_(j+1). The full
+step is F_B=B A G, with all A_j and all B_j in their disjoint matchings.
+A fixed cut j omits both its contacts forever and retains the old Q_j.
+The local record reader returns BLANK for p=0, and otherwise decodes p-1
+in radices 7,5,5,7, subtracts (3,2,2,3), and returns VALUE(y) iff H(Ca)<=5;
+otherwise INVALID. It has no clock, source label or provenance input.
+
+#### FIELD-PACKET-CONSERVATIVE-TRANSPORT [T]
+
+On this entire carrier F_B and every fixed-cut law are bijections preserving
+E_B, the multiset of (b,y), and sum_slots r+2l. Their forward and inverse
+depth is three and dependence radius is at most two edges of the path
+C0--Q0--C1--...--Ct. Finite-energy shells are finite permutations. The code
+and reader are injective inverses on all supported contents, including zero.
+These are selected dimensionless accounts and mathematical block locality.
+
+**Proof.** Direct expansion gives
+`2H(Ca)=a2^2+(a2-a0)^2+(a0-a3)^2+(a3-a1)^2+a1^2`.
+These are squared differences on a five-cycle with one vertex fixed at zero;
+vanishing forces a=0, proving positive definiteness. For a vertex at cycle
+distance d=1 or 2 from zero, its value v is a sum along each of the two
+paths. Cauchy-Schwarz gives `2H>=v^2(1/d+1/(5-d))`. At H<=5 this yields
+|a1|,|a2|<=2 and |a0|,|a3|<=3. Mixed-radix coding therefore gives distinct
+integers 1 through 1225 on its containing box, with the displayed inverse.
+No shell cardinality is needed in this argument.
+
+G's inverse on supported output (r,l,p) is: for l=1, return (r+2,0,p-c);
+for l=0,r>=2, return (r-2,1,p); and for l=0,r<2, retain the input.
+Unsupported outputs are fixed. These disjoint output cases cover the carrier,
+so both inverse compositions hold. Each accepted branch preserves r+2l and
+b,y; no negative reserve is created. Whole-packet swaps preserve all old
+contents and the sums. Reversing the contacts then applying G^-1 gives
+F_B^-1; omitting a fixed pair of contacts preserves this proof. G is local
+to the receiver and each matching has radius one. Positive definiteness
+bounds y at fixed energy, while nonnegative reserves and finite b,l,p bound
+the remaining coordinates. Thus every shell is finite and the conserving
+bijection is a permutation, with a common multiple of its cycle lengths
+on that fixed shell. No mixing or selected invariant measure follows.
+
+#### FIELD-PACKET-FUNDED-RECORD [T]
+
+Prepare one supported (1,y,2) at C0, all other packets empty, and l=p=0.
+The literal packet first reaches Ct at boundary N-1 and first writes in
+step N. With c=c(y), its writes are W_m=N+2mT and releases R_m=N+(2m+1)T.
+The first record is readable as exactly y at boundaries N through N+2T-1.
+At boundary 2T the entire packet/latch configuration is ready again with
+p=c. The least complete return is `2T M/gcd(M,c)`. Absence, an inactive
+source, reserve 0 or 1, unsupported source, or any fixed cut of this clean
+trial yields no WRITE. None of these statements asserts provenance or
+latest-event truth for dirty inputs, permanent memory or independent trials.
+
+**Proof.** The contacts send the packet round the cycle
+`C0,...,Ct,Q_(N-2),...,Q0` of length T. G precedes contacts, so its first
+receiver opportunity is step N. Subsequent visits are T steps apart and
+alternate funded WRITE with RELEASE. Induction gives packet position,
+reserve and latch at every boundary and
+`p(n)=w(n)c mod M`, where w(n)=0 for n<N and otherwise
+`w(n)=1+floor((n-N)/(2T))`. This gives the stated first retention interval.
+The unique presence mark forces any full return time to be a multiple
+of T, and latch/reserve restoration forces an even multiple. At 2kT the
+only remaining change is p=kc, proving the least return. In each negative
+case the required supported funded branch is never reached; with a cut,
+the prepared downstream component is fixed by each surviving primitive.
+For arbitrary initial p0 the same clean calculation instead gives p0+w(n)c;
+in particular p0=-c hides the first write. G is not an involution: forward
+RELEASE retains p whereas the inverse WRITE subtracts c.
+
+#### FIELD-CONDITIONAL-POINTER-INSTRUMENT [T]
+
+Extend the complete classical basis permutation to ell^2 of its countable
+carrier by `|s> -> |F_B(s)>`. Add K archive cells (pointer p_i,flag z_i),
+each in C^M tensor C^2 with constant energy 2, and an arbitrary finite
+reference. Define normalized coherent pointer vectors
+`E=L^(-1/2)sum_j|2j>`, `O=L^(-1/2)sum_j|2j+1>` and translations S_c.
+The four orthogonal source packet labels f0,f1,f2,f3 have coefficient tuples
+`(-1,-1,-1,-1),(1,0,0,0),(0,1,0,0),(0,0,1,0)` in the C chart. Direct
+substitution gives H=1 and codes 395,788,648,620. Put P_L=|f0><f0| and
+P_H=I-P_L on their span S4. The reader names odd parity LOW, even HIGH.
+
+Supply a unitary U on S4 in the b=1 packet sector, extended identically at
+every reserve r and by identity on b=0 and all other packet labels.
+Supply clean packet/latch geometry with
+reserve 2 and independent E on the active and K fresh archive pointers,
+with flags zero. A round is U on the source, 2T actual B steps, U^*, then
+append into a fresh selected cell. Append is the all-state involution
+`(p,p_i,z_i)->(p_i,p,1-z_i)`. The complete round is the isometry
+`v -> (U^*P_LU)v |LOW_i>+(U^*P_HU)v |HIGH_i>` with restored operative
+geometry and active E; archive states are respectively (O,1),(E,1), and
+unused cells remain (E,0). All source/reference coherences, including
+within HIGH, obey this full post-state identity. The source is not replaced.
+
+For each supplied bounded nonadaptive sequence of at most K rounds, ordered
+products K_w of these branch projectors give the full retained joint terms
+`K_w rho K_v^* tensor |record(w)><record(v)|`, with identity on references
+and with every unused cell included. Declared parity dephasing retains the
+diagonal history terms. Their trace weights normalize and are prefix
+consistent. They are formal weights, not a realized-outcome law.
+
+**Proof.** A countable basis bijection extends isometrically to a unitary,
+whose inverse is the extended inverse; its conserving permutation strongly
+commutes with the diagonal energy. The clean B theorem gives the controlled
+shift `|y;0>|p> -> |y;n>S_(w(n)c(y))|p>`. Applying it to ket and bra
+separately gives the complete joint map, including arbitrary correlations.
+For an independent pointer density sigma, the reduced branch coefficient is
+`gamma_o(a,b)=Tr[Pi_o S_c(a) sigma S_c(b)^*]`. Equality of every such
+coefficient is necessary by testing matrix units, and sufficient by linearity.
+It is not equality of all retained apparatus maps for arbitrary sigma.
+
+Translations send E to E or O according to code parity. At 2T there is
+exactly one translation and the operative geometry has returned. Consequently
+all ket/bra pairs in a parity bin share the identical pointer vector, giving
+P_o rho P_o without destroying intra-bin coherence. Conjugation by U gives
+the claimed restored projector, not the terminal state of a bare active U.
+Append exchanges actual quantum registers and their correlations, is its
+own inverse and preserves the chosen constant energies. Induction yields
+all history terms. At each round `sum_o (U^*P_oU)^*(U^*P_oU)=I`, proving
+normalization and prefix consistency, including zero unnormalized branches.
+Density operators span the operator space by polarization, and finite-rank
+approximation extends the identities to trace class on the countable carrier.
+
+This instrument also supplies an explicit algebraic QDD comparison. On the
+G-metric source, `G=I-11^*/5`, use the G-orthonormal frame
+`u0=sqrt(5)(1,1,1,1)/2`, `q1=(1,-1,0,0)/sqrt(2)`,
+`q2=(1,1,-2,0)/sqrt(6)`, `q3=(1,1,1,-3)/sqrt(12)`.
+The isometry V sending this frame to f0,f1,f2,f3 intertwines P0=11^*/4
+with P_L. For
+`R=[[0,0,0,-1],[1,0,0,-1],[0,1,0,-1],[0,0,1,-1]]`, direct multiplication
+gives R^5=I and R^* G R=G. Put `Pk=R^k P0 R^-k` and choose
+`U_k=V R^-k V^-1` on S4. Conjugating the
+identity just proved yields the entire encoded Pk/Qk instrument, including
+post-states. The chosen code and controls are supplied; a literal single
+packet |Ca> is not silently a coherent vector Va.
+
+A basis-blank or diagonal-even pointer instead has gamma_o(a,b)=0 for
+distinct codes, since translated ket/bra positions cannot coincide. Thus
+it destroys HIGH off-diagonals on reduction. Conversely, for any even-
+supported pointer, controlled translations send each source parity bin
+to the corresponding pointer parity. For D=I, exact repeated same-context
+operations and fresh even-supported pointers, every nonconstant parity
+history is therefore zero even without perfect E coherence: the source
+bin is preserved after each parity restriction. This narrower support
+claim does not promise correct HIGH post-states or changed-context behavior.
+Dirty archive reuse, unappend, inverse rounds and archive controls are
+outside the fresh/passive-retention promise. A flag can be flipped without
+a WRITE; archive occupancy and an actual selected result remain different.
+
+#### FIELD-COHERENT-POINTER-PREPARATION [T]
+
+For general integer L>=3 define even modes e_j=|2j>, cyclic j modulo L,
+`d_j=(e_j-e_(j+1))/sqrt(2)`, `s_j=(e_j+e_(j+1))/sqrt(2)`,
+`P_j=|d_j><d_j|`, `Q_j=I-P_j`, `J_j=|s_j><d_j|`,
+`nu_j=(d_j|0>-s_j|1>)/sqrt(2)` and `U_j=I-2|nu_j><nu_j|`.
+Each invocation uses a distinct independent pure bath bit zero and retains
+it afterward. U_j is identity on odd pointers. These phase-sensitive
+couplings, exact pulses, flat bath energy one and pure inputs are supplied.
+For m=K+1 even-supported pointers with arbitrary joint correlations and
+remainder Z, apply n_i ordered sweeps of all L edges to pointer i, using
+`B=L sum_i n_i` bits. Put P_E=|E><E| and F_(i,0)=Tr(P_E rho_i).
+With all spent baths in Z', the exact output obeys
+
+```text
+r_L=1-4/L^3,
+delta=min(1,sum_i r_L^(n_i)(1-F_(i,0))),
+epsilon=min(1,sqrt(delta)+delta/2),
+D(Omega_out,P_E^(tensor m) tensor Omega_(Z',out)) <= epsilon,
+D(A,B)=||A-B||_1/2.
+```
+
+Every positive error target admits finite sweep counts. One common complete
+finite continuation, acting as the identity on every retained preparation
+bath, has the same joint and formal-history TV error bound,
+charged once for the bank. No exact E readiness, actual selection, discarded
+environment, refreshed source or origin of bath purity is asserted.
+
+**Proof.** The normalized nu_j makes U_j a total self-adjoint involution.
+With input bath zero its isometry is `v -> Q_j v|0>+J_j v|1>`; therefore
+its pointer reduction is `Phi_j(rho)=Q_j rho Q_j+J_j rho J_j^*`.
+Composition retains the full sum over bath ket/bra words, including cross
+terms, and reversing the actual reflections restores the whole input.
+The total bare ledger adds B constant units and is conserved.
+
+On the even sector let P=P_E. Direct substitution gives
+`Phi_j^*(P)-P=(2/L)P_j`. Set B_0=I, B_(j+1)=Q_j B_j and A=B_L.
+The positive no-jump contribution to each partial sweep and telescoping
+loss give `Phi^*(P)-P >= (2/L)(I-A^*A)`. To bound the loss, put
+`a_j=<d_j,B_j v>`, `b_j=<d_j,v>`. Recursion gives b_0=a_0,
+`b_j=a_j-a_(j-1)/2` for 1<=j<=L-2, and
+`b_(L-1)=a_(L-1)-a_(L-2)/2-a_0/2`. The coefficient matrix has absolute
+row and column sums at most two, hence `sum|b_j|^2<=4sum|a_j|^2` by
+weighted Cauchy-Schwarz. Also `sum|a_j|^2=||v||^2-||Av||^2`.
+Thus `sum P_j<=4(I-A^*A)`. Fourier vectors on the L-cycle diagonalize
+sum P_j with eigenvalues `1-cos(2pi k/L)`. Its nonzero gap is
+`2sin^2(pi/L)>=8/L^2`, using concavity `sin x>=2x/pi` on [0,pi/2].
+It follows that `Phi^*(P)-P >= (4/L^3)(I-P)` and
+`1-F_n<=r_L^n(1-F_0)`. This also makes P the unique stationary density
+within the even sector; it asserts no such result for odd or dirty-bath inputs.
+
+Other-pointer operations leave each marginal unchanged. The commuting
+projector inequality `I-product P_i<=sum(I-P_i)` therefore bounds total
+bank infidelity t by delta. Let R=product P_i and retain all baths.
+Rank one on the bank gives `R Omega_out R=P^(tensor m) tensor tau`.
+The actual remainder marginal is `eta=tau+xi`, with xi positive of trace t;
+orthogonal bank cross terms vanish under this partial trace. Purify Omega.
+Writing its purified vector as orthogonal projected and rejected parts of
+squared norms 1-t and t gives trace norm `sqrt(t(4-3t))<=2sqrt(t)` between
+the original pure density and its unnormalized projection. Partial trace
+and triangle inequality then give `D(Omega,P^(tensor m) tensor eta)
+<=sqrt(t)+t/2`. The actual eta is not replaced with a fresh environment.
+Taking sufficiently large finite n_i makes delta arbitrarily small.
+
+Trace-distance contraction under the same CPTP all-branch continuation
+proves the once-only bound and its formal TV/prefix consequences. For
+positive branch weights p,q, the unnormalized operator difference and
+|p-q| bound imply the sufficient normalized distance
+`min(1,2epsilon/min(p,q))`; if ideal q=0 the actual formal weight is at
+most epsilon, and no normalized ideal branch is defined. None of these
+comparisons produces a realized outcome. Concentration of a pointer
+marginal with supplied pure baths is compatible with reversible transport
+of the complete state: information remains in the retained remainder.
+
+#### FIELD-FETCHED-PROGRAM-CONTROL [T]
+
+Fix a finite unitary catalogue U_0,...,U_(c-1), c>=1, on S4, extended as above,
+h<=K nonadaptive contexts, D=I, sweep counts n_i and W>=1. The following
+one-head port construction internally executes the specified loader and
+rounds with exact complete joint operator equality to their external
+primitive composition. Its initialized control error is zero for arbitrary
+data and correlated dirty buses. It includes finite addressing, context/
+invocation metadata, the read window and a reversible unmeasured return.
+The whole law is unitary on its separable complete carrier; initialization
+is required for the positive program interpretation, not for invertibility.
+
+**Complete definition.** Packet addresses are ordered
+`C0,...,Ct,Q_(N-2),...,Q0`; pointer 0 is active and 1..K are archive.
+Use w(d)=max(1,ceil(log2 d)). A stored instruction is a bit word
+`(opcode:4,inverse:1,i:w(K+1),j:w(L),x:w(T),y:w(T),k:w(c))`.
+Opcodes 0..8 respectively denote NOP,COLLIDE,CTX_PLUS,CTX_MINUS,RECEIVER,
+PACKET_SWAP,OPEN,CLOSE,APPEND. Required arguments outside i<=K,j<L for
+COLLIDE, x,y<T with x!=y for PACKET_SWAP, or k<c for OPEN/CLOSE decode
+to identity, as do opcodes 9..15; their bits remain stored. Unused fields
+are ignored. There are S immutable instruction words and a finite immutable
+descriptor recording capacities, catalogue identity and compiled word;
+consistency is an initialization promise, not a runtime purity test.
+
+The head stores pc in Z_S, fetch word q of instruction width, cursors
+a,e in Z_(K+1), b in Z_(B+1), failure counters f_A,f_B in Z_(S+1),
+invocation word I of width w(K+1), context word C of width w(c), and run bit.
+Its eight bus roles are two packet buses X,Y, two pointers P0,P1, latch l0,
+flag z0, bath beta and metadata word mu0. There are K stationary metadata
+words mu_a=(invocation,context,appended bit), B stationary baths and every
+original data register. All packet factors are countable; the remaining
+factors are finite at the selected capacities. Exactly one head is part
+of the carrier definition, with position on a cycle of d stations.
+
+The station order is: fetch words 0..S-1; PRE; GET ports for both packet
+lanes over all T addresses, both pointer lanes over all K+1 addresses,
+latch, K flags, K metadata, B baths; EXEC; the same GET ports in reverse
+order as PUT; POST; unfetch words S-1..0; advance pc modulo S.
+There are `g=4N+4K+B+1` GET ports and `d=2S+2g+4` stations. A fetch or
+unfetch port t XORs its retained word into q iff pc=t. Every GET/PUT port
+is a controlled SWAP selected by q,a,b, with these operand choices:
+
+| Command | Selected memory operands | Forward EXEC V |
+|---|---|---|
+| NOP | none | identity |
+| COLLIDE(i,j) | P0:pointer i; beta:bath b if b<B | U_j on P0,beta if b<B, else identity |
+| CTX_PLUS / CTX_MINUS | X:source C0 | U_C / U_C^* if C<c, else identity |
+| RECEIVER | X:Ct, l0:latch, P0:pointer 0 | complete G |
+| PACKET_SWAP(x,y) | X:packet x, Y:packet y | SWAP X,Y |
+| OPEN(k) / CLOSE(k) | none | I XOR=binary(e), C XOR=binary(k), run XOR=1 |
+| APPEND | P0:pointer 0; if a<K, P1:pointer a+1, z0:flag a, mu0:metadata a | if a<K, SWAP P0,P1; flip z0; mu0 XOR=(I,C,1); else identity |
+
+Define head bijection A for COLLIDE by incrementing f_B by [b=B] modulo
+S+1 then b modulo B+1; for APPEND similarly increment f_A by [a=K] then
+a modulo K+1; for CLOSE increment e modulo K+1; otherwise identity.
+PRE applies A^-1 only for inverse words, recovering old cursors before
+GET; POST applies A only for forward words. EXEC uses V or V^*. Every
+instruction remains stored. Invalid words give identity at PRE/EXEC/POST.
+For position s with the station gate J_s the fixed one-tick law is
+`F=sum_s |s+1><s| tensor J_s`, with inverse
+`F^-1=sum_s |s><s+1| tensor J_s^*`.
+
+**Proof of total law and interpretation.** Each conditional XOR/SWAP is an
+orthogonal block sum of involutions controlled on unchanged fields. Every
+EXEC is unitary. The cursor inverse first decrements then subtracts the
+indicator of the recovered cursor, including zero capacity. Thus every
+station is unitary; orthogonality of head positions proves F^*F=FF^*=I.
+The graph connects each station to its actual memory vertex, not a copied
+memory. Memory degree is at most four, station degree at most three; a
+local gate plus head movement has conservative radius two in either
+direction. The graph and word sizes depend on capacity, so this is no
+uniform finite-alphabet QCA or spatial embedding into the packet chain.
+
+Initialize classical consistent tape, head position, pc,q,a,b,e,f_A,f_B,
+I,C,run to zero; metadata is zero for the provenance statement. The buses
+may be arbitrary and correlated with data/reference. Each tour fetches
+exactly its pc word and unfetches the same word before pc advances. Let R
+be the actual product of GET swaps. Selectors do not change during routing
+or EXEC; OPEN/CLOSE change head-only fields and select no external operands.
+Hence PUT=R^-1. For distinct valid operands,
+`R^-1 V_bus R=V_memory tensor I_buses` on complete operators. In particular
+it holds on off-diagonal matrix units and arbitrary entangled buses, not
+only on blank buses. Forward and inverse commands are respectively
+`M+=A R^-1 V R` and `M-=R^-1 V^* R A^-1=(M+)^-1`, where inverse routing
+uses the recovered old controls. Exhausted commands cancel any extracted
+pointer swap and have identity data action plus the defined reversible
+counter update. Induction over words proves complete operator equality;
+linearity and trace-class continuity extend it beyond basis inputs and
+include arbitrary finite references. This is epsilon_control=0.
+
+The compiler emits B=L sum_i n_i collisions in pointer/sweep/edge order,
+then h rounds `OPEN(k),CTX_PLUS,2T copies of [RECEIVER,A swaps,B swaps],
+CTX_MINUS,APPEND,CLOSE(k)`. Each B step costs T commands, so one round
+costs `2T^2+5`, useful length `H=B+h(2T^2+5)`. Append W NOPs then reverse
+the H words and toggle their inverse bits: S=2H+W. Induction gives each
+bath cursor exactly its fresh rank, and archive cursor/epoch t at round t.
+OPEN stores t,k; APPEND deposits `(t,k,1)` in the zero metadata cell and
+advances a; CLOSE clears active fields and advances e. No control depends
+on source, bath or parity values. Full capacity h=K is successful completion;
+an additional request is a separate reversible failed-capacity operation.
+
+Preparation ends at Bd and supported reading lasts for ticks
+`Hd <= n < (H+W)d`.
+Every spent bath is untouched at every microtick of the C/read interval;
+each earlier archive cell is untouched in subsequent forward rounds.
+Partial station products provide explicit intermediate identifications,
+when data can reside on buses. At Sd the inverse tail restores the whole
+unmeasured state and initialized controller, not an externally measured
+state whose other apparatus was discarded. There is no absorbing halt,
+source renewal or new independent trial derived from this return.
+
+The bare energy includes the B/C data ledger and equal-spectrum packet/latch
+buses. Every other added finite register has constant energy one: each bath,
+metadata word, program word, descriptor, head-position factor, each of the
+ten head control fields and each of the five flat finite bus factors
+(P0,P1,z0,beta,mu0). The latch bus instead has energy 2l0; each packet bus
+has the packet spectrum b+H(y)+r. Beyond the C ledger its constant is
+`B+K+S+17`, plus the two packet bus energies and latch energy 2l0.
+Swaps exchange equal spectra, G transfers two reserve units into latch
+energy, contexts remain in H=1 and other gates affect flat factors. Thus
+all stations preserve the complete ledger. It is not physical drive work.
+
+Finally apply the preparation theorem with all buses, controls and baths
+retained in its actual remainder. The same complete continued map acts on
+the actual and comparison states and is identity on spent baths throughout
+the interval, so its once-only epsilon_prep bound persists. The repeated-
+context support clause above also persists; changed contexts still require
+the full instrument. Program, catalogue, graph, source readiness, pure
+baths, phases, exact gates and abstract ticks remain supplied. Neither
+native U/J realization nor an actual LOW/HIGH selector is proved.
+The error epsilon_occurrence is undefined until an independent actual
+history law and common record interface are supplied. A potential triangle
+bound `TV(P_actual,P_C)<=min(1,epsilon_occurrence+epsilon_prep)` is therefore
+conditional, not an already achieved total prediction. All physical and
+terminal-event apparatus owners retain their existing obligations.
+
+The hypothesis that occurrence is an event count must separately specify
+its complete actual carrier, admitted phase-sensitive preparations, total
+update and chronological completed-history map. The complex construction
+above supplies no such actual branch selector. A cyclic formal program or
+finite Hilbert dimension alone supplies no census of realized histories.
+Without that interface a proposed cycle count stops for applicability;
+it neither proves nor falsifies a count-based occurrence law. The unchanged
+native U additionally retains its growing counter, so its complete states
+have no positive-time cycles. Neither observation closes
+QDD-INSTRUMENT-APPARATUS or QDD-TERMINAL-EVENT-SEMANTICS.
+
+### DEF-U-ION-HODGE-READOUT-DOMAIN
+
+The following L1 statements compare specified readings with the native law
+and one fixed marked Hodge direction. They distinguish an exact algebraic
+comparison from the availability of its physical preparation, interaction,
+measurement and decoder. The source native law in section 2 is retained.
+For x=(p1,p4,p1p,p4p,q,r), all checkpoint arithmetic is in F5:
+
+```text
+theta_n=popcount(n) mod2,
+j_n(x)=p1+p4+p1p+p4p+q+r+2theta_n mod5,
+U(n,x)=(n+1,g_(j_n(x))(x)),
+(g_0,g_1,g_2,g_3,g_4)=(a,b,c,d,e),
+a(x)=(p4,p1,p4p,p1p,q,r),
+b(x)=(-p1p,-p4p,-p1,-p4,-q,-r),
+c(x)=(2-p1p,1-p4p+r,2-p1,1-p4-r,1-q,-r),
+d(x)=(2-p1,1-p4,3-p1p,4-p4p,1-q,1-r),
+e(x)=(2-p1,1-p4,3-p1p,4-p4p,2-q,1-r).
+```
+
+Use the seventeen five-level ion factors in the fixed order
+
+```text
+0:S1, 1:S2,
+2:R1.p1, 3:R1.p4, 4:R1.p1p, 5:R1.p4p, 6:R1.q, 7:R1.r,
+8:R2.p1, 9:R2.p4, 10:R2.p1p, 11:R2.p4p, 12:R2.y, 13:R2.r,
+14:M1, 15:M2, 16:N.
+```
+
+The R2 dictionary is y=q-1 mod5, so its physical selector is
+sum(P)+y+r+1+2theta_n and its branches are obtained by conjugating the
+displayed maps by this fixed shift. All other labels are direct. The
+supplied ready-memory family is
+I(s,t)=(1,t,(0,0,0,0,s,0),(0,0,0,0,0,0),0,0,0), s,t in F5.
+The comparison family X_n(s,t), n=1,2,3, is specified completely below.
+Each R column contains six coordinates in the displayed order; every
+row includes all seventeen ion factors. Each allowed s and t is
+expanded separately, including rows with identical receiver tuples.
+
+| n | s | S1 | S2 | R1 | R2 in physical labels | M1 | M2 | N |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 0 | 1 | t | (0,0,0,0,0,0) | (0,0,0,0,3,0) | 0 | 1 | 1 |
+| 1 | 1 | 1 | t | (0,0,0,0,4,0) | (0,0,0,0,3,0) | 1 | 1 | 1 |
+| 1 | 2 | 1 | t | (2,1,2,1,4,0) | (0,0,0,0,3,0) | 2 | 1 | 1 |
+| 1 | 3,4 | 1 | t | (2,1,3,4,3,1) | (0,0,0,0,3,0) | s | 1 | 1 |
+| 2 | 0 | 1 | t | (2,1,2,1,1,0) | (0,0,0,0,0,0) | 0 | 1 | 2 |
+| 2 | 1 | 1 | t | (0,0,0,0,1,0) | (0,0,0,0,0,0) | 1 | 1 | 2 |
+| 2 | 2 | 1 | t | (0,0,0,0,2,0) | (0,0,0,0,0,0) | 2 | 1 | 2 |
+| 2 | 3,4 | 1 | t | (2,1,3,4,2,4) | (0,0,0,0,0,0) | s | 1 | 2 |
+| 3 | 0 | 1 | t | (0,0,1,3,1,1) | (2,1,3,4,4,1) | 0 | 1 | 3 |
+| 3 | 1,2 | 1 | t | (2,1,3,4,0,1) | (2,1,3,4,4,1) | s | 1 | 3 |
+| 3 | 3,4 | 1 | t | (0,0,0,0,4,2) | (2,1,3,4,4,1) | s | 1 | 3 |
+
+The n=1 receiver tuples follow from the actual selectors at theta_0=0;
+the table's next two transitions follow by substitution at theta_1=
+theta_2=1. Its fifty edges are X_n(s,t)->X_(n+1)(s,t), n=1,2.
+There is no closing n=3->1 edge or intervening contact. The extended
+map F on this domain applies native U to both receivers, retains S1,S2,
+M1,M2 and advances the displayed counter. Its seventy-five states remain
+distinct because M1=s, S2=t and N=n. This is a partial mathematical
+continuation with occupied archive, not a synthesized ion operation.
+The finite physical N does not supply the source's unbounded counter.
+
+Let L_H denote the four-dimensional restriction in
+J-HODGE-PREDICTIVE-CLOSURE, J-HODGE-HERM2-LOXODROME and
+J-HODGE-SEMILINEAR-MEMORY, rather than the full exterior operator L.
+Over K=Q(sqrt5), and in its real embedding, a suitable basis gives
+
+```text
+L_H = [[phi,-1,0,0], [1,0,0,0], [0,0,3,-1], [0,0,1,0]],
+phi=(1+sqrt5)/2,
+char(L_H)=(z^2-phi*z+1)(z^2-3z+1).
+```
+
+The periodic eigenvalues are exp(+/-i*pi/5), of order ten, and the axial
+eigenvalues are (3+/-sqrt5)/2. Thus L_H and L_H^q-I for nonzero integers
+|q|<=9 are invertible. The four-dimensional predictive minimum concerns
+the stated K-linear class and fixed marked direction. It is not an
+unrestricted encoding bound, physical dimension or physical-time claim.
+
+### U-HODGE-FAITHFUL-DIRECT-MEMORY [T]
+
+Let pi:X->D forget added state while retaining the complete original data
+and counter. Let F:X->X, U:D->D and Omega subset X satisfy
+pi(Fx)=U(pi x) on Omega. For fixed r:D->K, let the axial present reading
+y_ax=r pi hold on Omega union F(Omega), and let m:X->K be fixed.
+Then on Omega
+
+```text
+y_ax(Fx)=3y_ax(x)-m(x)
+    if and only if
+m(x)=bar_m(pi x), where bar_m(d)=3r(d)-r(Ud).
+```
+
+**Proof.** Substitute y_ax=r pi and pi F=U pi in the first equation to
+obtain m=3r pi-r U pi. Conversely that formula gives the first equation
+by the same substitutions. Therefore m is constant on every pi-fibre
+within Omega. No linearity, injectivity, reversibility or unitary premise
+is used. State semantics must remain fixed; forgetting configuration
+entries is not silently identified with a Hilbert projection or partial
+trace.
+
+If both axial equations y_ax F=3y_ax-m and m F=y_ax hold on Omega, put
+Omega_2={x in Omega:F(x) in Omega}. Applying the forced formula at Fx
+and the second equation at x gives, with d=pi x,
+
+```text
+3r(Ud)-r(U^2d)=m(Fx)=r(d),
+r(U^2d)-3r(Ud)+r(d)=0 on pi(Omega_2).
+```
+
+No two-step condition outside that domain follows. On a partial domain
+the recurrence alone need not make boundary values of m compatible.
+In the specified ion family, X_n(3,t) and X_n(4,t) have equal original
+data and counter but distinct archive labels. Direct identification is
+excluded only if both belong to the faithful continuation domain and a
+declared K-valued reading distinguishes their m values. Distinct physical
+levels 3 and 4 do not themselves define those Hodge values. The axial
+variable y_ax is unrelated to the label called R2.y. This result restricts
+direct identification, not retained history or every memory-dependent
+reading of the present. It does not establish the other Hodge coordinates.
+
+### ION-LS-CONNECTED-RESPONSE [T]
+
+Adopt the conditional diagonal completed-loop model on the seventeen
+factors, with real nonscalar profile D_i=diag(d_0,...,d_4), fixed complex
+geometric factors c_i, eta,delta>0 and intensity lambda>0:
+
+```text
+A=lambda*sum_i c_i D_i,
+kappa=pi*eta^2/(2delta^2),
+Theta=kappa*A A^dagger+sum_i L_i,
+U_loop=exp(-i Theta) tensor I_motion.
+```
+
+The L_i are fixed integrated diagonal local residuals. The duration is
+2pi/delta. This is an adopted harmonic single-mode, phase-tracked
+effective model, not a calibrated all-mode apparatus. On the six required
+edges {14,i_k}, use response indices k=1,...,6 and physical ion indices
+i_k=k+1, so g_k=Re(c_14 conjugate(c_(i_k)))!=0. Geometry,
+profile and optical settings are independent physical inputs, not knobs
+fitted to the Hodge target. Put a_j=d_j-d_0 and
+
+```text
+B=5sum_j d_j^2-(sum_j d_j)^2=sum_(i<j)(d_i-d_j)^2>0,
+Z_k=(D_M1-d_0 I)(D_R1,k-d_0 I)/B.
+```
+
+For memory label u and partner label x, hold all other labels, optical
+settings and local profiles fixed. The exact connected phase is
+
+```text
+C_k(u,x)=Theta(u,x)-Theta(u,0)-Theta(0,x)+Theta(0,0)
+        =2*kappa*lambda^2*g_k*a_u*a_x.
+```
+
+**Proof.** Expand
+AA^dagger=lambda^2[sum_i |c_i|^2D_i^2+
+2sum_(i<j)Re(c_i conjugate(c_j))D_iD_j]. The four-setting subtraction
+cancels every self term, local residual, spectator term and other pair
+term. The selected product leaves exactly (d_u-d_0)(d_x-d_0).
+This is a contrast across settings, not an isolated interaction in one
+raw loop. Its formula selects the response independently of L_H.
+
+If the independently admitted intensity is
+lambda_k=delta/[eta sqrt(50B|g_k|)], then
+
+```text
+C_k(u,x)=pi*sign(g_k)*Z_k(u,x)/50,     |Z_k(u,x)|<=1.
+```
+
+Indeed a_j^2<=B, so |a_u a_x|<=B. The unitary phase is -C_k; its
+principal value has no modulo-2pi ambiguity at this intensity. No
+measurement precision or device-error bound follows. Also
+B=5sum_j(d_j-bar_d)^2, bar_d=sum_j d_j/5, and Z is invariant under
+d_j->alpha*d_j+beta, alpha!=0. This preserves the response, not the
+whole Hamiltonian, excursions, stationary phases or intensity constraints.
+The full refocused equality-phase observable is a different response.
+Its additional subtraction introduces zero-level populations and is not
+silently included in this six-response class.
+
+### U-ION-HODGE-AFFINE-OBSTRUCTION [T]
+
+On the specified checkpoints Z_k=a_s a_(R1,k)/B. Allow all fixed real
+affine four-vector readings
+
+```text
+R(X)=v_0+sum_(k=1)^6 v_k a_s a_(R1,k),      v_0,...,v_6 in R^4.
+```
+
+The common B and known nonzero edge factors are absorbed into the
+coefficients. They may depend on a calibrated profile but are fixed
+across inputs and boundaries. If a_1*a_2*(a_1-a_2)!=0, requiring
+R(FX)=L_H R(X) on all fifty edges forces R=0 at all seventy-five
+checkpoints. It does not force every coefficient or the global observable
+to vanish, and it does not cover nonlinear processing.
+
+**Proof.** At s=0 all three readings are v_0, hence v_0=0 because I-L_H
+is invertible. Define H=a_2v_1+a_1v_2+a_3v_3+a_4v_4+a_1v_6.
+For s=1,2 the readings at n=2,3 are respectively
+(a_1^2v_5,a_1H) and (a_2^2v_5,a_2H). The two edge equations give
+H=a_1L_Hv_5=a_2L_Hv_5. Nondegeneracy and invertibility force v_5=H=0.
+Both histories vanish at all boundaries, using invertibility backwards
+to n=1. For s=3,4 the n=1 reading is a_s(H+a_3v_5)=0; intertwining
+propagates zero through their next two boundaries. This covers every s,t.
+
+A sharper necessary condition follows when a_1!=0. Its first edge gives
+(a_1I-a_4L_H)v_5=0. If this matrix is invertible, the same reasoning
+forces all checkpoint readings to zero. Its periodic eigenvalues are
+nonreal; consequently a nonzero reading with a_1!=0 requires
+
+```text
+a_4!=0,  a_1^2-3a_1a_4+a_4^2=0,  a_2 in {0,a_1}.
+```
+
+These conditions are necessary, not sufficient. Nonscalarity of d alone
+does not imply affine nondegeneracy. The exceptions cannot be dropped:
+for a=(0,0,0,1,2) and arbitrary w in R^4, the coefficients
+
+```text
+v_0=v_1=v_2=v_4=0,
+v_5=L_H^2w/2, v_3=w-L_H^2w/2,
+v_6=(L_Hw-w+L_H^2w/2)/2
+```
+
+give zero on s=0,1,2, the sequence (w,L_Hw,L_H^2w) on s=3 and twice
+that sequence on s=4. Substitution into the checkpoint table proves this
+example. Its coefficients encode the target; it supplies an algebraic
+counterexample to an all-profile prohibition, not a physical decoder.
+
+For any fixed profile covered by the obstruction, let E_val map the 28
+coefficients to the 300 checkpoint components, and E_step map them to
+the 200 edge residuals. The theorem is ker(E_step) subset ker(E_val).
+The Moore-Penrose inverse therefore gives
+
+```text
+E_val=E_val E_step^+ E_step,
+||E_step theta||_2 >= eta_res ||E_val theta||_2,
+eta_res=||E_val E_step^+||_2^(-1)>0.
+```
+
+E_val is nonzero because constant scores have nonzero checkpoint values;
+the factor is consequently nonzero and finite. This is a relative bound
+in the declared real coordinates and stacking, not a universal numerical
+error floor. An absolute floor needs a separately fixed output norm.
+Continuity also extends zero to an exceptional limiting profile with
+B_*>0 when each checkpoint reading is continuous at that limit and the
+approaching admissible readings are affine, satisfy every exact edge
+equation and have nondegenerate profiles tending to it. A physically
+restricted profile family need not provide such an approach.
+
+### U-ION-HODGE-RESPONSE-FIBRE-CLASSIFICATION [T]
+
+Let f be any fixed function of the six-vector Z alone, with values in
+R^4. It receives no level labels, t, counter, history or extra detector
+record. For a fixed profile, its possible checkpoint values are classified
+exactly as follows. With a=a_1,b=a_2,c=a_3,d=a_4, the thirteen response
+rows, before dividing by their common B, are
+
+| s | n | B Z(X_n(s,t)) |
+| --- | --- | --- |
+| 0 | 1,2,3 | (0,0,0,0,0,0) |
+| 1 | 1 | (0,0,0,0,ad,0) |
+| 1 | 2 | (0,0,0,0,a^2,0) |
+| 1 | 3 | (ab,a^2,ac,ad,0,a^2) |
+| 2 | 1 | (b^2,ab,b^2,ab,bd,0) |
+| 2 | 2 | (0,0,0,0,b^2,0) |
+| 2 | 3 | (b^2,ab,bc,bd,0,ab) |
+| 3 | 1 | (bc,ac,c^2,cd,c^2,ac) |
+| 3 | 2 | (bc,ac,c^2,cd,bc,cd) |
+| 3 | 3 | (0,0,0,0,cd,bc) |
+| 4 | 1 | (bd,ad,cd,d^2,cd,ad) |
+| 4 | 2 | (bd,ad,cd,d^2,bd,d^2) |
+| 4 | 3 | (0,0,0,0,d^2,bd) |
+
+These follow by substitution into the complete checkpoint table. The
+five t values only repeat observations and edges. Merge exactly equal
+rows into vertices and retain each distinct directed edge induced by
+the native transitions, including self-loops and distinct outgoing edges.
+The quotient is not assumed to have a single-valued update. If q counts
+its connected components admitting integer heights h_v with
+h_v=h_u+1 on every edge u->v, the compatible reading-value space has
+dimension 4q. Every other component is zero, including the component
+containing the zero response. A nonzero axial value exists exactly if q>0.
+
+**Proof.** A fixed f gives one vector r_v per response vertex. Its full
+condition is r_v=L_Hr_u on every edge, which is also sufficient to define
+f on the finite response set. On an undirected spanning tree,
+invertibility gives r_v=L_H^(h_v)w. Each additional edge imposes
+(L_H^(h_u+1-h_v)-I)w=0. Zero defects permit any w in R^4. A nonzero
+defect has magnitude at most its fundamental cycle length. There are
+at most nine distinct edges: one zero self-loop and eight edges from
+the other four histories. Hence its magnitude is at most nine, and
+the stated spectrum forces w=0. Parallel copies add no equations;
+opposite edges and loops are included. The zero vertex's self-loop
+kills its component. Independent components contribute independent w,
+which may have nonzero axial part. This proves the classification.
+
+Generically the twelve other rows are nonzero and pairwise distinct.
+For example a=(0,1,2,3,5), B=74, gives distinct rows directly in the
+displayed table. Therefore every undesired equality is a proper
+polynomial zero set. Off their finite union, the graph is the zero
+self-loop and four disjoint two-edge paths, so q=4 and the dimension
+is sixteen. This is open dense and full Lebesgue measure in the
+unrestricted four-dimensional parameter space, not a physical occurrence
+law or a statement about the admissible optical parameter family.
+
+The contrasting profile a=(0,1,-1,-1,1), B=20, satisfies the same affine
+nondegeneracy condition but has q=0. The first two s=1 responses coincide
+at e_q/20, and the middle s=2 response is the same point. Its self-loop
+kills both paths. The first two s=3 responses coincide at
+(1,-1,1,-1,1,-1)/20; those of s=4 coincide at its negative. These two
+loops kill both remaining paths, and s=0 is zero. Thus every compatible
+f vanishes on this family. These profiles are algebraic witnesses, not
+calibrated devices or prescriptions for tuning to a target.
+
+A same-history return Z(X_3)=Z(X_1) would force zero through L_H^2-I.
+Under a_1a_2(a_1-a_2)!=0 no nonzero such return occurs: the first
+coordinate distinguishes s=1, the last distinguishes s=2, and the first
+coordinate forces a_3=0 or a_4=0 for s=3 or s=4. Those latter histories
+are then entirely zero. Outside that condition a=(0,0,1,1,0), B=6,
+has s=2 endpoints (1,0,1,0,0,0)/6 and middle e_q/6, a literal two-cycle.
+
+Every assignment at distinct response points p_i extends to a polynomial,
+for example f(z)=sum_i r_i product_(j!=i)
+||z-p_j||_2^2/||p_i-p_j||_2^2. This interpolation demonstrates only finite
+compatibility. It supplies no independent selection of scores. The
+dimension counts concern observed values, not arbitrary extensions away
+from them. Exact equality cannot be replaced by a noise tolerance without
+a new error contract. The nine-edge rule does not extend unchanged to
+longer graphs: a defect of ten can preserve the periodic plane.
+
+### U-ION-HODGE-MEAN-SUFFICIENCY [T]
+
+For the conditional joint level measurement on M1 and R1, define on the
+ion-state Hilbert space H_int=(C^5)^tensor17
+
+```text
+P_alpha=|u,x_1,...,x_6><u,x_1,...,x_6| tensor I_other,
+z_k(alpha)=a_u a_(x_k)/B,
+Q_z=sum_(alpha:z(alpha)=z) P_alpha,
+O_j=sum_z f_j(z)Q_z,                         j=1,...,4.
+```
+
+The finite scores are fixed on the entire admitted response spectrum,
+not only at checkpoints. The Q_z are orthogonal and sum to identity;
+the O_j are commuting bounded Hermitian operators. Under the adopted
+quantum probability rule Tr(rho Q_z), scoring each joint shot and then
+averaging gives R_shot(rho)=(Tr(rho O_j))_j. It is mixture-linear for
+every nonlinear f. The Born rule here is an external measurement premise,
+not a consequence of native U or J. Replacing this procedure by
+g((Tr(rho Z_k))_k) is a distinct ensemble contract.
+
+Let z_1,...,z_N be the distinct checkpoint responses, h_i=f(z_i),
+Z=[z_1 ... z_N] and H=[h_1 ... h_N]. Form S by stacking a row of ones
+above Z. On the full probability
+simplex of these points, including cross-boundary mixtures, the following
+are equivalent:
+
+```text
+Hp=g(Zp) for some fixed g and every probability p;
+ker(S) subset ker(H);
+H=c*1^T+A*Z for common c in R^4 and A in R^(4x6).
+```
+
+**Proof.** For nonzero v in ker(S), its positive and negative parts have
+the same positive mass t. The probabilities v_+/t and v_-/t have the
+same Z mean. Mean sufficiency forces their H means equal, so Hv=0.
+Kernel inclusion then factors H linearly through im(S); extending this
+map to R^7 gives [c A]. Conversely an affine map supplies g on the convex
+hull. No regularity assumption is needed. This affine map is unique on
+aff{z_i}; its coefficients on R^6 are unique exactly when rank(S)=7.
+
+Consequently, at a profile with a_1a_2(a_1-a_2)!=0, a score reading that
+satisfies every Hodge edge equation and is sufficient from the six means
+must vanish at every checkpoint, by the affine obstruction. A compatible
+reading nonzero on this family therefore distinguishes some two mixtures
+with the same six means. Ordinary quantum mixture-linearity alone does
+not impose mean sufficiency. If only within-boundary mixtures are
+admitted, separate affine representations may suffice; no common global
+affine coefficients follow on that basis alone. Availability of the full
+cross-boundary mixture domain is a separate preparation assumption.
+
+For fixed f, four running sums of f_j(z) and a positive sample count
+suffice to compute its empirical average within specified numerical
+precision; grouped tests use separate accumulators. This implies no
+independence, confidence bound, minimal statistic or complete retained
+history. A histogram permits later arithmetic but cannot make a score
+chosen from target data independently selected. Finite-precision error,
+overflow, invalid-record treatment and classical storage remain explicit.
+
+### U-ION-HODGE-SCORED-CODE-TRANSPORT [T]
+
+Let C_n span the twenty-five complete orthonormal checkpoints at boundary
+n and let Pi_n be its projector in H_int. Suppose a unitary V_n has the
+independently specified action
+
+```text
+V_n|X_n(s,t)>=exp(i theta_(n,s,t))|X_(n+1)(s,t)>,     n=1,2.
+```
+
+For the fixed diagonal score operators above, the basis-value equations
+f(Z(X_(n+1)))=L_H f(Z(X_n)) imply the restricted operator-action identity
+
+```text
+(V_n^dagger O_j V_n-sum_k (L_H)_(j,k) O_k) Pi_n=0.
+```
+
+**Proof.** Every output checkpoint is an eigenvector of O_j with
+eigenvalue f_j(Z(X_(n+1))). Applying V_n^dagger returns its input
+checkpoint with the phases cancelled. The right-hand combination acts
+on that same input with eigenvalue sum_k(L_H)_(j,k)f_k(Z(X_n)). These
+values agree by hypothesis; linearity proves the identity on C_n.
+Compression on both sides follows, and expectations obey the same
+step for every density operator supported on C_n, including coherences
+and mixtures. Diagonal scores cannot themselves verify that coherence
+was preserved. The identity is not asserted outside the input code.
+
+Tensoring scores with identity on a retained remainder keeps them bounded,
+but a correlated physical remainder requires a specified joint support
+and evolution before making the corresponding transport claim. No fresh
+common remainder or restored work source is inferred. The unitary
+hypothesis is not supplied by merely writing the partial native table.
+There is no global all-time identity V^dagger O V=L_H O and no conflict
+with the bounded-observable obstruction to such hyperbolic identities.
+
+For a measured continuation, effects Q_z alone are insufficient. One
+must declare completely positive instrument maps I_z whose sum is trace
+preserving, their physical input/output systems, and
+
+```text
+Tr I_z(rho)=Tr(rho Q_z),
+rho'_z=I_z(rho)/p_z for p_z=Tr I_z(rho)>0,
+Omega'=sum_z I_z(rho) tensor |z><z|_C.
+```
+
+The next apparatus map acts on this actual postmeasurement state and
+retained record, not automatically on rho. Both Q_z rho Q_z and
+Tr(rho Q_z)*sigma_z for fixed normalized output states have effects Q_z
+but different disturbance. These mathematical instruments provide no
+free blank records, detectors, work, resets or nondemolition property.
+Feedback and any traced-out degrees require their own faithful-domain
+account. Separate endpoint preparations and one measured continuing
+apparatus are distinct contracts. The code theorem describes unmeasured
+coherent evolution unless insertion of an instrument is separately justified.
+
+All six claims retain the stated mathematical or conditional effective-model
+scope. No numerical profile, jointly calibrated geometry, implemented
+instrument, selected four-coordinate decoder, continuation pulse word or
+accumulated error bound is established. Preparation, admitted remainder,
+finite work/controller resources and independently fixed statistical tests
+remain physical obligations. Existing physical-HOLD owners and their scope
+are unchanged; none of these statements identifies physical time or derives
+the adopted apparatus and measurement laws from native U or J.
+
+### DEF-QUADRATIC-MEMORY-L5
+
+Action layer: L1. The following fixed mathematical reading and target are declared; their physical or native selection is not asserted.
+
+All field arithmetic in this definition is modulo 5. Set
+$$
+X=\mathbb F_5^6\times\mathbb F_5^6,
+\qquad |X|=5^{12}=244140625.
+$$
+Let $C=C^T$ be a symmetric $6\times6$ matrix, and define
+$$
+a=x^TCx,\quad b=x^TCy,\quad c=y^TCy,
+\qquad G_C(x,y)=(a,b,c)^T.
+$$
+We identify a Gram point with the symmetric matrix
+$\begin{psmallmatrix}a&b\\b&c\end{psmallmatrix}$.
+The marked target readout is
+$$
+D_C=BG_C=a e-b h-c f,
+$$
+where
+$$
+h=(1,0,1)^T,\quad e=(1,4,3)^T,\quad f=(3,4,1)^T,
+\quad B=\begin{pmatrix}1&4&2\\4&0&1\\3&4&4\end{pmatrix}.
+$$
+The declared fixed target step and its Gram-coordinate form are
+$$
+L_5=\begin{pmatrix}3&3&2\\3&4&2\\3&2&0\end{pmatrix},
+\qquad
+M=\begin{pmatrix}0&3&0\\4&4&4\\0&3&3\end{pmatrix}.
+$$
+Direct multiplication gives
+$$
+\det B=1,\qquad BM=L_5B=
+\begin{pmatrix}1&0&2\\0&0&3\\1&2&3\end{pmatrix}.
+$$
+Thus the equations with $D_C,L_5$ are exactly equivalent to those with $G_C,M$. This coordinate equivalence does not alter an existence or impossibility result.
+
+The marked bracket carrier and the chosen target construction are specified separately. The following calculation derives this exact residual exterior action from the registered arithmetic inputs; it supplies no transport from the native pair of cells to the integral Hodge carrier and no native or physical Hodge step.
+
+The target matrix has an explicit construction from the marked integral
+exterior-J inputs of J-HODGE-PREDICTIVE-CLOSURE and the quotient/bracket
+transport of A4-RAMIFIED-HODGE-TRACEKERNEL. Use the ordered A4 root basis
+`a_i=e_i-e_0`, `i=1,...,4`, and the registered five-cycle matrix
+
+```text
+C5 = [[-1,-1,-1,-1],
+      [ 1, 0, 0, 0],
+      [ 0, 1, 0, 0],
+      [ 0, 0, 1, 0]],
+A = I+C5^2.
+```
+
+Reduce modulo five. The root Gram is `H4=I+11^T`, its radical is
+`<ell>` for `ell=(1,1,1,1)^T`, and `A ell=2 ell`. Thus A induces an
+operator on `U=F5^4/<ell>`. In quotient coordinates
+`q(v)=(v1-v4,v2-v4,v3-v4)^T`, direct calculation gives
+
+```text
+A mod 5 = [[1,0,0,1],
+           [4,0,4,4],
+           [1,0,1,0],
+           [0,1,0,1]],
+Aq = [[1,4,0],
+      [4,4,4],
+      [1,4,1]],           q A = Aq q.
+```
+
+The registered map `H4 mod 5` from U to the public W5 has, in quotient
+basis `[e1],[e2],[e3]` and the public difference basis of W5, matrix S.
+Here `W5={w in F5^4:sum(w)=0}` and the difference basis is
+`(1,-1,0,0),(0,1,-1,0),(0,0,1,-1)`. Thus the columns of S are obtained
+by expressing the first three columns of H4 in that basis. Its transported
+operator Aw and residual metric are
+
+```text
+S  = [[2,1,1],       Aw=S Aq S^-1 = [[1,1,3],
+      [3,3,2],                       [0,3,2],
+      [4,4,4]],                      [1,3,2]],    det Aw=3,
+
+g5 = [[2,4,0],       g5^-1 = [[2,3,4],
+      [4,2,4],                [3,1,3],
+      [0,4,2]],               [4,3,2]].
+```
+
+The public metric-volume bracket `beta(u,v)=g5^-1(u cross v)` identifies
+`Lambda^2 W5` with W5. For every invertible 3-by-3 matrix R, the elementary
+cross-product identity gives
+
+```text
+beta(Ru,Rv) = det(R) g5^-1 R^-T g5 beta(u,v).
+```
+
+Consequently the exterior-square operator induced by Aq on `Lambda^2 U`,
+transported by S and beta, is exactly
+
+```text
+L5 = det(Aw) g5^-1 Aw^-T g5
+   = [[3,3,2],
+      [3,4,2],
+      [3,2,0]].
+```
+
+The minus sign in the registered descended Kbar bracket does not change
+this operator: multiplying the identifying isomorphism by a nonzero scalar
+cancels in conjugation. Equivalently, this is the quotient action of
+`Lambda^2(A mod 5)` on
+`Lambda^2(F5^4)/(ell wedge F5^4)`, which is `Lambda^2 U`. It is not a
+dimension-six-to-dimension-three isomorphism. The action on the different
+invariant subspace `ell wedge F5^4`, identified with U and then W5, is
+instead
+
+```text
+2 Aw = [[2,2,1],
+        [0,1,4],
+        [2,1,4]].
+```
+
+This construction fixes the precise marked algebraic target used below.
+It supplies no map from a pair of native six-coordinate cells to the
+integral exterior carrier, no selection of C, no native realization, and
+no physical or characteristic-zero time identification.
+
+### QUADRATIC-COUPLED-POLYNOMIAL-CLASS [T]
+
+Action layer: L1. The complete equivariant polynomial reader class of total degree at most two for the declared two-slot action has dimension 21 and consists exactly of the symmetric-C family.
+
+This is an independent algebraic classification with a declared action. Let $E=\mathbb F_5^2$, $V=\mathbb F_5^6$, and $G=SL_2(\mathbb F_5)$. Give $V$ the trivial action and write the source as the two-row matrix $X=\begin{pmatrix}x^T\\y^T\end{pmatrix}$, acted on by $X\mapsto gX$. Give $W=\mathfrak{sl}_2(\mathbb F_5)$ the adjoint action, and set $J=\begin{psmallmatrix}0&1\\-1&0\end{psmallmatrix}$. Then every symmetric $C$ gives
+$$
+F_C(X)=XCX^TJ=\begin{pmatrix}-b&a\\-c&b\end{pmatrix},
+\qquad F_C(gX)=gF_C(X)g^{-1},
+$$
+because $g^TJ=Jg^{-1}$. Under the marked bracket identification this is exactly $D_C=a e-b h-c f$. Setting $y=0$ recovers $x^TCx$, and polarization recovers $C$, so the assignment is injective.
+
+It exhausts all homogeneous polynomial equivariant maps of total degree two. In characteristic five, the flip projectors with coefficients $1/2$ give the direct decomposition
+$$
+\operatorname{Sym}^2(E\otimes V)
+\simeq(\operatorname{Sym}^2 E\otimes\operatorname{Sym}^2 V)
+\oplus(\Lambda^2E\otimes\Lambda^2 V).
+$$
+Here $\Lambda^2E$ is trivial, and $\operatorname{Sym}^2E\simeq W$ via the linearization of $v\mapsto vv^TJ$. For completeness, on the basis $(e_1^2,e_1e_2,e_2^2)$, the linear coefficient operators of the upper and lower transvections are
+$$
+A=\begin{pmatrix}0&1&0\\0&0&2\\0&0&0\end{pmatrix},\quad
+B_0=\begin{pmatrix}0&0&0\\2&0&0\\0&1&0\end{pmatrix},\quad
+[A,B_0]=\operatorname{diag}(2,0,-2).
+$$
+These coefficient operators belong to the algebra spanned by the group action: for example $A=(U(1)-U(-1))/2$ in this representation. Their commutator has three distinct eigenvalues in $\mathbb F_5$, so its polynomial spectral projectors isolate the three coordinate lines. The operators $A,B_0$ connect all three lines. Consequently every nonzero invariant subspace is the whole space; an endomorphism commuting with the action must first be diagonal and then scalar. Also $\ker A\cap\ker B_0=0$. Thus $W^G=0$ and $\operatorname{End}_G(W)=\mathbb F_5$, without any averaging over the group.
+
+It follows that
+$$
+\operatorname{Hom}_G(\operatorname{Sym}^2(E\otimes V),W)
+\simeq\operatorname{Sym}^2(V^*),\qquad\dim=21.
+$$
+The explicit injective 21-dimensional family $F_C$ is therefore the complete class. Polynomial evaluation is injective when the degree in each variable is below five; induction on the variables proves this from the bound on roots of a nonzero univariate polynomial. This includes total degree at most two. Equivariance of a degree-at-most-two polynomial therefore separates by homogeneous degree. Its constant part is zero because $W^G=0$, and its linear part is zero because central $-I$ acts by minus one on the source and by plus one on the target. The same 21-dimensional family thus classifies degree-at-most-two polynomial readers.
+
+This statement does not classify arbitrary equivariant functions or all readers satisfying only scaling homogeneity. For example, with source columns $v_i$ and invariant wedge $w_{12}=\det(v_1,v_2)$, the reader
+$$
+(1-w_{12}^4)v_3v_3^TJ
+$$
+is equivariant and satisfies $F(tX)=t^2F(X)$ for every field scalar, while its reduced polynomial has degree ten.
+
+The declared target adjoint action preserves the target bracket and its invariant metric for every $C$. These target facts, without an additional specified source-target equality, impose no further coefficient equations and select no member of this family. Requiring a source bracket homomorphism, a source norm identity, a local-frame invariance law, or a compatibility diagram with another carrier would be additional input. In particular, the capacity results below are conditional on an independently admitted fixed $C$, not a selection rule for it.
+
+### FINITE-READOUT-INITIALIZED-MEMORY [T]
+
+Action layer: L1. The following criteria are necessary and sufficient in the unrestricted class of finite permutations. They do not assert a native contact realization.
+
+#### Full-domain and restricted-domain fiber criteria
+
+Let $X,Y$ be finite sets, $D:X\to Y$, and $L:Y\to Y$ a permutation. Write
+$$
+n(z)=|D^{-1}(z)|.
+$$
+There exists a permutation $T:X\to X$ with $DT=LD$ if and only if
+$$
+n(z)=n(Lz)\quad(z\in Y).
+$$
+Indeed, $T$ must map each fiber bijectively to the indicated next fiber. Conversely, choose these fiberwise bijections and take their disjoint union.
+
+For declared subsets $\Omega_0,\Omega_1\subseteq X$, a bijection between them satisfying the readout equation exists if and only if
+$$
+|\Omega_0\cap D^{-1}(z)|=|\Omega_1\cap D^{-1}(Lz)|.
+$$
+For a single invariant subset, the largest possible size in the unrestricted class of bijections is
+$$
+|\Omega|_{\max}=\sum_{\mathcal O}|\mathcal O|\min_{z\in\mathcal O}n(z),
+$$
+where $\mathcal O$ ranges over the $L$-orbits. Necessity follows because retained counts must be equal on each orbit; equality is attained by retaining its minimum count in every fiber and matching them cyclically. This is a counting optimum, not an independently justified preparation mechanism.
+
+#### Exact finite-horizon criterion
+
+Let $A$ have $m\ge1$ states, let $a_0\in A$, and put
+$$
+S=X\times A,\quad B_0=X\times\{a_0\},\quad d(x,a)=D(x).
+$$
+For an integer $H\ge0$, there is a single permutation $T$ of $S$ such that
+$$
+d(T^k(x,a_0))=L^kD(x)\quad(x\in X,\ 0\le k\le H)
+$$
+if and only if
+$$
+\boxed{n(z)\le m n(L^kz)\quad(z\in Y,\ 0\le k\le H).}
+$$
+
+**Necessity.** The $k$-th iterate injects the $n(z)$ initialized states above $z$ into the full fiber above $L^kz$, which has $m n(L^kz)$ states.
+
+**Sufficiency, including overlap consistency.** Enumerate the full fiber $S_y=d^{-1}(y)$ as $s_{y,1},\ldots,s_{y,m n(y)}$, with its initialized states first. The inequalities allow the sets
+$$
+B_k\cap S_y=\{s_{y,j}:1\le j\le n(L^{-k}y)\}\quad(0\le k\le H).
+$$
+On $U=\bigcup_{k=0}^{H-1}B_k$, prescribe
+$$
+T(s_{y,j})=s_{Ly,j}.
+$$
+If an input occurs in several $B_k$, every occurrence gives the same prescription. The output exists because
+$$
+j\le\max_{0\le k<H}n(L^{-k}y)
+ =\max_{1\le k\le H}n(L^{-k}(Ly))\le m n(Ly).
+$$
+The prescription is injective because $L$ is bijective and ranks are preserved. It maps each $B_k$ exactly onto $B_{k+1}$ for $k<H$. Extend it by any bijection $S\setminus U\to S\setminus T(U)$; the two complements have equal size. This gives one global permutation with the required iterates. For $H=0$, the partial prescription is empty.
+
+This proof is an existence theorem for a suitably constructed permutation. A specified native contact must still be checked pointwise.
+
+#### Unlimited operation, exact capacity, and recurrence
+
+The same initialized equation can hold for every $k\ge0$ if and only if
+$$
+\boxed{\max_{z\in\mathcal O}n(z)\le m\min_{z\in\mathcal O}n(z)
+\quad\text{for every }L\text{-orbit }\mathcal O.}
+$$
+An occupied orbit containing a zero fiber makes every finite memory impossible. Otherwise
+$$
+m_{\min}=\max\left(\{1\}\cup
+\left\{\left\lceil\frac{\max_{z\in\mathcal O}n(z)}{\min_{z\in\mathcal O}n(z)}\right\rceil:
+\mathcal O\text{ occupied}\right\}\right).
+$$
+The included 1 also covers an empty domain. For a nonempty domain it is redundant.
+
+**Necessity.** The reachable union
+$\Omega=\bigcup_{k\ge0}T^k B_0$ is finite and $T$-invariant: $T(\Omega)\subseteq\Omega$ and injectivity gives equality. Every state in it is reached from an initialized state, so $dT=Ld$ holds on $\Omega$. Its counts are therefore constant on each $L$-orbit. They are at least the initialized counts and at most the full product counts.
+
+**Sufficiency and recurrence.** For each occupied orbit choose
+$q_{\mathcal O}=\max_{z\in\mathcal O}n(z)$ states in every full fiber, including all initialized states. Label the selected states by $j=1,\ldots,q_{\mathcal O}$, cycle equal labels according to $L$, and fix every unselected state. If $d_L=\operatorname{ord}(L)$, this construction satisfies $T^{d_L}=I$ globally. In particular, every initial full state, including its initialized memory value, returns after $d_L$ steps. This does not require an external reset.
+
+The smallest possible actual reachable union has size
+$$
+\boxed{|\Omega|_{\min}=\sum_{\mathcal O}|\mathcal O|\max_{z\in\mathcal O}n(z)}
+$$
+whenever the capacity inequalities hold. The lower bound follows from orbitwise constant counts. In the construction, a fiber attaining the maximum has every selected label initialized; cycling it reaches all selected states. Thus the bound is attained as the actual reachable union, simultaneously with minimal memory and periodic return.
+
+For a finite horizon the capacities stabilize to the unlimited criterion by $H\ge\max_{\mathcal O}|\mathcal O|-1$. This conclusion concerns existence; it does not say an arbitrary finite-horizon implementation already works indefinitely.
+
+### QUADRATIC-L5-FULL-DOMAIN-OBSTRUCTION [T]
+
+Action layer: L1. For the fixed marked target, no nonzero symmetric C admits the readout equation on the full data domain under any permutation; ignored finite memory does not alter this full-product obstruction.
+
+Let $C\ne0$, $r=\operatorname{rank}C$, and $\lambda=(1,1,2)$ in marked $W_5$ coordinates. Then
+$$
+\lambda B=(1,2,1),\quad \lambda L_5B=(3,4,1).
+$$
+The scalar readouts have matrices on $\mathbb F_5^{12}$
+$$
+Q_1=\begin{pmatrix}1&1\\1&1\end{pmatrix}\otimes C,
+\qquad
+Q_2=\begin{pmatrix}3&2\\2&1\end{pmatrix}\otimes C.
+$$
+Their ranks are $r$ and $2r$: the first small matrix has rank one and the second has determinant $4\ne0$.
+
+For a symmetric $n\times n$ matrix $Q$, let
+$S(Q)=\sum_z\zeta_5^{z^TQz}$, where $\zeta_5=e^{2\pi i/5}$. With the bijective substitution $u=z-w,v=z+w$,
+$$
+|S(Q)|^2=\sum_{u,v}\zeta_5^{u^TQv}
+=5^n|\ker Q|=5^{2n-\operatorname{rank}Q}.
+$$
+If any permutation $T$ of all $X$ satisfied $D_CT=L_5D_C$, it would preserve scalar value multiplicities, hence $S(Q_1)=S(Q_2)$. This would give
+$5^{24-r}=5^{24-2r}$, forcing $r=0$, a contradiction.
+
+No linearity assumption on $T$, surjectivity of $D_C$, nondegeneracy of $C$, or physical probability distribution is used. If the readout ignores a memory of $m$ states and the equation is imposed on all $X\times A$, both scalar sums are multiplied by $m$; the same obstruction remains. Initialized-only operation in FINITE-READOUT-INITIALIZED-MEMORY imposes a different domain contract. For $C=0$, the readout is zero and the obstruction does not apply.
+
+### QUADRATIC-L5-INITIALIZED-CAPACITY [T]
+
+Action layer: L1. For the fixed target and a complete initialized data domain, the exact minimum ignored memory is infinite at ranks one and two, six states at rank three, and two states at ranks four through six, for both determinant square classes. The feasible minima admit a permutation whose tenth power is the identity.
+
+#### Exact Gram-fiber counts
+
+Every symmetric $C$ of rank $r>0$ is congruent over $\mathbb F_5$ to
+$$
+\operatorname{diag}(1^{r-1},\delta,0^{6-r}),\qquad \delta\in\{1,2\}.
+$$
+To see the normal form explicitly, diagonalize the symmetric form and rescale each nonzero diagonal entry to 1 or 2 according to its square class. Pairs of entries 2 can be removed because $P^T\operatorname{diag}(2,2)P=I_2$ for $P=\begin{psmallmatrix}2&2\\2&3\end{psmallmatrix}$. At most one entry 2 remains, and its presence is exactly the nondegenerate determinant character.
+
+The simultaneous change of variables in $x,y$ is bijective and preserves all Gram counts. Let $\varepsilon=\eta(\delta)$, where $\eta$ is the quadratic character with $\eta(0)=0$. Every count below for the nondegenerate $r$-space is multiplied by the common radical factor $25^{6-r}$ on $X$.
+
+Let $N_s(t;\varepsilon)$ count vectors of norm $t$ in a nondegenerate $s$-space of determinant character $\varepsilon$. For $s>0$,
+$$
+\begin{array}{ll}
+s\text{ even}:&N_s(0)=5^{s-1}+4\varepsilon5^{s/2-1},\quad
+N_s(t\ne0)=5^{s-1}-\varepsilon5^{s/2-1},\\
+s\text{ odd}:&N_s(t)=5^{s-1}+\varepsilon\eta(t)5^{(s-1)/2}.
+\end{array}
+$$
+For dimension zero, $N_0(t)=1$ for $t=0$, otherwise zero. To derive the displayed formulas, use additive-character orthogonality to select the norm equation and diagonalize the form. For nonzero $u$, the one-dimensional sum is
+$\sum_x\zeta_5^{u x^2}=\eta(u)\sqrt5$, as follows directly from the five terms. Multiplying these sums and summing the remaining character over nonzero $u$ gives the two parity cases above.
+
+For a rank-1 Gram point congruent to $\operatorname{diag}(a,0)$, the first vector has nonzero norm $a$; its orthogonal complement has dimension $r-1$ and determinant character $\varepsilon\eta(a)$. Thus its reduced count is
+$$
+R_{1,\sigma}=N_r(a;\varepsilon)N_{r-1}(0;\varepsilon\eta(a)),\quad \sigma=\eta(a).
+$$
+Every nondegenerate binary form represents 1: diagonalizing it, the sets of possible values of each of its two nonzero square terms have three elements each, and their appropriately translated subsets of the five-element field intersect. Hence every rank-2 Gram point is congruent to $\operatorname{diag}(1,d)$, with $\eta(d)=\tau$, and for $r\ge2$
+$$
+R_{2,\tau}=N_r(1;\varepsilon)N_{r-1}(d;\varepsilon).
+$$
+Rank-2 points have count zero when $r=1$.
+
+For the zero Gram point, the first vector zero contributes $N_r(0)$. For each nonzero isotropic first vector, the quotient $x^\perp/\langle x\rangle$ is nondegenerate of dimension $r-2$, with the same determinant character because $-1$ is square in $\mathbb F_5$. Each vector in the quotient has five lifts. Therefore, when nonzero isotropic vectors exist,
+$$
+Z=N_r(0;\varepsilon)+(N_r(0;\varepsilon)-1)5N_{r-2}(0;\varepsilon).
+$$
+If $N_r(0)=1$, simply $Z=1$, avoiding any negative-dimensional expression.
+
+These arguments are unchanged by a simultaneous invertible linear mixing of the two vectors, so they classify all 125 Gram points. There is one zero point, 12 points of each rank-1 type, 60 rank-2 points of square determinant and 40 of nonsquare determinant. For rank 1, write $G=t vv^T$, count 24 nonzero $v$, and divide by the two representations differing by sign for each fixed square class. For rank 2, the total is 100; the square/nonsquare counts are 60/40, obtainable directly by fixing $a,b$ and counting $c$ according to $ac-b^2$.
+
+| r | delta | Z | R1+ | R1- | R2+ | R2- |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 1 | 2 | 0 | 0 | 0 |
+| 1 | 2 | 1 | 0 | 2 | 0 | 0 |
+| 2 | 1 | 49 | 4 | 4 | 8 | 0 |
+| 2 | 2 | 1 | 6 | 6 | 0 | 12 |
+| 3 | 1 | 145 | 270 | 20 | 120 | 120 |
+| 3 | 2 | 145 | 20 | 270 | 120 | 120 |
+| 4 | 1 | 6625 | 3000 | 3000 | 3600 | 2400 |
+| 4 | 2 | 625 | 3250 | 3250 | 2600 | 3900 |
+| 5 | 1 | 78625 | 94250 | 63000 | 78000 | 78000 |
+| 5 | 2 | 78625 | 63000 | 94250 | 78000 | 78000 |
+| 6 | 1 | 2340625 | 1937500 | 1937500 | 2015000 | 1860000 |
+| 6 | 2 | 1590625 | 1968750 | 1968750 | 1890000 | 2047500 |
+
+Each row sums to $5^{2r}$ with weights $1,12,12,60,40$. The support sizes are 13 for $r=1$, 85/65 for $r=2,\delta=1/2$, and 125 for all $r\ge3$.
+
+#### All orbits of the fixed target step
+
+Put $\tau=a+b-c$ and $\Delta=ac-b^2$. Direct calculation gives
+$$
+\tau(MG)=-\tau(G),\quad
+\Delta(MG)=\Delta(G)-\tau(G)^2,\quad M^5=-I.
+$$
+Also $M+I$ is nilpotent of index three. Therefore the nonzero orbits have length 2 or 10, and the length-2 states are exactly $\ker(M+I)\setminus\{0\}$.
+
+On $\tau=0$, write $c=a+b$, so $\Delta=(a+3b)^2$. The rank-1 line is $\langle(2,1,3)\rangle$, and $M$ acts by minus one there. It gives one length-2 orbit of each rank-1 type. The other 20 points of this plane have rank 2 and square determinant; they form two length-10 orbits.
+
+Off this plane, $\tau^2\ne0$, so $\Delta(M^kG)=\Delta(G)-k\tau(G)^2$ runs through all field elements in five steps. Each length-10 orbit has two rank-1 points and four rank-2 points of each determinant type. Its two rank-1 points differ by minus one because $M^5=-I$; minus one is square, so their rank-1 types agree. There are five such orbits of each rank-1 type.
+
+The following lexicographically least representatives enumerate every orbit:
+
+| Type | Length | Representatives |
+|---|---:|---|
+| zero | 1 | (0,0,0) |
+| rank 1+ only | 2 | (1,3,4) |
+| rank 1- only | 2 | (2,1,3) |
+| rank 2+ only | 10 | (0,1,1), (0,2,2) |
+| mixed, rank 1+ | 10 | (0,0,1), (0,1,0), (0,2,1), (1,1,1), (1,3,0) |
+| mixed, rank 1- | 10 | (0,0,2), (0,1,3), (0,1,4), (1,1,0), (1,1,4) |
+
+#### Exact initialized-memory classification
+
+For $r=1$, a supported rank-1 point $(a,0,0)$, with $\eta(a)=\varepsilon$, maps to $(0,4a,0)$, a rank-2 point outside the support. For $r=2,\delta=1$, the supported point $(0,1,0)$ maps to $(3,4,3)$, of nonsquare determinant and zero fiber. For $r=2,\delta=2$, $(1,0,0)$ maps to $(0,4,0)$, of square determinant and zero fiber. Thus no finite ignored memory permits even one initialized step in these classes.
+
+For $r=3$, each mixed orbit has either counts $270,120,120$, or $20,120,120$. The maximum orbitwise ratio is 6, and the pure orbits have constant counts. Hence $m_{\min}=6$ for both discriminant classes. This is already forced in one step:
+$$
+M(0,4,1)=(2,0,0)\quad(\delta=1),\qquad
+M(0,2,3)=(1,0,0)\quad(\delta=2),
+$$
+with count ratio $120/20=6$.
+
+For $r=4,5,6$, every nonzero fiber is positive and the ratio of the largest to the smallest nonzero count is strictly less than 2. Since $M$ fixes zero, two memory states suffice on every orbit. One state is impossible by QUADRATIC-L5-FULL-DOMAIN-OBSTRUCTION. Therefore $m_{\min}=2$ for every symmetric $C$ in these ranks. The factor $25^{6-r}$ cancels from every capacity ratio.
+
+In all feasible cases the construction of FINITE-READOUT-INITIALIZED-MEMORY permits $T^{10}=I$ on the entire product, with the readout equation required only along the initialized reachable domain. These are exact capacities in the class of arbitrary permutations, not native gate counts or native realizations.
+
+#### Minimum actual reachable domain
+
+Using the orbit types above, the reduced reachable minimum is
+$$
+Z+2R_{1,+}+2R_{1,-}+20R_{2,+}
++50\max(R_{1,+},R_{2,+},R_{2,-})
++50\max(R_{1,-},R_{2,+},R_{2,-}).
+$$
+After multiplying by $25^{6-r}$, this gives:
+
+| r | delta | Minimum memory states | Minimum reachable states |
+|---:|---:|---:|---:|
+| 3 | 1 or 2 | 6 | 353515625 |
+| 4 | 1 | 2 | 281640625 |
+| 4 | 2 | 2 | 284765625 |
+| 5 | 1 or 2 | 2 | 264140625 |
+| 6 | 1 | 2 | 251890625 |
+| 6 | 2 | 2 | 252015625 |
+
+These are sizes of the reachable union containing all initialized states, not sizes of the whole product $X\times A$.
+
+#### Scope boundary
+
+The theorem begins with a declared, fixed $C$, marked readout, complete initial domain, and specified target matrix. It neither selects $C$ nor justifies a preparation rule. A two-state memory is sufficient mathematically for every independently admitted $C$ of rank at least four, but the proof uses unrestricted fiberwise permutations. A native investigation must independently specify its allowed contact, gates, controller, preparation, and actual reachable states, then verify the fixed readout equation for that implementation. Passing these capacity checks alone is not such a verification.
+
+### QUADRATIC-L5-NATIVE-OBSTRUCTIONS [T]
+
+Use the exact carrier, fixed matrices and readout of
+DEF-QUADRATIC-MEMORY-L5. For every nonzero symmetric C, no affine data
+map f:X->X satisfies D_C f=L5 D_C on all X. This includes singular affine
+maps. Consequently a contact whose data projection on the full common-ready
+layer is affine fails for any ignored memory cardinality, even without
+reversibility. Arbitrarily input-dependent selection between two fixed
+affine data maps also fails. These statements do not cover programs with
+more than two distinct data branches.
+
+**Proof.** In Gram coordinates lambda=(1,2,1) and lambda M=(3,4,1).
+For r=rank C>0 the corresponding quadratic matrices are
+
+```
+Q1 = [[1,1],[1,1]] tensor C,    rank Q1 = r,
+Q2 = [[3,2],[2,1]] tensor C,    rank Q2 = 2r.
+```
+
+If f(z)=Az+t, the homogeneous quadratic part of the left scalar readout
+has matrix A^T Q1 A of rank at most r. The right scalar readout has matrix
+Q2 of rank 2r. Equality as functions on F5^12 implies equality of these
+matrices: a polynomial with degree below five in each variable vanishing
+everywhere is zero, by induction using the univariate root bound, and two
+is invertible. Translation contributes only lower degree terms.
+
+For either fixed affine choice f_i the scalar residual
+p_i(z)=lambda G_C(f_i(z))-lambda M G_C(z) is therefore a nonzero
+polynomial of total degree at most two. The elementary polynomial zero
+bound gives at most 2*5^11 zeros. This bound follows by induction on the
+number of variables, separating a highest nonzero coefficient in the last
+variable and bounding its exceptional inputs. The union of two zero sets
+covers at most 4*5^11<5^12 inputs. At least one input fails both choices.
+
+KERNEL-WEDGE-AFFINITY supplies five affine bijections a,...,e on V=F5^6;
+KERNEL-WEDGE-COUPLING supplies P(x,y)=(x,y+x) and Q(x,y)=(x+y,y).
+Every fixed word in these maps, their inverses and their slotwise actions
+is affine. The obstruction therefore excludes this entire word class,
+irrespective of word length or state connectivity. A finite register
+whose evolution is independent of the data, initialized to one common
+value and selecting fixed words, still gives one affine data map at each
+fixed step. Data-dependent multibranch control is additional structure.
+
+The actual nonlinear native selector has a separate exact collision
+boundary. Index a,...,e by 0,...,4 and let z6(x) be the coordinate sum.
+For a fixed drive bit t define
+
+```
+F_t(x) = g_(z6(x)+2t mod 5)(x).
+```
+
+The five registered generators send the phase z to z,-z,2-z,2-z,3-z,
+respectively. Each maps an input phase hyperplane bijectively onto the
+indicated output hyperplane. Selecting the generator gives, in input
+phase order 0,1,2,3,4,
+
+```
+t=0: (0,4,0,4,4),
+t=1: (2,1,1,3,1).
+```
+
+Thus every output of phase four for F_0, and of phase one for F_1,
+has exactly three preimages; no output has more. Explicitly,
+
+```
+F0(0,0,1,0,0,0) = F0(3,1,3,4,1,1)
+                = F0(3,1,3,4,2,1) = (4,0,0,0,0,0),
+F1(0,0,4,0,0,0) = F1(1,1,3,4,1,1)
+                = F1(1,1,3,4,2,1) = (1,0,0,0,0,0).
+```
+
+A reversible extension retaining this literal data update from every
+common-ready input therefore requires at least three output register
+values. Three suffice for one abstract step: label each output's at most
+three preimages distinctly and extend the resulting injection on the
+ready layer to a permutation of V times a three-element register. This
+does not establish repeated use. Applying F_t to one member of a pair
+and fixing the other has the same bound; applying fixed-bit selectors
+to both has maximum fibre nine. Affine bijective pre/post composition
+preserves these fibre cardinalities, and an independent counter advance
+does not distinguish colliding inputs at the same initial counter.
+
+These selector statements preserve its literal data projection on its
+complete input domain. They do not exclude other nonlinear reversible
+contacts or independently prepared subsets. They do not identify the
+external drive bit with a writable memory register.
+
+### QUADRATIC-L5-SOURCE-SYMMETRY [T]
+
+Use the carrier, marked reading and target of DEF-QUADRATIC-MEMORY-L5
+with symmetric C of rank at least four, and
+G(x,y)=(x^T C x, x^T C y, y^T C y), M(a,b,c)=(3b, 4a+4b+4c, 3b+3c).
+
+1. C has a vector u with u^T C u=1. Put R(v)=2(u^T C v)u-v and let S
+   act by R on both cells and trivially on ignored memory. S is a
+   C-isometric involution with fixed space span(u) in each cell. Every
+   complete transition T that commutes with S fails at the ready state
+   z=(u,0,0): its image is S-fixed, so both output cells are multiples
+   of u and the output Gram has rank at most one, while the required
+   Gram M(1,0,0)=(0,4,0) has rank two. The argument allows nonlinear T,
+   arbitrary full-state words and any ignored register on which S acts
+   trivially, and needs no reversibility. Hence every contact that
+   succeeds at z satisfies S(Tz) != T(Sz), and no alphabet whose complete
+   primitive maps all commute with S realizes the target.
+2. There is a complete permutation T of the carrier that commutes with
+   the common scalar action s(x,y,eta)=(sx,sy,eta) of F5^*, satisfies the
+   readout equation on its reachable set from the ready layer, and has
+   the minimum reachable size of QUADRATIC-L5-INITIALIZED-CAPACITY. It
+   has T^20=I, and T^10 acts as -1 on the chosen nonzero orbits. The matching that defines T is derived from the target and establishes
+   abstract existence.
+
+**Proof of 1.** Diagonalize C. If a nonzero diagonal entry is square,
+rescale its basis vector to give a vector of norm one. Otherwise rescale two
+entries to 2 and add their two basis vectors after multiplying each
+by 2. The resulting norm is 2*4+2*4 = 1 modulo five.
+
+Put R(v) = 2(u^T C v)u - v. This is a C-isometric involution, including
+when C has a radical. Writing v = (u^T C v)u + w with w perpendicular to u
+gives R(v) = (u^T C v)u - w. It is the negative of the reflection fixing
+the orthogonal complement of u pointwise. Its fixed space is span(u).
+Let S act diagonally by R on the two cells and trivially on ignored
+memory. This complete action depends only on C and u.
+
+Every complete transition T commuting with S fails on the ready state
+z = (u,0,0). Since S(z) = z, its image is S-fixed, so both output cells
+are multiples of u. Their Gram matrix therefore has rank at most one.
+But the required Gram value is M(1,0,0) = (0,4,0), with determinant
+-4^2 = 4 in F5, hence rank two. The argument permits nonlinearity,
+arbitrary full-state words, and any ignored register cardinality on which
+S acts trivially. Reversibility is unnecessary for the contradiction.
+
+Consequently an independent alphabet whose complete primitive maps commute
+with this S cannot realize the target. This applies in particular to a
+diagonally O(C)-equivariant alphabet with trivial action on memory. More
+locally, every contact that succeeds at z satisfies S(Tz) != T(Sz).
+The required symmetry breaking concerns the full maps of gates and
+register controls, so a control can break the condition even where the
+underlying data moves preserve it.
+
+**Proof of 2.** Let H = F5* act by s(x,y,eta) = (sx,sy,eta), so
+G(sz) = s^2 G(z), where G ignores the bit.
+For each nonzero Gram point g, write n(g) for its data fibre size.
+The scalar -1 acts freely within a nonzero Gram fibre, so n(g) is even.
+The scalar 2 is a bijection from the fibre of g to the fibre of -g, so
+n(g)=n(-g). Each H-orbit over {g,-g} meets each of the two Gram fibres in
+exactly two states, since the scalar action is free there and the square
+map has kernel {1,-1}. The nonzero sign-pairs form M-orbits of length d = 1
+or 5, by M^5 = -I. For each such orbit, take the lexicographically least
+Gram point in its union as g_0 and set g_j = M^j g_0 for 0 <= j < d.
+Then M^d g_0 = -g_0, since M^5 g_0 = -g_0 and 5/d is odd.
+
+For this orbit put k = max_j n(g_j)/2. At sign-pair j, choose k distinct
+H-orbits of full states, with all ready H-orbits included. This is possible
+because there are n(g_j)/2 ready orbits and n(g_j) total orbits there,
+and the orbit inequality max_h n(g_h) <= 2 min_h n(g_h) from
+QUADRATIC-L5-INITIALIZED-CAPACITY gives k <= n(g_j). Specify the order
+by ready first, then the lexicographically least state in each H-orbit.
+For each chosen orbit i, let v_{j,i} be its least complete state above
+g_j. Define T by the matching index on successive sign-pairs and by a
+common scalar at the wrap:
+$$
+T(sv_{j,i}) =
+\begin{cases}
+s v_{j+1,i}, & j<d-1,\\
+2s v_{0,i}, & j=d-1 .
+\end{cases}
+$$
+On unchosen orbits and the zero-Gram states use the identity.
+
+The representation sv_{j,i} is unique, and all designated representatives
+lie over the declared g_j. T is a complete permutation. Its inverse steps
+back at fixed i and s, except that crossing from j=0 to d-1 replaces s by
+3s. It commutes with the common scalar action on all states. At the wrap,
+the Gram is multiplied by 2^2 = -1, so the required equation holds on
+every chosen orbit and every zero-Gram state. The actual reachable set
+consists of exactly the chosen nonzero orbits and the ready zero-Gram
+states. In each nonzero sign-pair orbit, some j has n(g_j)/2 = k, so all
+chosen orbits there are ready. Iterating forward covers all their
+corresponding chosen states at every sign-pair index. The unchosen orbits are fixed.
+
+Each nonzero Gram point in this reachable set therefore has exactly
+2k = max_j n(g_j) states. The zero fibre contributes n(0). This is the
+unrestricted minimum reachable size in the Canon, now attained subject
+to the common scalar symmetry. The map has T^20 = I on the full carrier
+and T^10 acts as simultaneous multiplication by -1 on the chosen nonzero
+orbits because a traversal of a sign-pair orbit multiplies both cells by
+2 and 10/d equals 2 modulo 4. The Gram orbit still returns within ten steps.
+The index and scalar in the formula are coordinates assigned to existing
+states. Neither is a separate run-time register.
+
+Native use would require a permitted transition in an independently
+admitted alphabet and an occupied-memory continuation certificate.
+
+### QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT [T]
+
+Use the carrier, marked reading and target of DEF-QUADRATIC-MEMORY-L5.
+Let C be symmetric of rank r. Its nondegenerate part is the induced form
+on the quotient by its radical. Let the ready data projection select, by
+any rule, among m affine maps f_i(z)=A_i z+t_i on V^2. An input z is
+covered when some f_i satisfies G(f_i(z))=M G(z).
+
+1. For 3 <= r <= 6, no five affine maps cover the complete common-ready
+   layer. This holds for singular and translated maps, for arbitrary
+   selection rules and for any ignored memory.
+2. If r=4 and the nondegenerate part of C has square determinant, six
+   linear maps cover the layer, so six is the least number. This class
+   contains C=K+0_2 of DEF-RESIDUAL-CONTACT-ARCHITECTURE. For C=I_4+0_2
+   the six maps are
+
+   ```
+   f(x,y) = ( x + 2y + psi(3x+4y),  2x + 3y + psi(4x+2y) ),
+   psi = alpha L_i + beta L_j,
+   (alpha,beta) in {(3,0),(0,1),(1,1),(2,3),(4,2),(4,3)},
+   L_i = [[0,4,0,0],[1,0,0,0],[0,0,0,4],[0,0,1,0]],
+   L_j = [[0,0,4,0],[0,0,0,1],[1,0,0,0],[0,4,0,0]],
+   ```
+
+   acting on the nondegenerate coordinates, with any action on the
+   radical.
+3. In the class of item 2 one affine map agrees on at most 29/125 of
+   the layer, and (x,y) -> (x+2y, 2x+3y) attains this.
+4. For the other classes of rank four, five and six the least number is
+   at least six, and explicit covers give at most 25 for rank four with
+   nonsquare determinant, 29 for rank five and 25 for rank six. Its
+   exact value is open there.
+
+5. For identity output isometries and the identity action on the radical,
+   every selector using the six maps of item 2 has a data fibre with at
+   least four preimages. Composing the six maps with explicit output
+   isometries given by quaternion conjugation yields a selector whose
+   data map satisfies the readout equation on the whole layer with all
+   fibres of size at most two. Six is therefore the least number of
+   affine alternatives of such a data map.
+6. A data map satisfying the ready-layer Gram equation with fibres of size
+   at most two extends to a complete permutation of the carrier with the readout equation on its whole
+   reachable set exactly when a flow condition along the orbits of M on
+   the Gram classes holds. It holds for the data map of item 5, and an
+   explicit such permutation selects among the six linear maps on the
+   ready layer and among fifteen linear maps on the reachable occupied states.
+   On the unreachable occupied states the constructed permutation uses
+   (x,y) -> (x+2y,2x+3y) on the nondegenerate coordinates.
+
+The selection and bit rules of item 6 are derived from the target.
+QUADRATIC-MEMORY-NATIVE-CONTACT remains open.
+
+**Reduction.** Work over F5. Decompose the carrier into a complement W of
+the radical and the radical. Congruence transports branches by
+conjugation, because P^T C P = C_0 implies G_C(Px, Py) = G_{C_0}(x, y).
+On every fixed radical slice, projecting an affine branch to W^2 gives
+an affine branch of W^2. A cover on W^2 lifts by extending every map
+with the identity on the radical. The same transport preserves fibre
+sizes and reachable-set claims for the constructed permutations.
+
+A matrix g with rows (p,q) and (s,u) acts on the pair of cells by scalar
+linear combinations. Its action on Gram triples is
+
+```text
+Sym2(g) = [[p^2,2pq,q^2],[ps,pu+qs,qu],[s^2,2su,u^2]].
+g_out = [[0,1],[2,1]],   g_in = [[1,1],[3,1]].
+Sym2(g_out) M Sym2(g_in) = M0,   M0(a,b,c) = (a+c,b,c).
+```
+
+The identity follows by multiplication. Replace f by g_out f g_in
+to pass to the reduced equation, with a bijection of input points.
+Write q(x)=x^T C x and B(x,y)=x^T C y on W. For an affine branch with
+output (x',y'), the residuals of the reduced equation are
+
+```text
+rho_a = q(x') - q(x) - q(y),   rho_b = B(x',y') - B(x,y),
+rho_c = q(y') - q(y).
+```
+
+Each residual has degree at most two. Such a polynomial vanishes as a
+function on F5^(2r) exactly when it vanishes as a polynomial. This follows
+by applying the univariate root bound in each variable.
+
+**Branches preserving the second and third Gram entries (Lemma 2).**
+rho_b and rho_c are both identically zero if and only if
+
+```text
+f(x,y) = (k(x + psi y), k y),   k in O(C),   psi C-skew.
+```
+
+For such f ("tangent type") the agreement set is
+
+```text
+Z_psi = { (x,y) : 2 B(x, psi y) + q(psi y) = q(y) }.
+```
+
+Over a fixed y it is an affine hyperplane of x (5^(r-1) points) if
+psi y != 0. If psi y = 0 it is the whole slice when q(y) = 0 and empty when
+q(y) != 0. Consequently
+
+```text
+|Z_psi| = 5^(r-1) (5^r - |ker psi|) + 5^r #{ y in ker psi : q(y) = 0 }.
+```
+
+*Proof.* Write x' = A11 x + A12 y + t1 and y' = A21 x + A22 y + t2.
+Suppose rho_c = 0. Its quadratic part gives q(A21 x) = 0,
+B(A21 x, A22 y) = 0 and q(A22 y) = q(y) for all x, y. Hence
+A22^T C A22 = C, so k := A22 is invertible and lies in O(C). Then A21 x is
+orthogonal to all of W, so A21 = 0 because C is nondegenerate. The linear
+part gives 2 B(k y, t2) = 0, so t2 = 0. Suppose in addition rho_b = 0, that
+is B(A11 x + A12 y + t1, k y) = B(x,y). The part bilinear in (x,y) gives
+B(A11 x, k y) = B(x,y) = B(kx, ky), so A11 = k. The part quadratic in y
+gives B(A12 y, k y) = 0, so psi := k^(-1) A12 satisfies B(psi y, y) = 0 for
+all y, which by polarization is C-skewness. The linear part gives t1 = 0.
+The converse is a direct substitution. For f of this form,
+rho_a = q(x + psi y) - q(x) - q(y) = 2 B(x, psi y) + q(psi y) - q(y). For
+fixed y this is an affine function of x whose linear part x -> 2 B(x, psi y)
+is nonzero exactly when psi y != 0, since C is nondegenerate.
+
+Here a C-skew map psi satisfies B(psi y,y')=-B(y,psi y'). Its rank is even
+since C psi is alternating and C is invertible. In particular, if psi is
+nonzero then its kernel has at most 5^(r-2) points.
+
+**Weighted polynomial bound (Lemma A).** Let P be a nonzero
+polynomial in N variables over F5 of total degree at most d. For a in F5^N
+put w_P(a) = 0 if P(a) != 0, w_P(a) = 2 if P and all its formal first
+partial derivatives vanish at a, and w_P(a) = 1 otherwise. Then the sum of
+w_P(a) over all a in F5^N is at most d 5^(N-1).
+
+*Proof.* Induction on N. For N = 1, if P(a) = P'(a) = 0 then (u - a)^2
+divides P: writing P = (u - a) Q gives P'(a) = Q(a). So the sum of the
+weights is at most the number of roots counted with multiplicity, at most d.
+For N >= 2 write u = (u', s) with s the last variable and
+P = sum_{j=0..t} P_j(u') s^j with P_t != 0. Then deg P_t <= d - t. Let
+w_t be the weight function of P_t on F5^(N-1). For every a' the claim is
+
+```text
+sum over s in F5 of w_P(a', s)  <=  t + 5 w_t(a').
+```
+
+If w_t(a') = 0, then P(a', s) is a polynomial in s of exact degree t, and
+w_P(a', s) is at most the multiplicity of s as a root of it (weight 2
+requires that P and dP/ds vanish). If w_t(a') = 2, the left side is at most
+10. If w_t(a') = 1, some dP_t/du_i with i < N is nonzero at a'. The
+polynomial dP/du_i = sum_j (dP_j/du_i) s^j, evaluated at u' = a', has exact
+degree t in s and vanishes at every s with w_P(a', s) = 2. There are at most
+t such s, so the left side is at most 5 + t. Summing the claim over a' and
+using the induction hypothesis for P_t gives
+t 5^(N-1) + 5 (d - t) 5^(N-2) = d 5^(N-1).
+
+**Other affine branches (Lemma 3).** If f is an affine
+branch that is not of tangent type, then |Z(f)| <= 4 * 5^(2r-2).
+
+*Proof.* Put n = 2r and let A be the linear part of f.
+
+*Step 1. The polynomial rho_a is irreducible of degree 2.* Its quadratic part has the
+symmetric matrix S_a = A_x^T C A_x - diag(C, C), where A_x = (A11 A12) is
+the r by 2r matrix of the x'-rows and diag(C, C) is the block-diagonal
+matrix of q(x) + q(y). Since rank diag(C, C) = 2r and
+rank(A_x^T C A_x) <= r, the rank of S_a is at least r >= 3. A product of
+two polynomials of degree 1 has a quadratic part of rank at most 2. So
+rho_a has degree 2 and no factorization over F5.
+
+*Step 2. Both rho_b and rho_c can be multiples of rho_a only if
+both are zero.* Suppose rho_b = beta rho_a and rho_c = gamma rho_a with
+(beta, gamma) != (0,0). For la = (la_a, la_b, la_c) in F5^3 put
+rho_la = la_a rho_a + la_b rho_b + la_c rho_c
+= (la_a + beta la_b + gamma la_c) rho_a. Directly from the definitions,
+rho_la(z) = la.G(f(z)) - (la M0).G(z). The quadratic form z -> la.G(z) has
+the symmetric matrix L(la) (x) C, the Kronecker product with
+
+```text
+L(la) = [[la_a, la_b/2], [la_b/2, la_c]],      rank(L(la) (x) C) = r rank L(la),
+la M0 = (la_a, la_b, la_a + la_c) =: la',      det L(la') = det L(la) + la_a^2.
+```
+
+On the plane Pi: la_a + beta la_b + gamma la_c = 0 the polynomial rho_la is
+zero, in particular its quadratic part:
+
+```text
+A^T (L(la) (x) C) A = L(la') (x) C        for all la in Pi.              (*)
+```
+
+(i) If la in Pi is nonzero with det L(la) = 0, the left side of (*) has
+rank at most r, so rank L(la') <= 1, det L(la') = 0, hence la_a = 0. Then
+det L(la) = -la_b^2/4 = 0 gives la_b = 0. So la is a multiple of (0,0,1).
+
+(ii) If gamma = 0, then beta != 0 and la = (4 beta^2, beta, 1) lies in Pi
+with det L(la) = 4 beta^2 - beta^2/4 = 0 and la_a != 0, contradicting (i).
+
+(iii) If gamma != 0, take la1 = (0, gamma, -beta) in Pi. Then la1' = la1
+and L1 := L(la1) has determinant -gamma^2/4 != 0, so (*) for la1 shows that
+A is invertible. Take la2 in Pi with first coordinate 1, and put
+L2 = L(la2), L2' = L(la2'). Dividing (*) for la2 by (*) for la1 gives
+
+```text
+A^(-1) ((L1^(-1) L2) (x) I_r) A = (L1^(-1) L2') (x) I_r.
+```
+
+The two sides have the same characteristic polynomial, so
+det(t - L1^(-1) L2)^r = det(t - L1^(-1) L2')^r in F5[t]. Both bases are
+monic, and unique factorization gives det(t L1 - L2) = det(t L1 - L2').
+Since la -> la' and L are linear and la1' = la1, the right side is
+det L((t la1 - la2)'), and the polynomial identity
+det L(la') = det L(la) + la_a^2 at la = t la1 - la2, whose first coordinate
+is -1, gives det(t L1 - L2') = det(t L1 - L2) + 1. This is a contradiction.
+
+*Step 3.* Since f is not of tangent type, rho_b and rho_c are not both
+zero. By step 2 there is rho' in {rho_b, rho_c} that is nonzero and not a
+scalar multiple of rho_a. Z(f) is contained in X = {rho_a = 0 = rho'}.
+
+*Step 4. The bound is |X| <= 4 * 5^(n-2).* Since S_a != 0 and 2 is invertible, there is
+a vector d with S_a(d,d) != 0. Complete d to a basis and use coordinates
+(u, t) in F5^(n-1) times F5, z = sum u_i b_i + t d. This linear bijection
+preserves degrees and zero counts. Then
+
+```text
+rho_a = alpha t^2 + p1(u) t + p0(u),    alpha = S_a(d,d) != 0, deg p1 <= 1, deg p0 <= 2,
+rho'  = alpha' t^2 + r1(u) t + r0(u),   alpha' in F5,          deg r1 <= 1, deg r0 <= 2.
+```
+
+Put rho'' = rho' - (alpha'/alpha) rho_a = b(u) t + c(u), with deg b <= 1
+and deg c <= 2. Then rho'' != 0 because rho' is not a multiple of rho_a,
+and X = {rho_a = 0 = rho''}. Define
+
+```text
+R(u) = alpha c^2 - p1 b c + p0 b^2,      deg R <= 4.
+```
+
+Expanding the product gives the polynomial identity
+
+```text
+b^2 rho_a = rho'' (alpha b t + p1 b - alpha c) + R.                    (**)
+```
+
+R is not the zero polynomial. If b = 0 then R = alpha c^2 and c != 0. If
+b != 0 and R = 0, then by (**) and unique factorization in F5[u,t] the
+irreducible rho_a divides rho'' or alpha b t + p1 b - alpha c. Both are
+nonzero of degree at most 1 in t, while rho_a has degree 2 in t.
+
+For u in F5^(n-1) let m(u) be the number of t with (u,t) in X. Then
+m(u) <= w_R(u) in each of the three possible cases:
+
+1. b(u) != 0. Then rho''(u,t) = 0 only for t = -c(u)/b(u), so m(u) <= 1,
+   and if m(u) = 1 then (**) at that point gives R(u) = 0, so w_R(u) >= 1.
+2. b(u) = 0 and c(u) != 0. Then rho''(u,t) = c(u) != 0 and m(u) = 0.
+3. b(u) = c(u) = 0. Then m(u) <= 2 because rho_a(u,t) has exact degree 2
+   in t. Moreover R(u) = 0, and by the product rule every first partial
+   derivative of alpha c^2 - p1 b c + p0 b^2 is a sum of terms each of which
+   contains a factor b or c. So all of them vanish at u and w_R(u) = 2.
+
+Summing over u and applying Lemma A to R, with N = n-1 and d = 4, gives
+|X| <= 4 * 5^(n-2).
+
+**Proof of item 1.** Let N_r(0) be the number of
+y in W with q(y) = 0, let T = {(x,y) : q(y) != 0}, and let
+theta = |T| / 5^(2r) = 1 - N_r(0)/5^r. The norm counts of QUADRATIC-L5-INITIALIZED-CAPACITY give
+
+| class | (3,1), (3,2) | (4,1) | (4,2) | (5,1), (5,2) | (6,1) | (6,2) |
+|---|---|---|---|---|---|---|
+| N_r(0) | 25 | 145 | 105 | 625 | 3225 | 3025 |
+| theta | 4/5 | 96/125 | 104/125 | 4/5 | 496/625 | 504/625 |
+
+so theta >= 96/125 in every class. A list of fewer than five can be padded by repeating branches.
+Suppose five branches cover W^2, and
+let k of them be of tangent type, with skew maps psi_i. By Lemma 2:
+
+- a tangent branch with psi_i = 0 agrees exactly on {q(y) = 0}, which is
+  disjoint from T.
+- a tangent branch with psi_i != 0 agrees on at most 5^(r-1) points of each
+  slice, except on slices over the at most 5^(r-2) vectors y with
+  psi_i y = 0.
+- by Lemma 3 a branch not of tangent type agrees on at most
+  4 * 5^(2r-2) = (4/25) 5^(2r) points.
+
+*Case A: some psi_i = 0.* That branch covers nothing of T. The other
+tangent branches cover at most |T|/5 points of T each, so T would need
+
+```text
+((k-1)/5) theta + (5-k) (4/25) >= theta,   i.e.   theta <= 4(5-k) / (5(6-k)).
+```
+
+For k = 1,..., 5 the right side is 16/25, 3/5, 8/15, 2/5, 0, always below
+96/125. Contradiction.
+
+*Case B: no psi_i = 0 and k <= 4.* On a slice over y the tangent branches
+cover at most k 5^(r-1) points if psi_i y != 0 for all i, and at most 5^r
+points in any case. At most k 5^(r-2) vectors y are killed by some psi_i.
+The tangent branches therefore cover at most
+k 5^(2r-1) + k (5-k) 5^(2r-3) points, and all five branches at most
+
+```text
+5^(2r) ( k/5 + k(5-k)/125 + 4(5-k)/25 ) = 5^(2r) (100 + 10k - k^2) / 125,
+```
+
+which for k = 0,..., 4 is 100/125, 109/125, 116/125, 121/125, 124/125 of
+the domain. Contradiction.
+
+*Case C: k = 5 and no psi_i = 0.* Fix y with q(y) != 0. The slice has 5^r
+points and each branch covers a hyperplane or nothing, so the five
+hyperplanes H_i = {x : 2 B(x, n_i) + q(n_i) = q(y)}, n_i = psi_i y, are
+pairwise disjoint, hence pairwise parallel: n_i = s_i n with s_i in
+{1,2,3,4}. Two of the five s_i coincide, so two of the n_i are equal, and
+H_i is determined by n_i. Two of the hyperplanes coincide. Contradiction.
+QED
+
+**Proof of item 2.** The two displayed matrices satisfy
+Li^2=Lj^2=-I, Li Lj+Lj Li=0 and Li^T=-Li, Lj^T=-Lj.
+Thus psi^T psi=(alpha^2+beta^2)I and the reduced branch
+(x,y) -> (x+psi y,y) agrees exactly when
+
+```text
+alpha (2 B(x,Li y)+q(y)) + beta (2 B(x,Lj y)) = 0,
+```
+
+since alpha^2+beta^2-1=alpha for each of the six displayed pairs.
+They represent all six lines through the origin of F5^2, so one pair is
+orthogonal to the vector of the two bracketed coefficients. Applying
+g_in^(-1)=[[2,3],[4,2]] to the input and
+g_out^(-1)=[[2,3],[1,0]] to the output gives the displayed Canon
+branches. For K=antidiag(3,2,2,3), the matrix
+
+```text
+P = [[1,2,0,0],[0,0,1,2],[0,0,4,2],[1,3,0,0]]
+```
+
+satisfies P^T K P=I_4. This proves the class assertion and transports
+the six maps by conjugation.
+
+**Proof of item 3.** In dimension four with square determinant, let H
+be the kernel of a C-skew psi, let h be the dimension of the radical of
+the restricted form on H, and let d be its nondegenerate dimension. Put
+E(H)=#{y in H:q(y)=0}-|H|/5. The norm counts give E(H)=0 for odd d,
+E(H)=4 chi 5^(h+d/2-1) for positive even d of determinant character
+chi, and E(H)=4*5^(h-1) when d=0. In the positive even-d case with chi=1,
+the nondegenerate component admits a totally isotropic subspace of
+dimension d/2, by normalizing to I_d and taking the vectors
+e_(2i-1)+2 e_(2i). Adjoining the radical gives a totally isotropic
+subspace of W of dimension h+d/2. For d=0, H itself is totally
+isotropic. Every totally isotropic subspace of W has dimension at most
+two, because it is contained in its orthogonal complement. Thus
+E(H)<=20. Lemma 2 bounds the number of agreements by
+5^7+5^4 E(H)<=90625=5^8*29/125. Lemma 3 gives a smaller bound on
+every other branch. The branch psi=0 attains the bound because its
+agreement slices are precisely the 145 isotropic y. Averaging the
+same bound over fixed radical slices proves the bound for all affine
+branches on V^2.
+
+**Proof of item 4.** The exact finite covers are encoded by
+`cover_rank4_delta2` and `pencil_setup` in
+[quadratic-affine-alternatives](../reproduce/quadratic-affine-alternatives/).
+For each fixed y, the verifier forms the union over the listed
+branches of the sets of x solving the linear equation of Lemma 2.
+Checks C30 through C34 exhaust every y and test that this union is
+the full x slice, with direct evaluation of the Gram equations on
+the complete rank-four nonsquare domain and on selected higher-rank
+slices. The reduction transports these covers to M and to the full
+carrier.
+
+**Proof of item 5.** The six projective directions give exactly one
+agreeing branch whenever the coefficient vector in the proof of item 2
+is nonzero. The exhaustive count C12 gives 369600 such reduced inputs
+out of 390625, and C13 counts 12000 outputs each forced by four of those
+inputs, before composing any branch with an output isometry.
+
+Identify W for C=I_4 with quaternions over F5 in coordinates (1,i,j,k),
+where i^2=j^2=-1 and ij=k=-ji. The sum-of-squares norm is
+q(v)=v conjugate(v), is multiplicative, and is preserved by conjugation
+by an invertible quaternion. In the listed branch order use output
+conjugations by
+
+```text
+1, i+2j+k, i+3j+k, i+4j+2k, 1+4k, 1+2i+k.
+```
+
+Their norms are nonzero. Conjugate both cells of each branch output. This preserves its agreement set. Choose the agreeing branch of least
+index, and leave the radical coordinates unchanged. Checks C41, C44
+and C45 of the exact reproduction verify the isometries and enumerate
+every reduced ready input, applying the chosen branch and counting
+the preimages of each output in Canon coordinates. The Gram identity
+holds and the fibre-size histogram for sizes 0, 1 and 2 is
+(136800,117025,136800), with every other size absent. The lower bound
+of item 1 also applies under the fibre constraint, so the minimum is six.
+
+**Proof of item 6.** Let X=V^2, or W^2 for the reduced-size
+carrier in Canon coordinates. Let F_j(g) be the number of data
+points over Gram class g having exactly j preimages under the ready
+data map f. The condition is the existence of integers p(g) with
+
+```text
+p(Mg) = p(g) + F_2(g) - F_0(Mg),
+0 <= p(g) <= F_0(g) + F_1(g).
+```
+
+If a permutation T exists, the reachable set from the ready layer R
+is T-invariant by finiteness. Both bit states over an output with two
+preimages are in T(R). Let b(g) count occupied states in T(R) over
+outputs with one preimage, and let a(g) count occupied reachable
+states outside T(R) over g. The occupied reachable states over g
+number F_2(g)+b(g)+a(g). They map bijectively to the reachable states
+over Mg outside T(R), of which F_0(Mg)+b(Mg) are ready and a(Mg) are
+occupied. Thus p=a+b satisfies the recurrence. These a(g)+b(g)
+occupied states lie over data with at most one preimage, giving the bounds.
+
+Conversely give bit 0 to the first preimage of an output and bit 1 to
+the second. Select p(g) occupied states over data with at most one
+preimage and add the F_2(g) occupied states already in T(R) over g.
+Map this occupied set bijectively onto the selected occupied states
+over Mg together with the ready states over Mg that lie outside
+T(R). The recurrence gives equal cardinalities. This defines a
+permutation on the ready layer and the occupied sets just described.
+Extend by the identity on the complement. The union is invariant
+and the Gram equation holds there, hence it holds on the reachable
+set. Along each M-orbit, the recurrence determines p up to one
+constant, since the sums of F_0 and F_2 on the orbit coincide by
+counting f-preimages. Checking the two bounds for those constants
+is the finite flow test C46.
+
+For the explicit permutation with linear alternatives, in reduced
+coordinates write the selector of item 5 as Phi. On the ready layer
+use Phi, giving bit 0 to the lower-index branch at a shared output
+and bit 1 to the higher-index branch. Each branch is invertible
+so there is no tie at a shared output. For an occupied input with
+q(y) nonzero, use the pure part theta of x y^(-1) as the key for
+the shear table `OCC_SHEAR_WORDS`. Each entry prescribes one of
+thirteen shears (x,y) -> (x+a y,y). Give its output bit 0 exactly
+when the data have no ready preimage and no occupied input with
+lexicographically smaller a is assigned the same data, and bit 1
+otherwise. If y is nonzero and q(y)=0, the key for
+`OCC_CONJ_WORDS` is the line of pure c with c y=0 and the pure
+part of x conjugate(y). Use the indicated common conjugation by
+1+i+j or 1+i+j+4k, with output bit 0. Take the identity on
+reduced occupied inputs without a table entry. Apply g_in^(-1)
+before each step and g_out^(-1) after it to obtain the Canon
+permutation. The two changes of coordinates apply at each step.
+Check C47 verifies that the reduced map permutes the ready and
+occupied table states. Extending it by the identity gives a
+permutation of all 781250 states, and composing with the two
+invertible coordinate maps preserves bijectivity. C47 computes
+the reachable set in Canon coordinates and checks the Gram
+identity at every reachable state. Every reachable occupied
+state lies in a table and their count equals the number of
+occupied states represented by the two tables. There are 585025 reachable states on W^2 times {0,1},
+including 194400 occupied states. The tables specify thirteen
+shears and two conjugations on those occupied states. The fixed
+linear input and output maps preserve linearity. Conjugation
+transports the permutation to K, and the product with the
+identity on the four radical coordinates gives the full-carrier
+result. The tables and the bit rule implement target-derived
+matchings.
+
+### QUADRATIC-L5-NATIVE-WORD-COUNT [T]
+
+Use C=K+0_2 of DEF-RESIDUAL-CONTACT-ARCHITECTURE and the marked reading
+and target of DEF-QUADRATIC-MEMORY-L5. Let N be the group generated on
+the pair of cells by the kernel generators a,b,c,d,e applied to either
+cell and by the couplings P and Q. A complete ready radical slice is
+the set of all piston pairs with the radical coordinates fixed and
+the memory bit ready.
+
+1. The piston blocks of a and b commute. In their joint eigenbasis N
+   consists exactly of the affine maps whose linear part acts on each of
+   the four piston planes by a matrix of determinant 1 or -1, with the
+   four determinants of product 1, acts on the q-plane and on the t-component of the t-plane image
+   by the matrix of the second piston plane, and has an arbitrary linear
+   part from the t-plane into the first and third piston planes. Every
+   translation occurs. The linear parts on the piston pair form a group
+   of order 8*120^4.
+2. Any selection, by an arbitrary rule, among m fixed elements of N that
+   satisfies the readout equation on the complete common-ready layer for
+   one initialized step has m >= 25, already on the ready inputs of one
+   radical value. On 15680 explicit inputs one element of N agrees at
+   most 640 times.
+3. An explicit list of 65 maps induced by native words covers the layer.
+4. The controls W_a, W_b and the couplings Ucal_i act at every input as
+   elements of N. Any fixed word of the residual contact alphabet that
+   satisfies the Gram equation on a complete ready radical slice
+   requires at least 25 elements of N as alternatives for its data
+   projection. For n_W controls and n_U couplings in that word,
+   2^(n_W) * 5^(n_U) >= 25.
+5. A selector f among elements of N can satisfy G(f(z))=M G(z) on
+   the complete common-ready layer with all data fibres of size at
+   most two. An explicit list of 74 elements suffices for both
+   conditions, and any such list has at least 25 elements.
+
+The cover and fibre bounds concern one initialized step from the ready
+layer. Item 5 uses a target-derived matching to select the native word.
+Native bit writes and occupied-memory continuation for the 74-word selector remain open. The
+single-cell generators always act on one cell at a time.
+
+**Proof of item 1.** All arithmetic is in F5. Let W=F5^4 be the piston space, and write the
+radical coordinates in each cell as (q,t), with t the coordinate r of
+DEF-RESIDUAL-CONTACT-ARCHITECTURE. For a single-cell generator g, write
+g_x and g_y for its actions on the first and second cell. Write
+products in order from right to left. The couplings are P(x,y)=(x,y+x)
+and Q(x,y)=(x+y,y). The five single-cell maps are involutions and
+P and Q have order five, so inverses give words in the same alphabet.
+
+**Generators.** Put alpha(p1,p4,p1p,p4p) = (p4,p1,p4p,p1p),
+beta(p1,p4,p1p,p4p) = (-p1p,-p4p,-p1,-p4) and u = (0,1,0,-1). The kernel generator definitions give
+
+```text
+a: (p, q, t) -> ( alpha p,                    q,      t     )
+b: (p, q, t) -> ( beta p,                    -q,     -t     )
+c: (p, q, t) -> ( beta p + t u + (2,1,2,1),   1 - q,  -t     )
+d: (p, q, t) -> ( -p + (2,1,3,4),             1 - q,  1 - t )
+e: (p, q, t) -> ( -p + (2,1,3,4),             2 - q,  1 - t )
+```
+
+alpha and beta commute and square to 1. Their joint eigenvectors are
+
+```text
+e_++ = (1,1,4,4),   e_+- = (1,1,1,1),   e_-+ = (1,4,4,1),   e_-- = (1,4,1,4),
+```
+
+the signs being the eigenvalues of alpha and beta. In the coordinates
+x = x_1 e_++ + x_2 e_+- + x_3 e_-+ + x_4 e_-- the form K is antidiag(3,2,2,3)
+again, that is q_K(x) = x_1 x_4 - x_2 x_3, and u = 3 e_++ + 2 e_-+ (C03, C04).
+
+**Six planes.** For j = 1..4 let Pi_j be the plane with coordinates
+(x_j, y_j), the j-th eigen-coordinate of cell x and of cell y. Let Pi_q
+have the coordinates (q_x, q_y) and Pi_t the coordinates (t_x, t_y). With
+chi_a = (+,+,-,-) and chi_b = (+,-,+,-) the linear parts of the generators are
+
+```text
+            on Pi_j, j = 1..4            on Pi_q and Pi_t        further part
+a_x         diag(chi_a(j), 1)            diag(1, 1)              none
+b_x         diag(chi_b(j), 1)            diag(-1, 1)             none
+c_x         diag(chi_b(j), 1)            diag(-1, 1)             t_x -> t_x u in cell x
+d_x, e_x    diag(-1, 1)                  diag(-1, 1)             none
+g_y         as g_x with the two diagonal entries exchanged, and t_y u in cell y for c_y
+P           [[1,0],[1,1]]                [[1,0],[1,1]]           none
+Q           [[1,1],[0,1]]                [[1,1],[0,1]]           none
+```
+
+On Pi_q and on Pi_t every generator acts by the same matrix as on Pi_2, the
+plane of e_+-: the sign of a is + and the signs of b, c, d, e are -, on R
+and on e_+- alike.
+
+Let Lambda denote the allowed piston matrix tuples. The affine group
+described in item 1 has only one possible off-diagonal block, from
+Pi_t to Pi_1+Pi_3. On Pi_t the component of the image in Pi_t is g_2.
+
+Step 1. The affine maps described in the theorem form a group,
+and by the table the twelve generators belong to it: the determinants of
+the generators on (Pi_1,..., Pi_4) are
+
+```text
+a_x, a_y: (1,1,-1,-1),    b_x, b_y, c_x, c_y: (1,-1,1,-1),    d_x, d_y, e_x, e_y: (-1,-1,-1,-1),    P, Q: (1,1,1,1),
+```
+
+each of product 1. So N is contained in that group, and the determinant
+patterns that occur are exactly the eight patterns of product 1 (C05). The
+pattern (-1,-1,-1,-1) comes from d or e applied to one cell.
+
+Step 2. The group Lambda_N of the 4-tuples (g_1,..., g_4) that occur as
+linear parts of elements of N contains SL2(F5)^4. By step 1, Lambda_N lies
+in Lambda. Write its elements as 4-tuples.
+Let t = [[1,0],[1,1]] and t' = [[1,1],[0,1]]. They generate SL2(F5), of
+order 120 (C06). Since P and Q act by t and t' on every plane, Lambda_N
+contains Delta(s) = (s,s,s,s) for all s in SL2(F5). Let h = diag(-1,1). The
+components of a_x, b_x and a_x b_x are (1,1,h,h), (1,h,1,h) and (1,h,h,1).
+With [g,s] = g s g^(-1) s^(-1), c = [h,t] = [[1,0],[3,1]] and
+c' = [h,t'] = [[1,3],[0,1]], Lambda_N therefore contains
+
+```text
+a_x Delta(t) a_x^(-1) Delta(t)^(-1) = (1,1,c,c),     b_x Delta(t) b_x^(-1) Delta(t)^(-1) = (1,c,1,c),
+b_x Delta(t') b_x^(-1) Delta(t')^(-1) = (1,c',1,c'),  (a_x b_x) Delta(t') (a_x b_x)^(-1) Delta(t')^(-1) = (1,c',c',1),
+```
+
+and hence the commutators
+
+```text
+[(1,1,c,c), (1,c',1,c')] = (1,1,1,y),   [(1,1,c,c), (1,c',c',1)] = (1,1,y,1),   [(1,c,1,c), (1,c',c',1)] = (1,y,1,1),
+```
+
+with y = [c,c'] = [[2,2],[3,1]], which is not 1 or -1. Conjugation by
+Delta(r) replaces y by r y r^(-1). The conjugates of y generate SL2(F5) by the finite count C06. The exact reproduction enumerates the conjugates
+and closes them under multiplication, giving 120 elements. Thus Lambda_N contains (1,1,1,s), (1,1,s,1) and
+(1,s,1,1) for all s, and
+then also (s,1,1,1) = Delta(s) (1,s^(-1),1,1) (1,1,s^(-1),1) (1,1,1,s^(-1)).
+Together with the eight determinant patterns of step 1, Lambda_N is all of
+Lambda, the set of the 4-tuples with determinants +-1 of product 1, of
+order 8 * 120^4.
+
+Step 3. Construct the part Nu. The word c_x b_x has the linear part 1 + n_0, where
+n_0 sends t_x to a nonzero multiple of u in cell x and vanishes on all
+other coordinates. It has nonzero components n_1 into Pi_1 and n_3 into
+Pi_3 (C07). Conjugation by an element of N with linear part Lin replaces n_0
+by Lin n_0 Lin^(-1), that is n_j by g_j n_j g_2^(-1) for j = 1, 3. The matrices
+g - 1, g in SL2(F5), span all 2 by 2 matrices. The elementary
+unipotents give the two off-diagonal units, and diag(2,3) and diag(3,2)
+give two independent diagonal differences. The elements 1 + n with n
+a linear map from Pi_t to Pi_1 + Pi_3 commute and multiply by adding the
+n, so the n that occur form a subspace. Varying g_1 alone and subtracting
+n_0 gives all (A n_1, 0). Varying g_2 afterwards gives all (A n_1 B, 0),
+which is every linear map from Pi_t to Pi_1 because n_1 has rank one. The
+same holds for Pi_3. So every Nu occurs with g_j = 1, and then with every
+element of Lambda (C07: the conjugates span a space of dimension 8).
+
+Step 4. Generate the translations. The translations in N form a subspace T of F5^12
+that is stable under the linear parts. Three words are translations (C08,
+by direct evaluation of the generator functions):
+
+```text
+e_x d_x         translation by the unit vector of q_x,
+d_x P d_x P     translation by (2,1,3,4,1,1) in cell y,
+(c_x d_x)^2     translation by (4,3,4,1,0,3) in cell x.
+```
+
+In the six planes their components are
+
+```text
+e_x d_x:       Pi_q: (1,0)
+d_x P d_x P:   Pi_1: (0,4),  Pi_3: (0,3),  Pi_q: (0,1),  Pi_t: (0,1)
+(c_x d_x)^2:   Pi_1: (3,0),  Pi_2: (3,0),  Pi_3: (2,0),  Pi_4: (1,0),  Pi_t: (3,0)
+```
+
+For a nonzero vector a of a plane, the vectors (g - 1) a, g in SL2(F5),
+span the plane. The first word therefore gives Pi_q inside T (use
+elements with g_2 arbitrary). Subtracting the Pi_q part of the second
+word leaves a vector with a nonzero Pi_t component. Applying 1 + Nu and
+subtracting gives all of Pi_1 + Pi_3 inside T, then the Pi_t component
+itself and hence Pi_t. The third word then leaves (3,0) in Pi_2 plus (1,0)
+in Pi_4. Elements with only g_4 different from 1 give Pi_4, and then Pi_2
+follows. So T = F5^12. The dimensions after the three words are 2, 8, 12
+(C08).
+
+Step 5. By steps 2 to 4 every map described in the theorem is a product
+of elements of N.
+
+**Proof of item 2.** At any fixed radical value the induced piston
+map has an arbitrary translation and a linear part in Lambda.
+Conversely every such piston map has a lift with Nu=0 and hence
+with piston output independent of the radical. The reduction of
+QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT uses g_out and g_in on each
+piston plane, changing each of the four determinants by the common
+factor det(g_out) det(g_in)=-1. This preserves Lambda and bijects
+the induced affine maps to the induced affine maps in the reduced
+coordinates, with target M0(a,b,c)=(a+c,b,c).
+
+Write v_j=(x_j,y_j) for a point of Pi_j and define
+
+```text
+S((x,y),(x',y')) = (xx', (xy'+yx')/2, yy').
+G = S(v_1,v_4) - S(v_2,v_3).
+```
+
+The triple S(v,v') is the binary form (xX+yY)(x'X+y'Y), under the
+identification (a,b,c) with a X^2+2bXY+c Y^2. The form for M0 S adds
+c X^2. Call (v_1,v_4) and (v_2,v_3) the two halves. An induced
+piston map acts by an affine bijection v_j -> g_j v_j+tau_j on each
+plane. If h_d and h_a are its half maps and F_h=S(h(u))-M0 S(u),
+linearity of M0 gives agreement exactly when the two half
+residuals F_{h_d} and F_{h_a} coincide.
+
+In a half let c=yy' and w=yx'-xy'. The coefficient discriminant
+b^2-(a+c)c of M0 S is (w^2-4c^2)/4. Let B' be the half inputs
+with c nonzero and w=±c. The discriminant is then a nonsquare,
+so M0 S cannot be any product of two linear forms. Therefore
+F_h is nonzero on B' for every half map. Choosing y,y' nonzero
+in 16 ways, choosing w from the two distinct values +/-c, and
+choosing x in five ways uniquely determines x', so |B'|=160.
+
+Let E_z consist of the 49 half inputs with at least one of the
+two vectors zero. The test set O consists of E_z  x  B' and
+B'  x  E_z and has 2*49*160=15680 inputs. Fix an input from B'
+in one half and require one specified vector in the other half
+to vanish. The residual on that other half is S(tau,V), with
+tau the fixed output of the zero vector and V the affine image
+of the other vector. If tau=0, the residual is zero, so no point
+agrees. For tau nonzero, multiplication by its linear form is
+injective, and V runs bijectively through F5^2. Thus at most one
+point agrees. There are four choices of the zero position and
+160 choices of the opposite half, giving at most 640 agreements
+for one map. Since 24*640<15680, the minimum is at least 25 on
+every complete ready radical slice. Checks C13 and C15 reproduce
+the test set and an example attaining 640.
+
+**Proof of item 3.** The list `COVER_WORDS` in the
+[quadratic-native-word-count reproduction](../reproduce/quadratic-native-word-count/)
+gives 65 maps. An entry `sr:t1t2t3t4` encodes the map
+
+```text
+(x,y) -> (x+psi y+t,y),   psi=diag(s,r,-r,-s)
+```
+
+on the reduced piston inputs, with t=(t1,t2,t3,t4) in the joint
+eigenbasis. Each plane has determinant one before undoing the
+reduction, so the transformed piston map lies in Lambda. It
+lifts to a native word with Nu=0 by item 1. Check C22 applies the
+transformed maps in Canon coordinates and verifies on all 5^8
+piston pairs that some map satisfies the three Gram equations.
+The lift covers every radical slice.
+
+**Proof of item 4.** Each W_a or W_b either leaves the data
+unchanged or applies the corresponding kernel letter to both
+cells, with at most two elements of N for its data action.
+A registered coupling Ucal_i changes the t coordinate of one
+cell and leaves the other data coordinates fixed, so each
+input sees one of the five translations of that coordinate.
+The selected sequence of branch maps composes to an element of
+N, even when the choice depends on the bit or intermediate data.
+A fixed word therefore selects among at most
+2^(n_W) * 5^(n_U) elements. Applying item 2 to a complete ready
+radical slice gives the claimed bound. The ready set S0 of
+DEF-RESIDUAL-CONTACT-ARCHITECTURE has both t coordinates zero
+and arbitrary pistons and q coordinates. It is a union of such
+slices. The residual step V of RESIDUAL-STEP-RECORD satisfies
+the Gram equation on every such slice in S0.
+
+**Proof of item 5.** Any selector on W^2 with the required
+Gram equation can use at each input z the translation by the
+displacement from z to its chosen output. All these translations
+lift by item 1, with radical action the identity. In particular
+the selector of QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT proves
+existence with fibres of size at most two.
+
+For the smaller list `FIB_WORDS` in the reproduction, the
+first four digits encode the diagonal psi and the final four
+encode t, with the same reduced map (x+psi y+t,y). Again these
+maps lift with Nu=0. The Gram equation in reduced coordinates
+is B(t,y)=0 and
+2 B(x,psi y+t)+q(psi y+t)=q(y), because psi is K-skew.
+For each y separately, give each possible output two ordered
+places. Process the 625 x inputs in lexicographic order.
+To place one input, try agreeing maps in list order, marking
+the outputs already examined in this attempt. Take the first
+free place. When both places are occupied, try recursively
+relocating the first occupant and then the second, reusing the
+marked outputs for this attempt. If one relocation succeeds,
+use the vacated place. The finite check C24 runs this rule and
+places every input. It then re-evaluates the selected map in
+Canon coordinates and directly checks the three Gram equations
+and the fibre counts. On the piston pair there are 107714
+outputs with no preimage, 175197 with one and 107714 with two.
+All 74 alternatives are used. The rule depends only on the
+piston input and a chosen word acts on the two radical planes
+by its invertible g_2. For each piston preimage and each radical
+output there is exactly one corresponding radical preimage.
+The fibre bound therefore holds on V^2. Item 2 gives the lower
+bound of 25 under the same fibre constraint.
+
+### DEF-RESIDUAL-CONTACT-ARCHITECTURE
+
+Action layer: L1. Fix the piston reshape of DEF-PISTON-2X2-RESHAPE and
+specialize DEF-QUADRATIC-MEMORY-L5 to
+$$
+C=K\oplus0_2,\qquad
+K=\begin{pmatrix}0&0&0&3\\0&0&2&0\\0&2&0&0\\3&0&0&0\end{pmatrix}.
+$$
+Thus C has rank four. This reading and the following extended architecture
+are declared inputs; their independent native or physical selection is not
+asserted. The complete carrier, factor and joint initial preparation are
+$$
+\mathcal X=\mathbb F_5^{12}\times\{0,1\},\quad
+z=(p_x,q_x,r_x;p_y,q_y,r_y;\eta),\quad
+\mathcal F=\mathbb F_5^{10}\times\{0,1\},
+$$
+$$
+f=(p_x,p_y,r_x,r_y,\eta),\quad q=(q_x,q_y)^T,\quad
+\rho(z)=f,\qquad S_0=\{r_x=r_y=\eta=0\}.
+$$
+The complete carrier has 488281250 states. Each p_i lists the four native
+piston coordinates in their existing order
+`(p1,p4,p1p,p4p)`. Write them as row-major matrices X_p,Y_p. All field
+arithmetic is in F5; slot indices and word lengths are ordinary integers.
+Products act right to left, and `[U,V]=UVU^-1V^-1`. Set
+$$
+g=G(p)=(\alpha,\beta,\gamma)^T
+=\left(\det X_p,\frac{\det(X_p+Y_p)-\det X_p-\det Y_p}{2},
+\det Y_p\right)^T,
+\quad h=\beta,\quad\delta(g)=1-\beta^4.
+$$
+Use exactly the fixed B,L5,M of DEF-QUADRATIC-MEMORY-L5, writing
+`B_read=B` to distinguish it from a paired kernel operation. In particular
+`D_C=B_read G` and `B_read M=L5 B_read`.
+
+The word alphabet contains the original slotwise maps a,b,c,d,e, the
+complete-cell shears `P(x,y)=(x,y+x)`, `Q_cs(x,y)=(x+y,y)` and their
+inverses, and the following two declared reversible controls. Put
+`I_a=a_x a_y`, `I_b=b_x b_y`, with their full q,r actions, and let
+`sigma(1)=sigma(2)=0`, `sigma(3)=sigma(4)=1`. For i=a,b define
+$$
+W_i(s,\eta)=
+\begin{cases}
+(s,\eta),&h(s)=0,\\
+(I_i^{\sigma(h(s))\oplus\eta}s,\sigma(h(s))),&h(s)\ne0.
+\end{cases}
+$$
+The mixed reading is evaluated on the input of each leaf. The source
+row/column identities give `h(I_i s)=-h(s)`, so each W_i is an involution
+on both bit layers. These controls are supplied interfaces, not words
+derived from the original five generators.
+
+For i=x,y, let `tau_i=e_i d_i`, `E_b=W_b I_b W_b`, and
+`K_i=[E_b,tau_i]`. Supply the fixed involutive reading coupling
+`Ucal_i:r_i -> P_(q_i)(r_i)`, fixing every other coordinate, with
+
+| q | P_q(0), P_q(1), P_q(2), P_q(3), P_q(4) |
+|---|---|
+| 0 | 0, 2, 1, 3, 4 |
+| 1 | 0, 1, 2, 3, 4 |
+| 2 | 2, 1, 0, 3, 4 |
+| 3 | 1, 0, 2, 3, 4 |
+| 4 | 1, 0, 2, 3, 4 |
+
+Here Ucal_i is not the autonomous update U. It explicitly permits q to
+affect the factor through r; the compiler alphabet alone does not provide
+that interface. Define `A_i=Ucal_i K_i Ucal_i`. The composition below
+uses the controls W_a,W_b, couplings Ucal_i, one initial preparation S0
+and fixed endpoint readings as its complete additional premises. No further gate, cell, register,
+clock, program state, reset or intermediate preparation is supplied.
+
+### CONTACT-RECORD [T]
+
+On the complete carrier, with arbitrary q,r and either input bit,
+$$
+K_i(f,q)=(f,q+3\delta(Gf)e_i),\qquad
+K_i^{-1}(f,q)=(f,q-3\delta(Gf)e_i).
+$$
+For a chosen experiment `O_i=I` or `K_i`, write its label as
+`epsilon_i=0` or `1`; this label is not an input read by Ucal_i. The complete
+map `R_i=Ucal_i O_i Ucal_i`, with `s_i=3 epsilon_i delta(Gf)`, is
+$$
+q_i'=q_i+s_i,\qquad r_i'=P_{q_i+s_i}P_{q_i}(r_i),
+$$
+with all other coordinates restored. Its inverse is
+$$
+q_i=q_i'-s_i,\qquad r_i=P_{q_i'-s_i}P_{q_i'}(r_i').
+$$
+On r_i=0 it writes `r_i'=epsilon_i delta` for every unknown q_i.
+Consequently `R_y R_x`, from r_x=r_y=0 and either eta, writes the pair
+`(epsilon_x delta,epsilon_y delta)` without intermediate preparation.
+The two experiments have the same Gram here; no residual step is part of
+this separate contact statement.
+
+**Proof.** The native word `e_i d_i` fixes the factor and translates q_i
+by 1. On h=0, E_b applies I_b and preserves the bit; on h!=0 it fixes the
+data and flips the bit. Its commutator with tau_i therefore translates
+q_i by -2=3 exactly on h=0. In execution order the actual twelve leaves
+of K_i are
+
+```text
+e_i,d_i,W_b,b_x,b_y,W_b,d_i,e_i,W_b,b_y,b_x,W_b.
+```
+
+Reversing this list is its inverse. Each P_q is an involution and
+`P_(q+3d) P_q(0)=d` for d=0,1. This proves the full reader map, its
+inverse and both ready writes, without assuming clean intermediate r.
+Every leaf of the second reader either fixes r_x or negates it. Thus
+r_x² is invariant at every prefix of that reader, and of its inverse,
+on every complete input. The raw r_x need not be prefix-invariant.
+
+The minimum separate classical reference has three states in the precise
+one-call discrimination class: arbitrary q in Q=F5²; one common reference
+value in A; the same reversible encoder and decoder on Q times A for I
+and a known translation q_i->q_i+3; a fixed active factor as spectator;
+output read only from A; no other borrowed memory or access to the
+experiment label. If A has m states, the encoded set S has 25 elements
+and must satisfy
+`S intersection T(S)=empty`. The translation has 5m disjoint five-cycles,
+each permitting at most two members of S, so `25<=10m` and m>=3. The
+displayed table attains three. This separate comparison reference A is
+not added to the composed carrier. In the embedded realization the
+actual r still has all five native values, including during the contact word.
+
+These records are single-use guarantees. The active full reader has
+fifth power I and can erase a record on its second use; for example
+`(q_i,r_i)=(0,0)->(3,1)->(1,0)`. A completed zero experiment is identical
+to an unused one without a separately supplied completion datum. Inverse
+execution restores q as well as the reference; it does not retain an
+archive. A reset of an unknown 0/1 record while fixing all other available
+data is not reversible. A coupling applied only before the contact
+cannot distinguish the experiments because the contact returns r;
+applied only after it, it sees the same set of possible q inputs in both
+experiments. The general range of r_x² is {0,1,4}; the binary meaning
+requires a completed ready write. Its protection applies at the listed
+leaf boundaries, not inside an unspecified physical realization of W_b
+or under all native operations: d_x,e_x and Ucal_x can change r_x².
+The fixed square reading is not an added dynamical gate or register.
+The exact standalone contract and its bounded
+audit are `probes/P-CONTACT-RECORD-1`; the statement does not acquire the
+residual theorem's eta=0 restriction.
+
+### ALGEBRAIC-RESIDUAL-REALIZATION [T]
+
+There is one specified finite word T_alg in the declared compiler
+alphabet whose full map is
+$$
+T_{\rm alg}(f,q)=(\Pi_{\rm alg}f,H_fq),\qquad
+H_f\in GL_2(\mathbb F_5),\qquad
+\Pi_{\rm alg}(p,r,\eta)=(R(p,\eta),r).
+$$
+Here R is independent of r. The following atlas defines Pi_alg; it is
+the algebraic permutation, not a substitution of the earlier
+lexicographic fibre matching under the same name.
+
+For g=0 fix the entire factor on both bit layers. For g!=0 choose the
+least t in {0,1,2} for which
+$$
+a=\alpha+2t\beta+t^2\gamma\ne0,\quad b=\beta+t\gamma,
+\quad D_a=\operatorname{diag}(1,a),\quad
+L=(X_p+tY_p)D_a^{-1},\quad Z=L^{-1}Y_p.
+$$
+Then L is in SL2(F5), and
+$$
+\xi=aZ_{11}-b,\quad\lambda=aZ_{12},\quad\mu=Z_{21},
+\quad \xi^2+\lambda\mu=\kappa(g)=\beta^2-\alpha\gamma.
+$$
+If lambda!=0, set j=lambda-1 in {0,1,2,3}, n=xi. If lambda=0, set
+n=mu and use j=4 for the root xi=0 or xi in {1,2}, j=5 for xi in {3,4}.
+The permitted slots are `0<=j<m(kappa)`, where
+$$
+m(0)=5,\qquad m(1)=m(4)=6,\qquad m(2)=m(3)=4.
+$$
+The inverse uses, for j<4, `lambda=j+1`, `xi=n`,
+`mu=(kappa-n²)/lambda`; for j>=4 it uses lambda=0, mu=n and the indicated
+root. It then reconstructs
+$$
+Z=\begin{pmatrix}(\xi+b)/a&\lambda/a\\\mu&b-\xi\end{pmatrix},
+\qquad Y_p=LZ,\qquad X_p=LD_a-tY_p.
+$$
+These are coordinates of the existing pistons, not added storage.
+
+Set
+$$
+m_*(g)=\begin{cases}5,&g=s(2,1,3),\ s\ne0,\\6,&\text{otherwise},\end{cases}
+\qquad \ell=j+m(\kappa(g))\eta.
+$$
+For ell>=m_*(g), Pi_alg fixes the factor. For ell<m_*(g), it preserves
+L,n,r_x,r_y,ell, sets
+$$
+g'=Mg,\quad m'=m(\kappa(g')),\quad
+\eta'=\mathbf1_{\ell\ge m'},\quad j'=\ell-m'\eta',
+$$
+and reconstructs the pistons from the inverse atlas. The inverse uses
+the same rule with
+$$
+M^{-1}(a,b,c)=(4b-2c,2a,2c-2a).
+$$
+A nonzero quadratic polynomial cannot vanish at all three choices of t.
+Direct substitution verifies the atlas and its inverse. The active slot
+ell is preserved and `m_*<=6<2m'` for every nonzero target fibre, so the
+reconstructed j′,eta′ are valid. Since m_* is constant on each M-orbit,
+the inverse returns the same active set; its complement is fixed. Thus
+Pi_alg is a permutation of the complete factor.
+
+For the compiler alphabet, rho is the coarsest deterministic factor
+retaining `(G,eta)` after every finite word. Equal rho values remain
+indistinguishable because no compiler leaf reads q into the factor.
+Different bits are distinguished by the empty word. Different pistons
+are distinguished by translated quadratic readings: the nondegenerate
+K makes the polarization difference nonzero for some available
+translation. If only r differs, a c leaf exposes a nonzero piston
+difference, which a following translation distinguishes. This minimality
+does not include the additional q-reading couplings Ucal_i.
+
+**Finite word realization.** Fix the compiler `CW-ALG-1` and define
+$$
+T_{\rm alg}=\operatorname{Expand}
+\bigl(\mathrm{CW\!\text{-}\!ALG\!\text{-}\!1}(\Pi_{\rm alg})\bigr).
+$$
+Its precise terminal formulas A1–A18 and cycle formulas B1–B7 are the
+fixed word definitions in
+[`probes/P-ALG-CONTACT-REALIZATION-1/SPEC.md`](../probes/P-ALG-CONTACT-REALIZATION-1/SPEC.md),
+SHA-256 `bcf48fbece05e445a1e6d958b749dfc0ff4d0b6f05f702d699f08fb142bfa656`.
+The following conventions are part of this compiler, including where two
+formulas have the same factor action:
+
+1. Homogenize by `tau_(q_i)=e_i d_i`,
+   `bar a_i=a_i`, `bar b_i=b_i`,
+   `bar c_i=tau_(q_i)^-1 c_i`, `bar d_i=tau_(q_i)^-1 d_i`,
+   `bar e_i=tau_(q_i)^-2 e_i`. Raw native letters inside these formulas
+   are terminal; homogenization is not reapplied to them.
+2. Use the original ordered sixteen-symbol macro alphabet
+   `(bar a_x,bar b_x,bar c_x,bar d_x,bar e_x,
+   bar a_y,bar b_y,bar c_y,bar d_y,bar e_y,
+   P,P^-1,Q_cs,Q_cs^-1,W_a,W_b)`, including syntactic duplicates.
+   Keep the original A4 `Z_r=[K_0,tau_(e_r)]²` and the original A18
+   using W_a. Neither a shorter factor-equivalent indicator nor a
+   different control is substituted.
+3. Constants E_i(1) always use A1–A2. The base piston monomials with
+   target r_x or r_y always use A6–A7, ahead of A11. In the workspace
+   `(xi_1,xi_2,xi_3)=(r_x,v_x,r_y)`, where
+   `v_x=p_(x,1)+p_(x,2)-p_(x,3)-p_(x,4)`, E_2(xi_1) is N21 of A8
+   and E_2(xi_3) is N23 of A9, also ahead of A11. Only the remaining
+   workspace monomials use A11; external monomials with target 2 use A12.
+4. R_ij is the first qualifying word of length at most 23 in length–lex
+   order over `(J12,J12^-1,J23,J23^-1)`; its matrix determines the signs.
+   Polynomial products use the stated left prefix and last factor, with
+   exactly the prescribed target and helper coordinates. No other
+   multiplication tree is chosen.
+5. A field scalar used as repetition has representative 0,...,4. Explicit
+   negative exponents remain syntactic inverses, including the signs in
+   A11. Once a word power is specified, it is not reduced modulo five
+   from its factor action. Expand preserves product order and literal
+   repetitions; inverses reverse the word and invert each leaf.
+6. Factor states are ordered lexicographically as
+   `(p_x1,p_x2,p_x3,p_x4,r_x,p_y1,p_y2,p_y3,p_y4,r_y,eta)`, digits 0,...,4
+   and bit last. Edges, attachments, cycle rotations, parity corrections
+   and transposition pairs use exactly the first/least choices of B1–B7.
+
+The finite constructive proof has three parts. The original words supply
+all ten factor translations. With `E_i=W_i I_i W_i`, the indicator
+`[E_a E_b,tau_(e_r)]²` adds `1-h^4` to r. Polarized fourth differences,
+lower finite differences and commutator multiplication construct the
+polynomial-controlled additions in A1–A16 without clean workspace.
+The support calculation in A17–A18 gives exactly the single three-cycle
+$$
+C_*=(\zeta_0,\zeta_1,\zeta_2),\quad
+p_x=(3,0,3,0),\quad p_y=(4,1,1,4),\quad\eta=0,
+$$
+with respective `(r_x,r_y)=(2,0),(0,1),(3,0)`, fixing every other factor
+state. The one-point intersection of the two conjugated supports fixes
+its orientation and separates the two bit layers.
+
+The factor group is primitive. Translation-invariant blocks either stay
+in separate bit layers or pair two cosets. In the first case the period
+space of the W output bit is exactly `<r_x,r_y>` and the c maps force
+each block to be a singleton. In the second, P,Q_cs remove the relative
+coset shift; invariance under I_a,I_b and the c maps forces the entire
+factor as the block. For `N=|F|=2·5^10`, the supports of all
+`w C_* w^-1`, `|w|<=N`, in the fixed length–lex order therefore form
+a connected hypergraph: stabilization of its component partition would
+give a nontrivial block system, and every nonstable stage decreases the
+component count. B3–B6 extend the known star cycles `(zeta_0,zeta_1,x)`
+along the first crossing edge. At most N-3 attachment stages supply all
+stars. B7 decomposes the specified even target into fixed ordered cycle
+and paired-transposition identities. Every step and recursion is finite;
+the lists determine a fixed word before its application to input data.
+
+All generators are even on the factor. The native generators have two
+identical bit layers; each W_i has 3900000 transpositions. Conversely the
+construction supplies every even factor permutation. Pi_alg is even:
+each of its reduced cycles repeats for the 15000 choices of `(L,n,r_x,r_y)`.
+Thus the construction applies to this exact Pi_alg. It asserts
+`Gamma=Alt(F)` on the factor, not on the complete carrier. The reduced
+1280-state atlas is not a factor of the whole alphabet and is not used
+in place of N. The compiler's lists and indices introduce no run-time
+register. This is the finite translation to allowed words; Pi_alg itself
+is not admitted as an extra gate.
+
+**Complete q action and inverse.** For a native leaf w, write
+`w(f,q)=(F_w f,H_w(f)q+t_w(f))`. The native q actions are: a fixes q_i;
+b negates it; c,d send it to 1-q_i; e sends it to 2-q_i; P and Q_cs are
+the corresponding two-coordinate shears; W_a fixes both q and W_b
+negates both on its selected branch. On a product UV,
+$$
+H_{UV}(f)=H_U(F_Vf)H_V(f),\qquad
+t_{UV}(f)=H_U(F_Vf)t_V(f)+t_U(F_Vf).
+$$
+Homogenized macros and P,Q_cs,W_a,W_b have t=0. Their exact recursive
+composition therefore gives the stated homogeneous endpoint matrix H_f,
+with no assumption that H_f=I or that q was initially zero. From f′,q′
+the inverse first restores `f=Pi_alg^-1(f′)`, then `q=H_f^-1 q′`.
+It is precisely `ReverseInvert(T_alg)`; an independent compilation of
+Pi_alg^-1 need not be the same full inverse. The period 10 of the factor
+does not assert `T_alg^10=I` on the complete carrier. Neither the expanded word nor
+the numerical function H_f is required to be enumerated by the bounded
+audit.
+
+The more general full-fibre transfer lemma needs only bijections between
+the prescribed rho fibres: if a fixed permutation T induces F on the
+factor and maps each complete q fibre bijectively to the next, then for
+the initialized factor layer `F_0=F5^10 times {0}`,
+$$
+\bigcup_{n\ge0}T^n(\rho^{-1}(\mathcal F_0))
+=\rho^{-1}\!\left(\bigcup_{n\ge0}F^n(\mathcal F_0)\right).
+$$
+This statement does not require linear q maps. For the actual T_alg,
+the map on each fibre is the particular homogeneous H_f determined by
+CW-ALG-1. The general lemma neither chooses that matrix nor substitutes
+an arbitrary lift for the specified native word.
+
+### RESIDUAL-STEP-RECORD [T]
+
+On the declared complete carrier define the one fixed composition
+$$
+\mathcal V=\mathcal A_yT_{\rm alg}\mathcal A_x.
+$$
+With the single preparation S0, for every pair of pistons and every
+unknown q, the exact residual step and its two in-machine records are
+$$
+\boxed{(D_C,r_x,r_y)(\mathcal Vz)
+=\bigl(L_5D_C(z),\delta(g),\delta(Mg)\bigr),
+\qquad z\in S_0,\quad g=G(z).}
+$$
+Equivalently `G(Vz)=MG(z)`; explicitly
+`delta(Mg)=1-(alpha+beta+gamma)^4`. The complete word uses no
+preparation between its three parts.
+
+Its full map, including arbitrary occupied r and either initial bit, is
+$$
+\begin{aligned}
+d_0&=\delta(Gp),&u&=q+3d_0e_x,&
+\widehat r_x&=P_{u_x}P_{q_x}(r_x),\\
+f_x&=(p,\widehat r_x,r_y,\eta),&f_2&=\Pi_{\rm alg}f_x,&v&=H_{f_x}u,\\
+d_1&=\delta(Gf_2),&q'&=v+3d_1e_y,&
+r_y'&=P_{v_y+3d_1}P_{v_y}(r_y).
+\end{aligned}
+$$
+The output pistons and bit are those of f2, and `r_x′=rhat_x`.
+The matrix is keyed by the actual factor after A_x, which can depend
+on the original q when r_x is occupied. The full map has the inverse
+$$
+\mathcal V^{-1}=\mathcal A_x^{-1}T_{\rm alg}^{-1}\mathcal A_y^{-1},
+\qquad\mathcal A_i^{-1}=\mathcal U_iK_i^{-1}\mathcal U_i.
+$$
+First undo A_y using its unchanged pistons, then restore f_x by
+Pi_alg^-1 before evaluating H_(f_x)^-1, and finally undo A_x. This
+returns every original coordinate, not just the readings or ready zeros.
+
+**Proof of the joint step.** The first ready reader writes r_x=delta(g)
+and leaves r_y=eta=0. The actual resulting state is in the initialized
+domain of T_alg. Its global factor action changes g to Mg and restores
+both r, including the occupied first record. The final reader has
+r_y=0 and accepts every actual output v_y of the compiled word, hence
+writes delta(Mg). The fixed identity `B_read M=L5 B_read` proves the
+boxed equality. The full maps above follow by substitution of these
+same operations on arbitrary inputs, and reversing them proves the
+two-sided inverse. No intermediate state is replaced by a clean one.
+
+**Exact domains.** The T_alg domain supplied by
+ALGEBRAIC-RESIDUAL-REALIZATION is the reachable closure from the entire
+eta=0 layer, with arbitrary r,q:
+$$
+\Omega_{\rm alg}=\{g=0,\eta=0\}\ \cup\
+\{g\ne0,\ell<m_*(g)\},\qquad
+|\Omega_{\rm alg}|=281640625.
+$$
+All omitted coordinates are unrestricted. This is an exact reachability
+statement: each active slot visits a fibre of maximal width and then
+has bit 0; inactive slots and the zero-Gram bit 1 layer cannot be reached.
+Every q fibre is carried bijectively and is complete initially. The
+closure of T_alg alone from S0 is
+`Omega_alg intersection {r_x=r_y=0}`, of size 11265625.
+
+For completeness, in the basis `e=(2,1,3)`, `v=(2,0,2)`, `w=(2,0,3)`
+the operator N=M+I satisfies `Ne=0,Nv=e,Nw=v`. For `g=Ae+Bv+Cw`,
+`kappa(g)=B²+3AC-C²` and `kappa(M^k g)=kappa(g)+k C²`. Also
+`M^5=-I`, `M^10=I` and `ker(M²-I)=span(e)`. Thus the four nonzero points
+on the e-line have maximal width 5 and period 2; the other 120 have
+maximal width 6 and period 10. There are `4·5+120·6=740` active reduced
+states. The zero-Gram
+piston fibre has `145+144·45=6625` elements, and each nonzero atlas slot
+has `120·5=600` piston realizations. Hence there are
+`6625+740·600=450625` reachable piston/bit states. The two domain sizes
+above follow by multiplying respectively by 625 free r,q values or 25
+free q values.
+
+Both readers preserve pistons and eta at their endpoints, so
+`V(Omega_alg)=Omega_alg` and on this domain, for every n>=0,
+$$
+G(\mathcal V^nz)=M^nG(z),\qquad
+D_C(\mathcal V^nz)=L_5^nD_C(z).
+$$
+This continuation needs no reset of an occupied eta. It does not supply
+fresh ready records at every step. The actual repeated V-reach from S0
+is `union_(n>=0) V^n(S0)`, not the whole Omega_alg: completed macrosteps
+preserve `r_x,r_y in {0,1,2}`, whereas Omega_alg also permits 3,4. Native
+intermediate states still use the complete carrier. Fixing the complement of the
+factor Pi_alg does not imply that V fixes that complement.
+
+The exact single-pass image `S1=V(S0)` has arbitrary q′ and
+$$
+r_x'=\delta(M^{-1}g'),\qquad r_y'=\delta(g'),\qquad g'=G(p').
+$$
+For g′=0, it has eta′=0 and both records 1. For g′!=0, its remaining
+necessary and sufficient condition is
+$$
+\ell'=j'+m(\kappa(g'))\eta'
+<m(\kappa(M^{-1}g')).
+$$
+Indeed this is exactly `eta(R^-1(p′,eta′))=0`. On active slots it is
+the inverse-atlas formula. On inactive slots ell′>=m_* while the previous
+width is at most m_*, and the fixed input bit is 1, so both sides fail.
+The inverse reader sends r′ back to 0 exactly when r′ equals its ready
+output d. The slot and record conditions are therefore equivalent to
+`V^-1(z′) in S0`, including both directions. On S0 the post-A_x factor
+`f_x=(p,delta(g),0,0)` is independent of q, and
+`q′=H_(f_x)(q+3 delta(g)e_x)+3 delta(Mg)e_y` is a bijection on F5².
+Thus no additional q condition is imposed and `|S1|=|S0|=9765625`.
+After A_x the exact interface is `r_x=delta(g),r_y=eta=0` with all q;
+after T_alg A_x it is the displayed S1 piston/bit condition and first
+record, with r_y=0 and all q.
+
+**Restoration and persistence of the first record.** Globally T_alg
+returns r_x to its input value. Thus for z in S0,
+$$
+r_x(T_{\rm alg}\mathcal A_xz)
+=r_x^2(T_{\rm alg}\mathcal A_xz)=\delta(g).
+$$
+This is endpoint restoration, not invariance inside T_alg. The contact
+prefix lemma holds on every complete input, including the actual
+occupied bit and changed pistons after T_alg. Consequently every prefix
+Y_k of the following A_y, including the empty one, satisfies
+$$
+r_x^2(Y_kT_{\rm alg}\mathcal A_xz)=\delta(g).
+$$
+The word may use occupied native coordinates between its endpoints and return them;
+it does not require a new clean workspace. The boxed pair is guaranteed
+once from S0. Repeating V may overwrite occupied records, and a zero
+record does not certify completion. No archive, reusable reset or
+completion register follows.
+
+The separate accepted evidence is `probes/P-CONTACT-RECORD-1`,
+`probes/P-ALG-CONTACT-REALIZATION-1` and
+`probes/P-RESIDUAL-RECORD-COMPOSITION-1`. Their bounded checks support
+their stated finite and symbolic identities; the universal native-word
+existence and joint theorem rest on the accepted constructive proofs.
+No execution of the enormous T_alg expansion or numerical evaluation of
+its complete H_f is claimed. These conditional L1 results do not select
+the supplied reading or interfaces independently, derive them from
+autonomous U or J, or close QUADRATIC-MEMORY-NATIVE-CONTACT. That owner
+retains its complete independently admitted native contract. No physical
+apparatus, detector, persistent archive, occurrence law, physical Hodge
+step or higher-layer closure is supplied.
+
+### QUADRATIC-MEMORY-NATIVE-CONTACT [O]
+
+At L1, find or exclude a native realization of the fixed target in
+DEF-QUADRATIC-MEMORY-L5 for an independently admitted symmetric C of
+rank at least four, with two states of ignored auxiliary memory. The
+complete contract must specify:
+
+1. The admitted reading family, its selection or occurrence rule and
+   equality, independently of successful matching to L5; marked B stays
+   fixed. Minimal abstract memory does not select C among ranks 4,5,6.
+2. The complete carrier X times {0,1}, common ready value, actual gate
+   alphabet and all data-dependent control and register-writing operations.
+   A clock or program must be encoded within this declared carrier to meet
+   the binary contract; extra states change the resource contract and cannot
+   be counted as free storage.
+3. One permitted autonomous global permutation T, its inverse, and fixed
+   readout Dhat(x,a)=D_C(x). Target-derived fibre matchings are not by
+   themselves native primitives.
+4. The actual reachable Omega from every (x,0), with
+   Dhat T=L5 Dhat throughout Omega, including occupied-memory continuation.
+   Fresh preparation between steps is not part of this contract.
+
+The gate is OPEN_DECISION from L1 to L1. Positive closure requires one
+independently admitted C and one permitted T satisfying every item, with
+an exact complete-domain certificate. Negative closure requires a proof
+covering the complete independently frozen admissible native class.
+An absent interface, failed search, affine-subclass obstruction, selector
+collision or failure of one C leaves this owner at STOP. No existing
+physical apparatus or cross-layer obligation closes here.
+
+The data projection f(x)=pi_X T(x,0) of any successful binary contact must
+be non-affine, have fibres of size at most two, and fail to be injective.
+The last condition follows because an injection X->X is a permutation,
+excluded by QUADRATIC-L5-FULL-DOMAIN-OBSTRUCTION. Hence some two distinct
+initial data states must meet at one data output with different register
+values. This specifies a required reversible write, not just two labels.
+
+By QUADRATIC-L5-SOURCE-SYMMETRY the complete transition must fail to
+commute with the source reflection at the ready state (u,0,0).
+By QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT an affine selector realizing
+the ready data projection requires at least six alternatives. For
+K+0_2, six linear alternatives meet the three conditions above and
+admit an abstract continuation on occupied memory. By
+QUADRATIC-L5-NATIVE-WORD-COUNT a selector among words in the kernel
+generators and couplings realizing the initialized Gram identity on a
+complete ready slice at fixed radical coordinates needs at least 25
+alternatives. Constructing the native transition and its occupied-memory
+continuation certificate remains open.
+
+The abstract capacity theorem supplies T^10=I as one possible construction;
+it does not require every native realization to have period ten. A
+ten-periodic readout can coexist with a longer full-state cycle. No Thue-Morse
+memory identification, physical fourth coordinate or characteristic-zero
+Hodge realization is supplied.
+
+### U-RAW-RESIDUE-CONTEXT-BOUNDARY [T]
+
+Action layer: L1.
+
+On the unchanged native U at L1, take every raw input P in F5^4,
+the common receiver C_0=(0,1), origin zero, and k=sum(P) mod 5.
+All arithmetic involving receiver coordinates is in F5. Write
+
+```text
+theta(m)=popcount(m) mod 2,
+S(m)=m-floor(m/2)+floor(m/4)-...,
+(a_k,b_k)=((0,0),(1,0),(1,1),(2,1),(0,2)) for k=0,...,4.
+```
+
+The native raw-residue formula, restated here to fix the interface, is
+
+```text
+sigma_n=(-1)^(n-3), z_n=4+2theta(n-1),
+N_n=S(floor((n-1)/2))-1,
+q_n=z_n+sigma_n(a_k-N_n), r_n=sigma_n(b_k+N_n), n>=3.
+```
+
+Let A be any finite nonempty context set, h:A->A any map, and a_0 a
+common source-independent initialization. Its only update is
+a_(n+1)=h(a_n): no counter, driver, receiver, source or other input
+enters h. If a fixed reader d:A x F5^2->Y returns F(k) at every
+sufficiently late n for each P, then F is constant. Conversely a
+constant F needs only one context value. This allows arbitrary finite
+transients, arbitrary nonlinear readers, and source-dependent waiting
+thresholds.
+
+There is nevertheless a supplied-bit reader with 23 context states.
+Let I0,I1,I2 be startup states and let the other twenty states be
+(sigma,z,nu) in {+1,-1} x {1,4} x F5. For either supplied bit b, put
+
+```text
+h_b(I0)=I1, h_b(I1)=I2, h_b(I2)=(1,1,0),
+t(4)=0, t(1)=1,
+h_b(sigma,z,nu)=(-sigma,4+2b,nu+[b=t(z)]).
+```
+
+Initialize at I0 once and supply b_n=theta(n) at transition n->n+1.
+The reader returns BLANK at startup. At a ready state it forms
+
+```text
+qhat=1+sigma(q-z)+nu, rhat=sigma*r-nu
+```
+
+and decodes (1,0),(2,0),(2,1),(3,1),(1,2), respectively, as
+PRESENT(0),...,PRESENT(4), returning BLANK otherwise. Its output is
+BLANK for n=0,1,2 and PRESENT(k) for every n>=3 and every raw P.
+
+**Proof.** The alternating-floor sum has binary weights
+w_j=(2^(j+1)+(-1)^j)/3, whose residues modulo 5 are (1,1,3,0),
+periodically. Indeed, insert the binary expansion into each floor and
+interchange the finite sums; also w_(j+4)-w_j=5*2^(j+1).
+Consequently disjoint binary supports add theta in F2 and S in F5,
+and shifts by multiples of four preserve both.
+
+Every arithmetic progression contains arbitrarily late m with any
+prescribed (theta(m),S(m) mod 5). To prove this, write its period
+p=2^a r with r odd. Choose L>=4 divisible by 4 with 2^L=1 mod r;
+for r=1 take L=4. Define the integers by their binary supports:
+
+```text
+E=sum_(j=0)^11 2^(jL)+sum_(j=0)^(10r-7) 2^(jL+1),
+O=sum_(j=0)^(r-1) 2^(jL).
+```
+
+All displayed exponents are distinct within each integer. Thus
+E=O=0 mod r, theta(E)=0, S(E)=1 mod 5, theta(O)=1 and
+S(O)=r mod 5: the counts are 10r+6 and r, while modulo r the
+first integer is 12+2(10r-6)=20r. Given m0 and targets t,s, take
+epsilon=t-theta(m0) mod 2 and choose j in {1,...,5} congruent to
+s-S(m0)-epsilon*r mod 5. Choose a multiple H of L exceeding every
+bit position of E and O. Then
+
+```text
+Q=epsilon*O+sum_(i=1)^j 2^(iH)E
+```
+
+is positive, divisible by r, with theta(Q)=epsilon and
+S(Q)=s-S(m0) mod 5. Its summands have disjoint supports. For a
+sufficiently large multiple K of L, K>=a and beyond the support
+of m0, m=m0+2^K Q exceeds any given bound, is m0 mod p, and
+has the prescribed theta and S. This proves the progression assertion.
+
+The orbit of a finite autonomous context is eventually periodic with
+some period p. There are finitely many P, so take a common late
+threshold and an odd n0=2m0+1 beyond it. The progression assertion
+with m=m0 mod p gives arbitrarily late odd n=2m+1 with the same
+context, since n-n0=2(m-m0) is a multiple of p. At these times
+sigma_n=1 and z_n=4+2theta(m). For each k the receiver therefore
+visits every point of
+
+```text
+R_k=L_(1+c_k) union L_(4+c_k),
+c_k=a_k+b_k, L_u={(q,r):q+r=u}.
+```
+
+The five sum sets are {1,4},{2,0},{3,1},{4,2},{3,1}. Their
+overlap graph is connected: R0 meets R2 and R3, R3 meets R1,
+and R2=R4. The fixed reader at the common context forces F equal
+on every connected pair, hence constant. A constant reader proves
+the converse.
+
+For the supplied-bit construction, the ready state at n=3 is
+(1,1,0)=(sigma_3,z_3,N_3). The exact identity
+
+```text
+N_(n+1)-N_n=[theta(n)=theta(n-1)] mod 5
+```
+
+follows directly: for odd n both sides vanish; at n=2m the change
+S(m)-S(m-1) is the alternating sum of nu_2(m)+1 ones, equal to
+1 for even nu_2(m) and 0 for odd nu_2(m). The identity
+theta(m)-theta(m-1)=1-nu_2(m) mod 2 gives the same condition
+for equality of the two consecutive driver bits. The update therefore
+maintains (sigma_n,z_n,N_n) by induction. Substitution into the
+reader restores C_3=(1+a_k,b_k), proving its five-label output.
+
+Twenty-three is an existence upper bound, not a minimum. The bit
+port, synchronization and initialization are supplied premises;
+reversibility, native implementation and physical acquisition of the
+bit are not conclusions. BLANK denotes readiness, not source absence.
+The autonomous obstruction does not cover source-dependent memory,
+larger observations, driven context or unbounded context.
+
+### CONTEXT-COMPLETE-PRODUCT-LIFT-OBSTRUCTION [T]
+
+Action layer: L1.
+
+Fix b in {0,1}. On the twenty-state carrier
+C={+1,-1} x {1,4} x F5, define
+
+```text
+t(4)=0, t(1)=1,
+h_b(sigma,z,nu)=(-sigma,4+2b,nu+[b=t(z)]).
+```
+
+For every nonempty set M, no bijection L:C x M->C x M satisfies
+pi L=h_b pi on every state, where pi(c,m)=c. The same conclusion
+holds after adjoining I0,I1,I2 and extending h_b by
+I0->I1->I2->(1,1,0). M need not be finite.
+
+**Proof.** Any surjective factor of a surjective map is surjective.
+Given c', choose an output above c'; surjectivity supplies a
+preimage d, and then c'=pi L(d)=h_b(pi d). But the ready h_b
+has only ten images, since its output z is fixed and each sign and
+nu occurs. The enlarged h_b has no preimage of I0. Both contradict
+the necessary surjectivity. This is an obstruction to the prescribed
+complete-product law, including all occupied helper states. Changing
+off-preparation behavior, using a different invariant carrier, or
+changing the context map changes its scope. It is not an obstruction
+to every reversible observer.
+
+### FIELD-RETAINED-CONTACT-ARCHIVE [T]
+
+Action layer: L1.
+
+Use the complete two-cell integer work-record carrier of
+FIELD-CONSERVATIVE-CHAIN-LAW and FIELD-LOCAL-WORK-RECORD. A cell is
+c=(m,b,E,M,r), with m,b triples of Z^4 vectors, E in Z^4,
+M in Z^2 and r in N0. Its energy is
+
+```text
+h(c)=sum_i Q(m_i)+sum_i Q(b_i)+Hraw(E,M)+r,
+Hraw(E,M)=||E||^2+||M||^2+E^T C M.
+```
+
+The full state X=(c_S,c_R,eta,p) has eta in N0, p in Z/5Z,
+and Htot=h(c_S)+h(c_R)+eta+1. Here Q,C,G,F and the complete
+G-acceptance bit a_G are exactly those of the canonical four-edge,
+two-face work-record chain. The step is T=F B A Ghat: first the
+recorded local reactions, then swap source stock with eta, then swap
+eta with receiver stock, then the local F maps. Its intermediate
+stocks (s,t,u) become (u,s,t). Ghat and F preserve each cell energy.
+
+Define three additional receiver contacts S01,S02,S12. They leave
+the source, m,M,eta,p fixed. Put chi(x)=sum_j x_j. For each row
+use the listed numerator d and vector v:
+
+| Contact | d | v | ||v||^2 |
+|---|---|---|---:|
+| S01 | chi(b0)-chi(b1) | (-2,-2,-1,-1) | 10 |
+| S02 | chi(b2)-chi(b0) | (1,1,3,-2) | 15 |
+| S12 | chi(b2)-chi(b1) | (-1,-1,2,-3) | 15 |
+
+If 5 does not divide d, the entire state is fixed. Otherwise put
+n=d/5, swap the indicated two b vectors and propose
+
+```text
+E'=E+n v, kappa=n^2||v||^2+2n E.v, r'=r-kappa.
+```
+
+Accept this proposal exactly when r'>=0 and the complete reaction
+acceptance bits of the proposed and original cells agree; otherwise
+fix the entire state. These contacts are energy-preserving involutions
+on the complete carrier. Indeed, v is in ker C^T, so the field-energy
+change is kappa and the stock compensates it; swapping two b vectors
+does not change their Q sum. Reversing the swap changes n to -n,
+restores E, and has price -kappa. Both endpoint stocks are legal
+and equality of the two acceptance bits is symmetric. Every accepted
+edge therefore reverses, and every refused state remains fixed.
+
+Index these contacts by k=0,1,2 and set F_k=S_k T. Define at
+any final old state Y its effective price and one-step receiver gain:
+
+```text
+lambda_k(Y)=r_R(Y)-r_R(S_k Y),
+g_k(Y)=h(c_R(Y))-h(c_R(F_k^-1Y)).
+```
+
+Then on the entire occupied carrier
+
+```text
+g_k(Y)=r_R(Y)-eta(Y)-lambda_k(Y).
+```
+
+The exact least supplementary alphabet at this Y for reading the
+last gain has size q1(Y)=#{lambda_0(Y),lambda_1(Y),lambda_2(Y)}.
+A common three-value alphabet suffices and is necessary. For a known
+horizon n the distinct ordered gain archives satisfy
+
+```text
+A_0(Y)={()},
+A_n(Y)=union_k {(a,g_k(Y)):a in A_(n-1)(F_k^-1Y)}.
+```
+
+Their exact local reading minimum is |A_n(Y)|. There exist a fixed
+Y* and a positive L such that |A_(mL)(Y*)|>=3^m for every m>=1,
+even with the initial state fixed to Y*. Thus no fixed finite
+supplementary alphabet reads every horizon in this class.
+
+**Proof.** For Z=T X, the stock rotation gives
+h(c_R(Z))=h(c_R(X))-t+s, r_R(Z)=s and eta(Z)=t.
+Apply this identity to Z=S_k Y. Since S_k preserves receiver
+energy and eta and is involutive, it gives the stated gain formula.
+Refused contacts have effective price zero regardless of the raw
+unfunded proposal. Different gains require different codes at fixed
+Y; coding the rank of each distinct gain attains the lower bound.
+The last letter k has unique predecessor F_k^-1Y, proving the
+archive recursion. The same code argument, using lexicographic rank
+of distinct tuples, proves its exact minimum. A known fixed word
+already specifies the inverse history and needs no additional code.
+
+For sharpness set the source cell to zero, eta=p=0, and take the
+receiver
+
+```text
+v=(1,0,0,0), m=(0,0,0), b=(5v,10v,-15v),
+E=(-1,-1,7,-8), M=(0,0), r=0.
+```
+
+Call the full state Y*. Zero matter is neither reactive triple, so
+G is the identity before and after all three contacts; their guarded
+proposals all accept. The three n values are -1,-4,-5. Their field
+vectors become (1,1,8,-7), (-5,-5,-5,0), (4,4,-3,7), and their
+prices are 0,-40,-25. The resulting stocks are 0,40,25.
+Here Q(v)=6, the b energy is 2100, the initial Hraw is 115,
+and every contact preserves receiver energy 2215. Since eta=0,
+the gain formula gives g_0(Y*)=0, g_1(Y*)=40, g_2(Y*)=25.
+The complete energy is 2216. This proves necessity of three codes.
+
+Every complete fixed-energy shell is finite. For M=(u,w) and
+z=(a,b,c,d), the canonical forms obey the exact identities
+
+```text
+4Hraw(E,M)=||2E+CM||^2+u^2+(u+w)^2,
+4Q(z)=9(a+b+c+d)^2+(a-b+c-d)^2
+      +14((a-c)^2+(b-d)^2).
+```
+
+Each vanishes only at the zero vector, hence is positive definite;
+bounded energy bounds all integer coordinates and all nonnegative
+stocks, and p has five possibilities. Each F_k permutes the finite
+shell Htot=2216. Choose a common positive multiple L of their
+permutation orders. Each constant word k^L is a loop at Y* whose
+last gain is g_k(Y*). Concatenating m independently chosen loops
+gives 3^m distinct gain archives with identical initial state, final
+state and horizon mL, distinguished at the last step of the first
+differing block. No numerical bound on L is asserted.
+
+An exact extension with unbounded memory capacity is
+
+```text
+Bctx(X,a,b)=(F_(b mod3)X,3a+(b mod3),floor(b/3)), a,b in N0,
+Bctx^-1(Y,a',b')=(F_(a' mod3)^-1Y,floor(a'/3),3b'+(a' mod3)).
+```
+
+Euclidean division proves both inverse identities on every occupied
+register state. After n steps,
+
+```text
+a_n=3^n a_0+sum_(j=1)^n k_j 3^(n-j), b_n=floor(b_0/3^n).
+```
+
+Thus a_n mod3^n retains the entire chosen word even for occupied
+a_0. Inverting the word recovers the archive. Any finite word is
+preloaded by b_0=sum_j k_j 3^(j-1)+3^n t, t in N0; any fixed
+finite b_0 eventually supplies only zeros. The old Htot remains
+conserved. No energetic or physical realization of these unbounded
+registers, or native admission of the added contacts, follows.
+
+### SIGNED-PORT-OCCUPIED-REVERSIBILITY [T]
+
+Action layer: L1.
+
+Work at L1 over Q on the finite declared lattice domain below.
+Let D3={x in Z^3:sum_i x_i is even}. Let B contain every D3 vector
+of squared norm 2,4,8,10 or 16, with respective positive weights
+6,1,15,1,1 divided by 324. Their multiplicities 12,6,12,24,6 give
+sum_(d in B) rho_d=8/9. Put Bstar=B union{0}, and set
+
+```text
+y0=(0,0,0), y1=(1,1,0), y2=(1,0,1),
+y3=(0,1,1), y4=(2,0,0), Y={y0,...,y4},
+R=(y0,y1,y2,y3), D=Y+Bstar+Bstar.
+```
+
+Let L act on Q^D by zero extension outside D:
+(Lf)(x)=(8/9)f(x)-sum_(d in B) rho_d f(x+d).
+Thus the full diagonal is retained at boundary sites. Let
+P:Q^4->Q^D insert coordinates at the ordered ports R and put
+
+```text
+C=2PP^T, Dg=I+C/2, J=I-C/2, H=2I-L,
+E(u,v)=(||v-u||^2+u^T L v)/2.
+```
+
+For arbitrary occupied wave coordinates u,v and input a in Q^4,
+define the coupler and its inverse by
+
+```text
+w=Dg^-1(Hv-Ju+4Pa), p=P^T(w-u)/2, b=a-p,
+Couple((u,v),a)=((v,w),b),
+u=Dg^-1(Hv-Jw+4Pb), a=b+P^T(w-u)/2.
+```
+
+This is a bijection and
+E(v,w)-E(u,v)=2||a||^2-2||b||^2. On two ordered input and
+output tape slots A=(A0,A1), Btap=(B0,B1), each slot in Q^4,
+and pointer k in Z/2Z, the complete map
+
+```text
+((u,v),(A0,A1),(B0,B1),k)
+  ->((v,w),(A1,B1),(b,B0),k+1), a=A0
+```
+
+is a bijection conserving the positive quadratic form
+
+```text
+Efull=E(u,v)+2(||A0||^2+||A1||^2+||B0||^2+||B1||^2).
+```
+
+To invert output ((v,w),(alpha0,alpha1),(beta0,beta1),k'), use
+the inverse coupler with b=beta0, then return
+((u,v),(a,alpha0),(beta1,alpha1),k'-1).
+
+**Proof.** Dg is diagonal with entries 1 or 2. Substitute
+a=b+P^T(w-u)/2 into the forward equation; since C=2PP^T,
+collecting terms yields Dg u=Hv-Jw+4Pb. Reversing this algebra
+proves the other inverse identity. Symmetry of L gives
+
+```text
+E(v,w)-E(u,v)=(w-u)^T(w+u-Hv)/2.
+```
+
+The coupler equation gives w+u-Hv=2P(a+b), and
+P^T(w-u)=2(a-b), proving the exchange identity. The tape map
+adds b and removes a while merely permuting the three old other
+slots, so it conserves Efull and the displayed inverse restores
+every occupied slot.
+
+For the zero extension f of a vector on D,
+f^T L f=(1/2)sum_(x in D3,d in B) rho_d(f(x)-f(x+d))^2.
+This is nonnegative and vanishes only for f=0: the positive edge
+(1,1,0) forces equality along an infinite line, incompatible with
+nonzero finite support. The squared-difference bound also gives
+f^T L f<=16||f||^2/9. With m=(u+v)/2,d=(v-u)/2,
+
+```text
+E(u,v)=(m^T L m+d^T(4I-L)d)/2,
+```
+
+so E is positive definite. The extra pointer is a finite label;
+this asserts positivity in wave and tape amplitudes.
+
+For the prepared two-cut statement define s=sum_i z_i and S:Q^4->Q^D
+by Sz(y_i)=z_i-s/5 for i=0,...,3, Sz(y4)=-s/5, and zero
+elsewhere. Start from (u,v)=(0,Sz), A=(0,0), Btap=(c0,c1),
+with arbitrary occupied old output slots c0,c1 and k=0. The first
+two steps are cold independently of c0,c1, with
+
+```text
+w0=Dg^-1 H Sz, w1=Dg^-1(Hw0-J Sz),
+final wave=(w0,w1), A=(c1,c0), Btap=(b1,b0), k=0.
+```
+
+The chronological outgoing record is (b0,b1). The first new wave
+has support in Y+Bstar, and the second in D, so zero extension of
+these first two finite-domain steps agrees with the infinite-lattice
+coupler. The prepared source energy is
+(||z||^2-s^2/5)/2, obtained by expanding ||Sz||^2/2.
+Old output slots and their energies remain present. Equality with
+infinite-lattice evolution is asserted only for this prepared two-cut
+scope. Continued finite-domain motion is reversible but supplies no
+cold renewal, discarded record or growing material archive. The
+finite slot count is not a finite alphabet or finite precision bound.
+
+### FUNDED-CONTACT-INVOLUTION [T]
+
+Action layer: L1.
+
+Retain the rational signed-port carrier, S,H,Efull of the preceding
+claim. Let retained source coordinates q,r in F5 determine
+
+```text
+ell(0),...,ell(4)=(0,1,2,-2,-1),
+eta(q,r)=(ell(q)/2,(ell(r)+1)/2,0,0), a=S eta(q,r).
+```
+
+Adjoin a rational store e in [0,B], B>=0, a signed rational
+ledger w, and direction sigma in {+1,-1}. Assign the same energy
+to both directions. Keep q,r,u and every other coordinate fixed
+while proposing v->v+sigma*a. Its exact energy difference is
+
+```text
+Delta_sigma=sigma*<v-Hu/2,a>+||a||^2/2.
+```
+
+Define H_B on every occupied state by
+
+```text
+if 0<=e-Delta_sigma<=B:
+  (v,e,w,sigma)->(v+sigma*a,e-Delta_sigma,w+Delta_sigma,-sigma);
+otherwise:
+  fix the whole state.
+```
+
+Then H_B is an involution and preserves Efull+e, Efull-w and
+e+w. For blank loading with u=v=0, direction+1 and a full store,
+the sharp common budget is 2/5 on the five first native receiver
+values {(0,4),(1,4),(1,0),(2,0),(0,1)}, and 8/5 on all 25
+receiver values. No finite B funds all occupied wave states. In
+the class that retains no changed control/direction record and uses
+identity on refusal, the one-direction funded translation need not
+be injective; two retained directions suffice by the construction.
+
+**Proof.** Expanding the quadratic energy gives Delta_sigma.
+Following an accepted step, the proposal with the reversed direction
+has energy change -Delta_sigma and proposes the old store e,
+which lies in [0,B]. It therefore accepts and restores v,e,w
+and sigma. A refused state is unchanged and remains refused. The
+three conservation identities follow immediately from the updates.
+This proof applies to every occupied wave, store, ledger and tape
+state and uses only that a's source coordinates are retained.
+
+For a blank load, write z0=ell(q)/2,z1=(ell(r)+1)/2. Expansion
+of the zero-sum five-site encoding gives
+
+```text
+||a||^2/2=(4z0^2+4z1^2-2z0*z1)/10.
+```
+
+On the five listed first receivers these costs are respectively
+0,1/10,3/20,2/5,2/5. On all 25 values,
+z0 is in {-1,-1/2,0,1/2,1} and z1 is in
+{-1/2,0,1/2,1,3/2}. Separate convexity bounds the maximum
+by the four rectangle corners; their costs are 2/5,8/5,3/5,1,
+and the corner attaining 8/5 is (q,r)=(3,2). The listed maxima
+are necessary because they are attained, and sufficient because a
+full store of that size funds every blank load in the respective set.
+
+For any nonzero a, occupied states u=0,v=t*a give
+Delta_+=(2t+1)||a||^2/2, unbounded for rational t. Thus the
+blank budgets are not universal occupied-state budgets. To see the
+one-direction collision, take (q,r)=(0,1), a=S(0,1,0,0),
+B=2/5. The blank (u,v,e,w)=(0,0,B,0) maps to
+Z=(0,a,0,B). Z's next forward cost is 6/5, so it refuses and
+also maps to Z. A retained ledger alone does not distinguish these
+two preimages. One direction therefore fails for this fixed rule,
+whereas the two-direction involution works. This is not a minimum
+over all possible controllers or refusal conventions.
+
+The contact and its source encoding are supplied L1 operations.
+These conclusions do not derive a native compilation, physical work
+reservoir, physical direction energy, duration, or apparatus
+completeness. Bounded energy does not bound rational precision.
+
+### Native two-message reading contracts
+
+All coordinates lie in F5. A checkpoint is x=(a,b,c,d,q,r), its trace is
+z=a+b+c+d+q+r, and the native update at time n is
+
+    x_(n+1)=T_(theta_n)(x_n),
+    T_t(x)=g_(z+2t)(x),  theta_n=popcount(n) mod 2.
+
+The five generators are
+
+    g0=(b,a,d,c,q,r),
+    g1=(-c,-d,-a,-b,-q,-r),
+    g2=(2-c,1-d+r,2-a,1-b-r,1-q,-r),
+    g3=(2-a,1-b,3-c,4-d,1-q,1-r),
+    g4=(2-a,1-b,3-c,4-d,2-q,1-r).
+
+Each g_j is an affine involution. The selected map T_t need not be
+injective: its trace action is
+
+| Input z | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| T0 trace | 0 | 4 | 0 | 4 | 4 |
+| T1 trace | 2 | 1 | 1 | 3 | 1 |
+
+Introduce the affine coordinates
+
+    A=a+c, B=b+d, C=a-c-2, D=b-d-1.
+
+The chart (z,A,B,C,D,q) has inverse
+
+    a=3(A+C+2), c=3(A-C-2),
+    b=3(B+D+1), d=3(B-D-1), r=z-A-B-q.
+
+A reading consists of one fixed observation R and one fixed total decoder
+G. Its six semantic labels are BLANK and PRESENT(k), k in F5, with BLANK
+distinct from PRESENT(0). Neither R nor G is supplied with n, history or
+the preparation labels. Two independent labels lambda,mu are chosen in the
+initial preparation. The prescribed semantic sequence from origin zero is
+
+    BLANK, PRESENT(lambda), BLANK, PRESENT(mu), PRESENT(mu), ... .
+
+Three conditions must be distinguished: a common raw initial receiver value
+across preparations; an exact raw reset within each preparation; and a
+common decoded BLANK. The last condition does not imply the first. The
+checkpoint equality x2=x0 also does not reset the autonomous state (n,x).
+
+On X14={z in {1,4}}, the selected generators are g1,g3,g4 and act by
+
+    g1:          (z,A,B,C,D) -> (-z,-A,-B,C,D),
+    selected g3/g4:         -> ( z,-A,-B,-C,-D).
+
+In particular X14 is closed under either driver bit. The registered
+recurrent-support theorem states that an actual synchronized trajectory
+visits every point of its protected sign fibre arbitrarily late. Here the
+protected vector is V=(A,B,zC,zD), and the sign fibre is the full inverse
+image of {V,-V} in X14. Consequently any fixed checkpoint function that is
+eventually constant on such a trajectory has that value on its complete
+sign fibre. This recurrence is a theorem about the actual Thue-Morse word,
+not an inference from connectivity under freely selected controls.
+
+### U-ORIGIN-AFFINE-COMMON-RESET-BOUND [T]
+
+Let E be any preparation family, R(x)=Lx+h any affine observation with any
+finite number of F5 coordinates, and G any fixed total decoder. If every
+origin-zero preparation has the same R(x2)=r_star, then there are at most
+two raw values R(x3). Hence the five-valued second-message requirement at
+n=3 is impossible. If additionally G(r_star)=BLANK and each preparation
+has an eventually constant nonblank output at any finite onset, there is
+at most one eventual nonblank label across the family.
+
+Proof. The first bits are 0,1,1. The trace table gives z2 in {1,2}.
+The next map is g3=-x+t3 on z2=1 and g4=-x+t4 on z2=2, where
+
+    t3=(2,1,3,4,1,1), t4=(2,1,3,4,2,1).
+
+Thus R(x3) belongs to
+
+    {-r_star+2h+L t3, -r_star+2h+L t4}.
+
+No restriction on preparation coding or decoder linearity was used. For
+eventual retention, z2=1 puts x2 in the same recurrent sign fibre as x3,
+since V(x3)=-V(x2). A nonblank eventual label would then equal the blank
+value at x2, a contradiction. Every remaining preparation has z2=2 and
+therefore the same raw R(x3)=-r_star+2h+L t4. Recurrence at x3 makes its
+decoded value the unique possible eventual label. This proves both bounds.
+
+This is a common-raw-reset theorem. It does not exclude different raw blank
+values, nonlinear observations, finite retention, added context or changed
+dynamics.
+
+### U-ORIGIN-NONLINEAR-TWO-MESSAGE-READOUT [T]
+
+For the origin-zero family
+
+    E(lambda,mu)=(3(lambda+3),3(mu+1),3(-lambda-1),3(-mu-1),0,1),
+
+there is a fixed global bijective chart F5^6 -> F5^2 x F5^4 whose first
+two coordinates have one common initial/reset value and give the required
+semantic history. Two F5 observation coordinates are minimal. The raw
+(q,r) port is message-independent at every common time; this chart is not
+an autonomous native receiver factor.
+
+Proof. Define tau=zA^3+1-A^4. On z in {1,4}, tau is 1 if A=0 and z/A
+otherwise, so it is nonzero. Define Phi by its trace sheets:
+
+    z=0:   (z,C,A,B,D,q),
+    z=2:   (z,q,A,B,C,D),
+    z=1,4: (z,tau D,A,B,C,q),
+    z=3:   (z,D,A,B,C,q).
+
+Its inverse reads A,B from the third and fourth entries; the other entries
+give C,D,q directly except on z=1,4, where D=T/tau. The affine inverse
+above completes the recovery. Thus both compositions are identity on all
+15625 points, including A=0. With R=(z,T), use BLANK on z=2,3 and PRESENT(T)
+on z=0,1,4.
+
+Initially (z,A,B,C,D,q)=(2,1,0,lambda,mu,0), so Phi(E)=(2,0,1,0,lambda,mu).
+The actual first three selected maps are g2,g2,g4, giving
+
+| n | z | A | B | C | D | q |
+|---|---|---|---|---|---|---|
+| 0 | 2 | 1 | 0 | lambda | mu | 0 |
+| 1 | 0 | 3 | 2 | lambda | mu+2 | 1 |
+| 2 | 2 | 1 | 0 | lambda | mu | 0 |
+| 3 | 1 | 4 | 0 | -lambda | -mu | 2 |
+
+In particular x2=x0 and R0=R2=(2,0), R1=(0,lambda), R3=(1,mu).
+For n>=3, A remains in {1,4}; the tail actions preserve both zC/A and
+zD/A. Their values are lambda,mu. Hence T=zD/A=mu throughout the tail.
+This is closure and induction, without an assumption of global injectivity.
+
+The quotient (z,q,r) evolves by the selected restriction of
+
+    (z,q,r), (-z,-q,-r), (2-z,1-q,-r),
+    (2-z,1-q,1-r), (3-z,2-q,1-r).
+
+Every preparation starts at (2,0,1); thus this quotient and the selected
+word are common across the 25 pairs forever. At each fixed time a common
+word of bijective generators preserves 25 distinct prepared full states.
+This is a statement about the prepared family, not about invertibility of
+the state-selected map on the whole space. Since E(0,0) and E(1,0) have
+the same R0 and different R1, R alone has no closed next-state law.
+The six-label cardinality bound proves that fewer than two coordinates
+cannot suffice.
+
+For completeness, this particular global T has reduced polynomial degree
+exactly nine. With e_j(z)=1-(z-j)^4,
+
+    T=e0 C+e2 q+(e1+e4)(zA^3+1-A^4)D+e3 D.
+
+The unique reduced representative has coordinate exponents at most four.
+Since e1+e4=3z^4+3z^2, its coefficient of z^4 A^4 D is 2 and cannot
+cancel; all terms have total degree at most nine. Uniqueness follows from
+the degree-four univariate root bound by induction on the coordinates.
+An invertible affine change preserves minimum total degree by composition
+in both directions. This degree concerns this full-space function, not
+minimum observation degree on the prepared support.
+
+The exact prepared tail for each pair has 20 points:
+
+    z,A in {1,4}, q in F5,
+    B=0, C=lambda*A/z, D=mu*A/z.
+
+Its protected vector is A(1,0,lambda,mu), so the registered recurrence
+lemma gives the whole 20-point fibre as actual tail support. Across the
+25 pairs the tail has 500 points. The 25 blank and 25 first-message
+points have traces 2 and 0 and are disjoint from it. The required set S
+therefore has exactly 550 points. A fixed selected T_t maps each 20-point
+tail two-to-one onto its ten points with trace 4+2t; the restriction from
+either known input trace sheet is a bijection. Forward closure, not
+surjectivity onto the full tail, is the property used for retention.
+
+### U-FIXED-FAMILY-READOUT-COMPLEXITY [T]
+
+On the family E above, with the six prescribed labels and an arbitrary
+fixed total decoder, the least affine observation dimension is three.
+For observations with exactly two polynomial coordinates, the least
+possible maximum total degree is two. These minima concern the fixed
+550-point family and require only common semantic blank, not common raw
+blank values for the competing observations.
+
+Proof of the affine lower bound. The preparation has directions
+
+    v_lambda=(3,0,2,0,0,0), v_mu=(0,3,0,2,0,0).
+
+The linear part of g2 fixes both, and that of g4 is -I. For an affine
+observation F with linear part M put alpha=Mv_lambda, beta=Mv_mu. At the
+blank, first and first-tail checkpoints its values have the forms
+
+    u0+alpha*lambda+beta*mu,
+    u1+alpha*lambda+beta*mu,
+    u3-alpha*lambda-beta*mu.
+
+If alpha,beta are independent in F5^2, the blank image fills all F5^2 and
+the decoder would be blank everywhere. Otherwise their span has dimension
+at most one. The first-message requirement then forces beta=0 and
+alpha!=0: any nonzero beta would allow changing lambda while compensating
+with mu at the same observed first-message point. But beta=0 makes the
+third displayed value independent of mu, a contradiction. The same
+argument covers one coordinate. Thus dimension at least three is necessary.
+
+An explicit three-coordinate witness is
+
+    f1=2b+d, f2=3a+q, f3=2a+3b+r.
+
+Set h=2f1+f2+f3=B+z-A. On blank points h=1; at the first-message points
+h=4 and lambda=1-f2. On the tail B=0, A,z in {1,4}, so h=z-A belongs to
+{0,2,3}, while D=2f1-1. If h=0 then Az=1; if h=2 or 3 then Az=-1.
+Consequently the following total decoder gives the required labels:
+
+    h=1: BLANK;
+    h=4: PRESENT(1-f2);
+    h=0: PRESENT(2f1-1);
+    h=2 or 3: PRESENT(1-2f1).
+
+This proves the upper bound without a numerical search.
+
+For the degree-two witness use
+
+    P=A+2z, Q=(1+2B)D+3BC,
+    delta(P,Q)=BLANK if P=0, otherwise PRESENT(-P^2 Q).
+
+At n=0,2 the pair is (0,mu), giving BLANK. At n=1 it is (3,lambda),
+and -3^2=1. On the tail B=0, so Q=D; since A^2=z^2=1,
+
+    P^2=A^2+4Az+4z^2=-Az != 0,
+    -P^2 Q=AzD=zD/A=mu.
+
+P is linear and Q has degree at most two. The affine lower bound excludes
+maximum degree at most one, proving the sharp minimum two.
+
+A decoder exists on any finite required set if and only if no observed
+code is shared by different semantic labels. The displayed proof establishes
+that condition without requiring one raw code per label. In particular the
+raw blank pairs (0,mu) vary across preparations and retain the second
+message. The two-coordinate witness is not asserted to extend to a global
+bijective chart. Earlier exclusions within prescribed exact-message codes
+are different restrictions and are not contradicted by this construction.
+
+### U-ALTERNATIVE-AFFINE-SEMANTIC-READOUT [T]
+
+Allow an alternative joint preparation and require only common decoded
+blank. There is an origin-zero affine rank-two preparation and an affine
+rank-two observation with the prescribed history. The least observation
+degree is one and the least number of F5 observation coordinates is two
+in this enlarged class.
+
+Proof. Put r0=3(1+mu-lambda), and set
+
+    E_alt=(3mu,3,3mu,2,2-mu-r0,r0),
+    X=A+D, H=C+z,
+    delta(X,H)=BLANK if H=0, otherwise PRESENT(H^2 X).
+
+The preparation directions (0,0,0,0,3,2) and (3,0,3,0,1,3) are independent.
+The observation's linear rows (1,1,1,4,0,0) and (2,1,0,1,1,1) have rank
+two, and its offsets are (4,3). Initially A=mu,B=D=0,C=3,z=2. The actual
+prefix g2,g2,g4 gives raw readings
+
+    (mu,0), (-lambda,3), (mu,0), (-mu,3).
+
+They decode to BLANK, PRESENT(lambda), BLANK, PRESENT(mu), and x2=x0.
+At n=3, B=D=0,C=2,z=1,A=-mu. Both selected tail actions preserve
+
+    B=D=0, C in {2,3}, z in {1,4}, 2ACz=mu.
+
+Since C^2=4 and z^2=1, H^2=(C+z)^2=2Cz!=0. With X=A on this tail,
+H^2 X=mu forever. No division by A occurs, so mu=0 gives PRESENT(0)
+throughout the tail rather than BLANK.
+
+For each mu, the tail is parameterized by C in {2,3}, z in {1,4}, r in F5,
+with A=2Cz*mu, b=3,d=2, a=3(A+C+2), c=3(A-C-2), q=z-A-r. These are
+20 distinct points per mu, hence 100 in all. Actual times 3,4,7,8 give
+(C,z)=(2,1),(2,4),(3,4),(3,1). At each such time, varying lambda for a
+fixed mu ranges over every r because the common-time map of r has slope
+1 or -1. Those times therefore cover the complete tail. Together with
+25 blank and 25 first-message points on distinct trace sheets, the exact
+required support has 150 points.
+
+A constant observation cannot give the required labels, so degree zero
+is impossible; the affine witness attains degree one. One F5 coordinate
+has only five codes and cannot produce six labels, while this witness
+attains two. Its raw ready/reset value is (mu,0), not a common value across
+preparations. Thus it neither violates the common-raw-reset theorem nor
+changes the fixed 550-point family's affine and quadratic minima.
+
+### Physical and information scope of the four reading claims
+
+These are L1 mathematical results on stipulated native initial states and
+declared access classes. Both messages are present initially. A global
+coordinate reading, an affine observation followed by a nonlinear decoder,
+and a physically implemented local detector are different objects. None
+of these theorems derives new independent loading, source depletion,
+disjoint-subsystem transfer, native implementation of the observation,
+energy funding, physical occurrence, indefinite renewal or an L2-L6 lift.
+The exact checkpoint resets do not reset the counter or constitute repeated
+operation of a physically closed apparatus.
+
+### U-FIELD-RESIDUE-GATE [T]
+
+at L1 for the literal native checkpoint x=(a,b,c,d,q,r), h=(b+2a,d+2c), piston swap W and canonical integer field L,H: h=0 iff W pi_P(x) lies in G_L={(3s,s,3t,t)} iff every integer representative lies in LZ^4; K={(a,3a,c,3c)} and G_L are distinct 25-point marked subspaces, and the checkpoint gate has 625 points; the displayed generator formulas give no autonomous h-only law for g0, while gate and complement persist on X14 for every future driver word; each fixed selected step maps the 250 gated X14 points two to one onto its 125-point target sheet; the origin-zero orbit is gated at every boundary and has r3=1; H(Wy)-H(y)=a^2-b^2+ac-bd, so W is not an isometry with the field marking held fixed; this identifies a predicate, not a chosen lift, ready state, source or physical decoder.
+
+#### Carriers and exact comparison
+
+All native arithmetic is in `F5`. A checkpoint is
+`x=(a,b,c,d,q,r)`, its piston projection is `pi_P(x)=(a,b,c,d)`, and
+`z=a+b+c+d+q+r`. The trace is a function, not an additional register.
+At counter origin zero,
+
+```text
+g0(x) = (b,a,d,c,q,r)
+g1(x) = (-c,-d,-a,-b,-q,-r)
+g2(x) = (2-c,1-d+r,2-a,1-b-r,1-q,-r)
+g3(x) = (2-a,1-b,3-c,4-d,1-q,1-r)
+g4(x) = (2-a,1-b,3-c,4-d,2-q,1-r)
+T_t(x) = g_(z(x)+2t mod 5)(x)
+x_(n+1) = T_(theta_n)(x_n), theta_n = popcount(n) mod 2.
+```
+
+The comparison map and gate are
+
+```text
+W(a,b,c,d)=(b,a,d,c),       h(x)=(b+2a,d+2c),
+K={(a,3a,c,3c):a,c in F5}, G0=pi_P^(-1)(K),
+G_L={(3s,s,3t,t):s,t in F5}.
+```
+
+Thus `K` and `G_L` each have 25 elements, `G0` has 625 checkpoints,
+and `W(K)=G_L`. `K` and `G_L` are different marked subspaces. They
+must not both be denoted by the same unqualified kernel.
+
+Over the integers the fixed cell marking is `y=(a,b,c,d)` in `Z^4`:
+
+```text
+A_f = [[ 1, 0, 1, 0],     B_f = [[ 4,-2, 2,-1],
+       [ 0, 1, 0, 1],            [-2, 6,-1, 3],
+       [-2, 1,-1, 1],            [ 2,-1, 2, 0],
+       [ 1,-3, 1,-2]]            [-1, 3, 0, 2]]
+
+L = [[ 1,-3,-1,-2],       V_inv = [[ 1, 2, 1, 2],
+     [-3, 4,-2, 1],                [ 2,-1, 2,-1],
+     [ 0, 5, 1, 2],                [ 0,-5, 1,-3],
+     [ 5,-5, 2,-1]]                [-5, 5,-3, 4]]
+
+H(y)=y^t B_f y/2
+    =2a^2-2ab+3b^2+c^2+d^2+2ac-ad-bc+3bd.
+```
+
+These are the literal cell coordinates of
+DEF-FIELD-WORK-RECORD-CHAIN. The identities proved in its Shared proof 2
+are
+
+```text
+A_f^5=I, sum_(j=0)^4 A_f^j=0, H(A_f y)=H(y),
+L=(I-A_f)(I-A_f^2), det L=25, L^2=5A_f^3,
+V_inv=A_f^2 L, V_inv L=L V_inv=5I,
+L^t B_f L=5B_f, H(Lu)=5H(u).
+```
+
+`H` is a positive definite integer-valued form on `Z^4`. Its use here
+is mathematical; a physical preparation or actuation does not follow
+from a value of this form. The inherited image criterion is
+
+```text
+y in L Z^4  iff  y0+2y1 = y2+2y3 = 0 (mod 5).
+```
+
+Consequently, for every checkpoint `x`,
+
+```text
+h(x)=0
+  iff W pi_P(x) in G_L
+  iff every integer representative of W pi_P(x) belongs to L Z^4.
+```
+
+The final universal quantifier is justified because membership in `LZ^4`
+depends only on the residue. A residue outside `G_L` has no representative
+in `LZ^4`; for a residue in `G_L`, every integer representative belongs
+to `LZ^4`. Their integer energies can differ.
+This is an exact predicate comparison; it chooses neither a lift nor a decoder.
+
+#### Restricted gate permanence and the zero orbit
+
+Let `J2(h1,h2)=(h2,h1)`. Direct substitution in the native generators gives
+
+```text
+h(g0 x)=2h(x)+2(a,c),
+h(g1 x)=-J2 h(x),
+h(g2 x)=-J2 h(x)+(r,-r),
+h(g3 x)=h(g4 x)=-h(x).
+```
+
+There is no autonomous `h`-only law for `g0`: for each piston pair the
+map `(a,b)->(2a+b,a+2b)` has determinant 3 in `F5`. Thus
+`p -> (h(p),h(g0 p))` is bijective on `F5^4`.
+
+Write `X_s={x:z(x)=s}` and `X14=X_1 union X_4`. Selection on `X14`
+uses only `g1,g3,g4`, so it preserves both zero and nonzero `h`, for
+either driver bit and any future bit word. This is also a consequence
+of U-NATIVE-INVARIANT-AND-NOWRITE.
+It does not state global bijectivity or pointwise fixation. In fact,
+
+```text
+T_t(G0 intersect X14)=G0 intersect X_(4+2t mod 5).
+```
+
+The domain has 250 points and the image 125; each target has two
+preimages there. Each branch is an involution from its 125-point gated input sheet onto
+the indicated target sheet: `g1` exchanges traces 1 and 4, `g3` fixes
+trace 1, and `g4` fixes trace 4. For bit zero the branches are `g1,g4`;
+for bit one they are `g3,g1`. The two source sheets are disjoint, which
+proves the exact two-to-one count. Preserved gate membership along
+trajectories does not make a fixed selected step a permutation of all
+250 gated points.
+
+For the actual zero start the first bits are `0,1,1`, and direct calculation gives
+
+```text
+x0=x1=(0,0,0,0,0,0),
+x2=(2,1,2,1,1,0),
+x3=(0,0,1,3,1,1).
+```
+
+All four checkpoints have `h=0`, and `x3 in X_1`. The induction above
+therefore proves gate membership for every `n>=0`. In particular `r3=1`;
+no all-time `r=0` condition is involved. The three-step synchronization in
+U-NATIVE-CHART-AND-QDD-READBACK sends each initial sheet bijectively onto
+`X_1`, so
+exactly 625 initial checkpoints are gated from boundary 3 onward. Only
+125 gated targets in `X_1` are reached at that boundary, not all 250
+points in `G0 intersect X14`. These counts do not define readiness.
+
+#### The marked metric
+
+The non-isometric role of `W` is explicit. Over `Z^4`, direct expansion
+gives
+
+```text
+H(Wy)-H(y)=a^2-b^2+ac-bd.
+```
+
+For `e0`, energies are 2 and 3. A simultaneous passive coordinate change
+also transforms `B_f` to `W^t B_f W` and operators to `W^-1 A_f W`
+and `W^-1 L W`. That preserves the underlying equations in new markings.
+Applying `W` as a state operation while retaining the old form and
+operator is a different action and does not inherit that equivalence.
+
+### FIELD-UNIT-RESIDUE-CLASSIFICATION [T]
+
+at L1 for the displayed canonical integer matrices A_f,L and positive integer form H, the map pi_L(u)=Lu mod5 bijects the complete twenty-element H(u)=1 shell with G_L minus its A_f-fixed subgroup {(3s,s,0,0)}; the exact integer kernel is LZ^4, and all five fixed residues have no unit preimage although every residue in G_L has integer shell representatives; the full square-fiber count, kernel-energy argument and fixed-subgroup exclusion are exact proofs, with no uniform higher-shell minimum, physical unit preparation or source selection asserted.
+
+Here a **unit seed** means exactly `u in Z^4` with `H(u)=1`. It does
+not mean the full multiplicative unit group of an algebraic number ring.
+Let `U1={u:H(u)=1}` and `pi_L(u)=Lu mod 5`.
+
+#### Complete analytic count of the unit shell
+
+Completing squares gives
+
+```text
+4H = Q(a,b) + (2c+2a-b)^2 + (2d-a+3b)^2,
+Q(a,b)=3a^2+2ab+2b^2,
+2Q=5a^2+(a+2b)^2,       3Q=5b^2+(3a+b)^2.
+```
+
+At `H=1`, `Q<=4`, so `|a|,|b|<=1`. The complete two-square fibers,
+with the parities imposed by their displayed linear forms, give:
+
+| Pairs `(a,b)` | `Q` | Number of `(c,d)` per `(a,b)` | Total |
+|---|---:|---:|---:|
+| `(0,0)` | 0 | 4 | 4 |
+| `(0,1),(0,-1)` | 2 | 4 | 8 |
+| `(1,0),(-1,0)` | 3 | 2 | 4 |
+| `(1,-1),(-1,1)` | 3 | 2 | 4 |
+| `(1,1),(-1,-1)` | 7 | 0 | 0 |
+
+Writing `s1=2c+2a-b`, `s2=2d-a+3b`, each permitted square pair gives
+exactly one integer pair `c=(s1-2a+b)/2`, `d=(s2+a-3b)/2`.
+For example the first fiber is `c^2+d^2=1`; the next has two odd
+squares summing to 2; each `Q=3` fiber has one even and one odd square
+summing to 1. This exhausts the nine possible `(a,b)` pairs and proves
+`|U1|=20` without an empirical box assumption. This is the complete integer shell, with no empirical box assumption.
+
+#### Kernel, injectivity and the five missing residues
+
+The displayed `L mod 5` has rank two and image `G_L`. Its integer-domain
+kernel has the stronger exact description
+
+```text
+ker(pi_L)=L Z^4.
+```
+
+Indeed, if `Lu=5v`, then `u=V_inv v=A_f^2 L v=L A_f^2 v`.
+Conversely `L(Lv)=5A_f^3 v` has zero residue. Every nonzero kernel
+vector therefore has energy a positive multiple of five.
+
+If two unit seeds have the same image residue, their difference is in
+this kernel. Cauchy-Schwarz for the positive form gives
+
+```text
+0 <= H(u-v) <= (sqrt(H(u))+sqrt(H(v)))^2 = 4.
+```
+
+A multiple of five in this interval is zero, so `u=v`. Thus `pi_L`
+is injective on the entire unit shell.
+
+On `G_L`, `A_f` acts in the `(s,t)` coordinates by
+`(s,t)->(s+t,t)`. Its fixed subgroup is
+
+```text
+G_L^(A_f)={(3s,s,0,0):s in F5}
+          ={(0,0,0,0),(1,2,0,0),(2,4,0,0),
+            (3,1,0,0),(4,3,0,0)}.
+```
+
+No unit can map to this subgroup. Such a unit would have
+`pi_L(A_f u-u)=0`; the same energy bound gives `A_f u=u`.
+Then `0=sum_(j=0)^4 A_f^j u=5u`, hence `u=0`, a contradiction.
+There are exactly 20 other residues, so injectivity and the complete
+unit count prove the bijection
+
+```text
+pi_L: U1 -> G_L minus G_L^(A_f).
+```
+
+This is the exact `20+5` classification. A missing unit preimage
+does not mean a missing integer shell lift. No optional claim about
+the higher-shell minima of these five residues is used.
+
+### FIELD-NATIVE-BOUNDARY-THREE-MINIMUM [T]
+
+at L1 for the unchanged origin-zero native orbit and the fixed W,L,H comparison, the entire infinite coset {y in LZ^4:y mod5=W pi_P(x3)=(0,0,3,1)} has minimum H(y)=5 attained uniquely at y=(0,0,-2,1), with integer preimage (0,-1,-1,2) of energy one; this is mathematical compatibility at one named boundary, not native production, physical selection, energy funding or a complete prepared source.
+
+For the zero orbit,
+
+```text
+rho3=W pi_P(x3)=(0,0,3,1),
+u*=(0,-1,-1,2),        y*=Lu*=(0,0,-2,1).
+```
+
+Correct substitution in the literal form gives
+`H(u*)=3+1+4-1-6=1`, so `H(y*)=5`. Here the negative cross terms are `-bc=-1` and `3bd=-6`.
+
+Let `y in L Z^4` have residue `rho3`. It has a unique integer preimage
+`u=V_inv y/5`. Since the residue is nonzero, `u!=0`, whence the positive
+integer form has `H(u)>=1` and `H(y)=5H(u)>=5`. Equality requires a
+unit seed of residue `rho3`; the preceding injectivity forces `u=u*`.
+Therefore
+
+```text
+min {H(y): y in L Z^4, y mod 5=(0,0,3,1)} = 5,
+argmin = {(0,0,-2,1)}.
+```
+
+This conclusion is over the whole infinite coset. It establishes an
+available integer field representative of minimum energy at one named native
+boundary, not that U creates it or that a physical process selects it.
+
+### U-NATIVE-UNIT-LIFT-OBSTRUCTION [T]
+
+at L1 on the unchanged origin-zero native orbit with theta_n=popcount(n) mod2 and the fixed comparison Lu_n mod5=W pi_P(x_n), there is no sequence of energy-one integer seeds satisfying the comparison at every n>=3, even with unrestricted pointwise choices: x4=(4,2,0,0,4,4) has residue (2,4,0,0) in the subgroup with no unit preimage; equivalently no all-n>=3 sequence of L-image representatives has energy five throughout; higher-energy lifts, different comparison maps and eventual unit lifts after a later cutoff remain unclassified, and no boundary-four minimum is asserted.
+
+At boundary 3, `theta3=popcount(3) mod 2=0` and `z3=1`, so the step
+from 3 to 4 uses `g1`. Therefore
+
+```text
+x4=g1(x3)=(4,2,0,0,4,4),
+h(x4)=(0,0),
+rho4=W pi_P(x4)=(2,4,0,0) in G_L^(A_f).
+```
+
+The exact classification proves:
+
+```text
+There is no sequence (u_n)_(n>=3) in Z^4 with
+H(u_n)=1 and Lu_n mod 5=W pi_P(x_n) for every n>=3
+on the fixed origin-zero native orbit.
+```
+
+The required `u4` does not exist. This excludes even a freely chosen
+sequence; no causality, locality, selection algorithm or evolution law for
+the seeds needs to be assumed. Equivalently no sequence of `L`-image
+representatives all having energy 5 satisfies that same all-`n>=3` contract.
+
+The assertion uses only the exact unit-residue classification and the
+displayed native step. It does not exclude higher-energy lifts,
+different comparison maps, or an eventual unit lift after a later cutoff.
+It states no exact minimum at boundary 4. The all-time gate theorem and
+the boundary-3 minimum remain true.
+
+### U-PREPARED-FAMILY-SHELL-GATES [T]
+
+at L1 for the unchanged displayed native preparation families and h=(b+2a,d+2c): the complete original two-message support has 550 checkpoints and none is gated; the alternative support has 150 and exactly one gated point (2,1,2,1,1,3), at boundary one for (lambda,mu)=(2,0), which leaves next step; occupied one-shot x_lambda(0)=(lambda,0,-lambda,0,0,0) is gated at every actual time iff lambda=0, with coefficients 2 at boundary zero, 1 at boundaries one and two, and -2Bz only on the ready tail; precisely twenty of the hundred ready-graph points have zero payload, without a full-visitation claim; the distinct absence preparation never passes; occupied zero is already gated while its reader is BLANK, so this gate is neither readiness nor a message decoder.
+
+Use the affine chart
+
+```text
+A=a+c, B=b+d, C=a-c-2, D=b-d-1.
+h1=A+3B+C+3D,       h2=A+3B-C-3D,
+h1+h2=2A+B,        h1-h2=2C+D.
+```
+
+Thus `h=0` is equivalent to both `B=3A` and `D=3C`. Both conditions are required; `2A+B` is the sum `h1+h2`, not `h1` alone.
+
+#### Original two-message preparation
+
+For every `(lambda,mu) in F5^2`, define the original initial state by
+`(A,B,C,D,q,r)=(1,0,lambda,mu,0,1)` and put `k=lambda+3mu`.
+All share `z0=2` and the prefix `g2,g2,g4`. The gate values are
+
+| Boundary | `h` | Sum |
+|---|---|---|
+| 0 and 2 | `(1+k,1-k)` | 2 |
+| 1 | `(k,3-k)` | 3 |
+| 3 | `(-1-k,-1+k)` | 3 |
+
+On the complete tail, with `s=A in {1,-1}`, the inherited parameters are
+`z,s in {1,-1}`, `q in F5`, `B=0`, `C=sz lambda`, `D=sz mu`,
+`r=z-s-q`. They give
+
+```text
+h=s(1+zk,1-zk),      h1+h2=2s != 0.
+```
+
+The complete support is the union of 25 disjoint 20-point tails and
+two 25-point prefix sheets, totaling 550. There are **zero gate points
+among all 550**, and no actual-time exception. The parameter proof uses
+the inherited full-support theorem, rather than extending a finite sample.
+Changing the integer representative of a failing residue cannot help.
+
+At each fixed common time the full piston distinguishes all 25 message
+pairs, while `h` distinguishes only the five values of `k`. This is
+compatible with the original family having semantic readback while never
+entering this shell gate. A fixed-time piston distinction is not a
+stationary piston-only decoder claim.
+
+#### Alternative preparation
+
+Put `t=3(1+mu-lambda)` and define the alternative initial state by
+`(A,B,C,D,q,r)=(mu,0,3,0,2-mu-t,t)`. Its gate values at boundaries
+`0,1,2,3` are respectively
+
+```text
+(mu+3,mu-3),
+(-mu+3+t,-mu-3-t),
+(mu+3,mu-3),
+(-mu+2,-mu-2).
+```
+
+Only boundary 1 can pass: the sum forces `mu=0`, then `t=2` and
+`lambda=2`. Its checkpoint is `(2,1,2,1,1,3)`. The complete tail has
+`C in {2,3}`, `z in {1,4}`, `B=D=0`, `A=2Cz mu`; hence
+`h=C(2z mu+1,2z mu-1)` is never zero. The inherited full support has
+150 points: 100 tail points and two 25-point prefix sheets. Its only
+gate point is this transient boundary-1 state, which leaves the gate
+at the next step.
+
+The initial controls are
+`q0=3lambda+mu+4`, `r0=2lambda+3mu+3`. Their linear determinant is
+2 in `F5`. The common selected word acts invertibly on these controls,
+so `(q_n,r_n)` distinguishes all 25 pairs at each fixed common time.
+Both labels were already prepared in the source port. This is not proof
+of native loading into a previously common receiver or of accepted contact.
+
+#### One-shot occupied states and absence
+
+For occupied payload `lambda`, let
+`x_lambda(0)=(lambda,0,-lambda,0,0,0)`. The prefix and ready-tail formulas are
+
+```text
+n=0:   h=(2lambda,-2lambda),
+n=1,2: h=(lambda,-lambda),
+n>=3:  h=(-2Bz lambda,2Bz lambda),
+       B in {2,3}, z in {1,4}, -2Bz in {1,-1}.
+```
+
+All displayed coefficients are nonzero. Thus at every actual time the
+gate passes exactly for occupied `lambda=0`. The last formula belongs
+only to the ready tail, not to the prefix. For completeness, the tail
+graph is parametrized by `B,z` as above and `D,r in F5`, with
+
+```text
+a=1+B+2Bz, c=-1+B-2Bz,
+b=3(B+D+1), d=3(B-D-1), q=z-3B-r,
+lambda=3-BzD.
+```
+
+On this 100-state graph the gate selects the 20 states with zero
+payload. This is a graph count, not an assertion that one actual orbit
+visits all 100 states.
+
+The distinct absence preparation is `x_empty(0)=(0,0,1,0,0,0)`.
+Its invariant parametrization gives `h=s(1-z,1+z)` with `s in {1,-1}`,
+so its sum never vanishes and absence never passes the gate. The registered
+reader remains BLANK on absence; on occupied inputs it is BLANK through
+boundary 2 and PRESENT(lambda) from boundary 3. In particular occupied
+zero passes the gate while the reader is still BLANK. Gate membership is
+therefore not readiness, and PRESENT(0) is not absence.
+
+The five occupied `(q,r)` histories are identical. Absence has a different
+prefix: at boundary 2 its controls are `(0,0)` instead of occupied
+`(1,0)`. At boundary 3 the quotients agree and later controls agree, but
+this does not erase an earlier receiver record. No whole-history blindness
+theorem between occupied zero and absence is inferred.
+
+### U-CONTACT-SOURCE-NONINTERFERENCE [T]
+
+at L1 for the unchanged rational source a_contact(q,r)=S(ell(q)/2,(ell(r)+1)/2,0,0), common complete initial receiver and common source-independent deterministic protocol, equal native (z,q,r) histories imply identical full receiver histories, including wave and tape updates, resource guards, refusals, store, ledger, pointer and protocol state; this applies across all original two-message preparations and among the five occupied one-shot payloads, including common adaptation using only receiver history; the alternative preparation already puts both labels injectively in its initial q,r, and the absence prefix differs before later quotient coincidence, so neither is covered by the asserted whole-history equality; an extra message-dependent input changes the premise, and no universal no-transmission or physical apparatus conclusion follows.
+
+The native quotient `Q(x)=(z,q,r)` has generator restrictions
+
+```text
+(z,q,r), (-z,-q,-r), (2-z,1-q,-r),
+(2-z,1-q,1-r), (3-z,2-q,1-r).
+```
+
+Selection uses only `z` and the common driver bit. All original
+two-message preparations begin at `Q=(2,0,1)`. Induction proves that
+their entire quotient and `(q,r)` histories coincide at every common
+time. This does not assume global invertibility of the selected map.
+
+Let the balanced section be `ell(0)=0`, `ell(1)=1`, `ell(2)=2`,
+`ell(3)=-2`, `ell(4)=-1`. The supplied rational source is
+
+```text
+eta(q,r)=(ell(q)/2,(ell(r)+1)/2,0,0),
+a_contact(q,r)=S eta(q,r).
+```
+
+The canonical `S:Q^4 -> Q^D` on the 705-site carrier is injective:
+`(Sv)(y_i)-(Sv)(y_4)=v_i` for `i=0,...,3`. Consequently equal source
+vectors are equivalent to equal control pairs, not merely equal energy.
+The original family's source histories are identical.
+
+Take a common initial **complete receiver** `Y`: both wave vectors, all
+four tape slots, pointer, store, work ledger, direction, schedule state
+and fixed budget. Assume the same protocol chooses the same native times
+and operations for every message preparation. At a deterministic wave/tape
+step, equal `Y` gives equal new `Y`. At a contact invocation, equal `Y`
+and equal source give equal energy change, equal acceptance or refusal,
+equal resource/ledger updates and equal new `Y`. Induction proves equality
+of the entire receiver histories and of every fixed receiver readout.
+
+The argument also covers a common adaptive controller using only the
+identical receiver history. A message-dependent waiting rule, source
+retuning or external controller input changes the premises. No such
+additional input or native compilation is provided by this theorem.
+
+The same argument applies among the five occupied one-shot payloads,
+whose initial quotient is common. Their native receiver can nevertheless
+read the payload because it also accesses memory pistons `b,d`. The
+alternative two-message family fails the common-source premise because
+its initial `(q,r)` already encodes both labels. Pair-sensitive input is
+necessary here, but does not prove funded receiver separation: contacts
+can be refused and a readout can discard information.
+
+This is a scoped deterministic noninterference theorem for a specified
+port, preparation family and complete protocol. It is not a universal
+no-transmission theorem.
+
+#### The integer and rational constructions remain separately typed
+
+| Map or object | Exact type and equality | What is still missing |
+|---|---|---|
+| Native evolution | `(n,x)` in `N0 x F5^6`; literal counter and checkpoint | Repeated checkpoint does not reset the counter. |
+| Piston comparison | `x -> W pi_P(x)` in `F5^4` | It forgets controls and does not provide actuation. |
+| Balanced section | `ell^4:F5^4 -> Z^4` | It is a chosen representative, not an additive field embedding or an energy-selection law. |
+| Shell admission | `y in LZ^4`; unique `V_inv y/5` in `Z^4` | It leaves the rest of a physical source unspecified. |
+| Raw field split | `Z^4 x Z^2 -> Z^6`, the separate index-five split lattice | It is not the index-25 shell criterion. |
+| Integer source and chain | A complete 31-coordinate source cell; chain `X_N` has `32N-1` coordinates, or `32N` with pointer | Matter, spectators, static field, resources, channels and timing are not encoded by one four-vector. |
+| Rational contact source | Separate fork `x -> (q,r) -> eta -> S eta` | No full integer-chain-to-rational-carrier map is supplied. |
+| Funded receiver | Full wave/tape/store/ledger/pointer state with retained controls | Equal source and equal full state, not projected equality alone, determine the guard. |
+| Semantic reading | A frozen family, context, raw projection and decoder | Different BLANK/PRESENT contracts cannot be identified by checkpoint coincidence. |
+
+### FIELD-FIVE-CELL-SHEAR-COMPARISON [T]
+
+at L1 for exactly the five displayed unweighted incidence cells with Grams (2), (3), [[2,1],[1,2]], [[2,1],[1,3]], [[3,1],[1,3]] and the electric-first shear A_G=[[I,I],[-G,I-G]]: their exact active and raw matrix orders are 4,3,6,5,infinite; the first four conserved forms H_G are positive definite and the last is positive semidefinite with nullity one, with the explicit nonzero Jordan chain proving infinite order; whole-edge and whole-face reversals give integral conjugacies, the mixed-cell face reversal gives the canonical A_f, and raw active/static splitting is rational rather than a direct integral splitting; this finite five-cell comparison supplies no universal cell minimality, individual-state period, physical cell selection or unique order-five selection.
+
+The graph boundary convention is +1 at the tail and -1 at the head.
+Every listed edge is distinct, including parallel edges. Digons are
+attached two-dimensional CW cells with two parallel boundary edges.
+With rows ordered by edges, the five incidence representatives are
+
+```text
+G2:  edges ((0,1),(0,1)); face e0-e1;
+     C=[[1],[-1]],                         G=[[2]].
+G3:  edges ((0,1),(1,2),(2,0)); face e0+e1+e2;
+     C=[[1],[1],[1]],                      G=[[3]].
+G22: edges ((0,1),(0,1),(0,1)); faces e0-e1,e0-e2;
+     C=[[1,1],[-1,0],[0,-1]],             G=[[2,1],[1,2]].
+G23: edges ((0,1),(0,1),(0,2),(2,1)); faces e0-e1,e0-e2-e3;
+     C=[[1,1],[-1,0],[0,-1],[0,-1]],       G=[[2,1],[1,3]].
+G33: edges ((0,1),(1,2),(2,0),(1,3),(3,0));
+     faces e0+e1+e2,e0+e3+e4;
+     C=[[1,1],[1,0],[1,0],[0,1],[0,1]],   G=[[3,1],[1,3]].
+```
+
+Each face boundary telescopes around its closed path, so `DC=0` for
+its actual vertex-edge boundary D. The squared column lengths and
+single common edge give `G=C^t C` as displayed. The Gram determinants
+are 2,3,3,5,8, so every C has independent columns. For m edges and k
+faces the raw integer carrier and active integer subcarrier are
+
+```text
+(E,M) in Z^m x Z^k,
+T_C(E,M)=(E+CM,M-C^t(E+CM)),
+E=Cz, (z,M) in Z^(2k),
+A_G=[[I,I],[-G,I-G]],
+A_G^-1=[[I-G,-I],[G,I]].
+```
+
+The inverse follows by solving `M=M'+Gz'`, `z=z'-M`. It is integral.
+Substitution gives `T_C diag(C,I)=diag(C,I) A_G`. Every raw electric
+vector has the unique rational decomposition
+
+```text
+z=G^-1 C^t E,    E_perp=E-Cz,    C^t E_perp=0.
+```
+
+The perpendicular component is fixed, while `(z,M)` evolves by A_G.
+Thus the raw matrix is rationally similar to A_G plus an identity
+block, and has exactly the same matrix order. This does not assert a
+direct integral splitting of the raw lattice.
+
+The inherited shear energy restricted to the active carrier is
+
+```text
+H_G(z,M)=z^t Gz+M^t M+z^t GM
+       =||M+Gz/2||^2+z^t(G-G^2/4)z.
+```
+
+For a direct conservation check, put `t=z+M`. Substituting
+`(z',M')=(t,M-Gt)` gives
+`H_G(z',M')=t^t Gt+M^t M-M^t Gt=H_G(z,M)`.
+As G is real symmetric, diagonalizing G changes A_G into a direct sum
+of two-by-two blocks `[[1,1],[-g,1-g]]`. Each has characteristic
+polynomial `X^2+(g-2)X+1`. Therefore
+
+```text
+chi_(A_G)(X)=det(X^2 I+(G-2I)X+I).
+```
+
+The following table and its order certificates are exact:
+
+| Gram | Gram eigenvalues | Characteristic polynomial of A_G | Matrix order |
+|---|---|---|---:|
+| `(2)` | 2 | `X^2+1` | 4 |
+| `(3)` | 3 | `X^2+X+1` | 3 |
+| `[[2,1],[1,2]]` | 1,3 | `X^4+X^2+1` | 6 |
+| `[[2,1],[1,3]]` | `(5-sqrt(5))/2,(5+sqrt(5))/2` | `X^4+X^3+X^2+X+1` | 5 |
+| `[[3,1],[1,3]]` | 2,4 | `(X^2+1)(X+1)^2` | infinite |
+
+For g=2, Cayley-Hamilton gives the block square `-I`, hence exact
+order four. For g=3 the block satisfies `A^2+A+I=0`, is not I, and
+has exact order three. The g=1 block has `A^2-A+I=0`, so `A^3=-I`;
+its eigenvalues are primitive sixth roots, giving exact order six.
+The two-digon sum of the g=1 and g=3 blocks consequently has order
+six. For the mixed cell the displayed characteristic polynomial is
+`Phi_5`; Cayley-Hamilton gives `A_G^5=I`, and its nonzero upper-right
+identity block excludes `A_G=I`, so the order is exactly five.
+
+For the last cell put
+
+```text
+v=(1,1,-2,-2),       w=(0,0,1,1).
+(A_G+I)v=0,         (A_G+I)w=v!=0.
+```
+
+The restriction to their span is `-I+N` with `N^2=0`, `Nw=v`.
+The binomial identity, also valid for inverse powers of this invertible
+restriction, gives `A_G^n w=(-1)^n(w-nv)` for every integer n.
+No positive n gives the identity, proving infinite order without a
+finite-return search.
+
+All Gram eigenvalues in the first four rows lie strictly between zero
+and four. The displayed square completion therefore proves positive
+definiteness. In the last row the eigenvalues are 2 and 4, so the
+residual form is positive semidefinite with one-dimensional kernel;
+the full energy has nullity one, represented by v. Matrix order is
+not the period of every individual state or of an arbitrary coupled
+chain. Positivity alone does not select order five: the other three
+finite-order rows are also positive definite.
+
+For diagonal sign matrices R on edges and S on faces, whole-edge and
+whole-face reversals have
+
+```text
+D_new=DR, C_new=RCS, G_new=SGS,
+T_(C_new)=diag(R,S) T_C diag(R,S),
+A_(G_new)=diag(S,S) A_G diag(S,S).
+```
+
+These integral conjugacies preserve order and the correspondingly
+transformed energy. An edge reversal changes a complete incidence row
+and the matching boundary column; a face reversal changes a complete
+incidence column. A lone coefficient flip is not an admitted
+reorientation. In the mixed cell, `S=diag(1,-1)` gives
+`G_new=[[2,-1],[-1,3]]`, and its A_G is exactly the literal A_f above.
+The claims concern only these five unweighted cells and their allowed
+reorientations. They supply no universal cell minimality, unique
+physical cell choice or prime-five selection.
+
+#### Remaining source-access and physical scope
+
+For the unchanged original two-message family, two questions are already
+closed at their precise scope: none of its residues passes the chosen
+shell gate, and the unchanged `(q,r)` source gives identical complete
+receiver histories under a common receiver/protocol. Selecting another
+representative of the same residue or another receiver decoder cannot
+repair those obstructions.
+
+A positive interface proposal must first state a permitted
+**message-sensitive source-access map** on a complete declared preparation
+family. It must freeze the complete receiver, common initial conditions,
+readout context and equality, funding, timing, allowed controller inputs,
+and a falsifier for the intended message distinction. It must say which
+current family or access restriction changes. If it includes an integer
+chain, it additionally needs a shell-admitted complete preparation and a
+typed relation to the full rational carrier. These requirements remain descriptive boundaries under the existing
+physical apparatus owners, including QDD-INSTRUMENT-APPARATUS. They
+create no additional registered obligation or gate and close no physical
+interface.
+
+### JM-RESULTANT-TRACE-SEAM [T]
+
+Let `j` and `m` be primitive fifth and eighth roots of unity, respectively,
+`J=1+j^2`, `M=1+m+m^2`, and
+
+```
+f=x^4-3x^3+4x^2-2x+1,
+g=x^4-4x^3+8x^2-4x+1,
+A=Z[J], B=Z[M], S=A x B, R=Z[x]/(fg).
+```
+
+Embed R into S by evaluation at `(J,M)`. Then
+
+```
+R = {(a,b) in S : a(19)=b(19) mod41},       [S:R]=41.
+```
+
+In cyclotomic coordinates `(1,j,j^2,j^3;1,m,m^2,m^3)`,
+
+```
+S={z=(a0,a1,a2,a3,b0,b1,b2,b3) in Z^8:b1-b2-b3=0 mod3},
+ell=(1,10,18,16,-1,-27,-32,-3),
+R={z in S:ell z=0 mod41}.
+```
+
+The selected positive trace form
+`b(z,w)=Tr_K5(z5 conjugate(w5))+Tr_K8(z8 conjugate(w8))`
+has Gram `G=diag(5I4-11^T,4I4)`. Thus `I<=G<=5I`,
+`det G=32000`, and its determinants on the power bases of S and R
+are 288000 and 484128000. The source S has index 3 in `O5 x O8`;
+R has index 123. Inherited conjugation need not preserve R.
+
+Proof. The power-coordinate transitions are
+
+```
+TJ=[[1,1,0,-2],[0,0,-1,-2],[0,1,1,0],[0,0,-1,-3]], det TJ=-1,
+TM=[[1,1,0,-5],[0,1,2,0],[0,1,3,5],[0,0,2,7]], det TM=-3.
+```
+
+Direct reduction by `1+j+j^2+j^3+j^4=0` and `m^4=-1` gives these
+columns and `f(J)=g(M)=0`. Their nonzero determinants prove the four
+powers independent, hence f and g are the minimal polynomials. Every TM
+column satisfies the stated mod3 congruence. That congruence has index 3,
+so equality with the TM image follows. TJ is unimodular.
+
+The polynomial identity
+
+```
+(14x^3-36x^2+43x+64)f+(-14x^3+22x^2-7x-23)g=41
+```
+
+and the exact factorizations over F41
+
+```
+f=(x-11)(x-17)(x-19)(x-38),
+g=(x-6)(x-7)(x-13)(x-19)
+```
+
+give `Z[x]/(f,g)=F41`, with x acting as 19. Since f and g are monic
+and coprime over Q, `(f) intersect (g)=(fg)` in Z[x]. The resulting
+exact sequence `0 -> R -> A x B -> Z[x]/(f,g) -> 0`, with last map
+the difference of evaluations, proves the fiber product and index 41.
+The unique cyclotomic residues consistent with `J=M=19` are `j=10`
+and `m=27`: their powers are `(1,10,18,16)` and `(1,27,32,3)`.
+This gives ell. For off-diagonal fifth-root powers the trace is−1;
+for nonconstant eighth-root powers with exponent magnitude at most3 it
+is0. Diagonal traces are4. Hence G has eigenvalues1,5,5,5,4,4,4,4.
+Changing lattices multiplies Gram determinants by the square of the index.
+Finally conjugation gives `bar J=17` and `bar M=7` in the selected
+residues, so `(bar J,bar M)` fails the seam. This is compatible with
+using conjugation in the ambient trace pairing; it does not make R a
+conjugation-stable ring.
+
+### JM-POSITIVE-REFERENCED-READING [T]
+
+Use the preceding S, R, G and `q(z)=z^T G z`. On `S tensor_Z bar S`
+define the outer record `Q(z)=z tensor bar z`. Its coefficient matrix is
+`X=zz^T`. The kernel action is `Phi(z tensor bar w)(t)=z b(w,t)`,
+so `Phi(Q(z))=XG`. For nonzero z the record
+
+```
+(q,rho)=(q(z),zz^T G/q(z))
+```
+
+is positive and trace one in the G metric, and reconstructs X exactly by
+`X=q rho G^-1`. It determines z up to simultaneous sign and determines
+seam membership through `ell X ell^T=0 mod41`. Zero has a distinct record.
+A bare reading invariant under every nonzero integer scaling cannot
+determine R-membership on `S\{0}`. A fixed affine reference instead gives
+an injective normalized reading, including zero and sign:
+
+```
+G0=diag(1,G), y_z=(1,z), A_z=1+q(z),
+rho_z=y_z y_z^T G0/A_z,
+z_i=(rho_z)_(i,0)/(rho_z)_(0,0),
+q(z)=1/(rho_z)_(0,0)-1.
+```
+
+Proof. The kernel product contracts the middle factors by b, and its
+involution exchanges the two legs. Its rational representation is faithful
+because G is invertible. The operator `zz^T G` is G-self-adjoint and
+`b(t,zz^T Gt)=b(z,t)^2>=0`. Its square is q times itself and its
+trace is q, proving the normalized identities. Equality `zz^T=ww^T`
+with nonzero integer vectors forces `w=+/-z`: one nonzero diagonal entry
+fixes the common sign and its row fixes every coordinate. The seam criterion
+follows from `ell zz^T ell^T=(ell z)^2`, since F41 is a field. In contrast,
+`41S subset R`, so any scaling-invariant F satisfies `F(s)=F(41s)`.
+Take `s=(1,0,0,0,-1,0,0,0)`, whose ell value is 2: it lies outside R
+while 41s lies inside. Finally the zeroth column of the referenced projector
+is `y_z/A_z`, yielding the reconstruction formulas. The reference is fixed
+when z is scaled; thus this affine map does not satisfy the homogeneous
+scaling premise. These are exact data readings, not assertions of one-shot
+measurement of a complete density matrix.
+
+### JM-BOUNDED-READOUT-PRECISION [T]
+
+Fix an integer `Q>=8` and the complete finite preparation class
+`B_Q={z in S:0<q(z)<=Q}`. Choose the 45 fixed binary projector contexts
+`(P_v,I-P_v)` for
+
+```
+v in {e_i:0<=i<9} union {e_i+e_j:0<=i<j<9},
+P_v=v v^T G0/(v^T G0 v),
+p_v(z)=tr(rho_z P_v)=(v^T G0 y_z)^2/((v^T G0 v)A_z).
+```
+
+All effects are rational, positive and bounded by identity; their denominators
+are among 1,4,5,6,8. The complete profile determines z. If Delta_Q is the
+minimum sup-norm profile distance between opposite seam labels, then
+
+```
+1/[72(Q+1)] <= Delta_Q <12/Q,                Q>=14112.
+```
+
+The upper order bound applies to any family of effects bounded by identity.
+Consequently response error smaller than `1/[144(Q+1)]` permits an exact
+seam decision by finite enumeration. Under additionally supplied independent
+Born Bernoulli trials on fresh identical pure copies, the worst-case number
+of copies for fixed error less than one half has order Q^2, even if arbitrary
+collective measurements are allowed.
+
+Proof. Put `p0=p_e0` and `d_i=(G0)_ii`. The 17 contexts `e_i,e0+e_i`
+give
+`(Gz)_i=((1+d_i)p_(e0+ei)-p0-d_i p_ei)/(2p0)`, so inversion of G
+recovers z. For two distinct z,w let `A=1+q(z)`, `B=1+q(w)` and
+`c=1+b(z,w)`. The trace distance D of their pure projectors obeys
+`D^2=1-c^2/(AB)`. This follows by diagonalizing their difference on its
+at most two-dimensional support. Moreover
+
+```
+AB-c^2=q(z-w)+q(z)q(w)-b(z,w)^2 >= q(z-w)>=1.
+```
+
+Thus `D>=1/(Q+1)`. If delta is the maximum context-response difference,
+set `Y=y_z y_z^T/A-y_w y_w^T/B` and `H=G0 Y G0`.
+The coordinate contexts give `|H_ii|<=4delta`; the sum contexts give
+`|H_ij|<=8delta`. Thus `||H||_F<=72delta`, whereas
+`sqrt(2)D=||G0^(1/2)Y G0^(1/2)||_F<=||H||_F`, since `G0>=I`.
+This proves the displayed lower bound.
+
+For the upper bound take `v=(1,0,0,0,-1,0,0,0)`, `a=41n`, `b=a+1`
+and `Q_n=8b^2`, n>=1. Then `av` is on the seam and `bv` is off it,
+and
+`D_n^2=8/[(1+8a^2)(1+8b^2)]<9/Q_n^2`.
+For every bounded effect its response difference is at most D_n by the
+two eigenvalues `+D_n,-D_n`. Since `Q_(n+1)<4Q_n`, the largest n
+with `Q_n<=Q` gives `D_n<12/Q`. Enumerate integer coordinates bounded
+by `floor(sqrt Q)`, filter B_Q, and retain profiles within the specified
+response error. No opposite labels can both survive if twice that error
+is less than the proved separation.
+
+For the sampling upper bound choose `epsilon=1/[288(Q+1)]`. The centered
+Bernoulli log moment generating function has second derivative at most1/4,
+so `Pr(|p_hat-p|>=epsilon)<=2 exp(-2N epsilon^2)`. A union bound over 45
+settings gives error at most eta when each setting uses
+`N>=ceil(41472(Q+1)^2 log(90/eta))` copies. For the difficult pair above,
+N pure copies have squared overlap `(1-D_n^2)^N`; diagonalizing their
+rank-two difference gives optimal equal-prior error
+`(1-sqrt(1-(1-D_n^2)^N))/2`. For `eta<1/2`, achieving that error requires
+`N>Q^2 log(1/[4eta(1-eta)])/288`, using `-log(1-d)<=2d` for `d<=1/2`.
+This proves the fixed-confidence order. The copy and Bernoulli premises
+are part of this comparison model.
+
+### JM-PREPARATION-MEMORY-SEPARATION [T]
+
+For any probability law pi on B_Q define
+
+```
+REDRAW_k(pi)=(sum_z pi_z rho_z) tensor-power k,
+HOLD_k(pi)=sum_z pi_z (rho_z tensor-power k).
+```
+
+These contracts have the same one-copy marginal but different block states
+in general. Equal averaged densities remain indistinguishable for every
+REDRAW block. At `Q=14112` there are entirely on-seam and entirely off-seam
+preparations with equal one-copy density and distinct two-copy HOLD states.
+Their two-copy trace distance is exactly `31872/1210262180216419`.
+
+Proof. With the v above set
+`sigma_t=(rho_(tv)+rho_(-tv))/2`, `p_t=1/(1+8t^2)` and
+`lambda=354161/735212`. Relative to the orthogonal reference and source line,
+`sigma_t=p_t P_ref+(1-p_t)P_v`. Direct rational substitution gives
+`p41=lambda p40+(1-lambda)p42`, hence
+`sigma41=lambda sigma40+(1-lambda)sigma42`. All pure labels on the left
+lie in R, all on the right lie outside R, and all lie in B_14112.
+Tensor powers of the equal averaged density are equal, proving REDRAW
+indistinguishability by every effect or fixed state-only channel.
+
+For HOLD, fair opposite signs retained across both outputs give, in an
+orthonormal two-coordinate proof chart,
+
+```
+Gamma_t=[[p^2,0,0,p(1-p)],
+         [0,p(1-p),p(1-p),0],
+         [0,p(1-p),p(1-p),0],
+         [p(1-p),0,0,(1-p)^2]].
+```
+
+The off-minus-on difference is
+
+```
+V * [[1,0,0,-1],[0,-1,-1,0],[0,-1,-1,0],[-1,0,0,1]],
+V=(p40-p41)(p41-p42)=15936/1210262180216419.
+```
+
+Its eigenvalues are `2V,-2V,0,0`; half the trace norm is2V. The positive
+eigenspace gives an effect attaining the difference. In the original pair
+metric `diag(1,8,8,64)` it is the rational rank-one projector onto
+`(8,0,0,-1)`, of squared norm128. This is nonzero statistical separation,
+not certain one-block discrimination or a source-independent operation
+recovering lost preparation labels.
+
+### JM-HELD-SEAM-DETECTOR [T]
+
+On the complete B_Q under HOLD there is a positive product effect that is
+exactly dark on every on-seam label and strictly bright on every off-seam
+label. Define
+
+```
+C=ell G^-1 ell^T=19639/20,
+m=floor(sqrt(CQ)/41), d=2m+1,
+L_j=(-41j,ell), u_j=G0^-1 L_j^T,
+c_j=C+1681j^2, E_j=u_j u_j^T G0/c_j,    -m<=j<=m.
+```
+
+Use one distinct held output for each E_j, and declare affirmative only
+when every binary context returns yes. Then
+
+```
+h_Q(z)=product_j (ell z-41j)^2/[c_j(1+q(z))],
+h_Q(z)=0 iff z in R,
+beta_Q=1/[(Q+1)^d product_j c_j]>0.
+```
+
+For any HOLD mixture of off-seam weight w, its affirmative probability lies
+between `beta_Q w` and w. If k_min(Q) is the least block length permitting
+any positive effect with this universal exact one-sided contract, then
+
+```
+2 floor(sqrt((Q-8)/(8*41^2)))+1 <= k_min(Q)
+ <=2 floor(sqrt((19639/20)Q)/41)+1,             Q>=16.
+```
+
+Thus `k_min(Q)=Theta(sqrt Q)`, and at Q=14112 the bounds are 3 and 181.
+No fixed finite block works on the unbounded source family.
+
+Proof. Cauchy gives `|ell z|<=sqrt(CQ)`. Every E_j is a normalized
+rank-one projector, so it and its complement are positive. On-seam inputs
+have `ell z=41j` in the complete interval, causing a zero factor. Off-seam
+inputs have every numerator a nonzero integer square. Bounding each positive
+denominator by `c_j(Q+1)` gives beta_Q; averaging gives the mixture bounds.
+
+For the lower bound restrict to the affine line
+`z_t=(1+t,0,0,0,1-t,0,0,0)`, with `q(z_t)=8+8t^2` and `ell z_t=2t`.
+For `n=floor(sqrt((Q-8)/(8*41^2)))` it contains the 2n+1 on-seam parameters
+`-41n,...,0,...,41n` and the off-seam parameter1. Stripping positive
+normalization from k copies leaves the vector polynomial
+`Y_t=(1,z_t) tensor-power k` of degree at most k. If a positive effect E
+is dark, `E^(1/2)Y_t=0`. Each coordinate is a polynomial of degree at most k;
+when `k<2n+1`, the on-seam roots force it identically zero, including at1,
+a contradiction. The same reasoning with infinitely many roots excludes
+fixed finite k without a bound. The square root here is only a proof chart,
+not a rational arithmetic implementation requirement.
+
+The memory premise is necessary: at Q=14112 the on-seam labels
+`z0=(1,0,0,0,1,0,0,0)` and `z1=(41,0,0,0,-41,0,0,0)` have distinct zero
+settings 0 and 2. Their equal REDRAW mixture has a strictly positive mean at
+every setting and therefore a positive all-click probability. HOLD is dark.
+The block bound concerns nonzero success probability; it makes no improvement
+claim for total sample cost, since beta_Q can be extremely small.
+
+### JM-RETAINED-RATIONAL-PAIR-SOURCE [T]
+
+Fix Q>=8, K>=1, the metric `G0`, and pair metric `L=G0 tensor G0` on
+`V tensor_Q V`, `V=Q^9`. A classical retained digital program z controls
+one rational isometry producing two anchored outputs from a common ready pair.
+For admitted `z in B_Q` put
+
+```
+e=e0 tensor e0, y=(1,z), A=1+q(z), w=y tensor y,
+v=Ae-w, d=A(A-1), U_z=I-v v^T L/d.
+```
+
+For invalid z use identity with no admitted preparation promise. Then
+`U_z^2=I`, `U_z^T L U_z=L`, `U_z e=w/A`, and the prepared pair density
+is `rho_z tensor rho_z`. A fixed addressed source with K common ready pair
+cells prepares 2K held outputs, replaces arbitrary occupied output ports
+losslessly, and retains their complete contents and correlations.
+
+Proof. `e^TLe=e^TLw=1` and `w^TLw=A^2` imply
+`v^TLv=2A(A-1)` and `v^TLe=A-1`. Substitution proves the involution,
+isometry and preparation identities. Factoring the outer density proves
+`(w/A)(w/A)^T L=rho_z tensor rho_z`. All coefficients are rational.
+For a nonsquare A, an odd number k of clean rational output factors with
+no program-dependent residual output would require a scalar
+`c in Q` with `c^2 A^k=1`, which is impossible. Pair preparation avoids
+this restricted obstruction. For odd requested counts retain the spare partner.
+
+The rational comparison isometry extends to the real or complex Hilbert space with the same finite metric; density operators and arbitrary entanglement below are interpreted on this space.
+
+The full rational tensor carrier has the program, integer counter n, output
+pair P, stock pairs B_0,...,B_(K-1), and arbitrary spectators. At a valid
+address 0<=n<K apply `SWAP_(P,B_n) U_z^(B_n)` and increment n; otherwise
+increment n without changing the pair registers. Inverse decrements n first
+and applies `U_z^(B_n) SWAP_(P,B_n)` at the recovered valid address.
+Hence this is a complete bijection and comparison isometry, including dirty
+or entangled inputs. If unused B_n is in the common pure ready state e and
+uncorrelated with the rest, then for arbitrary old port/spectator density sigma,
+
+```
+sigma_(P,E) tensor |e><e|_(B_n)
+ -> (rho_z tensor rho_z)_P tensor sigma_(B_n,E).
+```
+
+Thus all old correlations are retained, and each supported round yields a
+fresh pair conditional on z. Induction gives K such pairs and the old port
+in the used stock. Averaging over a diagonal classical program law pi gives
+`sum pi_z rho_z tensor-power(2K)`, hence every smaller HOLD block by retaining
+unused factors. Interventions on already emitted outputs may be included if
+they do not alter the program or unused ready stock.
+
+After K rounds no additional preparation is promised. Reversal restores
+all original contents if all subsequent interactions and records are also
+reversed. Dirty stock already in `w/A` returns to e and fails the readiness
+promise, while the inverse remains valid. Arbitrary lossless replacement of
+an 81-dimensional port needs an archive of dimension at least 81:81 orthogonal
+old inputs must leave orthogonal environmental outputs when the new port is
+fixed pure. The same-size swap attains this bound. The digital program is
+an orthogonal instruction, not a nonorthogonal specimen being cloned.
+
+### JM-INTEGER-PAIR-INVOLUTION [T]
+
+Fix Q>=8 and the preceding `U_z=N_z/d_z` for admitted z, with
+`N_z=d_z I-v_z v_z^T L`. On the universal integer cell carrier
+`C_int=Z^81 x Z_(>0)`, let `m(X,D)=gcd(X_0,...,X_80,D)`. For admitted z set
+
+```
+Y=N_z X, M=d_z D, g=gcd(Y_0,...,Y_80,M),
+Uhat_z(X,D)=(m(X,D)Y/g,m(X,D)M/g).
+```
+
+Invalid programs act by identity. This map is an exact involution on every
+integer cell, preserves m, and its rational readout satisfies
+`X'/D'=U_z(X/D)` and `(X'^T L X')/D'^2=(X^T L X)/D^2`.
+For admitted z it exchanges `(e,1)` and `(w_z,A_z)`.
+
+Proof. The rank-one identities above give
+`N_z^2=d_z^2 I`, `N_z^T L N_z=d_z^2 L` and
+`N_z e=(A_z-1)w_z`. The denominator M is positive; division by g is exact
+and makes `(Y/g,M/g)` primitive. Multiplication by the old content m
+preserves that content exactly. Applying the map twice preserves both m
+and the rational vector, since U_z is an involution. A rational vector has
+exactly one primitive integer numerator/positive-denominator representation;
+fixing m therefore determines the complete integer pair, proving involution.
+For `(e,1)` the first coordinate of w_z is1, so
+`gcd((A_z-1)w_z,A_z(A_z-1))=A_z-1`, giving the stated ready mapping.
+This is exact integer arithmetic including gcd and exact division. The
+Cartesian tuples of these cell encodings do not by themselves encode an
+arbitrary entangled joint quantum state; that stronger carrier belongs to
+the preceding rational-source theorem.
+
+### JM-FUNDED-INTEGER-PAIR-SOURCE [T]
+
+Fix Q>=8 and K>=1. Let
+
+```
+u=(z,z_arch,P,(B_0,...,B_(K-1)),n,p),
+z,z_arch in Z^8, P,B_j in C_int, n in Z, p in {0,1},
+E_cell(X,D)=X^T L X+D^2,
+E(u)=1+q(z)+q(z_arch)+E_cell(P)+sum_j E_cell(B_j)+n^2+p^2.
+```
+
+Define the forward core T_+ as follows. At phase 0, apply Uhat_z to B_n
+if z is admitted and0<=n<K, then set phase 1. At phase 1, swap P and B_n
+under the same validity condition, then set `(n,p)=(n+1,0)`.
+The reverse core T_- undoes phase 1 preparation when p=1, or undoes the
+swap at address n-1 and sets `(n,p)=(n-1,1)` when p=0.
+For bank b>=0 and direction eps in{−1,+1}, propose
+
+```
+u'=T_eps(u), b'=b+E(u)-E(u').
+```
+
+Accept `(u',b',eps)` when b'>=0; otherwise keep u,b and reverse eps.
+This funded map F is a bijection, `F^-1=J_dir F J_dir`, and conserves
+E+b. Every fixed-total-budget level is finite.
+
+For admitted z, arbitrary occupied P and arbitrary program archive,
+starting with K ready cells `(e,1)` and `(n,p,eps)=(0,0,+1)`, the sharp
+bank sufficient and necessary to complete K pair rounds is
+
+```
+b_sharp(z,K)=2K(A_z^2-1)+K^2=2K q(z)(q(z)+2)+K^2.
+```
+
+It is independent of the old port and program archive. At Q=14112 and K=91,
+the uniform sufficient bound is 36,250,180,057; this supplies 182 one-cell
+outputs, including a retained spare for the 181-output detector.
+
+Proof. T_- is the exact inverse of T_+ because the reverse phase determines
+the original address and each pair gate and swap is an involution. If a
+funded edge is accepted, its reversed edge has bank equal to the original
+nonnegative bank. If rejected, reversal proposes the same unaffordable edge
+and flips direction again. This proves the displayed inverse; each accepted
+or reflected step conserves E+b. Since `G>=I` and `L>=I`, every unbounded
+integer coordinate of u has absolute value at most sqrt(C) on `E+b=C`,
+while `0<=b<=C`; all other coordinates have finite ranges. The level is finite.
+
+The ready cell costs 2 and the prepared cell costs `2A_z^2`. The first
+phase of round r increases E by `2(A_z^2-1)+1`; the second swaps two
+complete cell encodings without changing their total cell cost, and changes
+`n^2+p^2` by 2r. Therefore
+
+```
+E_(2r)-E_0=2r(A_z^2-1)+r^2,
+E_(2r+1)-E_0=2(r+1)(A_z^2-1)+r^2+1.
+```
+
+These are nondecreasing over the whole supported trajectory, so the maximum
+prefix cost is the final cost displayed in b_sharp. It is both sufficient
+and necessary and contains no P or archive term. At one less bank and K>=2,
+the source completes 2K−1 steps, retains bank 2K−3, rejects the last step
+of cost 2K−2, and unwinds those steps in the reverse direction. After supported
+capacity is exhausted the same funded map remains defined; it supplies no
+additional fresh pairs. This account is a declared positive integer resource
+functional, with no empirical energy unit or additional output-measurement
+cost asserted. The ready-product trajectory read through X/D realizes the
+pair outputs of the rational source theorem on this precise integer carrier.
+
+
+### AUTONOMOUS-SOURCE-WORK-RECORD-CHAIN [T]
+
+For every N>=2 the following specified integer source, chain and receiver
+form an autonomous conservative bijection on their complete 32N-coordinate
+carrier. It preserves the exact charges, divergences and Gauss defects on
+all inputs, including occupied ports and refusal branches. Two ready
+preparations with zero initial resources, equal total energy34 and equal
+source residues modulo5 release10 units of source field energy at steps1
+and5. Their first receiver writes occur at N and N+4. The same current
+pointer reading distinguishes them at the four boundaries N through N+3.
+Their complete states obey an exact four-step translation in time.
+The source, contact placement, preparation and accounting law below are
+part of the theorem's premises.
+
+**Proof and construction.**
+
+#### Complete carrier and accounts
+
+Use DEF-FIELD-WORK-RECORD-CHAIN with the following explicitly
+specified source operation. The complete data are restated here. Cell i is c_i=(m_i,b_i,z_i,r_i), with three ordered
+reacting vectors m_ij and three spectator vectors b_ij in Z^4, raw field
+z_i=(E_i,M_i) in Z^4 x Z^2 and resource r_i in N_0: 31 coordinates.
+There are N>=2 cells, N-1 neutral resources q_j in N_0 and one receiver
+pointer p in C5. The receiver is t=N-1. The full carrier has 32N stored
+coordinates; literal equality retains all of them.
+
+The fixed matrices and energy forms are
+
+```text
+C = [[1,-1],[-1,0],[0,1],[0,1]],
+D = [[1,1,1,0],[-1,-1,0,-1],[0,0,-1,1]], D C=0,
+Kmat = [[6,2,-1,2],[2,6,2,-1],[-1,2,6,2],[2,-1,2,6]],
+Q(w)=w^t Kmat w, chi(w)=sum(w),
+Hraw(E,M)=E^t E+M^t M+E^t C M,
+Hcell(c)=sum_j Q(m_j)+sum_j Q(b_j)+Hraw(z)+r,
+Htot=sum_i Hcell(c_i)+sum_j q_j+1.
+```
+
+The pointer's energy 1 is the specified chosen constant, not a measured
+memory cost. All these forms and the graph remain declared architecture.
+The actual charge is
+
+```text
+rho_i=(chi(b_i0)+sum_j chi(m_ij), chi(b_i1), chi(b_i2));
+div_i=D E_i; defect_i=div_i-rho_i.
+```
+
+The active/static maps, whose symbol S is NOT the signed block swap, are
+
+```text
+P(a,b,c,d)=(a-b,-a,b,b,c,d),
+S(u,v)=(u,u,v,u-v,0,0),
+H(a,b,c,d)=2a^2-2ab+3b^2+c^2+d^2+2ac-ad-bc+3bd,
+Hraw(P y+S(u,v))=H(y)+3u^2-2uv+2v^2.
+```
+
+The rational split of an arbitrary raw field is unique:
+
+```text
+a=(2E0-3E1+E2+E3)/5,
+b=(-E0-E1+2E2+2E3)/5,
+c=M0, d=M1,
+u=(2E0+2E1+E2+E3)/5,
+v=(E0+E1+3E2-2E3)/5.
+```
+
+It is integral exactly when g=2E0-3E1+E2+E3 is divisible by 5.
+Off this sublattice the source operation below is the identity. In particular
+we do not round, erase the static field or discard a raw-field coset.
+The identity D P_E=0 will preserve every divergence, including nonzero
+Gauss defects and charged spectator preparations.
+
+The specified free map is
+
+```text
+Fraw(E,M)=(E+C M, M-C^t(E+C M)),
+Fraw^-1(E',M')=((I-C C^t)E'-C M', M'+C^t E'),
+A_f=[[1,0,1,0],[0,1,0,1],[-2,1,-1,1],[1,-3,1,-2]],
+Fraw P=P A_f, Fraw S=S, A_f^5=I, H(A_f y)=H(y).
+```
+
+It preserves Hraw and divergence on every raw integer field, not only
+integrally split ones. The shell maps are
+
+```text
+L=[[1,-3,-1,-2],[-3,4,-2,1],[0,5,1,2],[5,-5,2,-1]],
+Vinv=[[1,2,1,2],[2,-1,2,-1],[0,-5,1,-3],[-5,5,-3,4]],
+Vinv L=L Vinv=5I, H(Lx)=5H(x),
+y=(a,b,c,d) in L Z^4 iff a+2b=c+2d=0 mod5.
+```
+
+With Z4 the zero vector, literal ordered matter endpoints are
+
+```text
+R=((1,-2,1,0),Z4,Z4), Qsum(R)=18,
+AM=((1,0,0,0),(0,-1,0,0),(0,-1,1,0)), Qsum(AM)=20,
+ZM=(Z4,Z4,Z4).
+```
+
+The base total local involution G exchanges funded pairs
+
+```text
+(R,b,PLx+S sigma,r) <-> (AM,b,Px+S sigma,r+4H(x)-2).
+```
+
+On R the split must be integral, y must be in L Z^4, x=Vinv y/5 and
+r+4H(x)-2>=0. On AM the split must be integral and r+2-4H(y)>=0.
+Every other whole input is fixed, including all ZM inputs. The spectator,
+static field, reacting-vector sum, charge, divergence and defect are fixed.
+The two endpoint energy equality proves full Hcell conservation.
+
+At the receiver replace G by
+
+```text
+e(c)=1 iff the actual G(c) accepts R -> AM, otherwise 0,
+Ghat_t(c,p)=(G(c),p+e(c) mod5),
+Ghat_t^-1(c',p')=(G(c'),p'-e(G(c')) mod5).
+```
+
+All other operations fix p. This writer has a recovered-input inverse;
+it is not an involution. The fixed reader O(p) is BLANK for p=0 and HIT
+otherwise. It reads no clock, N, source coordinates or history.
+
+Contact layers A and B exchange r_j with q_j, then q_j with
+r_(j+1), respectively. Both are complete swaps, including occupied slots.
+The base macrostep is That=F B A Ghat, with rightmost operation first.
+A fixed cut j omits BOTH swaps incident with q_j, retains its content,
+and changes neither the local reactions nor the source operation below.
+
+#### The source-local operation
+
+To distinguish the signed block swap from static S and contact B, call it
+
+```text
+Bstar(a,b,c,d)=(-c,-d,-a,-b), Bstar^2=I,
+f(a,b)=(a-b)^2+b^2,
+Delta(y)=H(Bstar y)-H(y)=f(c,d)-f(a,b).
+```
+
+Expanding H gives the displayed difference; equivalently its cross terms
+are unchanged while the diagonal block weights exchange. Hence
+Delta(Bstar y)=-Delta(y).
+
+Define Ksrc on an arbitrary complete cell:
+
+1. If its raw split is not integral, retain the whole cell.
+2. Otherwise calculate Delta(y). If r-Delta(y)<0, retain the whole cell.
+3. Otherwise replace (P y+S sigma,r) by
+   (P Bstar y+S sigma,r-Delta(y)), retaining m,b and sigma.
+
+The accepted image is integrally split. Applying Ksrc again is funded,
+since (r-Delta(y))-Delta(Bstar y)=r>=0, and recovers the exact input.
+Thus accepted states occur in transpositions or fixed points. A refused
+state cannot be an accepted image, by the same identity. Nonsplit states
+remain nonsplit fixed points. This proves Ksrc^2=I on the entire cell
+carrier, including arbitrary occupied resources and all refusal branches.
+
+All unchanged matter and spectator terms remain in the energy account.
+The static field is retained, and H(Bstar y)+(r-Delta(y))=H(y)+r.
+Thus Ksrc preserves Hcell, resource nonnegativity, spectators and all
+reacting-vector sums. Its field difference P(Bstar y-y) is divergence
+free. Charge, divergence and Gauss defect are separately preserved on
+ALL cells, without assuming Gauss's law initially.
+
+The operation retains matter, so its change in the matter energy is zero.
+Its full-state inverse and conservation follow from the displayed formulas.
+
+#### One autonomous law on the unchanged carrier
+
+Apply Ksrc at cell 0 before every base macrostep:
+
+```text
+Tnew = F B A Ghat Ksrc_0,
+Tnew^-1 = Ksrc_0 Ghat^-1 A B F^-1.
+```
+
+Each adjacent inverse cancels, so both inverse identities hold on the full
+carrier. Every factor preserves Htot and each cell's charge, divergence and
+Gauss defect. The local field, reaction and source factors preserve Hcell;
+the contact swaps redistribute resource energy between cells and channels. The same applies with any fixed cut. The added factor has radius
+zero, so the two-way dependence radius remains at most two stored-block
+edges; depth increases from four to five. All cells, occupied channels
+and pointer are retained; no stored counter, new clock, selector bit,
+one-off prefix or direct energy reader is added.
+
+The prescribed contact at the distinguished source is a new selected law.
+It is not translation invariant over interchangeable source/receiver roles.
+Its fixed position and placement before Ghat are explicit construction
+data shared by every preparation and control.
+
+For positivity, Kmat is symmetric with diagonal6 and absolute off-diagonal
+row sums5, hence positive definite. The eigenvalues of C^t C are
+(5+sqrt5)/2 and (5-sqrt5)/2, both below4. Therefore
+Hraw=||E+CM/2||²+M^t(I-C^t C/4)M is positive definite.
+Positive-definite Q and Hraw, nonnegative r,q and finite p make each fixed
+finite-energy shell finite. Since Tnew is a bijection preserving the shell,
+every complete finite-energy state is periodic. This does not imply a
+permanent event record, a physical clock or dissipation.
+
+#### Zero-resource, same-residue source preparations
+
+For every N>=2 prepare zero spectators, static fields, channels and all
+cell resources. Source matter and intermediate matter are ZM; the receiver
+is (R,0,0,0) and p=0. Change only the source active field between
+
+```text
+v=(2,-1,0,0),          H(v)=15,
+v_late=A_f v=(2,-1,-5,5), H(v_late)=15.
+```
+
+Call the complete preparations s_early and s_late. Their common total is
+15+18+1=34. Their actual charges and Gauss defects are zero. They also
+have the same full raw-field residue modulo 5 since v_late-v=(0,0,-5,5).
+No source-dependent answer is stored in the receiver or a bank.
+
+The exact free orbit and proposed contact costs are
+
+| phase a | A_f^a v | Delta |
+|---|---|---:|
+| 0 | (2,-1,0,0) | -10 |
+| 1 | (2,-1,-5,5) | 115 |
+| 2 | (-3,4,5,-10) | 260 |
+| 3 | (2,-6,-5,10) | 225 |
+| 4 | (-3,4,5,-5) | 60 |
+
+Matrix multiplication gives A_f^5 v=v; direct f evaluation gives all
+five costs. On v at r=0 the source operation accepts and produces
+y0=(0,0,-2,1), H(y0)=5 and r=10. On the other four phases it refuses
+at r=0. In the first four steps from s_late, the source remains ZM,
+every resource stays zero, intermediate G rejects, receiver G is
+unfunded, and F only advances the source phase. Therefore
+
+```text
+Tnew^4(s_late)=s_early
+```
+
+as literal equality of the COMPLETE state. Autonomy then gives
+Tnew^(n+4)(s_late)=Tnew^n(s_early) for every n>=0 (indeed for all integer
+n by bijectivity). This is a phase/latency discriminator. No larger
+eventual output energy or permanent distinction is inferred.
+
+For completeness, the subsequent free orbit of y0 has costs
+10,55,75,40,0. At r=0 the first four refuse, and the fifth Bstar is an
+actual fixed point, (2,-1,-2,1). Thus a source with zero returned resource
+retains energy 5 on this orbit; it cannot release a second pulse before
+the base pulse reaches the receiver.
+
+#### First arrival, actual work, and bounded current record
+
+In step 1 from s_early, Ksrc converts ten units of source field energy
+into its base r0. Source G rejects because its matter is ZM. The
+receiver G occurs before arrival and rejects at r=0. The base contact
+permutation puts ten in r1. Intermediate ZM cells cannot react.
+
+For 1<=k<=N-1 the first ten-unit pulse occupies r_k at boundary k;
+all other resources and channels are zero. Before reaching the receiver
+there is no return resource at the source, and the y0 cost observation
+above rules out another emission. The field evolves as P A_f^k y0.
+For k<N-1 the receiver remains exactly ready and p=0. This induction
+includes N=2, where the first recipient is already the receiver.
+
+At boundary N-1 the receiver has r=10. In step N its actual R-to-AM
+reaction costs two resource units, raises its matter energy from 18 to20
+and increments p to1. The remaining eight units go to q_(N-2) in the
+contact layer. This is the first write; source energy has already fallen
+from15 to5 and no external reserve was present.
+
+Accounts through that step are
+
+```text
+initial:            15 + 18 + 0 + 1 = 34,
+first transit:       5 + 18 +10 + 1 = 34,
+after receiver work: 5 + 20 + 8 + 1 = 34.
+```
+
+The four-step full-state identity implies first arrival N+3 and first
+write N+4 from s_late. Its first emission is step5. The ten-unit emission
+and two-unit receiver reaction are exact chosen accounting quantities,
+not an SI energy calibration or an identified particle rest energy.
+
+After a receiver increment its matter is AM. Another R-to-AM increment
+requires an intervening AM-to-R step; Ksrc never touches this receiver
+because N>=2. Hence successive increments are at least two macrosteps
+apart. Starting with p=0, after the first event j at most four increments
+occur through j+7, so the pointer is nonzero on all eight boundaries
+j,...,j+7. This specified retention argument holds for the source law too.
+
+Consequently the SAME current-pointer reader gives
+
+```text
+O(Tnew^k s_early)=HIT,
+O(Tnew^k s_late)=BLANK,       N<=k<=N+3.
+```
+
+There are four common distinguishing boundaries, not eight. Later the
+delayed state also writes. Neither first arrival nor first write is
+observable from a universal ready-state test asserted here: these times
+are conditional statements about the fixed preparations. No optimal
+latency or robustness to arbitrary perturbations is claimed.
+
+For an arbitrary initial p, every accepted receiver event still adds one
+modulo5 and has the same inverse. The HIT/BLANK guarantee above requires
+the frozen ready p=0; occupied-pointer continuation does not promise
+non-destructive archival or distinguishability for every old pointer.
+
+#### Controls with zero initial reserves
+
+If the source field is zero and the same zero-resource preparation is
+retained, Ksrc fixes it, source ZM rejects, all swaps exchange zeros and
+receiver R is always unfunded. The receiver stays BLANK for all time.
+Its total energy is19, transparently different from the two H15 signals.
+
+Disabling only Ksrc leaves source matter ZM and active energy15 under F.
+There is no release to r. Both base source preparations therefore
+leave the base receiver BLANK for all time. This equal-total-energy
+control retains every initial resource and field and changes only the
+declared source operation.
+
+For any one fixed cut j the downstream component is initially ready,
+with zero fields/resources/channels, ZM intermediate matter and receiverR.
+Every remaining primitive fixes it. Ksrc belongs upstream and no surviving
+swap crosses the cut. The stored q_j is retained. Thus every such cut
+keeps the receiver BLANK for all time, for either source. This is a
+primitive-level induction and not an extrapolation from finite runs.
+
+These controls establish source/contact/path dependence within the chosen
+preparation family. A HIT in an arbitrary occupied apparatus is only a
+local accepted-event record; it is not a universal certificate of source
+identity, provenance or initial energy.
+
+
+### EVEN-CONTACT-3ADIC-PURE-PAIR-OBSTRUCTION [T]
+
+#### Literal finite apparatus and source
+
+Let
+
+    Y=((0,0,0),(1,1,0),(1,0,1),(0,1,1),(2,0,0)),
+    B0={0} union {d in Z³: ||d||² in {2,4,8,10,16}},
+    D={y+b+b': y in Y, b,b' in B0}.
+
+Use the lexicographic order on D. This is the finite705-site domain; the60 nonzero vectors in B0 carry weights6,1,15,1,1 respectively for the five listed squared norms. Define the rational symmetric matrix H on Q^D by
+
+    H_xx=10/9,
+    H_xy=w(x−y)/324 when x−y is a listed nonzero vector,
+    H_xy=0 otherwise.
+
+Only endpoints in D are retained. Let P:Q⁴->Q^D inject into the first four sites of Y, in that order, and put J0=I−PPᵀ and K=I−PPᵀ/2. The complete amplitude tuple is z=(u,v,A0,A1,B0t,B1), with u,v in Q^D and four tapes in Q⁴, dimension1426. The symbol B0t denotes a tape and is distinct from the displacement set B0. The one-free-step map F is
+
+    u'=v,
+    v'=−J0 u+K H v+2P A0,
+    A0'=A1, A1'=B1,
+    B0t'=Pᵀu/2−PᵀH v/4,
+    B1'=B0t.
+
+Its exact inverse is
+
+    v=u',
+    u=−J0 v'+K H u'+2P B0t',
+    A0=Pᵀv'/2−PᵀH u'/4,
+    A1=A0', B0t=B1', B1=A1'.
+
+These identities follow by substitution, using J0P=0, KP=P/2 and PᵀP=I. Set T=F² and Hpair=ker(T−I). For every z in Hpair, the two vectors(z+Fz)/2 and(z−Fz)/2 give its unique decomposition into ker(F−I) and ker(F+I), without assuming that F is diagonalizable on the whole carrier.
+
+For eta in Q⁴ define Ssrc eta to have values eta_j−sum(eta)/5 at Y_j for j=0,…,3, value−sum(eta)/5 at Y_4, and zero elsewhere. Let e0,e1 be the first two standard basis vectors of Q⁴, Dv=Ssrc[e0,e1]/2, and Dsrc alpha=(0,Dv alpha,0,0,0,0). An admitted effective contact impulse is a vector alpha in Z² with |alpha1|<=2 and |alpha2|<=3; a refusal is alpha=0. Consider arbitrary finite words of these impulses, with exactly two free F steps between consecutive contact opportunities, beginning from any z_in in Hpair. Guards, source labels, counters and finite controls may select any subset of these words. Identity/no-contact rows do not change amplitudes.
+
+#### The finite computation that supplies the rank premise
+
+Over F3 define Abar=81H modulo3, Kbar=I+PPᵀ and Bbar=Kbar Abar. Thus Abar has exactly the adjacency entries at squared norms4,10,16, all of weight1, with zero diagonal; Kbar multiplies the four port rows by2. The five nonzero rows of Dbar_v=Dv modulo3, in Y order, are
+
+    (1,2), (2,1), (2,2), (2,2), (2,2).
+
+**Finite rank fact R3.** The registered public-probe computation establishes rank_F3(Bbar^705 Dbar_v)=2 on precisely this domain and these matrices. Its exact image rows at indices0 and1, coordinates(−8,0,0) and(−8,1,1), are(1,1) and(2,0). Their determinant is−2=1 modulo3, so these computed rows certify rank2, the maximum possible for two columns.
+
+The entire705×2 image is retained in probes/P-EVEN-CONTACT-3ADIC-TEST-1/EXPECTED.txt. The frozen primary verifier and separately authored companion compute and compare that image using distinct rank implementations. Their pinned DOMAIN.tsv is the explicit lexicographic domain above. The proof of the displayed image rows is the accepted finite computation, whose evidence is probes/P-EVEN-CONTACT-3ADIC-TEST-1/RESULT.md with the public-probe bundle and two-architecture replay. Merely printing the final2×2 minor would not replace that computation.
+
+#### Analytical consequence for every finite contact word
+
+**Theorem.** For the preceding specified apparatus, finite rank fact R3 implies the following, and R3 is established by the retained finite evidence. Starting anywhere in Hpair, every finite contact history with at least one nonzero effective impulse ends outside Hpair at every subsequent finite cut. In particular it cannot return to zero. The statement includes arbitrary occupied tapes in the initial pure pair and every guard-selected subfamily of the declared bounded impulse class. It does not concern arbitrary initial states outside Hpair or contacts with another amplitude/timing law.
+
+**Proof.** Work over Z_(3), the rationals whose reduced denominators are prime to3, and let v3 of a vector be its minimum coordinate valuation, with v3(0)=+infinity. The matrix81F is3-integral. On reduction modulo3 all its output blocks vanish except
+
+    v_out=Bbar v_in,
+    (B0t)_out=−Pᵀ Abar v_in.
+
+Therefore its n-th power has v-block Bbar^n on any input supported in v. In particular the leading v-block of3⁸T is Bbar².
+
+The ascending kernel chain of Bbar, acting on a705-dimensional space, stabilizes by exponent705: ker(Bbar^705)=ker(Bbar^(705+j)) for every j>=0. Each strict inclusion increases dimension, and equality at any successive pair forces equality thereafter. R3 says that im(Dbar_v) meets ker(Bbar^705) only at zero. Hence Bbar^n Dbar_v beta is nonzero for every n>=0 and nonzero beta in F3²: for n<=705 multiply a hypothetical zero up to705, and for n>705 use the stable kernel.
+
+For a nonzero admitted alpha put nu=min(v3(alpha1),v3(alpha2)). The impulse bounds imply nu is0 or1; nu1 is possible only for alpha=(0,3) or(0,−3). For every j>=0,
+
+    3^(8j−nu) T^j Dsrc alpha=(81F)^(2j) Dsrc(alpha/3^nu).
+
+The right side is3-integral, and its v-block reduces to Bbar^(2j)Dbar_v beta, where beta is the nonzero reduction of alpha/3^nu. The preceding argument therefore gives the exact valuation
+
+    v3(T^j Dsrc alpha)=v3(v(T^j Dsrc alpha))=nu−8j.
+
+Immediately after N contact opportunities the contact contribution is
+
+    w_N=sum_(i=0)^(N−1) T^(N−1−i) Dsrc alpha_i.
+
+Its oldest nonzero term has a unique largest age j, and valuation at most1−8j. Every younger nonzero term has age at most j−1 and valuation at least8−8j. The gap is at least7, so the oldest v-block cannot cancel. This proves v3(v(w_N))=nu_old−8j and w_N!=0. Applying T lowers that same minimum by8, so Tw_N!=w_N and(T−I)w_N!=0. This is an argument for every finite N, with no search over word lengths.
+
+At an arbitrary later cut the amplitude has the form z_out=F^M z_in+F^r w_N for nonnegative integers M,r, where M counts all free steps and r is the common free padding after the last listed opportunity. F commutes with T and is invertible. Since(T−I)z_in=0,
+
+    (T−I)z_out=F^r(T−I)w_N!=0.
+
+Thus z_out lies outside Hpair. Later contact opportunities are handled by the same oldest-impulse argument, including zero effective impulses and refusals. An initially occupied pure pair is allowed because its contribution is annihilated by T−I; no assertion that the same word could be funded from blank is used.
+
+This theorem supplies a boundary for the specified bounded-contact apparatus. It neither forbids another explicitly supplied source law nor supplies a positive uniform approximation gap.
+
+
+### TWO-CONTACT-INTERACTION-ACCOUNT [T]
+
+Work on the explicitly specified complete carrier
+
+    (n,gamma,h0,h1,h2),
+    n in Z, gamma=(A,z,r) in {1,4}² x F5, hi in F5².
+
+The coordinates n,gamma are retained by the contacts. They may have any
+separately supplied common continuation which is a map of (n,gamma)
+alone, independent of every content coordinate and extended by identity
+on all hi. The contacts commute with every such continuation. There are 312500 content
+and gamma states at fixed n. If piston coordinates are wanted, put k=Az,
+B=3A, q=z-4A-r, C=k(2+3mu), D=k(1+3lambda) for h=(mu,lambda), and set
+
+    a=3(A+C+2), c=3(A-C-2),
+    b=3(B+D+1), d=3(B-D-1).
+
+The inverse is A=a+c, B=b+d, C=a-c-2, D=b-d-1,
+z=A+B+q+r, mu=2(kC-2), lambda=2(kD-1), with k=Az on this image.
+Thus these coordinate formulas are invertible over F5, so each cell can be
+read as the six checkpoint coordinates (a,b,c,d,q,r) on this image.
+The mathematical account below uses the complete displayed carrier.
+
+Let u=(2,0), w=(1,1). For each rho in F5² define the complete
+transposition T0 by
+
+    (rho,rho+u,rho) <-> (rho,rho+w,rho+w)
+
+on (h0,h1,h2), fixing every other triple. The transpositions are disjoint,
+since their first component is rho, and their two endpoints are distinct.
+Let S01 exchange h0,h1 and put T1=S01 T0 S01. Both are involutions on
+every input, including occupied inputs and all fixed branches.
+
+For kappa>0 and eta>=0, use the real account
+
+    f(0)=0, f(±1)=1, f(±2)=kappa,
+    D(x,y)=2 sum_(j=1)^2 f(x_j-y_j),
+    E=D(h1,h0)+D(h2,h0)+eta D(h1,h2).
+
+It is nonnegative and vanishes exactly when h0=h1=h2. It is invariant
+under common translations, sign changes and exchange of the two content
+coordinates. The following statements are exact on the whole carrier:
+
+    T0 conserves E iff kappa(1+eta)=4;
+    T1 conserves E iff kappa=1+eta;
+    both conserve E iff (kappa,eta)=(2,1).
+
+Invariance of E under every permutation of the three cell labels holds
+iff eta=1. These are classifications within the stated family of accounts.
+
+**Proof.** The two changed endpoints of T0 have E equal to
+2 kappa(1+eta) and8. All other states are fixed. The changed endpoints
+of T1 are (rho+u,rho,rho) and (rho+w,rho,rho+w), with accounts4 kappa
+and4(1+eta). The two equalities give (1+eta)²=4; positivity forces
+eta=1 and kappa=2. Conversely those values satisfy both equalities.
+For permutation symmetry, equal edge weights suffice. Necessity follows
+by comparing (h0,h1,h2)=(0,(1,0),0), of account2(1+eta), with the
+exchange of cells0,1, of account4. The symmetry of the account does
+not require T0 to commute with that exchange: on (0,u,0), the two
+orders give (u,0,0) and (w,0,w), respectively.
+
+If an added store is to conserve E plus its independently specified
+account, the forward T0 branch must change that store by
+2 kappa(1+eta)-8. In particular the square account kappa4 with eta1
+requires the store to receive8. This is a necessary balance equation;
+the contact as defined retains all other coordinates. The two-contact
+result itself needs no additional store.
+
+### COMMON-CONTENT-ADDITIVE-ACCOUNT-BOUNDARY [T]
+
+For the complete T0 of TWO-CONTACT-INTERACTION-ACCOUNT, fix any n,gamma
+and any real function h:F5²->R. Allow any additional reference account
+B(n,gamma,rho). T0 conserves
+
+    h(h1)+h(h2)+B(n,gamma,h0)
+
+on every reference content and every input iff h is constant.
+
+**Proof.** Conservation on its changed branch is precisely
+
+    h(rho+(2,0))+h(rho)=2h(rho+(1,1)).
+
+Putting y=rho+(1,1) gives the averaging equation
+h(y)=(h(y+(1,-1))+h(y+(-1,-1)))/2. A maximum exists on the finite
+25-point space. Both neighbors of a maximum are also maxima. The two
+increments have determinant -2!=0 in F5 and generate the additive space;
+their nonnegative multiples already generate their inverses because
+they have order5. Iteration therefore makes h constant. Conversely a
+constant h and the retained reference account are conserved.
+
+The common-function and all-reference hypotheses are explicit. Different
+functions h1(a,b)=g(a), h2(a,b)=g(a+1), for any nonconstant real g on F5,
+do give a conserved sum on the changed branches. The positive interaction
+account in TWO-CONTACT-INTERACTION-ACCOUNT is also outside this additive
+class and supplies a conserved account for the stated contact.
+
+### RATIONAL-STAR-PRICE-CAPACITY [T]
+
+For m>=1, choose the following separate comparison class: one retained
+reference rho in F5², m signal blocks, common spectator coordinates
+n,gamma as above, and content differences v in F5^(2m). Let c1(v),c2(v)
+count coordinates of signed magnitude1 and2 and define
+
+    E_kappa(v)=2(c1(v)+kappa c2(v)), kappa>0.
+
+A transition changing the count pair can conserve this account iff
+kappa=p/q is a positive rational in lowest terms with max(p,q)<=2m.
+For that rational price the sharp minimum block count and minimum common
+account of any count-changing branch are
+
+    m_min=ceil(max(p,q)/2), E_min=2p.
+
+Both are attained by a complete reversible contact with all other
+coordinates retained.
+
+**Proof.** Conservation says Delta c1+kappa Delta c2=0. If the count
+pair changes, both changes are nonzero. Hence kappa is rational and
+(Delta c1,Delta c2)=(pt,-qt) for a nonzero integer t. Reverse the branch
+if necessary so t>0. Its output contains at least pt unit coordinates
+and its input at least qt double coordinates. Thus2m>=max(p,q)t and
+the common account is at least2pt>=2p.
+
+Conversely choose v with p ones and all other coordinates zero and w
+with q twos and all others zero. They are distinct and both cost2p.
+Let C transpose these two vectors and fix every other vector. With
+D_m rho=(rho1,rho2,...,rho1,rho2), the full map on signal contents c is
+
+    (n,gamma,rho,c) -> (n,gamma,rho,D_m rho+C(c-D_m rho)).
+
+It is a total involution, conserves E_kappa on all inputs and commutes
+with any common continuation that acts on (n,gamma) alone, independently
+of all contents, and retains every content coordinate. Padding with zeros
+attains the stated minimum m. For irrational kappa, every conserving
+transition therefore keeps both counts. Exactly two prepared blocks
+are needed for the eight reduced prices
+
+    {1/4,1/3,2/3,3/4,4/3,3/2,3,4}.
+
+These bounds use this prepared block class. For example, in the different
+space {v in F5^4:sum v=0}, the vectors (1,1,1,2) and (2,-2,0,0)
+have counts(3,1) and(0,2); at kappa3 both cost12. Thus that different
+four-coordinate class is not assigned the prepared-block minimum by
+this theorem.
+
+
+### COMPLETE-AFFINE-ENDPOINT-WORD [T]
+
+Use three complete raw cells x_i=(a,b,c,d,q,r) in F5^6, i=0,1,2.
+A diagonal letter D_g applies the same cell map g to all three. Supply
+R_i:x_(i+1)->x_(i+1)+x_i on the complete cells, with indices modulo3.
+This is the declared coupling alphabet of KERNEL-CONNECT-ALL-K. The
+needed cell involutions are
+
+    g_a(x)=(b,a,d,c,q,r),
+    g_c(x)=(2-c,1-d+r,2-a,1-b-r,1-q,-r),
+    g_d(x)=(2-a,1-b,3-c,4-d,1-q,1-r).
+
+Put v_d=(2,1,3,4,1,1), so g_d(x)=v_d-x. Products act right to left.
+For t in F5, set S_i(t)=D_d R_(i-1)^(-t) D_d R_(i-1)^t.
+It is exactly the translation adding t v_d to cell i, fixing every
+other cell. Indeed on the source/target pair (x,y), the successive
+targets are y+tx, v_d-y-tx, (1-t)v_d-y, y+tv_d. The source and all
+other cells undergo two g_d and are restored.
+
+For a fixed epsilon in {1,-1}, define
+
+    L_epsilon=S_1(epsilon)S_2(2epsilon)
+       D_a S_1(-epsilon)S_2(2epsilon)D_a
+       D_c S_2(-epsilon)D_c.
+
+This fixed word has the complete action
+
+    x0'=x0,
+    x1'=x1+epsilon(1,-1,-1,1,0,0),
+    x2'=x2+epsilon(-1,-1,1,1,0,0).
+
+It uses39 leaves when each R power is expanded positively, has order5,
+and has inverse L_(-epsilon). On the prepared chart of
+TWO-CONTACT-INTERACTION-ACCOUNT with k=Az=epsilon, it sends
+
+    (rho,rho+(2,0),rho) -> (rho,rho+(1,1),rho+(1,1))
+
+for every rho, with all endpoint controls and the complete reference
+restored. The same construction applies to any ordered reference/signal
+role by replacing cell indices.
+
+**Proof.** An affine conjugation sends a translation vector v to M_g v,
+where M_g is its linear part. Here
+
+    M_a v_d=(1,2,4,3,1,1),
+    M_c v_d=(-3,-3,-2,-2,-1,-1),
+    v_d-M_a v_d=(1,-1,-1,1,0,0),
+    2v_d+2M_a v_d-M_c v_d=(-1,-1,1,1,0,0).
+
+The five translations in the displayed word commute, giving the complete
+action. Each nonzero S_i uses five positive R leaves and two D_d leaves;
+the five blocks cost35 and the two conjugating pairs add4. The nonzero
+translation has exact order5. A chart content change has raw piston
+change (-k Delta mu,-k Delta lambda,k Delta mu,k Delta lambda), giving
+the claimed endpoint map. On the opposite k sector the increments reverse.
+
+The entire five-cycle from X_rho=(rho,rho+(2,0),rho) has contents
+
+    h0=rho, h1=rho+(2-t,t), h2=rho+(t,t), t in F5.
+
+For the account E_(kappa,eta) of TWO-CONTACT-INTERACTION-ACCOUNT its
+values at t=0,1,2,3,4 are respectively
+
+    2kappa(1+eta), 8, 2kappa(3+eta),
+    2(1+3kappa+eta), 2(kappa+3+eta).
+
+These follow by substitution into
+2{f_kappa(2-t)+3f_kappa(t)+eta f_kappa(2-2t)}. Since E2-E0=4kappa>0,
+the whole word does not conserve any account in this positive family,
+even when its first transition does. It realizes the stated endpoints;
+it is not the sparse involution T0 on all inputs.
+
+There are also two exact affine boundaries on the prepared full layer
+with gamma and rho retained. First T0 exchanges two of625 signal points
+and fixes623. A nonidentity affine map on F5^4 has either no fixed point
+or a proper affine fixed subspace of at most125 points. Hence no fixed
+affine full word with affine preparation/output maps implements that
+whole T0; affine auxiliary preparations do not change this conclusion.
+
+Second, for kappa>0, kappa!=1, eta>=0, no affine map of all signal
+contents can preserve E_(kappa,eta) and send X_rho to its specified
+Y_rho. Center at (rho,rho). The account has a unique zero, so a preserving
+affine map fixes zero and is linear. Let P1,P2 be the weighted counts of
+unit and double raw piston differences on the three edges, with weights
+1,1,eta. Doubling centered contents interchanges P1,P2. Conservation at
+v and2v gives Delta P1+kappa Delta P2=0 and
+Delta P2+kappa Delta P1=0, forcing both differences zero. But X to Y
+has Delta P1=8. This proves the boundary for that complete affine class.
+The supplied nonlinear sparse contacts below are well-defined alternatives.
+
+### ROLE-CONTACT-GRAPH [T]
+
+On the complete content carrier of TWO-CONTACT-INTERACTION-ACCOUNT,
+put u=(2,0), w=(1,1). Let A_j(rho) have cell j at rho+u and the other
+two at rho; let B_i(rho) have cell i at rho and the other two at rho+w.
+For each ordered pair i!=j supply T_ij which transposes A_j(rho) and
+B_i(rho) for all rho, and fixes every other triple and the spectator
+coordinates. These six maps are full involutions; T0=T_01 and T1=T_10.
+
+Their active domain consists of25 disjoint six-element sets
+O_rho={A0,A1,A2,B0,B1,B2} at that rho. The graph is the six-cycle
+
+    A1 --01-- B0 --02-- A2 --12-- B1 --10-- A0 --20-- B2 --21-- A1.
+
+All other15475 content triples are fixed by every contact. The generated
+group is one diagonal S6 acting identically on all O_rho, and any five
+of the six generators already generate it. A selected subfamily gives
+the product of symmetric groups on its graph components, again repeated
+diagonally over rho. For s selected distinct contacts, the vector space
+of invariant real content functions at fixed n,gamma has dimension
+
+    15625-25 min(s,5), 0<=s<=6.
+
+**Proof.** The repeated value and the unique exceptional position recover
+rho and j from an A state. For a B state the minority value and its
+position recover rho and i. Equality between any A and B would force
+u=-w, which is false. Thus the25 sets are disjoint. Each contact has
+exactly its displayed edge in each set; the complement count is
+25^3-25*6=15475. Edge transpositions of a connected graph generate its
+whole symmetric group: conjugating along a path produces transpositions
+between its first vertex and every other vertex, and these generate all
+permutations. The same word gives the same permutation in every rho
+copy, and its restriction to one copy is faithful, proving the diagonal
+rather than independent-product claim. A proper subset of this cycle
+is a forest with6-s components; the full cycle has one. A real function
+is invariant iff constant on each orbit, giving the displayed dimension.
+
+The two contacts T_01,T_10 have disjoint supports and generate C2 x C2;
+they do not by themselves make a longer transport orbit. In contrast
+T_02 T_01 sends A1 to B0 to A2 and is a three-cycle on those states.
+Both of these latter contacts preserve the square-star account (4,0).
+For repeated routing set
+
+    R12=T_01 T_02 T_01, R02=T_10 T_12 T_10, F_A=R12 R02,
+    Q12=T_10 T_20 T_10, Q02=T_01 T_21 T_01, F_B=Q12 Q02.
+
+Conjugation of transpositions shows that R12 exchanges A1,A2 and R02
+exchanges A0,A2, while Q12 exchanges B1,B2 and Q02 exchanges B0,B2.
+Thus F_A cycles A0->A1->A2->A0, F_B cycles B0->B1->B2->B0, each fixes
+all other states, and each is a complete six-contact word of order3.
+Both preserve the equal-triangle account (2,1). These are literal
+routing laws for the prepared states, with all spectator data retained.
+
+Each active state has equal-triangle account8. The state (0,u,u) also
+has account8 but belongs to none of the O_rho and is fixed by every
+contact: its repeated value u has deviation -u, and its minority to
+majority difference u differs from w. Therefore equal account does not
+imply common reachability even in the complete six-contact family.
+
+### ROLE-CONTACT-PRICE-CLASSIFICATION [T]
+
+Keep exactly the complete contacts of ROLE-CONTACT-GRAPH. For each cell
+edge e in {01,02,12}, independently choose positive real alpha_e,beta_e,
+put f_e(0)=0, f_e(±1)=alpha_e, f_e(±2)=beta_e, and define
+
+    E=2 sum_(e={i,j}) sum_(l=1)^2 f_e(h_(i,l)-h_(j,l)).
+
+This declares coordinate additivity and equal treatment of the two
+content coordinates on each edge. With a_i=sum_(e incident i)alpha_e
+and y_i=(sum_(e incident i)beta_e)/2, the complete classification is
+
+    T_ij conserves E iff a_i=y_j.
+
+For s distinct roles these equations have rank min(s,5) and their
+strictly positive solution family has dimension6-min(s,5). Calibrating
+E(0,e1,e1)=4, where e1=(1,0), leaves dimension5-min(s,5). Consequently
+any five distinct roles select exactly alpha_e=1,beta_e=2, while fewer
+leave a positive family. In the subfamily beta_e=kappa alpha_e with
+one common positive kappa, any three distinct roles select kappa=2 and
+equal alpha_e; three is sharp. These uniqueness statements are within
+the specified families and calibration.
+
+**Proof.** The endpoint prices are E(A_j)=4y_j and E(B_i)=4a_i; other
+branches are fixed. The coordinate change is invertible: for distinct
+i,j,l,
+
+    alpha_ij=(a_i+a_j-a_l)/2, beta_ij=y_i+y_j-y_l.
+
+Thus the contact equations identify endpoint prices precisely along
+the six-cycle. Their rank is the number of vertices minus components,
+namely min(s,5). The equal-price solution alpha_e=1,beta_e=2 is strictly
+positive. Independently perturbing the constants on its graph components
+keeps all recovered prices positive for sufficiently small perturbations,
+so positivity supplies no further equality. Calibration fixes a0=2 and
+removes one free component constant. Any five edges connect the graph,
+forcing all a_i,y_i=t; calibration gives t=2 and the stated prices.
+
+For a concrete calibrated four-contact family admit01,02,10,12 and set,
+for -2<t<2,
+
+    alpha_01=1-t/2, alpha_02=alpha_12=1+t/2,
+    beta_01=beta_02=beta_12=2.
+
+Then a0=a1=2, a2=2+t and all y_i=2. All four equations hold; either
+remaining contact forces t=0. This family is not a common rescaling.
+
+Under beta_e=kappa alpha_e, the equations become kappa a_j=2a_i.
+An opposite pair forces kappa²=4, hence kappa=2. Any third distinct
+role connects all three indices and makes all a_i equal. Without an
+opposite pair, three roles orient the three edges of a triangle.
+Multiplying ratios around it yields (kappa/2)^r=1 for an odd
+r in {-3,-1,1,3}, again forcing kappa=2 and equal a_i. Invertibility
+of the displayed coordinate change then makes all alpha_e equal.
+Two opposite roles leave one a_i free near the positive solution;
+two nonopposite roles form a tree, allowing kappa near2 with ratios
+propagated along it and scale fixed by a0=2. Positivity persists, proving
+sharpness in both possible two-role cases.
+
+For comparison, allow instead any even whole-content pair function g
+on F5² with g(0)=0 and E_g=sum_(i<j)g(h_i-h_j). Every nonempty role
+family conserves it iff g(u)=g(w), because active endpoint prices are
+2g(u),2g(w). The24 nonzero contents form12 sign pairs and this one
+independent equality leaves11 parameters. The positive example
+
+    E_disc=2 * number of unequal cell pairs
+
+satisfies the same calibration, all cell permutations and common content
+translations and is conserved by all six roles. It gives4 rather than8
+on every active state. It is not coordinate-additive, since its pair
+price g(1,1)=2 differs from g(1,0)+g(0,1)=4. This supplies an explicit
+alternative outside the stated price family while leaving its exact
+classification intact.
+
+
+### SOURCE-WORK-SHARP-SIX-DIGIT-REPRESENTATION [T]
+
+Let O=Z[j], 1+j+j²+j³+j⁴=0, and lambda=1−j. Identify O with Z⁴ by iota(alpha)=Jcyc coeff(alpha), using the ordered basis1,j,j²,j³ and
+
+    Jcyc=[[0,1,0,0],[0,0,1,−1],[1,−1,0,−1],[0,1,−2,1]],
+    A=[[1,0,1,0],[0,1,0,1],[−2,1,−1,1],[1,−3,1,−2]],
+    L=(I−A)(I−A²),
+    H(a,b,c,d)=2a²−2ab+3b²+c²+d²+2ac−ad−bc+3bd,
+    S(a,b,c,d)=(−c,−d,−a,−b).
+
+For integers s>=0 put I_s=iota(lambda^s O). For any N>=2 the complete restricted carrier is
+
+    Sigma_N={ (y,r0,…,r_(N−1),q0,…,q_(N−2),e,p):
+              y in Z⁴, r_i,q_j in N0, e in {0,1}, p in F5,
+              H(y)+sum_i r_i+sum_j q_j+2e=15 }.
+
+In the full field/work/record chain these coordinates describe its invariant subspace with source and intermediate matter ZM, receiver R for e=0 or AM for e=1, source raw field Py, every other raw field zero, and all spectators/static components zero. All those fixed coordinates remain part of the underlying state. Receiver baseline matter account18 and pointer account1 make the total account34. The following formulas give every nontrivial primitive on this whole subspace, so arbitrary occupied resources and pointer values are included.
+
+The source contact K sends (y,r0) to (Sy,r0−Delta(y)) when r0>=Delta(y), where Delta(y)=H(Sy)−H(y), and otherwise fixes them. All other coordinates are retained. The receiver gate G acts on (e,r_(N−1),p) by
+
+    (0,r,p) -> (1,r−2,p+1)  if r>=2,
+    (1,r,p) -> (0,r+2,p),
+    (0,r,p) -> (0,r,p)      if r<2.
+
+Let Ares simultaneously exchange r_j with q_j for0<=j<=N−2, and let Bres simultaneously exchange q_j with r_(j+1) for the same indices. Each layer uses disjoint pairs. F replaces y by Ay. The full forward step is T=F Bres Ares G K, rightmost map first.
+
+For each s, Pi_s replaces only y with its class modulo I_s and retains every other original coordinate. Its target is the actual image Pi_s(Sigma_N), not an unconstrained Cartesian product of a quotient and resources.
+
+**Theorem.** On every Sigma_N, each primitive and its true inverse preserves the carrier. Pi_6 is injective and conjugates every primitive, its inverse, and every positive or negative iterate of T to exact maps on Pi_6(Sigma_N). Thus six ramified digits retain the entire continuing state and all its future funded decisions. Six is the minimum within the specified Pi_s family on this whole carrier, even if the reading also retains exact H(y): one common input at every s<=5 has two different source-contact outputs and two different full-step outputs. Every Sigma_N is finite and T is a permutation of it.
+
+**Proof.** The matrix of2H has leading principal minors4,20,20,5; hence H is positive definite and takes positive integer values on nonzero integer vectors. Direct identities from the displayed matrices are
+
+    det Jcyc=−1, A iota(alpha)=iota(j alpha), A⁵=I,
+    AᵀBf A=Bf, LᵀBf L=5Bf,
+    L iota(alpha)=iota(lambda²(1+j)alpha),
+
+where Bf is the matrix of2H. The relation (1+j)⁻¹=−j−j³ shows that1+j is a unit. Consequently I_(2r)=L^r Z⁴ and H(L^r z)=5^r H(z).
+
+If H(y),H(y')<=E and y−y' is a nonzero vector of I_(2r), write y−y'=L^r z with nonzero integer z. Integer positivity and the quadratic identity give
+
+    5^r<=H(y−y')=2H(y)+2H(y')−H(y+y')<=4E.
+
+Thus5^r>4E implies injectivity of reduction modulo I_(2r) on the energy ball H<=E. On Sigma_N, H<=15 and5³=125>60, proving injectivity of Pi_6. The inverse on its image is constructive: positivity bounds the four integer coordinates, so the unique representative is obtained by finite exact congruence testing in H<=15. No unproved search cutoff is used.
+
+For the source map S²=I and Delta(Sy)=−Delta(y). An accepted K edge has reverse bank r0−Delta(y)>=−Delta(y), so its reverse is accepted and restores y,r0. A refused state is fixed. Therefore K is an involution preserving H(y)+r0 and nonnegativity. The inverse receiver gate is
+
+    (1,r,p) -> (0,r+2,p−1),
+    (0,r,p) -> (1,r−2,p)  if r>=2,
+    (0,r,p) -> (0,r,p)    if r<2.
+
+The two formulas compose to identity and preserve2e+r. Each resource layer is an involution preserving the resource sum and nonnegativity. F has inverse A⁴ and preserves H. Thus every primitive and true inverse stays in Sigma_N, and T⁻¹=K G⁻¹ Ares Bres F⁻¹. Positive definiteness, the finite resource budget and finite pointer make Sigma_N finite.
+
+For each primitive V define Vbar=Pi_6 V Pi_6⁻¹ on the exact image. Injectivity and invariance make this a total bijection with inverse Pi_6 V⁻¹ Pi_6⁻¹. Composition proves Tbar^k Pi_6(x)=Pi_6(T^k x) for every integer k. This conclusion includes every occupied continuation admitted by Sigma_N; it is stronger than agreement on selected initial source phases.
+
+For sharpness take u=(−3,0,1,0) and v=(2,0,1,0). Both satisfy H=13. Let r0=2, e=0, p=0 and every other resource be zero, giving legal complete states at every N>=2. Since iota⁻¹(e0)=1−j⁴=−j⁴lambda and u−v=−5e0,
+
+    iota⁻¹(u−v)=5j⁴lambda.
+
+The cyclotomic identity lambda⁴=5(1+j²)², with1+j² a unit, shows that this difference has lambda valuation exactly5. Hence the two complete readings agree for all s<=5, including their identical energy13. But the accepted source contacts give
+
+    u -> (−1,0,3,0), H=5,  r0'=10,
+    v -> (−1,0,−2,0), H=10, r0'=5.
+
+Both guards accept because their costs are−8 and−3. The changed integer resource is retained by Pi_s, so no function of its common input can produce both quotient outputs. The discrepancy also survives the full step: initially the receiver has r_(N−1)=0 and e=0, so G fixes it; Ares then Bres moves the respective10 or5 to r1, and F leaves all resources fixed, including when N=2. This rules out every s<=5 for both K and T. Together with the complete conjugacy at6, it proves the stated sharp minimum.
+
+The lower witnesses lie outside Lambda=LZ⁴, whereas the five named source-phase preparations stay in Lambda. The minimum is therefore asserted for the entire explicitly defined Sigma_N and Pi_s family, not for those five trajectories alone, not for a Boolean guard, and not for every possible encoding. All other machine coordinates are retained exactly.
+
+
+### SIGNED-B-FUNDED-MINIMUM [T]
+
+For y=(a,b,c,d) in Z⁴ define
+
+    H(y)=2a²−2ab+3b²+c²+d²+2ac−ad−bc+3bd,
+    Lambda={y:a+2b=c+2d=0 modulo5},
+    S(a,b,c,d)=(−c,−d,−a,−b).
+
+The symmetric matrix Bf satisfying H(y)=yᵀBf y/2 is
+
+    Bf=[[4,−2,2,−1],[−2,6,−1,3],[2,−1,2,0],[−1,3,0,2]].
+
+Let C=Lambda×F5², beta(y,q,r)=(Sy,−q,−r), and pi(y,q,r)=(b,a,d,c,q,r) modulo5. Define the finite-checkpoint permutation b0(a,b,c,d,q,r)=(−c,−d,−a,−b,−q,−r). The complete apparatus state is (Cs,Cr,B,c0) in C×C×N0×Z/2 with account E=H(ys)+H(yr)+B. K exchanges both complete cells. F applies beta to the receiver and sets B'=B−Delta(yr) if B>=Delta(yr), where Delta(y)=H(Sy)−H(y); otherwise F fixes the complete state. Source and phase are spectators of F. Ustar applies K at phase0 or F at phase1, then toggles phase.
+
+**Theorem.** On the entire coset (2,−1,0,0)+5Z⁴ the minimum of H is exactly15. From y1=(0,0,−2,1), with H(y1)=5, the literal signed swap reaches that minimum and therefore achieves the sharp required increase10 to residue (2,4,0,0). S preserves Lambda, beta is an involution, and pi beta=b0 pi. The specified Ustar is a total bijection conserving E on all occupied and refused states; every fixed-E shell is finite. For source cells (y1,1,1) and (y2,1,1), where y2=(2,−1,−4,2), use the same zero receiver, bank30 and phase0. After two steps the source is zero, the current receiver readings H are15 and35, and banks are20 and0, respectively, while the total account is35 in both cases. The common bank threshold for both intended signed-swap outputs is exactly30.
+
+**Proof.** Bf has leading principal minors4,20,20,5, so H is positive definite and integer-valued. Set yb=(2,−1,0,0). Direct multiplication gives H(yb)=15 and Bf yb=5(2,−2,1,−1), whence for every v in Z⁴,
+
+    H(yb+5v)=15+25(H(v)+(2,−2,1,−1)·v).
+
+The bracket is integral. A nonnegative number congruent to15 modulo25 is at least15, and yb attains it. The whole coset lies in Lambda. S²=I, and S exchanges the two defining congruences with a minus sign, so S maps Lambda onto itself. Substitution proves pi beta=b0 pi and
+
+    Delta(a,b,c,d)=(c−d)²+d²−(a−b)²−b².
+
+K²=I. On an accepted F edge, the new cost is −Delta and the new bank B−Delta is at least −Delta because B>=0; the reverse edge is accepted and restores the exact old cell and bank. A refused state is fixed. Thus F²=I, and both maps preserve E. The inverse of Ustar toggles phase first and applies the involution indexed by that preceding phase. Positive definiteness bounds both integer cells at fixed E; the bank, fibers and phase then have finitely many possibilities, proving finite shells and periodic full-state dynamics.
+
+Both y1,y2 lie in Lambda and satisfy H=5. K literally exchanges each with the common zero receiver, retaining arbitrary occupied receiver data in the source slot on general inputs. The signed outputs are Sy1=(2,−1,0,0) and Sy2=(4,−2,−2,1), with H values15 and35. Their costs10 and30 prove the output banks and the sharp common threshold30. The reader uses current receiver coordinates alone. Equal total account35 is redistributed between field and bank; this does not assert unequal total received energy. Projection to b0 applies on the accepted F branch; refusal is explicitly part of the declared reversible law.
+
+
+### PRIME-FIVE-FOURIER-SUPPORT-SAMPLING [T]
+
+Let z=exp(2πi/5), f:Z/5→C and fhat(k)=sum_x f(x)z^(−xk).
+Every nonempty square minor of [z^(xk)] and [z^(−xk)] is nonzero.
+Consequently nonzero f satisfies
+
+    |supp f|+|supp fhat|>=6,
+
+with equality at every split a+(6−a), 1<=a<=5. For a specified frequency
+set K of size b, the values at any b distinct positions uniquely determine
+every f supported in K in frequency.
+
+**Proof.** Import Chebotarev's prime Fourier minor theorem as stated and
+proved in Lemma1.3 of [Terence Tao, *An uncertainty principle for cyclic groups
+of prime order*](https://arxiv.org/pdf/math/0308286), Math. Res. Lett.
+12(2005),121–127. Apply it with p=5; conjugation gives the negative-sign
+matrix. If S=supp f and T=supp fhat had |S|+|T|<=5, choose |S| positions
+outside T. Their square Fourier block on S is invertible and annihilates
+f|S, a contradiction. For sharpness take f_a to be the coefficient vector
+of the nonzero polynomial
+
+    P_a(t)=product_(k=1)^(a−1)(t−z^(−k)).
+
+Its two support sizes are at most a and6−a, respectively, so the bound
+forces equality. Finally Fourier inversion restricts on positions X and
+frequencies K to the invertible block [z^(xk)]/5.
+
+This is an algebraic statement on the specified complex five-point
+carrier. Sampling assumes K is known; no position, momentum, physical
+action constant or preparation law is asserted.
+
+
+### FIVE-PHASE-THREE-REFERENCE-RETAINED-RECORD [T]
+
+On the following explicitly supplied contact carrier, two simultaneously
+prepared messages from five marked phases have a common182-leaf prefix
+using seven native cells and one bit. The prefix restores both original
+sources, three shared reference cells and the bit. Its two collector cells
+feed a specified funded wave/tape apparatus, whose final record recovers
+both phases. A common classical account B=5 accepts both contacts. Three
+binary reference results are necessary and sufficient within the declared
+bit-factor class.
+
+#### Native carrier, binary contact and complete prefix
+
+A native cell is(a,b,c,d,q,r) in F5^6, with piston matrix
+X=[[a,b],[c,d]]. Mark the five source pistons
+
+    p0=(1,0,0,0), p1=(0,1,0,0), p2=(0,0,1,0),
+    p3=(0,0,0,1), p4=(4,4,4,4),
+
+representing1,j,j²,j³,j⁴ in the marked coefficient basis. Each source has
+q=0,r=1, so all have the same quotient(sum of six coordinates,q,r)=(2,0,1).
+For a reference piston Y put
+
+    h(X,Y)=(det(X+Y)−det X−det Y)/2,  δY(X)=1−h(X,Y)^4.
+
+Thus δ is a bit. For Y=(u,v,w,z), direct polarization gives
+
+    (h(p0,Y),…,h(p4,Y))=(z,−w,−v,u,v+w−u−z)/2.
+
+Choose the common determinant-one references
+
+    YA=(0,2,2,0), YB=(4,2,2,0), YC=(1,1,0,1).
+
+Their bit triples and weighted code M=δA+2δB+4δC in F5 are
+
+| Phase index k | δAδBδC | M |
+|---:|---:|---:|
+|0|110|3|
+|1|001|4|
+|2|000|0|
+|3|100|1|
+|4|010|2|
+
+Hence k=M+2 modulo5. In the bit-factor class the receiver depends on m
+binary reference outcomes only. Two outcomes allow at most4 distinct
+messages, while the displayed three distinguish all5. This also proves
+the worst-case binary-query lower bound3. It does not assert a physical
+cell lower bound or encode all eight arbitrary triples injectively in F5.
+
+The following declared maps implement each bit without setting an
+endpoint from a supplied answer. Local involutions used in the contact are
+
+    b(a,b,c,d,q,r)=(−c,−d,−a,−b,−q,−r),
+    d(a,b,c,d,q,r)=(2−a,1−b,3−c,4−d,1−q,1−r),
+    e(a,b,c,d,q,r)=(2−a,1−b,3−c,4−d,2−q,1−r).
+
+With B=b_x b_y, h changes to−h. A shared bit is η in{0,1}. The involution
+W_b fixes h=0; for h≠0, put σ(h)=1 for h in{3,4}, otherwise0. If
+η=σ(h), W_b fixes the state; otherwise it applies B and sets η=σ(h).
+Since σ(−h)=1−σ(h), this is an involution. Composition acts right to left.
+Direct branch substitution gives
+
+    E=W_b B W_b=B when h=0,
+    E=bit flip with all native coordinates fixed when h≠0.
+
+The map τ_y=e_y d_y increments only q_y. Thus K_y=E τ_y E τ_y^−1
+increments q_y by−2δ=3δ and restores every other coordinate. Let Ucal_y
+replace r_y by P_(q_y)(r_y), where the following permutations fix all
+unlisted field elements:
+
+    P0=(1 2), P1=I, P2=(0 2), P3=P4=(0 1).
+
+The complete A_y=Ucal_y K_y Ucal_y has endpoint
+
+    q_y'=q_y+3δ,  r_y'=P_(q_y+3δ) P_(q_y)(r_y).
+
+It fixes the source, both pistons and η on every occupied fibre. Its
+inverse replaces+3δ by−3δ. Its literal chronological involution list is
+
+    Ucal_y,e_y,d_y,W_b,b_x,b_y,W_b,
+    d_y,e_y,W_b,b_y,b_x,W_b,Ucal_y.
+
+The inverse is the reversed list. In particular a clean reference(Y,0,0)
+becomes(Y,3δ,δ).
+
+Define whole-cell CSUM(y,C)=(y,C+y). The chronological block
+A_y; CSUM_(y→C)^w; A_y^−1 adds
+
+    w(Y,q+3δ,P_(q+3δ)P_q(r))
+
+to C and restores the full source, reference and bit. CSUM fixes the
+control, so the subsequent inverse is applied to precisely the contact
+output; this proves the claim for occupied as well as clean fibres.
+
+Initialize each collector to Z=(4,0,4,2,0,0), and each reference fibre to
+(0,0). Applying the three blocks with weights1,2,4 gives
+
+    YA+2YB+4YC=(2,0,1,4),
+    C(M)=(1,0,0,1,3M,M).
+
+There are two original source cells, these three references, two collectors
+and one shared bit: F5^42×{0,1}. Run the three blocks on source A and its
+collector, then on source B and its collector. Each source costs
+3(14+14)+1+2+4=91 leaves, hence182 in all:96 local letters,48 W_b,
+24 Ucal and14 CSUM. The collectors themselves are the apparatus heads.
+The source cells, references and bit are restored after every block and
+are spectators thereafter. The prefix fixes the classical coordinates.
+
+#### Specified native output and funded wave/tape model
+
+The one native step selects g_(sum cell), with(g0,g1,g2,g3,g4)=(a,b,c,d,e),
+where b,d,e are above and
+
+    a(a,b,c,d,q,r)=(b,a,d,c,q,r),
+    c(a,b,c,d,q,r)=(−c+2,−d+1+r,−a+2,−b+1−r,1−q,−r).
+
+For C(M) its selector is2+4M. Let ell on(0,1,2,3,4) be(0,1,2,−2,−1),
+and lift the actual output fibre to
+z=(ell(q)/2,(ell(r)+1)/2,0,0). Substitution gives
+
+|M|g|Output(q,r)|z first two entries|Cold energy e(z)|
+|---:|---:|---|---|---:|
+|0|2|(1,0)|(1/2,1/2)|3/20|
+|1|1|(2,4)|(1,0)|2/5|
+|2|0|(1,2)|(1/2,3/2)|17/20|
+|3|4|(3,3)|(−1,−1/2)|2/5|
+|4|3|(4,2)|(−1/2,3/2)|23/20|
+
+These are five distinct vectors. Both head outputs are taken at this
+actual first native step; retain the second output in a buffer until its
+contact. No source piston or precomputed phase label supplies either lift.
+
+Here are full definitions of the classical map used by the construction.
+Set
+
+    Y=((0,0,0),(1,1,0),(1,0,1),(0,1,1),(2,0,0)),
+    Bdisp={0} union {d in Z³: ||d||² in{2,4,8,10,16}},
+    D={y+b+b': y in Y, b,b' in Bdisp}.
+
+The symmetric Dirichlet matrix H on Q^D has diagonal10/9 and entries
+w(d)/324 for differences d of those five nonzero squared lengths, with
+weights6,1,15,1,1 respectively; all other entries vanish. Let P insert
+Q⁴ into the first four sites of Y. Put J0=I−PPᵀ and K=I−PPᵀ/2.
+The source Sz places z_i−s/5 at Y_i for i<4 and−s/5 at Y_4, with
+s=sum_i z_i, and zero elsewhere. Thus SᵀS=I−11ᵀ/5.
+
+The state is(u,v,A0,A1,B0t,B1), two waves on D and four tapes in Q⁴.
+One free step F computes
+
+    w=K(Hv−J0u+4PA0),  bout=A0−Pᵀ(w−u)/2,
+    (u',v')=(v,w),
+    A0'=A1, A1'=B1, B0t'=bout, B1'=B0t.
+
+The energy is
+
+    E=1/2(||u||²+||v||²−uᵀHv)
+      +2(||A0||²+||A1||²+||B0t||²+||B1||²).
+
+There are12,6,12,24,6 displacement vectors in the five shells. Their
+weighted row sum is8/9, so the absolute row sums of H are at most2.
+Symmetry gives ||H||<=2, proving E>=0. Rearranging F gives
+
+    w+u−Hv=2P(A0+bout),  Pᵀ(w−u)=2(A0−bout).
+
+Consequently ΔE_wave=(w−u)ᵀ(w+u−Hv)/2
+=2(||A0||²−||bout||²), exactly cancelled by the tape change. Thus F
+preserves E.
+
+A cold source state is V(z)=(0,Sz,0,0,0,0), of energy
+e(z)=||Sz||²/2, giving the table. For each contact, form the candidate
+state by adding V(z) to the current wave/tape tuple, with energy change
+Δ. The funded guard accepts when its candidate bank b−Δ lies in[0,B].
+On acceptance set b←b−Δ, W←W+Δ and that contact's sign from+ to−;
+a refusal leaves the state unchanged. The preparation has zero waves and
+tapes, b=B=5, W=0, both signs+, and no stored classical source.
+
+After the prefix and simultaneous native output/capture step, the fixed
+schedule is contact A,F,F,contact B,F,F. The first contact costs
+e_A<=23/20 and accepts. After two free steps its energy is still e_A.
+Since the square root of a nonnegative quadratic form is a seminorm,
+
+    0<=E_candidate<= (sqrt(e_A)+sqrt(e_B))² <=23/5<5.
+
+The account identities E=W and b+W=5 therefore give the second candidate
+bank5−E_candidate in[2/5,5]. The second contact also accepts, including
+when its energy increment is negative. This proves acceptance for all25
+ordered pairs, without a finite trajectory enumeration.
+
+#### Inversion from the retained record
+
+The final amplitude tuple is F⁴V(z_A)+F²V(z_B). Define R0 z as bout of
+the first F applied to V(z), and D2 z as bout of its third F. These are
+explicit rational linear maps determined by the equations above. The
+literal tape permutation gives
+
+    b0=A0_final=R0 z_A,
+    b2=B1_final=D2 z_A+R0 z_B.
+
+The first two outgoing tape cuts occupy final A0,A1; neither is changed by
+the second injection. Directly from the five coordinates Y and H,
+
+    PᵀHP=(59/54)I+11ᵀ/54,
+    PᵀH e_(Y4)=(1/324,1/54,1/54,0)ᵀ,
+    PᵀHS=(59/54)I+γ1ᵀ,
+    γ=−(349,354,354,348)ᵀ/1620.
+
+The first cold step gives R0=−PᵀHS/4. The determinant formula for a
+rank-one update yields
+
+    det R0=(1/4)^4(59/54)^3(73/324)>0,
+
+since59/54+1ᵀγ=73/324. Hence the record-only reader returns
+
+    z_A=R0^−1 b0,  z_B=R0^−1(b2−D2 z_A).
+
+The displayed five-vector table determines each M, then k=M+2 modulo5.
+It follows that the25 ordered phase pairs have25 distinct retained record
+pairs. The reader uses only(b0,b2) and the acceptance signs, omitting the
+buffer, heads, sources, references and work bit.
+
+All preparation choices except the two source pistons are common. The
+result establishes the specified finite construction and restricted binary
+minimum. The182-leaf prefix is externally addressed; its preparation,
+energy and autonomous implementation are not part of the classical B=5
+account. The messages are both present initially. No fresh later arrival,
+indefinite archive reuse or arbitrary-source decoding is asserted. Indeed
+a zero piston has bits111 and M=2, aliasing phase j⁴ outside the promised
+family.
+
+
+### COMMON-HISTORY-FUNDED-AREA-RECEIVER [T]
+
+For every fixed integer L>=1, the following declared L1 apparatus has one
+autonomous history linking prepared native source contents, funded integer
+loops, their actual orientation records, transported Weyl operators and a
+fixed occupied native receiver. Its core map is a bijection on the complete
+carrier, conserves the specified account on every branch and delivers the
+L prepared binary messages on its initial forward segment exactly when its
+initial bank is at least 52L. The source, reader, contacts, resources and
+account in this assertion are the explicit ones below.
+
+#### Native cells, common time and fixed ports
+
+All native and phase coordinates are in F5; all geometric coordinates and
+bank values are integers. For gamma=(A,z,r) in {1,4}² x F5, h=(mu,lambda)
+in F5² and k=Az, define the checkpoint chi_gamma(h)=(x1,x2,x3,x4,q_N,r) by
+
+    B=3A, q_N=z−4A−r, C=k(2+3mu), D=k(1+3lambda),
+    x1=3(A+C+2), x3=3(A−C−2),
+    x2=3(B+D+1), x4=3(B−D−1).
+
+Its inverse is
+
+    A=x1+x3, B=x2+x4, C=x1−x3−2, D=x2−x4−1,
+    z=A+B+q_N+r, mu=1+2AzC, lambda=3−BzD.
+
+Substitution, using A=2B and (Az)²=1, proves both inverse identities.
+The fixed source port(x1,x3,q_N,r) recovers z=4A+q_N+r and mu; the
+fixed receiver port(x2,x4,q_N,r) recovers z=3B+q_N+r and lambda.
+The receiver reading is PRESENT(lambda), including lambda=0, throughout
+this prepared image.
+
+For completeness, the original native generators on this checkpoint are
+
+    a(x)=(x2,x1,x4,x3,q_N,r),
+    b(x)=(−x3,−x4,−x1,−x2,−q_N,−r),
+    c(x)=(−x3+2,−x4+1+r,−x1+2,−x2+1−r,1−q_N,−r),
+    d(x)=(2−x1,1−x2,3−x3,4−x4,1−q_N,1−r),
+    e(x)=(2−x1,1−x2,3−x3,4−x4,2−q_N,1−r).
+
+At counter n select generator 0,...,4=(a,b,c,d,e) by
+z+2theta_n modulo5, where theta_n is the parity of the binary digit sum
+of n. The raw preparation(new,old,−new,−old,0,0) has the selected prefix
+a,c,e and reaches(−old,−new,1+old,3+new,1,1) at n=3. This is
+chi_(1,1,1)(old,new), as direct substitution shows.
+
+On the prepared tail, selected b sends gamma to(−A,−z,−r), while
+selected d or e sends it to(−A,z,1−r). Every h remains fixed. Indeed b
+fixes C,D and k while reversing A,z; selected d/e reverse C,D,k while
+fixing z. Their displayed formulas give the claimed r and q_N. For
+z in {1,4}, selection admits only these cases. Hence the counter fixes a
+known common sequence gamma_n from gamma_3=(1,1,1), independently of
+all contents. Use only its synchronized slices(n,gamma_n), n>=3.
+
+Retain L+1 native cells h0,...,hL and a reference h_ref, all at this common
+time and gamma. The core retains h_ref. Cell0 contains the working source
+mu0 and fixed receiver lambda0. The intended initial contents are
+
+    h0=(s0,m), hj=(o_j,e_j) for 1<=j<=L, e_j in {1,4},
+
+with arbitrary s0,m,o_j,h_ref. All have the preceding literal native
+preparation with the corresponding old,new pair.
+
+#### Complete data, gates and the account
+
+Retain bundles w_i=(q_i,p_i,u_i,v_i;alpha_i,beta_i,tau_i) in Z⁴ x F5³,
+0<=i<=L, and scratch coordinates zeta_j in F5,1<=j<=L. The integer q_i
+is distinct from native q_N. Bundle0 is working; every other bundle is
+a donor/archive slot. On the intended initial class, w0 is arbitrary,
+each donor is(0,0,1,−1;0,0,0), and all zeta_j=0. The full law below
+also covers arbitrary occupied donors and scratch.
+
+Put epsilon(1)=1, epsilon(4)=−1 and epsilon(0)=epsilon(2)=epsilon(3)=0.
+For h in {−1,0,1}, define working gates, retaining all other coordinates,
+
+    Q_h:(q,p,u,v;alpha,beta,tau)
+         ->(q+h,p,u,v;alpha,beta+h,tau−h alpha),
+    P_h:(q,p,u,v;alpha,beta,tau)
+         ->(q,p+h,u+hq,v+hq;alpha+h,beta,tau).
+
+The phase operations use residues modulo5 and the input alpha. Integer
+coordinates retain their ordinary integer values. Each transaction j
+has the following 24 gates, in this fixed order:
+
+1. Exchange mu0 and lambda_j; reconstruct all changed native checkpoints
+   with chi_gamma and retain every other content.
+2. Exchange the entire bundles w0,w_j, including their phase labels.
+3. Repeat five times Q_1,P_eta,Q_−1,P_−eta, where eta=epsilon(mu0).
+4. Add report(u0,v0)=sgn(u0²−v0²) modulo5 to zeta_j.
+5. Exchange zeta_j and the actual receiver content lambda0.
+
+This gives a fixed gate list g0,...,g_(M−1), M=24L. Each gate is a full
+bijection: exchanges are involutions; Q_h^-1=Q_−h and P_h^-1=P_−h;
+the controlled gate leaves mu0 unchanged; report addition is inverted by
+subtracting the same report because it leaves u0,v0 unchanged. All
+occupied data are retained. The report gate reads the actual integer
+record produced by the geometric gates.
+
+Let ell(0,1,2,3,4)=(0,1,2,−2,−1). For the complete retained data s put
+
+    H(s)=sum_(i=0)^L(q_i²+p_i²+u_i²+v_i²)
+          +2 sum_(i in {0,...,L,ref})(ell(mu_i)²+ell(lambda_i)²)
+          +2 sum_(j=1)^L ell(zeta_j)².
+
+For fixed integer capacity Bcap>=0, the bank b lies in[0,Bcap] and the
+total account is H(s)+b. In particular each ready donor initially costs 2,
+old working data retain their price after exchange, and all native and
+scratch archives are included. The finite phase labels, program position,
+direction and common native controller/counter have explicitly zero
+varying price in this declared account.
+
+Retain program position c in {0,...,M} and direction d in {+1,−1}; write
+y=(s,b,c,d). Define an edge map Epair as follows. For d=+1,c<M propose
+
+    s'=g_c(s), c'=c+1, d'=−1, b'=b+H(s)−H(s').
+
+For d=−1,c>0 propose
+
+    s'=g_(c−1)^−1(s), c'=c−1, d'=+1, b'=b+H(s)−H(s').
+
+Accept iff 0<=b'<=Bcap. Otherwise Epair fixes the entire state. It also
+fixes the outward endpoints(0,−1),(M,+1). Let J flip d and define
+the core tick F=J Epair. Thus an accepted tick traverses an edge and keeps
+direction; refusal or an outward endpoint flips only direction.
+
+An accepted edge's reverse proposal applies its actual inverse gate and
+returns bank b'+H(s')−H(s)=b, which is admissible. Its endpoints are
+therefore paired in both directions. Refused and outward points are
+fixed by Epair. This proves Epair²=J²=I on the whole carrier, so
+
+    F^−1=Epair J,       H(Fy)+bank(Fy)=H(s)+b.
+
+Here H(Fy) means H of its data component. Both maps preserve the bank
+interval. For each fixed total E, the core shell H(s)+b=E is finite:
+every integer coordinate has magnitude at most sqrt(E), and all other
+core coordinate sets are finite. F permutes this shell.
+
+#### One complete advancing history and its operator reading
+
+The full tick first performs the core operation, then one actual native
+step on every cell, including the reference:
+
+    Ffull(n,gamma_n,y)=(n+1,gamma_(n+1),F(y)), n>=3.
+
+Native steps change only the known background; core gates change only
+contents and the additional retained data. Hence they commute on these
+slices, and both source and receiver are their actual native ports.
+Ffull is injective, with inverse on its image n>=4 obtained by taking
+the previous known slice and F^−1. Its forward carrier starts at n=3,
+so it is not asserted surjective there. The full fixed-account carrier
+is infinite because its counter advances. A core refusal still includes
+the prescribed native step.
+
+Let omega be a primitive fifth root and, on Q(omega)^5 with basis e_k,
+k in F5, define X e_k=e_(k+1), Z e_k=omega^k e_k. Read a bundle's phase
+as
+
+    R(alpha,beta,tau)=omega^tau Z^alpha X^beta,
+    R(alpha,beta,tau)e_k=omega^(tau+alpha(k+beta))e_(k+beta).
+
+ZX=omega XZ gives the label product and inverse
+
+    (a,b,c)*(A,B,C)=(a+A,b+B,c+C−bA),
+    (a,b,c)^−1=(−a,−b,−c−ab).
+
+Thus Q_h left-multiplies R by X^h and P_h by Z^h. Accepted inverse
+edges contribute inverse operators; refusals contribute I. For one
+retained bundle's geometric path, let q*,p*,u*,v*,W* be its initial
+integer values and phase operator, and define actual displacements
+Delta q,Delta p and Apath=sum q_i Delta p_i over accepted edges.
+The gates give
+
+    u_out=u*+Apath, v_out=v*+Apath,
+    Lpath e_k=omega^(k Delta p+Apath−q* Delta p)e_(k+Delta q),
+    W_out=Lpath W*.
+
+To prove the middle identity, a P displacement Delta p_i contributes
+(k+q_i−q*)Delta p_i to the exponent; a Q displacement changes only
+the basis index. Summing proves it, also for accepted inverse edges and
+arbitrary occupied starting labels. In ordered coordinates Lpath has
+label(Delta p,Delta q,Apath−q*Delta p−Delta p Delta q). In particular
+closed integer paths have Lpath=omega^Apath I. Scalar closure requires
+only Delta q=Delta p=0 modulo5; it does not require integer closure.
+
+Transport exchanges complete bundles. The path formula follows each
+bundle through its own geometric segments, not the working slot across
+an exchange. On the additional tensor space (Q(omega)^5)^(tensor(L+1))
+there is also a single operator reading
+
+    G(y)=(tensor_(i=0)^L R(w_i)) P_(pi(c)),
+
+where pi(c) is the ordered product of the bundle exchanges in the unique
+program prefix 0,...,c. Geometric edges left-multiply G on the working
+factor; an accepted bundle exchange left-multiplies by the corresponding
+tensor-factor swap S_(0j). Indeed
+S_(0j)(tensor R(w_i))=(tensor R(w'_i))S_(0j), with the two labels
+exchanged and pi'= (0j)pi. The same identity holds backwards. Every
+backtrack cancels its permutation, so c suffices to specify pi. All other
+gates and refusals contribute I. No injectivity of this tensor reading
+as a reading of the complete state is asserted.
+
+#### Actual delivery, exact funding and finite retention
+
+One signed geometric loop Q_1,P_eta,Q_−1,P_−eta from arbitrary q,p,u,v
+returns q,p and adds eta to both u,v: its two shears add
+eta(q+1)−eta q=eta. Its relative Weyl operator is omega^eta I.
+Five loops therefore preserve every starting phase label. On a ready
+donor their endpoint is
+
+    (q,p,u,v;alpha,beta,tau)=(0,0,1+5eta,−1+5eta;0,0,0).
+
+For eta=+1 and−1 respectively, the ordered squared records are(36,16)
+and(16,36), and u²−v²=20eta. Hence the actual report is the source
+symbol e_j, even though the five-loop local Weyl operator is I.
+
+Start with the specified binary inputs, ready donors, fresh scratch,
+c=0,d=+1 and b0<=Bcap. In transaction j the source exchange loads e_j
+into mu0 and archives the old source in lambda_j. The unused donor
+provides its ready integer record while preserving the entire old
+working bundle in slot j. The 20 geometric edges leave mu0 unchanged.
+Their actual report adds e_j to the fresh zeta_j; the final exchange
+puts that value in the fixed receiver and archives its old content.
+Induction proves PRESENT(e_j) at each completed transaction and until
+the next completed forward transaction. At the final forward cut,
+
+    zeta_1=m, zeta_j=e_(j−1) for j>=2,
+    lambda_1=s0, lambda_j=e_(j−1) for j>=2, mu0=e_L.
+
+Every o_j and the native reference are unchanged; all old integer/phase
+bundles are retained. Occupied receiver values need not differ from the
+new report.
+
+After t complete loops the ready donor has integer cost 2+2t². In loop
+t,1<=t<=5, its four successive costs are
+
+    3+2(t−1)², 4+2t², 3+2t², 2+2t².
+
+These follow from q=1,p=eta at the first P endpoint and the successive
+returns of q,p to zero. Thus the five loops have net gain 50 and largest
+transient gain 52 above initial donor cost 2. Reporting into fresh scratch
+adds 2. Source, bundle and receiver exchanges preserve H exactly because
+the exchanged coordinates have equal weights. Each transaction has net
+gain 52, maximum prefix gain 52 and no negative prefix gain. Earlier
+completed transactions contribute 52(j−1), so the maximum cumulative
+gain through transaction j is 52j. Therefore all forward proposals are
+admitted iff b0>=52L, provided Bcap>=b0, and the final bank is b0−52L.
+Sufficiency follows because every proposed bank lies in[0,b0]; necessity
+follows from total gain 52L and bank nonnegativity. The bound is independent
+of all occupied initial data and binary sign choices.
+
+After such a successful segment every reverse edge visits the same state
+and bank in reverse order, so is admitted. Including the two endpoint
+direction flips, the core returns after 2M+2 ticks. The full counter has
+advanced by that amount. Retention is asserted along the initial forward
+archive; the specified inverse excursion later undoes it.
+
+The complete law remains reversible on dirty preparations, but the
+delivery assertion has the displayed ready hypotheses. In particular a
+donor with u=v=0 reports 0 after five loops, and a scratch initially t
+installs t+e_j. Symbols 0,2,3 use epsilon=0, so this is the specified
+binary source family. The contacts, bank, program and degenerate prices
+are declared parts of the apparatus; the native prefix proves the stated
+native preparations. No account for producing the additional ready
+resources, physical phase measurement or SI calibration is supplied.
+
+### Scope of conservative preparation
+
+The following statements concern the supplied integral relative contact.
+The positive minimum 27 and signed minimum 12 are for exactly four auxiliary
+slots on a complete 26-slot carrier and the specified known input. The
+trace account is conserved; these values count initial prepared resources,
+not dissipated energy or heat. A separate construction of a response or
+archive is not a composition theorem on this carrier.
+
+### Integral relative contact on the declared Cartesian carrier
+
+
+#### Definition and exact accounts
+
+Let
+
+$$
+ O=\mathbb Z[j]=\mathbb Z[X]/(1+X+X^2+X^3+X^4),\qquad
+ K=\mathbb Q(j),\qquad \bar j=j^{-1},\qquad \rho=j^2=J-1.
+$$
+
+Use the marked coefficient basis \((1,j,j^2,j^3)\). The full state carrier is
+\(O^N\), with a specified finite number of labelled slots. Define
+
+$$
+ q(a)=\frac{\operatorname{Tr}_{K/\mathbb Q}(a\bar a)}2
+      =\frac{5\sum_{k=0}^3a_k^2-(\sum_{k=0}^3a_k)^2}{2},\qquad
+ E(z)=\sum_iq(z_i),\qquad h(z)=\sum_i z_i\bar z_i,\qquad
+ S(z)=\sum_i z_i.
+$$
+
+The trace formula follows from
+\(\operatorname{Tr}(j^r)=4\) for \(5\mid r\) and \(-1\) otherwise.
+Its numerator is even. Cauchy's inequality gives
+\(q(a)\ge\sum_k a_k^2/2\), so \(q\) is a nonnegative integer,
+vanishes only at zero, and has finite bounded sublevel sets.
+
+The carrier, labelled slots and these accounts are supplied model data.
+In particular \(E\) is an arithmetic trace account; identifying it with
+physical energy or an account of native \(U\) is not part of the statement.
+
+Prescribe the pair equations
+
+$$
+ x'+y'=x+y,\qquad x'-y'=\rho(x-y).
+$$
+
+They have the unique field solution
+\(x'=y+J(x-y)/2\), \(y'=x+y-x'\).
+Since \(J^{-1}=-j-j^2\in O\), the solution is integral exactly when
+\(x-y\in2O\). The admitted sublattice
+\(\Gamma=\{(x,y):x-y\in2O\}\) has index \(16\) in \(O^2\):
+the difference map onto \(O/2O\) is surjective and has kernel \(\Gamma\).
+This index is not an occurrence probability.
+
+Supply identity on the whole refused complement, defining the total contact
+
+$$
+ C(x,y)=
+ \begin{cases}
+ (s+\rho t,s-\rho t),&x-y\in2O,
+       \quad s=(x+y)/2,\quad t=(x-y)/2,\\
+ (x,y),&x-y\notin2O.
+ \end{cases}
+$$
+
+All divisions here are exact. Identity refusal is an additional choice;
+it is not derived from the requirement of reversibility.
+
+#### Complete law and conservation
+
+**RELATIVE-CONTACT-INTEGRAL-LAW [T].** The total contact is a bijection. Its inverse replaces \(\rho\) by
+\(\rho^{-1}\), and \(C^5=I\). It preserves \(S\), \(h\) and \(E\)
+on every complete state, including occupied and refused states. Every
+individual slot residue modulo \(\pi=1-j\) is unchanged.
+
+Indeed, an admitted difference becomes \(\rho(x-y)\), which remains in
+\(2O\); multiplication by the unit \(\rho\) preserves admission in both
+directions. The refused complement is fixed. Thus inversion never confuses
+the two branches. On the admitted branch
+
+$$
+ C^k(x,y)=(s+\rho^kt,s-\rho^kt),\qquad \rho^5=1,
+$$
+
+and
+
+$$
+ (s+\rho t)\overline{(s+\rho t)}+
+ (s-\rho t)\overline{(s-\rho t)}
+ =2s\bar s+2t\bar t=x\bar x+y\bar y.
+$$
+
+The pair sum is \(2s\). These identities prove the account claims before
+and after taking the trace. Finally
+\(x'-x=(\rho-1)t\) and \(y'-y=-(\rho-1)t\).
+Because \(\rho-1=j^2-1\in(\pi)\), both residues are fixed.
+Here \(O/(\pi)\simeq\mathbb F_5\), by setting \(j=1\) in \(\Phi_5\).
+This quotient differs from coefficientwise reduction modulo \(5\).
+
+Applying these contacts to specified pairs and allowing whole-slot
+permutations gives conservative bijections on \(O^N\). The inverse of a
+finite word reverses its order and inverts each letter. The histogram of
+all \(N\) residues in \(O/(\pi)\) is invariant, since contacts fix the
+individual residues and permutations merely reassign their positions.
+This includes every data, auxiliary and archive slot in the declared carrier.
+
+The supplied law is nonlinear on the full Cartesian lattice:
+\(C(1,0)=(1,0)\), whereas
+\(C(2,0)=(1+\rho,1-\rho)\ne(2,0)\).
+Neither this law nor its slot order, graph or program is an implementation
+of native \(U\) or contact walk \(W\). Conservation of the account permits
+loss of a particular preparation capability; no energy dissipation follows.
+
+**Falsifier.** an integral solution outside \(\Gamma\), a
+nonintegral admitted output, a failure of either inverse composition, or a
+failure of the displayed full-state account or residue identities.
+
+The proof is analytical. The exact supplementary audit is
+[relative-contact](../reproduce/relative-contact/README.md); its finite
+cases audit these identities without replacing the universal argument.
+
+### RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP [T]
+
+Let $O=\mathbb Z[j]$, where $\Phi_5(j)=0$, and put $\rho=j^2$. The order of $2$ modulo $5$ is four, so $\Phi_5$ has irreducible separable reduction modulo $2$. Thus $K_2=\mathbb Q_2(j)$ is unramified of degree four, $2$ is a uniformizer, and $k=O/2O=\mathbb F_{16}$. The residue $r$ of $\rho$ has order five. Use $v_2(2)=1$ and $v_2(0)=+\infty$. On the pair $e=\{u,v\}$ put $b_e=\mathbf e_u-\mathbf e_v$, where $\mathbf e_u$ is the $u$th standard slot vector. The linear extension of the admitted contact and its powers are
+
+$$T_e^s=I+\frac{\rho^s-1}{2}b_e b_e^t.$$
+
+They fix the pair sum and rotate the difference by $\rho^s$.
+
+The end contacts $T_{12},T_{34}$ generate $C_5\times C_5$, acting independently on their two pair differences. The middle contact $T_{23}$ has order five. On the sum-zero subspace over $K_2$ take the ordered basis
+
+$$E=(1,1,-1,-1),\quad F=(1,-1,1,-1),\quad G=(1,-1,-1,1).$$
+
+For exponents modulo five put $U_{a,c}=T_{12}^aT_{34}^c$ and $V_b=T_{23}^b$. Applying the pair formula to these basis vectors gives
+
+$$
+U_{a,c}=\begin{pmatrix}1&0&0\\0&(\rho^a+\rho^c)/2&(\rho^a-\rho^c)/2\\0&(\rho^a-\rho^c)/2&(\rho^a+\rho^c)/2\end{pmatrix},\qquad
+V_b=\begin{pmatrix}(1+\rho^b)/2&(1-\rho^b)/2&0\\(1-\rho^b)/2&(1+\rho^b)/2&0\\0&0&1\end{pmatrix}.
+$$
+
+In the free-product normal form, a nonempty word $W$ alternates nonidentity end-factor and middle-factor syllables. Either factor may occur first or last. Let $d$ count all $V_b$ and all $U_{a,c}$ with $a\ne c$. Multiply exactly those syllables by two. With $p=(1,1,0)^t$ and $q=(0,1,1)^t$, their reductions are
+
+$$\overline{2V_b}=(1+r^b)pp^t,\qquad \overline{2U_{a,c}}=(r^a+r^c)qq^t.$$
+
+Both coefficients are nonzero. The remaining syllables are $S_a=U_{a,a}=\operatorname{diag}(1,\rho^a,\rho^a)$ with $a\ne0$. In a product of the reduced factors the contractions between consecutive factors are $p^tq=q^tp=1$ or $p^t\overline{S_a}p=1+r^a\ne0$. Indeed, every two end-factor syllables are separated by a middle factor, and consecutive middle factors in the list of rank-one matrices are separated in the original word by one $S_a$. A diagonal at an endpoint is invertible. Thus $2^d W$ is integral in this basis and has nonzero reduction. This also holds for a lone diagonal or the empty word. In particular,
+
+$$-\min_{i,j}v_2(W_{ij})=d.$$
+
+Any word containing a middle syllable has $d>0$. A lone nonidentity end syllable acts nontrivially on at least one pair difference. Hence the linear group is $(C_5\times C_5)*C_5$, both over $\mathbb Q(j)$ and over $K_2$. The denominator formula refers to the stated three-vector basis. For example $U_{1,1}$ is integral in this basis and has an entry $(1-\rho)/2$ in the ordinary slot basis.
+
+[Finite matrix and guarded-word audit](../probes/P-CONTACT-FOUR-SLOT-AND-GUARDED-PATH-1/RESULT.md)
+
+### RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP [T]
+
+Let $O=\mathbb Z[j]$, with $j$ a primitive fifth root of unity, and let
+$\rho=j^2$. Write $k=O/2O=\mathbb F_{16}$, which is a field because
+the order of $2$ modulo $5$ is four, and let $r$ be the residue of $\rho$.
+For $e=\{u,v\}$ write $b_e=\mathbf e_u-\mathbf e_v$ using the
+standard slot vectors. The total integral gate $D_e$ applies
+$T_e=I+(\rho-1)b_e b_e^{\mathsf T}/2$ when $x_u-x_v\in2O$,
+and fixes all other inputs. On admitted inputs it rotates the pair
+difference by $\rho$ and fixes the pair sum. This preserves admission,
+so $D_e^s$ uses the same guard and the factor $\rho^s$.
+Disjoint gates commute and each gate has fifth power the identity.
+
+For every finite path of $n\ge2$ slots on the full carrier $O^n$, index edge $\{i,i+1\}$ by $i$. The presentation for its total gates is
+
+$$\langle d_1,\ldots,d_{n-1}\mid d_i^5=1,\ [d_i,d_j]=1\ \text{when }|i-j|>1\rangle.$$
+
+These relations give a homomorphism onto the generated group. To prove injectivity choose a shortest syllable spelling of any nonidentity abstract element and read it chronologically. Each power has exponent in $\{1,2,3,4\}$. Between consecutive occurrences of the same edge there is a different overlapping edge, since otherwise their powers can be commuted together and combined. The construction works for every nonempty spelling with this reduced-word property.
+
+Select its first edge $e$. Repeatedly select the first later syllable whose edge meets the current edge. By reducedness the new edge shares exactly one slot with its predecessor. Every skipped syllable before the next selection, or after the last, is disjoint from the current edge.
+
+Assign two distinct residues in $k$ to the two parts of the path by slot parity. For example, take $1,j$. Initially give each slot outside the first edge its assigned residue and give both endpoints of the first edge one common residue. When the next selected edge is $\{b,c\}$ and the current edge is $\{a,b\}$, prescribe the assigned residue of $c$ for both current outputs. All intervening disjoint edges then reject, since their endpoints have opposite assigned residues. The next selected edge admits. The departing slot $a$ retains its assigned residue because $a$ and $c$ have the same parity. This restores the invariant for all slots outside the new edge. At the last selected contact prescribe a common output residue different from the initial residue at one endpoint. Subsequent syllables are disjoint and reject, so that endpoint witnesses a displacement.
+
+These prescriptions can all be met by adjusting just the initial integral input. After $h$ selected syllables let $M_h=T_{e_h}^{s_h}\cdots T_{e_1}^{s_1}$ on the prescribed branch. Each $2T_e^s$ reduces to $(r^s-1)\bar b_e\bar b_e^t$. Consecutive distinct overlapping edges have $\bar b_f^t\bar b_e=1$, so
+
+$$\overline{2^h M_h}=\left(\prod_{i=1}^h(r^{s_i}-1)\right)\bar b_{e_h}\bar b_{e_1}^t.$$
+
+Start with integral lifts of the specified initial residues. At stage $h$ change this input by $2^h z$ with $z\in O^n$. At every earlier cut with $a<h$ admitted syllables the change is in $2^{h-a}O^n$. Induction preserves all earlier residues and guard decisions, including admission at stage $h$. Immediately after that gate the displayed rank-one matrix can change its common residue by any element of $k$, while every other residue stays fixed. Its scalar prefactor is nonzero and $\bar b_{e_1}^t\bar z$ ranges over $k$ by varying one coordinate. This realizes the next prescription. Iteration gives one integral input with the required terminal displacement, proving injectivity.
+
+The full-carrier statement includes even $n$. For odd $n$ it also holds on integral inputs of sum zero. Given a witness $x$ of total $S$, prepare $y_i=nx_i-S$. This has sum zero. Odd scaling and common translation commute with each guarded gate, so the displacement at $y$ is $n$ times the displacement at $x$.
+
+[Finite matrix and guarded-word audit](../probes/P-CONTACT-FOUR-SLOT-AND-GUARDED-PATH-1/RESULT.md)
+
+### RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION [T]
+
+Let $j$ be a primitive fifth root of unity, $O=\mathbb Z[j]$, and $R=\mathbb Z_2[j]$. Use cyclotomic conjugation $\bar j=j^{-1}$ and the standard Hermitian form on $N$ labelled slots. For $N\ge1$ put
+
+$$
+\Gamma_N=\{g\in\operatorname{GL}_N(O[1/2]):g^\dagger g=I,\ g\mathbf1=\mathbf1,\ g\equiv I\pmod{1-j}\}.
+$$
+
+For two distinct slots $r,s$ let $R_{rs}(u)$ fix the other slots and act on the pair by the matrix with diagonal $(1+u)/2$ and off-diagonal $(1-u)/2$. For $g\in\Gamma_N$, $2g\in M_N(O)$ holds exactly when $g$ is a product of $R_{rs}(j^k)$ with $k\in\{1,2,3,4\}$ on pairwise disjoint unordered pairs. The product and its phases are unique up to order. The number of such matrices is
+
+$$
+c_N=\sum_{m=0}^{\lfloor N/2\rfloor}\frac{N!}{(N-2m)!2^m m!}\,4^m,\qquad
+c_0=c_1=1,\qquad c_N=c_{N-1}+4(N-1)c_{N-2}\quad(N\ge2).
+$$
+
+For a matching $M$ let $\Lambda_M=\{x\in R^N:x_r\equiv x_s\pmod{2R}\text{ for }\{r,s\}\in M\}$. Then
+
+$$
+\{g\in\Gamma_N:g\Lambda_M\subseteq R^N\}
+=\operatorname{Stab}_{\Gamma_N}(\Lambda_M)
+=\prod_{\{r,s\}\in M}\langle R_{rs}(j)\rangle\cong C_5^{|M|}.
+$$
+
+If $M\ne M'$, the transporter $\{g\in\Gamma_N:g\Lambda_M=\Lambda_{M'}\}$ is empty.
+
+**Proof.** Write $A=2g$. Every column has Hermitian norm $4$. Also $g^\dagger\mathbf1=\mathbf1$ follows by applying $g^\dagger$ to $g\mathbf1=\mathbf1$, so each column of $A$ sums to $2$. If $z=\sum_{a=0}^4 b_a j^a$ with $b_a\in\mathbb Z$, then
+
+$$
+Q(z)=\operatorname{Tr}_{\mathbb Q(j)/\mathbb Q}(z\bar z)
+=5\sum_a b_a^2-\left(\sum_a b_a\right)^2
+=\sum_{a<b}(b_a-b_b)^2 .
+$$
+
+The identity uses $\operatorname{Tr}(1)=4$ and $\operatorname{Tr}(j^k)=-1$ for $k\ne0\bmod 5$. The coefficient vector is defined up to an integral multiple of the all-ones vector. Reduction modulo $1-j$ sends $j$ to $1$ and identifies $O/(1-j)$ with $\mathbb F_5$. Since $2$ is invertible there, it also defines the congruence on $O[1/2]$. A residue-$2$ entry has a unique representative with coefficient sum $2$. Its squared coefficient sum is even, is at least $2$, and is at most $4$ when $Q\le16$. Thus its trace is $6$ or $16$, and trace $6$ gives exactly two $+1$ coefficients. A nonzero residue-$0$ entry has a unique representative of coefficient sum zero and squared sum at least $2$. Thus $Q\ge10$, with equality exactly for one $+1$ and one $-1$.
+
+A column has trace budget $16$, diagonal residue $2$ and off-diagonal residue $0$. A diagonal of trace $16$ uses the whole budget and must be $2$, by the column sum. A diagonal of trace $6$ forces one off-diagonal of trace $10$. In the five-coefficient representation the sum of these two entries already has coefficient sum $2$, so equality with $2$ holds coefficient by coefficient against $(2,0,0,0,0)$. The single negative coefficient must cancel one positive coefficient at its own index, and the two remaining positive indices are both $0$. The diagonal has distinct positive indices and the off-diagonal has distinct positive and negative indices. Hence for some $k\ne0\bmod5$ the diagonal is $1+j^k$ and the off-diagonal is $1-j^k$.
+
+Two nonzero supports meeting in a single slot have nonzero inner product. A column supported on $\{r,s\}$ therefore forces the other column indexed by that pair to have the same support. If their phases are $u,v$, their inner product, taking conjugation in the second argument, is $(1+u)(1-\bar v)+(1-u)(1+\bar v)=2(1-u\bar v)$, so $u=v$. This gives a matching and uniquely determines each phase. Conversely each block acts by $1,u$ on the orthogonal pair sum and difference lines, has inverse with phase $u^{-1}$, fixes $\mathbf1$, reduces to the identity modulo $1-j$, and becomes integral after multiplication by $2$. Disjoint blocks commute. Counting unordered labelled matchings and the four phase choices per pair gives the sum. The recurrence distinguishes whether the last slot is unmatched or has one of $N-1$ partners and one of four phases.
+
+For the local assertion, $2R^N\subseteq\Lambda_M$, so $g\Lambda_M\subseteq R^N$ forces $2g\in M_N(R)$. In the common basis $1,j,j^2,j^3$, the intersection $R\cap O[1/2]$ is $O$ because $\mathbb Z_2\cap\mathbb Z[1/2]=\mathbb Z$. This gives the global hypothesis on $2g$. The order of $2$ modulo $5$ is four, so $R/2R\cong\mathbb F_{16}$ and each $j^k$ with $1\le k\le4$ has residue distinct from $1$. If the block on $\{r,s\}$ occurs, then on this pair the image is $x_r+(j^k-1)(x_r-x_s)/2$ and $x_s-(j^k-1)(x_r-x_s)/2$. Both coordinates are integral exactly when $x_r\equiv x_s\pmod{2R}$. When this holds their difference is $j^k(x_r-x_s)$, which preserves the congruence. For a pair outside $M$, take an integral vector equal to one on the $M$-block containing $r$ and zero elsewhere, where an unmatched slot makes a singleton block. This vector lies in $\Lambda_M$ and violates the congruence for $\{r,s\}$, so a rotation on that pair cannot occur under the inclusion. Conversely blocks on $M$ preserve the lattice, and the inverse acts by the inverse phases, giving equality. The same test vectors show that two slots are congruent for every vector in $\Lambda_M$ exactly when they form a pair in $M$. Thus distinct matchings give distinct lattices. A transporter would imply inclusion into $R^N$, hence would preserve its source lattice, proving the last claim.
+
+The denominator bound is in the ordinary slot basis. The local statements
+use the global group $\Gamma_N$ acting at $2$. The classification applies to
+all finite sizes and all labelled disjoint pairs.
+
+[Exact public census](https://github.com/mathorn1973/twist-j/blob/a69e50cd04d298aace0c6dce1e6c273a270d8038/probes/P-CONTACT-DENOMINATOR-TWO-1/EXPECTED.txt)
+
+### RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION [T]
+
+Write $O=\mathbf Z[j]$ with $j$ a primitive fifth root of unity, $\rho=j^2$, $k=O/2O$, and $r=\bar\rho$. Here $k\simeq\mathbf F_{16}$: the order of two modulo five is four. The four simple roots on five literal slots are $b_i=e_i-e_{i+1}$, in order $A,B,C,D$. The linear action of an edge power is
+$$
+T_i^a=I+\frac{\rho^a-1}{2}b_i b_i^{\mathsf T}.
+$$
+It is the identity at $a=0$ and multiplies the edge root by $\rho^a$. Denote the ordered root frames $(b_A,b_C)$, $(b_B,b_D)$ by $U_E,U_F$. A block uses one parity and a pair of exponents in $\{0,1,2,3,4\}^2\setminus\{(0,0)\}$. It is full when both exponents are nonzero and half otherwise. Words apply their blocks in the printed order, using alternating parities.
+
+For an $m$-block word with $m\ge1$, denoted $w$, let $P(w)$ be the matrix of its linear action and $d(w)$ the least nonnegative $d$ with $2^dP(w)$ integral. With $D_\ell=\operatorname{diag}(r^{a_\ell}-1,r^{b_\ell}-1)$, and $L=\left(\begin{smallmatrix}1&0\\1&1\end{smallmatrix}\right)$, define
+$$
+K(w)=D_m M_m D_{m-1}\cdots M_2 D_1,\qquad
+ M_\ell=\begin{cases} L & \text{incoming block has parity }E,\\
+ L^{\mathsf T}&\text{incoming block has parity }F.
+ \end{cases}
+$$
+The term at $2^{-m}$ survives, equivalently $d(w)=m$, exactly when $K(w)\ne0$.
+
+#### Proof of the leading-direction criterion
+
+Same-parity roots are orthogonal and have squared norm two. For a block of parity $s$, its numerator is $2I+U_s\operatorname{diag}(\rho^a-1,\rho^b-1)U_s^{\mathsf T}$. The mixed Gram matrix $U_E^{\mathsf T}U_F=-L$, with its transpose for the other orientation. Signs disappear modulo two. Multiplying the block numerators therefore gives
+$$
+\overline{2^mP(w)}=\bar U_{s_m}K(w)\bar U_{s_1}^{\mathsf T}.
+$$
+Each frame has independent columns modulo two, since it consists of nonzero roots on disjoint slot pairs. Its transpose is consequently onto the two-dimensional coordinate space. The outside factors therefore preserve the rank of $K(w)$. Common divisibility by two of the full numerator is equivalent to $K(w)=0$.
+
+The block diagonal matrices of full blocks and both mixed Gram matrices are invertible over $k$. On a nonempty all-full prefix the leading operator has rank two. At the first half block it has rank one and its image is exactly the selected coordinate axis, independently of the preceding full blocks. A half block has a one-dimensional kernel and can kill some inputs even while the operator is nonzero.
+
+Once rank one has been reached, use its image direction $z=y/x$ in the current block frame, with $z=\infty$ for $x=0$. Write $t_a=r^a-1$. The two full block updates, with the projective values at poles, are
+$$
+ z\mapsto (t_b/t_a)(1+z) \quad(E),\qquad
+ z\mapsto (t_b/t_a)z/(1+z)\quad(F).
+$$
+A half block kills exactly the following incoming directions:
+$$
+ A:\infty,\qquad C:1,\qquad B:1,\qquad D:0.
+$$
+Otherwise it sets the outgoing axis to $0$ for $A,B$, or $\infty$ for $C,D$. These formulas are the coordinate outputs of $D_\ell M_\ell$. Zero rank is absorbing at this leading level. The all-full case stays at rank two throughout.
+
+#### Cyclic obstruction
+
+A transfer runs from a half block through the intervening full blocks to the next half block. The initial half selects an axis. The intervening maps are invertible. The terminal half applies a linear functional and selects its own axis. The intervening scalar is zero exactly for a bad transfer. Equivalently, writing the rank-one factors as $u_i v_i^{\mathsf T}$, the scalars are of the form $v_{i+1}^{\mathsf T} F_i u_i$ with $F_i$ the intervening matrix product. A linear word's first and last full sections are invertible on its two-dimensional leading coordinates. Its leading product vanishes exactly when some half-to-half scalar within the word is zero. When a bad transfer is tested in isolation this decides loss of the highest possible level. It gives no formula for the exact loss at lower levels, where the surrounding context can matter.
+
+A cyclically alternating word is an even nonempty alternating word whose first and last blocks are in opposite parities. With at least two half blocks count transfers in oriented cyclic order, including wraparound. With zero or one half block set the count to zero and use the linear argument directly. For count zero the original word has depth $m$. For count one cut immediately before the receiving half of the unique bad transfer. This makes the bad transfer the wraparound transfer, and all transfers within the rotated linear word are good, so the rotation has depth $m$. Every cyclic rotation of an invertible block product gives a conjugate product. Consequently the original word is nonidentity. The obstruction asserts a necessary condition for cyclically alternating identities. The commutator $A D A^4 D^4$ has four bad transfers and is already trivial under the disjoint-edge commutations. The obstruction leaves the case of two or more bad transfers undecided in general. The full five-slot linear presentation remains open.
+
+#### Context affects the exact denominator loss
+
+A finite counterexample to a fixed loss per bad transfer is the following
+chronological block word. A triple $(s,a,b)$ uses parity $E$ for $s=0$
+and $F$ for $s=1$, with exponents given in that frame's order.
+
+~~~text
+(1,2,2) (0,1,1) (1,2,2) (0,2,2) (1,1,0) (0,1,1)
+(1,1,1) (0,2,2) (1,4,4) (0,3,3) (1,1,1) (0,3,3)
+(1,1,1) (0,3,3) (1,4,4) (0,3,3) (1,0,4) (0,3,3)
+(1,1,1) (0,1,0) (1,2,2) (0,1,1)
+~~~
+
+The sole bad linear transfer connects blocks 4 and 16, counted from zero.
+For an exact depth check, start with $N_0=I$ and multiply $N_i$ on the
+left by the integral block numerator $2I+U_s
+\operatorname{diag}(\rho^a-1,\rho^b-1)U_s^{\mathsf T}$ at each step.
+In the basis $(1,j,j^2,j^3)$, the minimum coefficient valuation of the
+whole numerator is 2. Restarting at the identity for the inclusive
+interval 4 through 16 gives minimum valuation 1. Thus the 22-block word
+has depth 20, and the 13-block interval in isolation has depth 12.
+[Exact public output and contextual witness](https://github.com/mathorn1973/twist-j/blob/0ee23a42c771d8a40f4a12a5a00b888adf838ec0/probes/P-CONTACT-FIVE-LEADING-DIRECTION-1/EXPECTED.txt)
+
+#### Global and local fields of the odd-chain spectrum
+
+For an odd chain of $N=2s+1$ slots the corresponding mixed Gram matrix up to sign is the unit lower bidiagonal $s\times s$ matrix $L_s$. Let $P_E,P_F$ be the orthogonal projectors onto the two parity root spans for the standard dot product. On the first root span the operator $4P_E P_F P_E$ has matrix $L_sL_s^{\mathsf T}$, since the root frame in each parity is orthogonal with norm squared two. Its eigenvalues are $4\cos^2(k\pi/N)=2+\zeta_N^k+\zeta_N^{-k}$, $1\le k\le s$. Indeed the unsigned adjacency matrix of the path of $2s$ roots is the block matrix with off-diagonal blocks $L_s,L_s^{\mathsf T}$. Its sine eigenvectors give eigenvalues $2\cos(k\pi/N)$, whose opposite pairs yield the displayed squares. The $s$ squared values are distinct because $0<k\pi/N<\pi/2$ on this range. For odd $N\ge7$ the primitive real trace has degree $\varphi(N)/2>2$, so the global spectrum cannot lie in the real quadratic subfield of $\mathbf Q(j)$. This global reasoning cannot imply local exclusion. The public argument records splitting at $N=15$. The eigenvalue formula
+also yields the following algebraic classification for every odd $N\ge3$.
+
+Let $K_2=\mathbf Q_2(j)$, the unramified quartic field, and let $\zeta$
+have order $N$. The odd-order roots of unity lift uniquely from the
+residue field in a finite unramified extension containing $K_2$ and
+$\zeta$. Arithmetic Frobenius sends $\zeta$ to $\zeta^2$.
+An element of this extension belongs to $K_2$ exactly when the fourth
+power of Frobenius fixes it. If the first eigenvalue lies in $K_2$, the
+primitive trace $t=\zeta+\zeta^{-1}$ is fixed. Hence $\zeta^{16}$
+is one of the two roots $\zeta,\zeta^{-1}$ of $X^2-tX+1$.
+Conversely, if $\zeta^{16}=\zeta$ or $\zeta^{16}=\zeta^{-1}$, the
+same Frobenius power fixes each $\zeta^k+\zeta^{-k}$.
+It follows that every eigenvalue lies in $K_2$ exactly when $N$
+divides 15 or 17, giving $N=3,5,15,17$ in the stated range.
+At $N=17$ the fourth Frobenius power inverts the primitive root.
+The traces lie in $K_2$, while the primitive root does not. The
+distinct eigenvalues in each split case give algebraic eigenspaces over
+$K_2$. This conclusion concerns algebraic splitting alone.
+
+### RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT [T]
+
+Use the linear contact on five labelled slots over $O[1/2]$, with
+$O=\mathbb Z[j]$, and the alternating parity blocks of
+RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION. A half block acts on
+one edge with a nonzero power. A full block acts on both edges of
+its parity with nonzero powers. Take an isolated word consisting
+chronologically of an initial half block, $r\ge0$ full blocks
+and a terminal half block, with $m=r+2$ blocks. If its single
+half-to-half transfer is good, its exact dyadic denominator depth
+in the ordinary slot basis is $m$. If the transfer is bad, the
+depth is $m-1$.
+
+The leading-residue criterion decides exactly whether the depth
+is $m$. To bound the loss, put $k=O/2O=\mathbb F_{16}$, and let
+$b_e$ be the root of the initial half block. Its linear action
+fixes every $x\in O^5$ with $b_e^{\mathsf T}x=0$. Write $Q$ for
+the product of the remaining $m-1$ blocks, and $U$ for the
+two-root frame of the first block of that tail. The top residue
+of $Q$, at scale $2^{m-1}$, factors through
+$\bar U^{\mathsf T}$. The intervening parity transitions and
+full diagonals are invertible over $k$, and the terminal half
+has rank one. Thus the map following $\bar U^{\mathsf T}$
+has rank one. This also holds for $r=0$, when $Q$ is a single
+half block.
+
+The two roots in $U$ are in the opposite parity from $b_e$.
+Modulo two, all four path roots are independent. Indeed a linear
+relation first forces the coefficient at the first edge to vanish
+by its leaf coordinate, and each next slot forces the next
+coefficient to vanish. The three rows given by $b_e^{\mathsf T}$
+and $U^{\mathsf T}$ are therefore independent over $k$.
+Consequently $\bar U^{\mathsf T}$ maps
+$\ker\bar b_e^{\mathsf T}$ onto $k^2$.
+Choose a residue in this kernel on which the top residue of $Q$
+is nonzero. It lifts to a literal $x\in O^5$ with exact equality
+at the two endpoints of $e$, by using the same integral
+representative for their common residue. The initial half fixes
+$x$. Thus applying the full isolated word to $x$ produces the
+same output as $Q$, whose scaled output at level $m-1$ is
+nonzero modulo two. The full word has depth at least $m-1$.
+Together the two bounds give the two asserted values.
+
+The separate finite audit covers $0\le r\le4$, with endpoint
+powers fixed at one for $r=4$. The all-length conclusion follows
+from the fixed-input argument above. The 22-block word in
+RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION has one bad linear
+transfer and loses two levels, while its isolated 13-block
+interval loses one. It disproves a global rule that subtracts one
+level for each bad linear transfer in an arbitrary word. The
+five-slot linear presentation remains open.
+
+[Original census and exact replay](../probes/P-CONTACT-FIVE-ISOLATED-SEGMENT-1/EXPECTED.txt)
+
+### RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX [T]
+
+Put $O=\mathbb Z[j]$, $\rho=j^2$ and $\lambda=1-j$. Apply the integral
+contact to edges $12,34$ and then $23,45$ of a five-slot path. On each
+edge it fixes the sum and multiplies the difference by $\rho$ when the
+difference belongs to $2O$. A refusal fixes both words. Write $F$ for
+this map. Fix the marked embedding $j=\exp(2\pi i/5)$, a common phase
+reference and a gain $\kappa\ne0$. Assume the external encoding
+$A_x=|\kappa x\rangle\langle\kappa x|$ by five coherent modes. The
+prescribed target is $A_{F(x)}$. A single deterministic CPTP channel
+receives the light with preparation-independent auxiliaries, without a
+mask or preparation label. Measure error by trace distance $D$.
+
+On the unrestricted integral carrier, the infimum over these channels
+of the supremum of the error is $15/16$. The same value holds on the
+subcarrier with zero sum and every slot zero modulo $\lambda$.
+
+For the upper bound, freeze the four successive guard decisions. Each
+of the sixteen resulting linear transformations $U_b$ is a passive
+unitary: its admitted factors phase the antisymmetric mode and fix the
+symmetric mode. The uniformly mixed channel therefore gives the required
+pure output weight at least $1/16$ for every input. Convexity of trace
+distance bounds the error by $15/16$.
+
+For the converse, color the five vertices with bits, retaining the color
+on each requested admission and switching it on each refusal. For the
+color vector $c_b$ put $s_b=\lambda(5c_b-\mathbf1\sum_i c_{b,i})$.
+Every admitted edge sees equal words and every refusal sees a difference
+of $\pm5\lambda$, nonzero modulo $2O$ because $\lambda$ has norm five. The seed has mask $b$ and is fixed. Adding a vector in
+$4O^5$ preserves the first matching's decisions and leaves even
+perturbations at its output, preserving the second matching's decisions.
+The branch matrices are pairwise distinct: only one edge crosses each
+prefix cut, and using it contributes a nonzero off-diagonal block that
+the other invertible, block-diagonal factors preserve. All branches fix
+the constant vector and preserve the sum, so their restrictions to the
+zero-sum space are distinct as well. Choose a zero-sum vector $v$ in
+$4\lambda O^5$ with all sixteen images distinct. Such a vector exists
+because the finite union of proper coincidence subspaces cannot cover
+the zero-sum space over $\mathbb Q(j)$; clearing denominators and
+multiplying by $4\lambda$ preserves distinctness.
+
+Let $\eta=j+j^{-1}$ and $u=\eta^6=5-8\eta$. Then $u\equiv1\bmod4$
+and $0<u<1$ in the marked embedding. For positive integers $T$,
+$x_{b,k}=Tv+u^ks_b$ has mask $b$. At fixed $T$, the inputs tend to the
+same coherent state $A_{Tv}$ and their targets tend to
+$P_b=A_{TU_bv}$. Contractivity forces the output $\omega$ on the common
+center to have $D(\omega,P_b)\le\epsilon$ for every $b$ if the channel's
+worst error is $\epsilon$. Testing the effect $P_b$ gives
+$1-\epsilon\le\operatorname{Tr}(\omega P_b)$. The sixteen unit target
+vectors have maximum absolute off-diagonal overlap $\mu_T\to0$: coherent
+overlaps decay with squared separation and the centers are distinct.
+The norm of the sum of the projectors equals the norm of their Gram
+matrix, at most $1+15\mu_T$. Averaging the sixteen inequalities and taking
+$T\to\infty$ gives $\epsilon\ge15/16$ already on the subcarrier.
+
+A separate two-input bound holds at $|\kappa|^2=1/10$. Take
+$a=\lambda(-\rho,-1,-1+2\rho,j,-j)$ and
+$b=\lambda(1,-1,-2+\rho,j,-j)$. Direct substitution gives masks
+$0011,1011$, common account $Q=45$, equal corresponding slot norms,
+sum and marked residues. The squared separations before the gain are
+$10-4\sqrt5$ at input and $20-4\sqrt5$ at output. Only ports 1 and 3
+differ between the targets. With $t=1-2\sqrt5/5$, the input and target
+trace distances are $s_i=\sqrt{1-e^{-t}}$ and $s_o=\sqrt{1-e^{-(1+t)}}$.
+Displacing those ports by the negative of the first target amplitudes
+and testing joint vacuum gives ideal contrast $1-e^{-(1+t)}>5/8$.
+Contractivity bounds the actual contrast by $s_i<1/3$. For example,
+$1/10<t<66/625$; the cubic lower Taylor bound for $e^{-66/625}$ and
+the degree-six lower Taylor bound for $e^{11/10}$ give $s_i<19/60$
+and $s_o>49/60$.
+
+The optimal worst error on this pair is $(s_o-s_i)/2>1/4$. The triangle
+inequality and contractivity give the lower bound. Choose bases of the
+input and target spans in which the paired Bloch vectors are
+$(\pm s_i,0,c_i)$ and $(\pm s_o,0,c_o)$, with $c=\sqrt{1-s^2}$ in
+each case. Align the spans and mix identity with Pauli $X$, using
+identity probability $(1+c_o/c_i)/2$. The images have Bloch vectors
+$(\pm s_i,0,c_o)$ and attain the bound. Measuring the input-span
+projection and assigning a fixed output on its complement extends the
+channel to all inputs. Both minimax statements are conditional L1
+results about this encoding and channel class. Optical realization and
+experimental interpretation require separate evidence.
+
+[Frozen argument and exact audit](../probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/PREREG.md)
+
+### Reciprocal relative contact with full-account funding
+
+Let O=Z[j], Phi_5(j)=0, conjugation j->j^4, rho=j^2,
+J=1+j^2, J^{-1}=-j-j^2 and phi=-j^2-j^3. Put h(z)=z conjugate(z) and
+Q(z)=Tr_{Q(j)/Q}(h(z))/2. For z=sum_{i=0}^3 z_i j^i,
+
+    Q(z)=(5 sum z_i^2-(sum z_i)^2)/2.
+
+Thus Q is a nonnegative integer, vanishes only at zero and has finite
+bounded sublevel sets. Write t=h(J)=2-phi; then t^{-1}=1+phi and
+t+t^{-1}=3. The use of O^4, marked pairs and these exact guards is a model
+premise. The account is not identified with physical energy.
+
+For (x,y,u,v) require x-y,u-v in 2O before computing
+c=(x+y)/2, e=(u+v)/2, d=(x-y)/2 and f=(u-v)/2.
+Define B on all O^4 by:
+
+- identity if either parity test fails;
+- identity when d=f=0;
+- (c+Jd,c-Jd,e+J^{-1}f,e-J^{-1}f) when d,f are nonzero and h(f)=t h(d);
+- (c+J^{-1}d,c-J^{-1}d,e+Jf,e-Jf) when d,f are nonzero and h(d)=t h(f);
+- identity otherwise.
+
+**RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT [T].**
+
+B is a total involution of O^4. It preserves each of the two pair sums
+separately, the complete H=h(x)+h(y)+h(u)+h(v), and its positive half-trace
+E. On an active branch it exchanges the two relative Hermitian accounts.
+No separate direction register is required.
+
+For the specified forward reciprocal proposal with fixed c,e and
+(d,f)->(Jd,J^{-1}f), preservation of H is equivalent to h(f)=t h(d).
+This is a necessary-and-sufficient balance surface for that proposal,
+not a classification of every possible funding mechanism.
+
+#### Proof
+
+The parity-admitted centers and half-differences are integral; J and J^{-1}
+are units, so every proposed output is integral and parity-admitted.
+The account is H=2h(c)+2h(e)+2h(d)+2h(f). Its forward difference is
+
+    2[(t-1)h(d)+(t^{-1}-1)h(f)]
+      =2(t-1)[h(d)-t^{-1}h(f)].
+
+Since the real field is a domain and t!=1, it vanishes exactly on the stated
+surface. The reverse proposal has the reciprocal condition.
+
+The two surfaces meet only when d=f=0: their conjunction gives
+h(d)=t^2 h(d), and t^2!=1. Since h(z)=0 iff z=0, a point on either
+nonzero surface has both half-differences nonzero.
+
+On the forward surface the resulting accounts are
+h(d')=t h(d)=h(f) and h(f')=t^{-1}h(f)=h(d), hence the image lies on
+the reverse surface. The reverse proposal restores it exactly. The same
+argument in reverse proves the other composition. Fixed states remain in
+the fixed complement. This proves the total involution, all refusals and
+the full account identities, before taking any trace.
+
+Forward denotes multiplication of the first relative coordinate by J.
+Its pair-Q increment is 2(Q(f)-Q(d)), which need not be positive for every
+admitted state. No universal heating statement is made.
+
+
+**Falsifier.** Wrong admitted balance equivalence, nonintegral output, domain failure, B^2 != I or account change.
+
+**RECIPROCAL-J-COMMON-PAYER-BOUND [T].**
+
+For a in {1,-1}, the common payer (rho J,-rho J), independent of a, gives
+
+    B(2a,0,rho J,-rho J)
+       =(a(1+J),a(1-J),rho,-rho).
+
+The target/payer Q accounts change (8,6)->(10,4), with total 14.
+Within the forward balance family of this reciprocal/full-H model, 6 is the sharp initial payer
+account for this target. The transferred Q is 2.
+
+#### Proof
+
+Here c=a,d=a,e=0,f=rho J and h(f)=t h(d).
+Any parity-admitted payer on the forward balance surface must satisfy
+h(f)=t and hence Q(f)=3. Its account is 2Q(e)+2Q(f)>=6,
+with equality at the displayed e=0 payer. Direct substitution proves
+the output and accounts. A second application restores all four slots.
+This one-block witness is not retained memory. No minimum over different
+laws, additional carriers or a physical work dictionary is asserted.
+
+
+**Falsifier.** A lower admitted payer, failed witness or incorrect full accounts.
+
+**RECIPROCAL-J-RHO-WORD-OBSTRUCTION [T].**
+
+No finite word in C_rho contacts, whole-slot permutations and auxiliary
+slots all restored exactly implements B on all O^4.
+
+#### Proof
+
+C_rho fixes each marked residue in O/(1-j)=F_5; permutations preserve the
+complete residue histogram. At a=1 the preceding input has residues
+(2,0,2,3), whereas the output has (3,4,1,4). Their histograms differ.
+Exactly restored auxiliaries contribute the same initial and final
+histograms and cancel. This single witness excludes a realization of B
+on all inputs by that alphabet. It does not exclude another enlarged
+alphabet or auxiliaries left changed.
+
+
+**Falsifier.** An implementation within that exact alphabet realizing the mismatching full transition.
+
+**RECIPROCAL-J-FINITE-STOCK-LADDER [T].**
+
+For every fixed K>=1 and a in {1,-1}, prepare target (a,-a) and payer i
+(rho^i J^i,-rho^i J^i), 1<=i<=K. Apply B to the target and successive
+payer i in increasing order. The target ends at (aJ^K,-aJ^K); payer i
+ends at (rho^i J^{i-1},-rho^i J^{i-1}). There are 2+2K slots and initial
+E=2+2L_{2K+1}, where L_0=2, L_1=1 and L_{n+2}=L_{n+1}+L_n.
+The reverse word restores
+every slot. No fixed finite stock with conserved proper E supports that
+unchanged target trajectory for all K.
+
+#### Proof
+
+Immediately before step i, d=aJ^{i-1}, f=rho^i J^i; the balance equality
+holds. The forward branch gives the stated new target and payer. Induction
+and involutivity prove the complete endpoints and inverse word.
+The two real conjugates of h(J) are t and t^{-1}, so
+Q(J^m)=t^m+t^{-m}=L_{2m}. Hence
+E=4+2 sum_{i=1}^K L_{2i}=2+2L_{2K+1}.
+The sum telescopes using L_{2i}=L_{2i+1}-L_{2i-1}.
+The required target account 2L_{2K} is unbounded. Nonnegative conserved
+total E therefore excludes indefinite continuation with one fixed finite
+stock. Payer preparation and the successive-payer schedule are supplied.
+
+
+**Falsifier.** Failed step/balance/inverse, wrong Lucas sum or indefinite unbounded target in conserved finite E.
+
+#### Algebraic reading
+
+Multiplication by J sends h=A+Bphi to (2A-B)+(B-A)phi and preserves
+A^2+AB-B^2. This is a specialization of the existing boost algebra, not
+a new physical relativity claim. Unit calibration, a full-system Lorentz
+law and realization by the full native U remain outside the propositions.
+
+### Unitary matrices and total identity refusal
+
+**HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION [T].**
+
+There is a two-by-two matrix W over (1/2)O, unitary at both conjugate
+Hermitian places, such that the map equal to W on
+D_W={z in O^2: Wz in O^2} and equal to the identity elsewhere is not injective.
+Consequently classification of matrices up to independent row and column
+unit phases need not classify their total identity-refusal completions.
+
+#### Proof
+
+Let C be the rational matrix of the already registered C_rho on admitted
+pairs, and set W=diag(j,1) C. Both factors are unitary at both places:
+h(rho)=h(j)=1. Multiplication by diag(j,1) is an integral automorphism,
+so D_W equals the integral domain of C, namely x-y in 2O.
+
+In particular (1,1) is admitted and W(1,1)=(j,1).
+But j-1 is not in 2O, as seen in the integral basis 1,j,j^2,j^3.
+Thus (j,1) is refused and its completed image is also (j,1).
+The two distinct inputs have the same image.
+
+This counterexample does not assert that W preserves the pair sum.
+It addresses norm-unitarity plus identity refusal. C_rho itself remains
+a total conservative bijection because its own admissible domain is invariant.
+
+**Falsifier.** The displayed W is not unitary, its integral domain differs, or the two images are unequal.
+
+### Funded sign transport and a clock-qualified remote hold
+
+**RECIPROCAL-J-SIGN-REMOTE-HOLD [T].**
+
+For every d,h>=1 let L=2d+h+3 and P=2L+4. On the supplied finite graph
+below there is one fixed five-layer bijection F, built only from reciprocal
+B, and one fixed passive reader confined to the declared receiver arcs,
+with a counted clock corridor, such that
+the two preparations differ only at the source cell 2a, a in {-1,+1}.
+The reader at full boundary n>=0 is VALUE(a) exactly when
+
+    n mod P in {d+2,...,d+h+1},
+
+and is BLANK otherwise. Within each admitted hold it is correct at every
+intervening layer boundary. F^P restores each complete prepared raw field.
+This is recurrence of the same input, not renewal with a fresh input.
+
+The full apparatus has 12L+20 raw cells,
+H=12L+28-6phi, E=24L+50 and S=2a. The two signs have the same H/E.
+These are construction budgets, not minima or physical energy values.
+
+#### Remote proof part 2. Exact primitive and accounts
+
+Let O=Z[j], with 1+j+j^2+j^3+j^4=0. Put
+
+    rho = j^2, J = 1+rho, Jinv = -j-j^2,
+    phi = -j^2-j^3, g = J conjugate(J) = 2-phi,
+    W = J rho.
+
+Here J Jinv=1, g^(-1)=1+phi, g is positive at both real embeddings, and g!=1.
+Write h(z)=z conjugate(z). For a raw array z set
+
+    S(z) = sum_i z_i,
+    H(z) = sum_i h(z_i),
+    E(z) = Tr_(Q(j)/Q)(H(z))/2.
+
+In particular E(z)=2A+B if H(z)=A+B phi. For a single cell represented by
+integer coefficients c0,...,c3,
+
+    q(c) = [5 sum_i c_i^2 - (sum_i c_i)^2]/2,
+    E(z) = sum_i q(z_i).
+
+The quadratic form is integral, positive definite, and obeys
+q(c)>=sum_i c_i^2/2. Thus fixed finite arrays have finite bounded-E sets.
+
+The four-cell gate B takes ordered cells (x,y,p,r). It is identity unless
+both x-y and p-r belong to 2O. On that admitted domain define
+
+    c=(x+y)/2, d=(p+r)/2, u=(x-y)/2, v=(p-r)/2.
+
+Keep c,d fixed. Apply precisely one of:
+
+1. If u!=0 and h(v)=g h(u), use (u,v)->(Ju,Jinv v).
+2. If v!=0 and h(u)=g h(v), use (u,v)->(Jinv u,Jv).
+3. Otherwise use identity.
+
+Reassemble (c+u,c-u,d+v,d-v). The two nonzero branches are disjoint: their
+intersection would imply (g^2-1)h(u)=0 and therefore u=0. Each branch maps
+into the opposite branch. Both parity-admitted pair differences remain even.
+The complement is fixed, so B^2=I on the entire O^4 carrier.
+
+The gate preserves each of its two marked pair sums, and hence S. On an
+accepted branch it exchanges h(u),h(v). Since the four-cell account equals
+2h(c)+2h(d)+2h(u)+2h(v), it preserves full H and E. No separate positive
+or negative-energy reservoir is omitted.
+
+#### Remote proof part 3. Geometry, law and common preparation
+
+Use four source cells x=(x0,x1,x2,x3), and m fixed rail sites
+P_i=(p_i^+,p_i^-), i modulo m, where
+
+    L=2d+h+3, m=2L.
+
+All named gates below are the SAME B from remote proof part 2.
+
+- B0 acts on source cells in order (0,1,2,3).
+- B1 acts on source cells in order (1,2,3,0).
+- I acts on (x2,x3,p_0^+,p_0^-).
+- K0 applies B simultaneously to rail-site pairs (0,1),(2,3),... .
+- K1 applies B simultaneously to rail-site pairs (1,2),(3,4),...,(m-1,0).
+
+One full tick, with the rightmost factor acting first, is
+
+    F = K1 K0 I B1 B0.
+
+Thus every tick first operates the four-cell writer, then its interface to
+the launch site, then the two conveyor layers. The graph, constituent pairs
+within each layer, layer order and source location are supplied parts of
+one fixed law. The source is a local inhomogeneity; no spatially homogeneous
+or native-U derivation is asserted. All layers have finite support radius
+on this supplied graph, independent of d and h.
+
+The two initial arrays are
+
+    x=A_a=(2a,0,W,-W), a in {-1,+1};
+    P_0=(J,-J);
+    P_i=(1,-1) for every i!=0.
+
+The rail preparation is COMMON, including the initially high launch pair.
+There is no selection of a rail preparation after learning a. Receiver pairs
+are occupied low pairs, not literal zero cells.
+
+For the rail code define low=(1,-1), high=(J,-J). A B contact swaps the two
+occupations: low/high becomes high/low, high/low becomes low/high, and equal
+occupations stay fixed. On this canonical code the local phases do not change.
+K1 K0 moves any occupation at an even site two sites forward per full tick;
+one at an odd site moves two sites backward. The construction launches only
+on the even forward lane.
+
+#### Remote proof part 4. Three-tick sign encoder
+
+Define the following source states:
+
+    A_a=(2a,0,W,-W),
+    C_+=(1+J,1-J,rho,-rho),
+    C_-=(-1-J,J-1,rho,-rho),
+    B_+=(2,-W,W,0),
+    Z_-=(-1-J,J-1,W,-W),
+    D_a=(2a,0,rho,-rho).
+
+The four-cell writer T4=B1 B0 satisfies
+
+    A_+ -> B_+ -> C_+ -> A_+,
+    A_- -> C_- -> A_-.
+
+For completeness, B0 exchanges A_a and C_a by its balance condition. B1
+rejects A_a by parity. On C_+ its two half-differences are -rho and -J,
+so it takes the forward branch and gives B_+; on B_+ it takes the inverse
+branch and gives C_+, while B0 rejects B_+ by parity. On C_- the B1
+half-differences are 0 and 1, so it rejects by balance.
+
+The additional states needed for the connection also have exact simple
+behavior. T4 fixes Z_-: B0 sees two relative accounts g and g, and B1
+rejects because its first difference is rho-W=-rho^2, which is not in 2O.
+T4 fixes either D_a: B0 sees two relative accounts 1 and 1, and B1 rejects
+the difference -rho by parity. Both rho and rho^2 are units modulo 2.
+
+Before tick 1 the launch site is high. Before ticks 2 and 3 it is low,
+because the conveyor has removed the preceding launch value and no pulse
+has yet circled the rail. The table records the source immediately after
+T4, the subsequent I action, and the launch value entering the conveyor.
+
+| Tick | Input sign | After T4 | Interface I | Source after I | Launch |
+|---|---|---|---|---|---|
+| 1 | + | B_+ | parity refusal | B_+ | high |
+| 1 | - | C_- | forward | Z_- | low |
+| 2 | + | C_+ | equal low accounts | C_+ | low |
+| 2 | - | Z_- | inverse | C_- | high |
+| 3 | + | A_+ | inverse | D_+ | high |
+| 3 | - | A_- | inverse | D_- | high |
+
+The nontrivial interface identities are simply
+
+    (rho,J) -> (W,1),
+    (W,1) -> (rho,J)
+
+for the relative values of payer and launch pair. At the positive first
+tick the payer pair is (W,0), whose difference is odd, so I refuses.
+At the negative first tick the payer is (rho,-rho), which accepts the
+common high launch pair. This is the exact local-sign-to-account interface:
+the source-dependent parity created by re-pairing decides when the common
+launch stock leaves.
+
+Consequently the positive input emits highs at ticks {1,3}; the negative
+input emits highs at ticks {2,3}. The second pulse is common and supplies
+a marker. The original source sign remains in D_a; it is not erased or
+silently substituted by a different input convention.
+
+After tick 3, D_a is fixed by T4 and by I whenever the incoming launch
+pair is low. All other rail pairs stay in the canonical binary code.
+The first possible full-boundary return to launch is tick L for the
+positive leading pulse. Thus the launch is low at the START of every tick
+2 through L, apart from any locally generated high during I. This proves
+the claimed encoder continuation through the first read window without
+assuming that the source or interface is disconnected afterward.
+
+#### Remote proof part 5. Closed-form transport before return
+
+At full tick 1 the positive rail has its sole high at site 2; the negative
+rail has no high. At full tick 2 the positive rail has its sole high at
+site 4; the negative rail has its sole high at site 2.
+
+For 3<=n<L, all indices in the following formula lie in the unwrapped
+range and the exact high sets are
+
+    positive: {2n-4, 2n},
+    negative: {2n-4, 2n-2}.
+
+Every other rail site is low. The trailing high is the common tick-3
+marker. The bit is the distance from that marker to the leading high:
+four sites for +, two for -. This is a phase-to-temporal-word conversion,
+followed by exact account transport. It is not phase transport by the
+fixed-pair conveyor itself.
+
+During the subsequent K0 layer each of these even high positions increases
+by one, leaving its separation unchanged. K1 then increases both by a
+further one. The source-only layers B0,B1 and interface I do not touch the
+remote receiver. This observation will give a reader that remains correct
+also at the intermediate layer boundaries.
+
+#### Remote proof part 6. Fixed remote reader and the common hold interval
+
+Let r=2d. The receiver consists of ALL rail sites in the contiguous region
+
+    R={r,r+1,...,r+2h+3}.
+
+Its largest index is 2d+2h+3, strictly below m. It neither wraps nor
+contains the launch site. Along the data ring its closest site is at least
+2d bonds from launch in either direction: the reverse distance to its far
+end is 2L-(2d+2h+3)=2d+3. Thus d controls actual graph remoteness, not
+merely a longer trip to a receiver close by the reverse ring arc.
+The region contains 2h+4 rail pairs, all initially low and already counted
+in the full apparatus.
+
+Define a total reader on arbitrary raw states. First require every site in
+R to be exactly low or high as defined in remote proof part 3. If this fails, return
+BLANK. Require exactly two highs in R; otherwise return BLANK. If those
+highs have ordered positions s<t, return
+
+    VALUE(+1) if r<=s<=r+2h-1 and t-s=4;
+    VALUE(-1) if r<=s<=r+2h-1 and t-s=2;
+    BLANK otherwise.
+
+The tagged BLANK is not the numeric value zero. The reader accesses only
+this fixed remote region and never reads a tick counter, source, payer,
+launch site, or any external clock. Its spatial anchor mask is part of
+the declared reader, not a feedback condition in F.
+
+Put tau=d+2. Before tau the common trailing marker has not entered R:
+its position 2n-4 is less than r. At most one leading pulse can be in R,
+so the reader is BLANK. This also covers ticks 0,1,2 directly from the
+preparations and the one-pulse cases above.
+
+At n=tau+j with 0<=j<=h-1, the trailing marker is at s=r+2j. The positive
+leading high is at s+4 and the negative one at s+2. Both lie in R, all
+remaining sites in R are low, and the allowed anchor condition holds.
+Thus both inputs are read correctly for exactly the h declared consecutive
+full boundaries.
+
+At the intervening K0 boundary the anchor is r+2j+1. It remains within
+[r,r+2h-1], and the positive leading high is at most r+2h+3. The same reader
+therefore remains correct there. B0,B1,I leave R unchanged. Each K1 boundary
+except the final expiry boundary is the next admitted full boundary.
+This proves correctness at every declared layer boundary between the arrival
+boundary tau and the expiry boundary tau+h, with expiry excluded. It does
+not assert behavior during an unspecified physical interpolation of a layer.
+
+At n=tau+h the anchor has moved to r+2h, outside the permitted anchor mask.
+The positive leading pulse has also exited R. The positive reader is BLANK
+because at most one high remains; the negative reader is BLANK because the
+anchor is no longer permitted, although both highs can still be inside R.
+There is no sign-dependent extension of the read window.
+
+Crucially,
+
+    tau+h = d+h+2 < L=2d+h+3.
+
+Every step in this proof therefore precedes the first rail return. There is
+no unproved boundary switch or source-interface assumption inside the read
+interval. The raw word resides entirely in the counted receiver region
+during the whole admitted hold interval while its decoded value is stable.
+
+#### Remote proof part 7. Whole apparatus inverse and budget
+
+Each layer is a full-carrier bijection. B0,B1 and I are involutions, as are
+the disjoint parallel layers K0,K1. Consequently
+
+    F^(-1) = B0 B1 I K0 K1.
+
+This inverse is defined on the entire integer raw carrier, not only the
+binary preparations. Every layer preserves S,H,E. Initially
+
+    S=2a,
+    H=(4+2g)+(2m-2+2g)=2m+2+4g,
+    E=14+(4m+2)=4m+16.
+
+For the DATA apparatus, m=2L and L=2d+h+3 give
+
+    raw cell count = 4L+4 = 8d+4h+16,
+    H=4L+2+4g = 8d+4h+22-4phi,
+    E=8L+16 = 16d+8h+40.
+
+These are data-only budgets. remote proof part 10 includes the clock required by the
+final all-time truthful reader.
+
+The source costs 14 initially and 12 after the third tick. The common
+initial high launch pair supplies two excess units; the payer supplies
+the other two. The final pre-return rail has exactly two highs, costing
+4m+4. Therefore 12+(4m+4)=4m+16, with full H conservation already proved
+independently at every gate. There is no unexplained energetic payment
+for the transmitted sign distinction.
+
+Distance, hold capacity, occupied background, source and initial marker
+stock are all explicit. These formulas are construction budgets, not
+minimum-resource theorems or identifications with measured physical energy.
+
+#### Remote proof part 8. Complete data recurrence and the ungated reader's false passage
+
+The returning data word must not be ignored. To analyze it exactly, define
+
+    Z_a=(a(1+J),a(1-J),W,-W).
+
+As for Z_- above, T4 fixes Z_+: B0 sees equal relative accounts g, while
+B1 sees first difference -rho(1+J), which is odd. Thus both Z_a are fixed
+by T4. In even-lane coordinates q=i/2 modulo L, every rail step shifts a
+high by one. The source and launch interface have the following relevant
+rules, where b is the incoming launch occupation and b' its outgoing value:
+
+| Source before tick | b | Source after T4 and I | b' |
+|---|---:|---|---:|
+| A_+ | 0 or 1 | B_+ | b |
+| B_+ | 0 | C_+ | 0 |
+| B_+ | 1 | Z_+ | 0 |
+| A_- | 0 | C_- | 0 |
+| A_- | 1 | Z_- | 0 |
+| C_a | 0 | D_a | 1 |
+| C_a | 1 | A_a | 1 |
+| D_a | 0 | D_a | 0 |
+| D_a | 1 | A_a | 0 |
+| Z_a | 0 | C_a | 1 |
+| Z_a | 1 | Z_a | 1 |
+
+This finite transition table follows directly from the balance identities,
+T4 identities and parity refusals proved above. Combining it with the
+one-site shift gives the following complete return certificates. Between
+listed events the source is D_a, the launch input is low, and the two highs
+translate by one; the first three events have the behavior already proved.
+
+| Full tick | Positive source | Positive rail high q values |
+|---:|---|---|
+| 0 | A_+ | {0} |
+| 1 | B_+ | {1} |
+| 2 | C_+ | {2} |
+| 3 | D_+ | {3,1} |
+| L+1 | A_+ | {L-1} |
+| L+2 | B_+ | {0} |
+| L+3 | Z_+ | empty |
+| L+4 | C_+ | {1} |
+| L+5 | D_+ | {2,1} |
+| 2L+3 | D_+ | {0,L-1} |
+| 2L+4 | A_+ | {0} |
+
+| Full tick | Negative source | Negative rail high q values |
+|---:|---|---|
+| 0 | A_- | {0} |
+| 1 | Z_- | empty |
+| 2 | C_- | {1} |
+| 3 | D_- | {2,1} |
+| L+1 | D_- | {0,L-1} |
+| L+2 | A_- | {0} |
+
+Because L>=6, the stated events do not alias. The full raw data array,
+including the source, launch and every low pair, is restored at 2L+4 for
+positive input and L+2 for negative input. Hence
+
+    F_data^P z_a = z_a, P=2L+4,
+
+for both preparations. A minimal-period assertion is unnecessary here.
+Bijectivity and the explicit return make this an all-time analytical
+continuation, not a simulation ending before return.
+
+The table also exposes a real failure of the ungated data reader. The
+positive source emits its second pair of highs at L+4 and L+5, so their
+separation is now TWO raw rail sites rather than four. At full ticks
+
+    L+d+4, ..., L+d+h+3
+
+that word crosses the same receiver with the permitted anchors. The
+remote proof part 6 reader consequently returns VALUE(-1) for the original positive
+input. This is an explicit counterexample to extending the first-window
+reader to an all-time decoder. It is retained as a negative result.
+
+This is also an exact alias obstruction to ANY fixed instantaneous reader
+of the data rail alone, even one allowed to inspect the whole data rail.
+At positive tick L+5 the source is D_+ and the complete rail high set is
+{2,1}; at negative tick 3 the source is D_- and the entire rail is identical.
+Their subsequent rails remain identical after the same number of shifts
+until feedback, while their source signs differ. In particular the negative
+first read window and the positive later window separated by L+2 ticks have
+identical complete data-rail states. Any such reader that correctly reads
+-1 in the former must give the false -1 in the latter. A different fixed
+rail-only formula cannot cure this alias. Additional retained state or a
+phase reference is required for the stronger all-time contract; remote proof part 9
+supplies the latter explicitly and charges for it.
+
+#### Remote proof part 9. Counted local phase qualification by the same gate
+
+Complete the apparatus by adding a disjoint clock rail with 2P fixed pair
+sites, P=2L+4. Initialize clock site 0 to high=(J,-J), every other clock
+site to low=(1,-1), identically for both source signs. Apply its even and
+odd conveyor layers in parallel with the DATA K0 and K1, respectively.
+There is still one fixed five-layer law and still only the primitive B:
+
+    F_full = K1_joint K0_joint I B1 B0.
+
+The clock does not control, reset or switch any data gate. It is a finite,
+explicitly funded local phase reference used by the reader. At full tick n
+its sole high is at clock site 2n modulo 2P; at the intervening K0 boundary
+it is at 2n+1. The complete clock array returns after P full ticks.
+
+The receiver has a second local component on the clock rail:
+
+    R_clock={2tau,2tau+1,...,2(tau+h)-1}, tau=d+2.
+
+This is a corridor of 2h clock sites. Supply a layout with this short arc
+and the data receiver arc co-located in the receiver region. They need no
+interaction edge. The reader accesses only these two local arcs, not the
+whole clock ring, the source, or a global time label. The two cycles and
+their layout are declared apparatus geometry, not a derived spacetime.
+
+Define ENABLE to mean that every pair in R_clock is canonical low/high
+and exactly one of them is high. The final total reader is
+
+    R_full = R_data when ENABLE, otherwise BLANK.
+
+At full boundaries on the declared preparations,
+
+    ENABLE iff n modulo P belongs to {tau,...,tau+h-1}.
+
+During the K0 layer between n and n+1 the same condition holds, because the
+clock corridor includes both 2n and 2n+1 for every admitted n. During B0,B1,I
+neither receiver component changes. Thus the phase qualification has no
+intermediate-layer holes within the hold interval and switches off at the
+same final K1 boundary as the prescribed expiry.
+
+The data array has period dividing P on each input, and the clock array
+has period P. Therefore every enabled window is an exact recurrence of the
+proved first data window, including its intermediate layer boundaries.
+At all other boundaries the final reader is BLANK regardless of the data
+word. In particular the wrong positive second passage from remote proof part 8 occurs
+a half-period L+2 after the admitted passage and is suppressed.
+
+The final all-time contract at full ticks is exactly
+
+    R_full(F_full^n z_a) = VALUE(a)
+        when n mod P is in {d+2,...,d+h+1},
+    R_full(F_full^n z_a) = BLANK otherwise.
+
+Within each admitted hold the same correct value is returned at every
+intervening layer boundary. This supplies a truthful finite retained record
+with explicit continued erasure and recurrence. It does not create a fresh
+independent input whenever the record recurs.
+
+The phase mechanism is materially part of the apparatus. Removing it really
+breaks the stronger contract, as the exhibited false passage proves. It
+cannot be omitted from the resource account or relabeled as a free external
+observation time.
+
+#### Remote proof part 10. Full inverse and complete resource account
+
+The joint K0,K1 layers remain involutions because their blocks are disjoint
+within each rail and the rails are disjoint. Thus
+
+    F_full^(-1) = B0 B1 I K0_joint K1_joint
+
+on the whole raw integer carrier. All five layers preserve S,H,E. The clock
+costs 4P raw cells and has H_clock=4P-2+2g and E_clock=8P+2. Adding the data
+apparatus of remote proof part 7 gives
+
+    total raw cells = (4L+4)+4P = 12L+20,
+    H_total = (4L+2+4g)+(4P-2+2g)
+            = 12L+16+6g = 12L+28-6phi,
+    E_total = (8L+16)+(8P+2) = 24L+50,
+    S_total = 2a,
+    L = 2d+h+3, P = 2L+4.
+
+Every stock and clock cell is prepared before the unknown sign is processed.
+All non-source coordinates are identical in the two preparations, and full
+H/E are identical. There is no uncharged timer, reset, output-controlled
+switch or post-start replenishment. The source sum differs, as it must for
+these particular raw inputs, and is preserved exactly.
+
+For example d=4,h=8 gives L=19, P=42, 248 raw cells, E=506 and
+H=256-6phi. The first read window is full ticks 6 through 13, inclusive,
+with the same eight-tick readable window recurring every 42 ticks. These
+numbers are direct substitutions in the analytical formulas, not a resource
+optimum.
+
+#### Account proof part 1. Coefficients determine conjugation and every account exactly
+
+Work in O=Z[j], Phi5(j)=1+j+j^2+j^3+j^4=0, with basis 1,j,j^2,j^3.
+Conjugation sends j to j^4, j^2 to j^3 and j^3 to j^2. Substituting
+j^4=-1-j-j^2-j^3 gives, for z=c0+c1*j+c2*j^2+c3*j^3,
+
+    conjugate(z)=(c0-c1)-c1*j+(c3-c1)*j^2+(c2-c1)*j^3.
+
+A complete multiplication rule is as follows. Set a4=b4=0 and
+p_k=sum_(0<=i,l<=3, i+l=k mod5) a_i*b_l for k=0,...,4. Then the product's
+four coefficients are (p0-p4,p1-p4,p2-p4,p3-p4): first use j^5=1, then
+eliminate j^4. Equivalently, degree reduction forms the degree-six convolution and, for degrees 6,5,4 in that order,
+subtracts the current degree-d coefficient from degrees d-4,...,d-1.
+
+Put phi=-j^2-j^3, so phi^2=phi+1 and j+j^4=phi-1. Define
+
+    s0=c0^2+c1^2+c2^2+c3^2,
+    s1=c0*c1+c1*c2+c2*c3,
+    s2=c0*c2+c0*c3+c1*c3.
+
+Expanding z*conjugate(z) groups the six off-diagonal products into
+s1*(j+j^4)+s2*(j^2+j^3). Therefore
+
+    h(z)=z*conjugate(z)=(s0-s1)+(s1-s2)*phi.
+
+In particular h(z)=A+B*phi has canonical four coefficients (A,0,-B,-B).
+For any real w=A+B*phi define ell(w)=Tr_(Q(j)/Q)(w)/2=2A+B. The cell account is
+
+    q(z)=ell(h(z))=2s0-s1-s2
+        =[5*sum c_i^2-(sum c_i)^2]/2.
+
+It is integral and q(z)>=sum c_i^2/2 by Cauchy-Schwarz, with q(z)=0 iff z=0.
+Conjugation, h, ell and equality thus require only integer operations.
+Equivalently ell is the degree-two real-field trace; do not halve that trace
+again. A low cell 1 has q=2, not 1.
+
+#### Account proof part 2. Parity and balance guards without an implicit norm test
+
+For J=1+j^2, Jinv=-j-j^2, rho=j^2 and W=J*rho, direct reduction gives
+
+    J*Jinv=-(j+j^2+j^3+j^4)=1,
+    g=h(J)=2+j^2+j^3=2-phi,
+    g^(-1)=1+phi,  (2-phi)*(1+phi)=1,
+    W=-1-j-j^3.
+
+Both real embeddings of g are positive; g!=1 and g^2!=1. If h(u)=A+B*phi,
+
+    g*h(u)=(2A-B)+(B-A)*phi,
+    g^(-1)*h(u)=(A+B)+(A+2B)*phi.
+
+Thus balance is equality of two explicit integer coefficient pairs. Since
+1,j,j^2,j^3 is an integral basis of O, x-y belongs to 2O exactly when all
+four coefficients of x-y are even; the same applies to p-r. Only then set
+c=(x+y)/2, d=(p+r)/2, u=(x-y)/2, v=(p-r)/2, all in O.
+
+The total gate uses precisely: forward if u!=0 and h(v)=g*h(u); reverse if v!=0 and
+h(u)=g*h(v); identity otherwise, including parity rejection. The nonzero
+branches cannot overlap: overlap gives (g^2-1)h(u)=0, hence u=0. Each
+accepted branch enters the opposite branch. The new differences remain
+2Ju,2Jinv*v, or their reverse, so parity admission is preserved.
+No approximate modulus, sign choice, square root or fitted tolerance enters.
+
+#### Account proof part 3. Every individual cell and every marked pair
+
+For a fixed center c define the real cross term
+
+    K_c(w)=c*conjugate(w)+conjugate(c)*w.
+
+If the relative value changes u -> lambda*u, where lambda is J or Jinv,
+write a_lambda=h(lambda)-1 and w_lambda=(lambda-1)*u. Expansion gives
+
+    Delta h(c+u)=a_lambda*h(u)+K_c(w_lambda),
+    Delta h(c-u)=a_lambda*h(u)-K_c(w_lambda).
+
+Their exact Delta q values are ell of the respective right-hand sides.
+For h(u)=A+B*phi, the common per-cell term has ell=A-2B for lambda=J,
+and ell=A+3B for lambda=Jinv; the cross contributions are respectively
++ell(K_c(w_lambda)) and -ell(K_c(w_lambda)). Apply the identical formulas
+to d,v and the other multiplier. These include occupied, nonzero centers;
+no interference term is dropped or assigned to an uncounted reservoir.
+
+Let U=h(u), V=h(v). The complete local balance table is:
+
+| Branch | Multipliers on (u,v) | Delta H of (x,y) | Delta H of (p,r) | Guard |
+|---|---|---|---|---|
+| Forward | (J,Jinv) | 2(g-1)U | 2(g^(-1)-1)V = -2(g-1)U | V=gU |
+| Reverse | (Jinv,J) | 2(g^(-1)-1)U | 2(g-1)V = -2(g^(-1)-1)U | U=gV |
+| Any refusal | (1,1) | 0 | 0 | Identity |
+
+If U=A+B*phi, the first marked pair's Delta H/Delta E are explicitly
+
+    forward: 2[(A-B)-A*phi],       2A-4B;
+    reverse: 2[B+(A+B)*phi],      2A+6B.
+
+The second pair has their negatives by the guard. Cross terms cancel
+WITHIN each pair, so the full four-cell Delta H and Delta E are zero.
+Every refusal has zero change in each individual cell. Each pair sum 2c
+or 2d is fixed; hence the additive source sum S is also conserved.
+
+#### Account proof part 4. Explicit source cells and local transfers in the encoder
+
+For a=+/-1 use the states
+
+    A_a=(2a,0,W,-W), C_a=(a(1+J),a(1-J),rho,-rho),
+    B_+=(2,-W,W,0), Z_a=(a(1+J),a(1-J),W,-W),
+    D_a=(2a,0,rho,-rho).
+
+In particular 1-J=-rho and h(1+J)=h(2+rho)=1+2g=5-2phi. The per-cell
+accounts in source-cell order are therefore:
+
+| Source state | Four h values | Four q values | Source H | Source E |
+|---|---|---|---|---:|
+| A_a | (4,0,g,g) | (8,0,3,3) | 8-2phi | 14 |
+| B_+ | (4,g,g,0) | (8,3,3,0) | 8-2phi | 14 |
+| C_a | (1+2g,1,1,1) | (8,2,2,2) | 8-2phi | 14 |
+| Z_a | (1+2g,1,g,g) | (8,2,3,3) | 10-4phi | 16 |
+| D_a | (4,0,1,1) | (8,0,2,2) | 6 | 12 |
+
+The elementary source transitions have these exact per-cell changes.
+B0/B1 rows use fixed source order (0,1,2,3), including the cyclic B1 gate:
+
+| Transition, in the four affected cells | Delta h vector | Delta q vector |
+|---|---|---|
+| B0: A_a -> C_a | (2g-3,1,1-g,1-g) | (0,2,-1,-1) |
+| B1: C_+ -> B_+ | (3-2g,g-1,g-1,-1) | (0,1,1,-2) |
+| I: payer low, launch high -> payer high, launch low | (g-1,g-1,1-g,1-g) | (1,1,-1,-1) |
+
+Reverse transitions negate the relevant row; refusals give four zeros.
+For I the cell order is (x2,x3,p0+,p0-). The third row funds C_- -> Z_-
+at tick 1; its inverse funds Z_- -> C_- at tick 2 and A_a -> D_a at tick 3.
+A conveyor low/high swap has the SAME third row in its own four-cell order.
+Its reverse has the negative row. This applies to data AND clock contacts.
+
+#### Account proof part 5. All first-three-tick layer boundaries, with both rails counted
+
+Let d,h>=1, L=2d+h+3, m=2L and P=2L+4. Then L>=6, so none of the
+displayed rail indices wraps. Here h is the integer hold parameter;
+h(z) above remains the Hermitian account function. A rail low pair costs
+(H,E)=(2,4), a high pair (2g,6). HIGH/LOW name the trace costs, not
+an ordering of h at one real embedding. The complete data subtotals are
+
+| Number k of high data sites | H_data | E_data |
+|---:|---|---:|
+| 0 | 4L | 8L |
+| 1 | 4L+2-2phi | 8L+2 |
+| 2 | 4L+4-4phi | 8L+4 |
+
+At EVERY layer the clock contains one high and 2P-1 lows, giving
+H_clock=4P+2-2phi and E_clock=8P+2. Its occupied background is never removed.
+The following table gives every prefix; listed sets are high DATA SITE
+indices, so they determine k and the preceding exact subtotals. The final
+column is the high CLOCK SITE index. Source accounts are the explicit table
+in account proof part 4. No B0, B1, interface or conveyor boundary is omitted.
+
+| Prefix | Source + | Data highs + | Source - | Data highs - | Clock high |
+|---|---|---|---|---|---:|
+| Initial | A_+ | {0} | A_- | {0} | 0 |
+| Tick 1, B0 | C_+ | {0} | C_- | {0} | 0 |
+| Tick 1, B1 | B_+ | {0} | C_- | {0} | 0 |
+| Tick 1, I | B_+ | {0} | Z_- | {} | 0 |
+| Tick 1, K0 | B_+ | {1} | Z_- | {} | 1 |
+| Tick 1, K1 | B_+ | {2} | Z_- | {} | 2 |
+| Tick 2, B0 | B_+ | {2} | Z_- | {} | 2 |
+| Tick 2, B1 | C_+ | {2} | Z_- | {} | 2 |
+| Tick 2, I | C_+ | {2} | C_- | {0} | 2 |
+| Tick 2, K0 | C_+ | {3} | C_- | {1} | 3 |
+| Tick 2, K1 | C_+ | {4} | C_- | {2} | 4 |
+| Tick 3, B0 | A_+ | {4} | A_- | {2} | 4 |
+| Tick 3, B1 | A_+ | {4} | A_- | {2} | 4 |
+| Tick 3, I | D_+ | {0,4} | D_- | {0,2} | 4 |
+| Tick 3, K0 | D_+ | {1,5} | D_- | {1,3} | 5 |
+| Tick 3, K1 | D_+ | {2,6} | D_- | {2,4} | 6 |
+
+For clarity, the full-tick subtotals, before adding the SAME clock subtotal,
+are explicitly (H_source,H_data; E_source,E_data):
+
+    Initial, both: (8-2phi, 4L+2-2phi; 14, 8L+2).
+    Tick 1, +:    (8-2phi, 4L+2-2phi; 14, 8L+2).
+    Tick 1, -:    (10-4phi,4L;        16, 8L).
+    Tick 2, both: (8-2phi, 4L+2-2phi; 14, 8L+2).
+    Tick 3, both: (6,      4L+4-4phi; 12, 8L+4).
+
+Every prefix in the table has total H=12L+28-6phi, E=24L+50 and S=2a.
+The tick-1 negative interface borrows two E units from the launch pair;
+tick 2 returns them. At tick 3 both sources pay two units to the data rail.
+Every movement of either rail's high site is itself a balanced local swap.
+
+#### Account proof part 6. Universal continuation, not endpoint inference
+
+For any raw integer state let z^(r) denote its state after layer r of
+F=K1_joint K0_joint I B1 B0. account proof part 3 gives Delta H=Delta E=Delta S=0
+for EACH B, including every occupied-state or rejected branch. Unchanged
+cells contribute zero; disjoint blocks add to zero inside each K layer.
+Consequently sum_(r=1..5) (H(z^(r))-H(z^(r-1)))=0, with every summand zero;
+the same holds for E and S. The clock's B blocks participate in these sums.
+Induction applies to every subsequent tick, including returning signals,
+source reactivation and complete recurrence. It does not depend on the
+initial code, the first three ticks, finite test counts or endpoint matching.
+
+This algebra supplies conservation at every layer and every later tick.
+It does not identify the accounts with measured physical energy, derive
+native-U dynamics or turn regional delay memory into a stationary latch.
+The supplied geometry, stock, clock and reader remain premises.
+
+**Falsifier.** A wrong admitted reading, non-BLANK excluded reading,
+incorrect intermediate-layer hold, failed complete return/inverse or wrong
+whole account under the specified law. A moving two-pulse code in the counted
+receiver region is distinct from permanent one-cell storage. Arbitrary-phase
+transport, a plenum interface, full-U compilation, active physical detection,
+renewal with a fresh input and an occurrence law are outside this claim.
+
+### A prepared permanent fine-value record in the contact field
+
+The construction transfers a persistent pointer distinction to a distant
+receiver at fixed colour. The supplied receiver and the distinction already
+present in the complete field are explicit premises. The finite certificate
+and its analytical extension have separate registered statements.
+
+#### Explicit field and clock
+
+Let O=Z[j], Phi_5(j)=0, rho=j^2, J=1+j^2 and phi=-j^2-j^3.
+Conjugation sends j to j^4; h(z)=z conjugate(z) and
+Q(z)=(5 sum z_i^2-(sum z_i)^2)/2 in the basis 1,j,j^2,j^3.
+Use only the registered two-slot C_rho: on x-y in 2O, put d=(x-y)/2
+and send (x,y) to (x+(rho-1)d,y-(rho-1)d); otherwise fix it.
+This is not the reciprocal four-slot B. Let lambda=1-j,
+delta=j^4 and beta_i=0 for even i, beta_i=delta for odd i, on the entire
+integer line. At letter a in {0,1}, simultaneously apply C_rho to all
+adjacent pairs (i,i+1) with i congruent to a modulo 2.
+
+The clock is p(n)=1 when v_2(n) is even and 0 otherwise, n>=1.
+A field initialized at boundary n0 is subsequently updated with
+p(n0+1),p(n0+2),... . This supplied clock-driven contact field is not
+identified with the full native U.
+
+A listed value replaces beta, rather than being added to it. All unlisted
+sites equal beta. Since delta is nonzero modulo 2, every background pair
+refuses; each finite-time deviation has finite support. For such a field
+define only the finite excess accounts
+
+    S=sum_i(z_i-beta_i),
+    H=sum_i(h(z_i)-h(beta_i)).
+
+Their conservation follows from the two-slot sum and full-H identities
+and finite propagation. The unrenormalized background H is infinite;
+half-trace(H) is not the total energy of a finite apparatus.
+
+**PLENUM-ALIGNED-ESCAPE-CRITERION [T].**
+
+Let r,N be nonnegative integers with N divisible by 2^r. Consider this
+explicit contact field at boundary N.
+Suppose it is a union of a stationary finite component F and at most one
+outgoing finite component on each side, all interpreted relative to beta.
+
+Assume:
+
+1. F is fixed under both individual matchings; its support is in [A,B].
+2. For each outgoing component, normalized states are represented relative
+   to the even floor of their leftmost support site. The initial state is
+   in a finite set of nonempty normalized states, with an exact transition
+   row for every state under each word tau^r(0) and tau^r(1). Every output
+   is in that same set, where tau(0)=11 and tau(1)=10.
+3. Every transition records its complete normalized output, an even anchor
+   displacement and the min/max defect coordinates over every intermediate
+   tick, including start and end.
+4. Every left displacement is strictly negative and every right displacement
+   strictly positive. At the initial left anchor l, every left row has
+   l+max<=A-2; at the initial right anchor u, every right row has u+min>=B+2.
+
+Then the complete future contact field remains the disjoint union of F
+and the separately evolving outgoing components for any sequence of these
+two blocks. In particular the stationary component is retained forever
+under the native-clock suffix after N.
+
+##### Proof
+
+From the valuation definition,
+
+    p(2n-1)=1, p(2n)=1-p(n).
+
+Thus consecutive letters at indices 2n-1,2n are tau(p(n)).
+Iteration proves that every aligned length-2^r block is tau^r(b) for
+some b in {0,1}; the claim includes the actual suffix at N.
+
+Even translation preserves beta and both marked matchings. Hence each
+normalized transition table gives the corresponding raw transition at
+every even anchor. After a left transition its new anchor is smaller,
+so every future upper support bound is at least as safe as the initial
+one. The analogous lower bound improves on the right. F is unchanged
+at each individual tick. At every tick a contact pair can meet at most
+one of the component supports; the stated gaps prevent a contact joining
+different components. All other background contacts refuse.
+
+For each matched pair its joint input therefore equals the input in the
+isolated evolution of the sole component it meets, or the fixed background
+input if it meets none. Locality identifies the joint evolution with the
+union of separate evolutions throughout the block; no linear superposition
+is assumed. Transition closure gives
+the same hypotheses at the next aligned boundary. Induction proves the
+claim for arbitrarily many blocks and all intermediate tick boundaries.
+
+This theorem is an implication from exact certificate hypotheses.
+It neither generates a certificate nor proves that a proposed numerical
+table is correct.
+
+#### Frozen input family
+
+Define X_sigma(k)=-sigma J(1+rho^k) and
+Y_sigma(k)=-sigma J(1-rho^k), with sigma=1 for positive and sigma=j for
+negative packets. Set
+
+    q=j^3,
+    m_minus=(-8,-2,-4,-6),
+    m_plus =(-6,-4,-2,-8),
+
+in the basis 1,j,j^2,j^3. Both primary inputs have q at -23,
+X_j(0) at 49 and m_minus at 562. WRITE has X_1(0) at 1;
+FAR has the same X_1(0) at -131073. ABSENT omits that positive packet
+and is a secondary control, not an equal-account primary input.
+
+Direct cyclotomic arithmetic gives
+
+    m_plus-m_minus=2Jlambda,
+    h(m_minus)=h(m_plus)=72-44phi,
+    Q(m_minus)=Q(m_plus)=100.
+
+WRITE and FAR both have S=-7-j-3j^2-4j^3 and H=86-52phi,
+with half-trace 120. This equality is only of the displayed S, H and
+half-trace accounts. It does not include the reduced colour word: WRITE
+places the positive writer to the right of q, FAR to its left, so the
+ordered colour invariant differs already in the inputs. ABSENT instead has
+S=-6-2j-2j^2-5j^3 and H=79-48phi.
+
+The primary encoded distinction is writer position, not an arbitrary
+unknown sign. The receiver is prepared at 562 and is certified to remain
+stationary at 560 from the proved cut onward; the cut is not asserted to
+be its first settling time.
+
+The receiver value pair and initial site were selected after exposure to
+earlier results. The public [provenance record](../reproduce/plenum-full-chain-record/PROVENANCE.md)
+discloses that reconnaissance. The selected certificate is a result-exposed
+reproduction, not a preregistered success probability or an all-site result.
+
+**PLENUM-FULL-CHAIN-FINITE-CERTIFICATE [C].**
+
+For the three stated inputs initialized at n0=1, 196607 applications of
+the exact raw rule give the following complete endpoint at boundary 196608.
+No other deviations from beta are present.
+
+| Input | Left writer | q | Receiver | Right reader |
+|---|---|---:|---|---|
+| WRITE | Y_1(4) at -1706; X_1(4) at -1705 | -21 | m_plus at 560 | Y_1(1) at 1282; X_1(1) at 1283 |
+| FAR | Y_1(4) at -132822; X_1(4) at -132821 | -23 | m_minus at 560 | X_j(1) at 1873; Y_j(1) at 1874 |
+| ABSENT | none | -23 | m_minus at 560 | X_j(1) at 1873; Y_j(1) at 1874 |
+
+The stationary q/receiver component is fixed under each matching.
+The exact outgoing closure tables under tau^13(0),tau^13(1) have:
+
+| Component | States | Rows | Initial even anchor | Shift set | Global nearest bound |
+|---|---:|---:|---:|---|---|
+| WRITE left | 3 | 6 | -1706 | -122,-120,-58,-56 | max<=-1684 |
+| WRITE right | 5 | 10 | 1282 | 40,50,52 | min>=1273 |
+| FAR left | 3 | 6 | -132822 | -122,-120,-58,-56 | max<=-132800 |
+| FAR right | 3 | 6 | 1872 | 56,58,120 | min>=1853 |
+| ABSENT right | 3 | 6 | 1872 | 56,58,120 | min>=1853 |
+
+All row extrema include every intermediate tick, not just endpoints.
+[certificate.json](../reproduce/plenum-full-chain-record/certificate.json)
+contains the complete normalized start/end fields,
+shifts and extrema for all 34 rows, and the exact reference-phase raw
+endpoints and accounts. It is an extracted evidence fixture, not a verifier.
+Its exact LF bytes have SHA-256
+80a21b34b74b8c0bc5bf9e1c92782f8a4fdc2bc41c289029184d2ce33be2182c.
+The public [raw-field reproduction](../reproduce/plenum-full-chain-record/README.md)
+recomputes the complete histories and closure from the stated preparations;
+the fixture supplies the comparison target, not transition dynamics.
+
+##### Finite scope and falsifier
+
+This C statement asserts only the stated finite evaluations: the three
+histories, stationary checks, and 34 complete transition rows at length
+8192, with state limit 16 and span limit 1024. It does not infer permanence
+from a finite horizon. Any wrong endpoint, omitted defect, account discrepancy,
+wrong row, failed closure or incorrect intermediate extremum falsifies the
+corresponding finite assertion. An integrity mismatch stops acceptance;
+it is not by itself a scientific negation.
+
+**PLENUM-PREPARED-PERMANENT-RECORD [C].**
+
+Using the exact finite certificate just stated for the given
+raw rule and inputs, for every integer h>=0 initialize at
+n0=2^18 h+1. Then for every n>=2^18 h+196608,
+
+    z_WRITE(560,n)=m_plus,
+    z_FAR(560,n)=m_minus.
+
+The complete original writers are retained in both preparations.
+
+The C status retains the computational dependency. The all-phase-
+family and all-future quantifiers below are proved analytically from the
+finite certificate; they are not inferred from a long run. No theorem-status
+promotion of that computed premise is made.
+
+##### Proof
+
+For 2<=k<=196608<2^18, writing k=2^v w with w odd gives
+2^18 h+k=2^v(2^{18-v}h+w) and hence
+v_2(2^18 h+k)=v_2(k). Every letter in the initial 196607-tick
+history agrees with h=0. Determinism transfers its complete finite
+history and endpoint to every h, not just its final reading.
+
+The cut is divisible by 8192. In WRITE take A=-21,B=560; in FAR
+A=-23,B=560. The table's left/right bounds are strictly beyond the
+required one-background-site gaps. All displacements are even and
+strictly outward, and the stationary component is fixed under both
+letters. PLENUM-ALIGNED-ESCAPE-CRITERION therefore applies to the
+complete field, including the retained left writers, at every start in
+the declared phase progression.
+It gives the displayed fixed-cell values for all future boundaries.
+
+The infinite phase progression is proved by the valuation identity.
+The public verifier replays the three h=0 histories.
+The result does not classify every phase or assign a physical success
+probability.
+
+#### Reading and physical boundary
+
+The passive map R(m_minus)=0, R(m_plus)=1 distinguishes these two terminal
+values. It is not a later active reading interaction. Both values have
+the same full Hermitian account, Q, colour modulo 2 and residue modulo
+lambda. A reader that depends only on those invariants of the receiver
+cell cannot distinguish them. The complete fields are distinguishable:
+q is at -21 or -23, and the outgoing reader has positive sign in WRITE
+and negative sign in FAR. The outgoing packet excess sums are respectively
+-Jlambda and +Jlambda. Thus the receiver increase by 2Jlambda is balanced
+by the packet decrease by 2Jlambda; the sign already carries a distinction.
+
+A later active interaction that reads or exchanges this distinction has not
+been composed with the complete retained-writer chain. The actual writing
+path is a sequence of contacts; a closed description of its switch mechanism
+and its relation to the reciprocal four-slot B remain separate work. No copy,
+reset or reusable reader follows from the passive value predicate.
+
+No claim here proves formation from plenum, least writing cost, an active
+native reader, reset/reuse, unlimited independent inputs, full-U realization,
+Born occurrence, physical energy or unit calibration. Q=100 is the account
+of this particular supplied receiver, not a proved minimum. Local retention
+with escaping components does not assert settling of the complete field.
+
+**Falsifier for the permanent-record consequence.** A failure of the stated
+valuation identity or a later change of either certified site-560 value under
+all of the declared preparation, clock and certificate premises. The generic
+criterion is falsified by a field satisfying all of its exact hypotheses
+whose components subsequently interact or whose stationary part changes.
+
+### Four-slot known-input minima
+
+The complete carrier has exactly 26 slots: 22 data slots and four auxiliary
+slots. Initial data are
+
+```text
+d_in = (6,0^21).
+```
+
+The two target data states, each again occupying 22 slots, are
+
+```text
+d_plus = (3,3,3,3,0^18),
+d_signed = (-3,3,3,3,0^18).
+```
+
+The initial and final auxiliary entries are arbitrary elements of O.
+Every intermediate state includes all 26 slots. Final equality is complete
+state equality up to the allowed whole-slot permutations, so no auxiliary
+remainder or nonzero entry is discarded.
+
+**RELATIVE-CONTACT-FOUR-SLOT-MINIMUM [T].**
+For this carrier, input, alphabet and equality, the least initial auxiliary
+account is 27 for d_plus and 12 for d_signed. Both endpoints have the same
+auxiliary account. This is a minimum of prepared auxiliary resources for
+these particular known-input transitions, not a shortest-word theorem or
+a common encoder for unknown inputs.
+
+**Proof of the lower-bound reduction.** Reduction modulo pi identifies
+O/(pi) with F_5. Put r(x)=sum_i c_i mod 5. On an admitted pair,
+
+```text
+x' - x = (rho^k-1)(x-y)/2 in pi O,
+y' - y = -(x' - x).
+```
+
+Each slot therefore retains its residue under a contact; permutations move
+residues between addresses. The complete residue histogram is invariant.
+In residue order 0,1,2,3,4,
+
+```text
+H(d_in)     = (21,1,0,0,0),
+H(d_plus)   = (18,0,0,4,0),
+H(d_signed) = (18,0,1,3,0).
+```
+
+With exactly four auxiliary slots, a positive preparation must start with
+four residues 3, while a signed preparation must start with residues
+2,3,3,3. The final bank in either case has residues 0,0,0,1.
+Modulo 5, the formula for q gives
+
+```text
+q(x) = 2 r(x)^2 mod 5.
+```
+
+Thus every source entry of residue 2 or 3 costs at least 3. Both auxiliary
+accounts are at least 12. For the positive case,
+the auxiliary total E_aux is congruent to 2 modulo 5, so the only totals
+below 27 are 12,17,22.
+
+The positive data at both endpoints have h=36 and E=72. Their sums
+are 6 and 12. Consequently an initial bank a and final bank b must satisfy
+
+```text
+S(b) = S(a)-6,       h(b) = h(a).
+```
+
+For auxiliary total at most 22 every constituent has q<=22. The inequality
+above puts every coefficient in [-6,6]. Enumerating this entire box,
+then every source multiset of four residue-3 entries and every target
+multiset of three residue-0 entries and one residue-1 entry at each fixed
+total, is therefore complete. No Galois representatives or missing
+historical bank list are required.
+
+One further invariant is the parity of the number of slots in each of
+the sixteen classes of O/2O. An admitted contact removes two entries in
+one common class and adds two entries in one common class; refusal and
+permutation preserve these parities.
+
+The exact finite certificate in
+`probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/` gives:
+
+| Auxiliary E | Initial banks | Final banks | Account-compatible pairs | Parity excluded | Closed target component | Closed source component | Unresolved |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 12 | 715 | 1830 | 0 | 0 | 0 | 0 | 0 |
+| 17 | 5500 | 18880 | 1692 | 1584 | 108 | 0 | 0 |
+| 22 | 31075 | 114985 | 70664 | 62988 | 7564 | 112 | 0 |
+
+Here states are sorted multisets of all 26 entries, including zeros.
+This quotient preserves reachability because all whole-slot permutations
+are admitted. For each pair of distinct values in a common O/2O class,
+the verifier includes every power C^k. Equal-value pairs and mismatched
+classes are identities; reversing the orientation merely exchanges the
+outputs. These are all nonidentity generator edges, and inverse edges
+are included.
+
+A component excludes the opposite endpoint only after its breadth-first
+queue is exhausted. The exploration cap of 60 states is solely a stopping
+rule: a 61st state returns UNKNOWN, never an exclusion. Every remaining
+endpoint pair has a completely closed source or target component and
+the opposite endpoint is absent. Thus the table excludes every cheaper
+positive preparation. The full finite enumeration and exact replay, not
+the displayed counts or their hashes alone, are the computational part of
+the proof.
+
+**Attainment.** Number slots 0 through 25, with initial 6 at slot 0,
+zeros at slots 1 through 21, and the listed bank at slots 22 through 25.
+A token (i,l,k) means C^k applied to those two labelled slots.
+Each token below is admitted.
+
+For the positive target use
+
+```text
+a_plus = (-1-j, 1+2j, 2+j^3, 2+j^2),
+q entries = (3,8,8,8),
+
+(1,0,3), (22,1,2), (1,2,3), (1,24,4),
+(1,0,3), (3,0,1), (1,22,3), (3,1,4),
+(0,22,1), (24,22,3), (22,23,3), (3,23,1),
+(22,1,3), (1,3,1), (0,1,3), (0,25,4).
+```
+
+The final complete multiset equals d_plus together with
+
+```text
+b_plus = (1, -1+j, -2-2j-j^3, 2j+j^2+2j^3),
+q entries = (2,5,10,10).
+```
+
+For the signed target set eta=1+j and use
+
+```text
+a_signed = (eta,-eta,-eta,-eta),
+q entries = (3,3,3,3),
+
+(0,1,3), (0,23,1), (0,1,1), (23,24,2),
+(0,24,1), (22,24,2), (1,23,1), (0,25,3),
+(0,1,2), (0,24,1), (23,25,3), (0,23,1),
+(0,1,1), (22,23,4).
+```
+
+The final complete multiset equals d_signed together with
+
+```text
+b_signed = (-2eta,0,0,0),       E(b_signed)=12.
+```
+
+These are the 16-token positive witness and 14-token signed witness of
+[P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1](../probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/RESULT.md). A final permutation places the target data and bank
+at their designated addresses. Undo that permutation and apply the tokens
+in reverse order with exponents 5-k to restore the exact original labelled
+state. The verifier checks complete accounts after every token, full final
+multiset equality and the labelled inverse before final rearrangement.
+This establishes attainment and completes both minima.
+
+Tokens count powers C^k. They are not all single applications of C or
+C^-1, and no minimal length in either metric is claimed.
+
+### Retained outputs require changing auxiliary resources
+
+**RELATIVE-CONTACT-RETAINED-BANK-CAPACITY [T].**
+The two preparations above cannot restore their initial bank while keeping
+their prepared data unchanged and restoring every other resource to its
+initial exact state. For N disjoint known-input loads of d_in and N retained
+outputs of the stated signed or positive type, count every auxiliary slot
+whose state may change, including spent banks and archives. Suppose all
+operations belong to the same contact/permutation alphabet and no uncounted
+external state exchanges residues. Then
+
+```text
+L_aux >= 4N,       E_aux(initial) >= 12N.
+```
+
+For the signed target these bounds are attained simultaneously by N disjoint
+copies of the signed word, with all N inputs and sites prepared in advance.
+For the positive target independent copies give E_aux(initial)<=27N with
+4N auxiliary slots. No claim that 27N is the positive many-output minimum
+is made.
+
+**Proof.** In a positive preparation the initial bank histogram is
+(0,0,0,4,0), and its final histogram is (3,1,0,0,0). For a signed preparation
+the initial histogram is (0,0,1,3,0), with the same final histogram.
+If final data stay fixed and every other resource returns exactly, total
+histogram conservation would require the bank histograms to be equal,
+which they are not.
+
+For N loads the initial data contain no residue-2 or residue-3 entries.
+The retained signed outputs contain N residue-2 and 3N residue-3 entries;
+the positive outputs contain 4N residue-3 entries. Conservation therefore
+requires the initial changing auxiliary supply to contain at least those
+entries. Resources that return to their original state cancel from the
+histogram equation. There must be at least 4N changing auxiliary slots.
+Each required residue costs at least 3, proving E_aux>=12N. Disjoint
+witness copies establish the stated upper bounds and signed equality.
+
+The bank keeps its trace account while changing the residues needed for
+another retained preparation. Inverting the whole word restores the bank
+while undoing the output. Swapping in a fresh bank transfers the spent
+state into another resource. Neither operation supplies clean bank renewal
+under the retained-output contract. No energetic dissipation follows.
+
+### One fixed program preserves input residue distance
+
+**RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY [T].**
+For any finite number of slots m, let F be one fixed finite word of the
+declared marked contacts and whole-slot permutations on O^m. Its contact
+admission may depend on the current input, as the defined law requires,
+but its sequence of marked operations and permutations is fixed.
+There is a single permutation sigma of the m residues, independent of
+the input, such that for all z,w in O^m,
+
+```text
+r(F(z)) = P_sigma r(z),
+r(F(z)-F(w)) = P_sigma r(z-w).
+```
+
+In particular the Hamming distance between the complete residue vectors of
+two inputs is exactly preserved.
+
+**Proof.** Each admitted or refused contact is the identity on the residue
+vector at its marked addresses. Each whole-slot permutation acts by its
+fixed permutation matrix. Composing them proves the first equation; taking
+the difference proves the second and preserves its support cardinality.
+
+If two source inputs are given the same initial bank, additional identical
+auxiliary entries add zero coordinates to their residue difference.
+Consequently no fixed word with that common bank can produce prescribed
+data outputs whose residue difference already has more nonzero coordinates
+than the complete initial difference. Allowing more unchanged common-bank
+slots or a larger initial trace account cannot change this obstruction.
+The conclusion is a necessary condition, not a classification of all
+possible encoders. A program chosen separately for each input or a
+state-dependent permutation controller has a different contract and
+requires its own complete state and resource accounting.
+
+The preceding preparation and capacity bounds alone do not compose an
+occupied-record apparatus. The construction below supplies its own complete
+common carrier, prepared input family, fixed word and funded finite reuse.
+Neither these bounds nor that construction supplies a native-U implementation,
+physical event, measured energy scale or cross-layer lift.
+
+### Exact rhythms of the declared three-slot contact
+
+The following four theorems concern the supplied integral relative contact
+on three marked slots and the fixed order left contact then right contact.
+They are L1 arithmetic statements. The operation law is the one in
+**RELATIVE-CONTACT-INTEGRAL-LAW [T]**; its definitions and the identities
+needed here are repeated so that the proofs are self-contained.
+
+#### Carrier, contact and accounts
+
+Let
+$$
+O=\mathbb Z[j],\qquad 1+j+j^2+j^3+j^4=0,\qquad \rho=j^2.
+$$
+Use the four marked coefficients in the basis \((1,j,j^2,j^3)\). All marked
+coefficient indices range over \(\{0,1,2,3\}\). For
+\(z=\sum_{i=0}^3z_i j^i\), set
+$$
+Q(z)=\frac{5\sum_i z_i^2-(\sum_i z_i)^2}{2}.
+$$
+This is the Canon's trace account \(q\), written with a capital letter to
+distinguish it from the depth below. It is integer valued. Appending \(z_4=0\)
+gives the exact identity
+$$
+2Q(z)=\sum_{0\le i<k\le4}(z_i-z_k)^2. \tag{1}
+$$
+The appended fifth coefficient is only a presentation device, not an
+additional marked coordinate. Thus \(Q(z)=0\) exactly when \(z=0\).
+If \(z\ne0\), separate the \(k\)
+occurrences of the lowest of the five coefficients from the remaining \(5-k\).
+At least \(k(5-k)\ge4\) terms in (1) are at least one, so \(Q(z)\ge2\).
+Bounded sublevel sets are finite. Multiplication by \(\rho\) preserves \(Q\):
+in the five-coefficient presentation it is a cyclic shift followed by
+subtraction of one common coefficient, both preserving (1).
+
+The total contact on a labelled pair is
+$$
+C(a,b)=
+\begin{cases}
+(s+\rho t,s-\rho t),&a-b\in2O,\quad
+s=(a+b)/2,\quad t=(a-b)/2,\\
+(a,b),&a-b\notin2O.
+\end{cases} \tag{2}
+$$
+All divisions in the admitted branch are integral. A refusal is an identity;
+an admitted pair with \(a=b\) is also an identity, but **is not a refusal**.
+Identity on the refused complement is supplied model data.
+
+On \(O^3\), number the slots 1, 2, 3 and write \(A=C_{12}\), \(B=C_{23}\).
+Here \(F=B\circ A\), meaning \(F(x)=B(A(x))\): the left contact acts first.
+In the zero-based chronological notation of the apparatus below, this same
+tick is C(0,1) C(1,2). For \(x=(a,b,c)\), put
+$$
+S(x)=a+b+c,\qquad E(x)=Q(a)+Q(b)+Q(c),
+$$
+$$
+M(x)=Q(a-b)+Q(b-c)+Q(a-c)=3E(x)-Q(S(x)). \tag{3}
+$$
+Each contact preserves \(S\) and \(E\), by its center-relative form and the
+parallelogram identity for \(Q\). Equation (3) proves conservation of \(M\).
+Each contact satisfies \(C^5=I\): an admitted difference remains admitted
+and is multiplied by \(\rho\), while a refused pair stays fixed. Consequently
+\(F\) is a bijection preserving a finite \(E\)-level. Every trajectory is a
+finite cycle, with no transient segment.
+
+Let \(r(x)\in\{0,1,2\}\) count refusals during one tick, testing the right
+contact on the state **after** the left contact. For a least cycle of length
+\(P\), let \(R=\sum_{n=0}^{P-1}r(F^n x)\).
+
+#### First return and complete rhythm classification
+
+**RELATIVE-CONTACT-RHYTHM-CLASSIFICATION [T].** Every state of the declared
+three-slot system is periodic. Doubling has the exact first-return and
+least-period laws below. Every nondiagonal cycle belongs to exactly one of
+the three primitive types at a finite maximal depth, with the displayed
+least-period/refusal pair. The simultaneous-parity search has sharp bound
+eight ticks; the diagonal is a separate fixed class.
+
+Modulo two, \(\Phi_5(X)=X^4+X^3+X^2+X+1\) has no linear root and is not
+divisible by the only irreducible quadratic \(X^2+X+1\). It is therefore
+irreducible, and \(O/2O\) is a field of sixteen elements. The residue of
+\(\rho\) has exact order five. Thus \(1-\rho^k\) is invertible modulo two
+for \(k=1,2,3,4\).
+
+**First-return lemma.** For every \(y\in O^3\),
+$$
+\tau(y)=1+4r(y),\qquad F^{\tau(y)}(2y)=2F(y). \tag{4}
+$$
+The time \(\tau(y)\) is the first positive return of \(2y\) to \((2O)^3\)
+at a whole-tick boundary. Exactly \(4r(y)\) refusals occur in this upper
+return segment.
+
+**Proof.** An admitted lower contact lifts in one upper contact to exactly
+twice its lower output, still in the even sublattice. This includes an
+admitted identity.
+
+For a refused lower pair \((a,b)\), write \(\delta=a-b\notin2O\).
+After \(k\) contacts on its doubled pair, its two entries are
+$$
+a+b+\rho^k\delta,\qquad a+b-\rho^k\delta. \tag{5}
+$$
+For \(k=1,2,3,4\), both have the same nonzero residue
+\((1+\rho^k)\delta\) modulo two. The untouched third entry is even.
+Hence the neighboring contact refuses at each intervening opportunity.
+The fifth contact on the active pair restores \((2a,2b)\) exactly.
+
+The complete tick order gives four cases:
+
+| Lower left/right decisions | Upper whole ticks | Upper refusals |
+|---|---:|---:|
+| admitted / admitted | 1 | 0 |
+| refused / admitted | 5 | 4 |
+| admitted / refused | 5 | 4 |
+| refused / refused | 9 | 8 |
+
+In the second row, the first four right contacts refuse; the fifth left
+contact restores the doubled lower input, and the right contact performs
+the admitted lower action. In the third row, the admitted left action occurs
+first, the right pair starts its five-cycle, and the next four left contacts
+refuse. In the fourth row the fifth left contact and the first right contact
+share the fifth whole tick. Four further right contacts complete the second
+five-cycle. This is nine ticks, not ten.
+
+Every inserted intermediate whole-tick state has exactly two slots with
+nonzero parity and one even slot. There is no earlier even return. The
+endpoints and refusal counts in all four rows prove (4). \(\square\)
+
+**Least-period lifting.** If the lower cycle has least period \(P\) and
+refusal count \(R\), its doubled cycle has
+$$
+P'=P+4R,\qquad R'=4R. \tag{6}
+$$
+Its even return states are exactly
+\(2y,2F(y),\ldots,2F^{P-1}(y)\), in that cyclic order. The sum of their
+first-return times is \(P+4R\). A shorter return to \(2y\) would itself be
+an even return and imply a shorter lower cycle. The same decomposition
+counts exactly \(4R\) upper refusals. This proves (6) also for fixed lower
+states; no nontrivial-motion assumption is needed. Iteration gives
+$$
+R_d=4^dR_0,\qquad P_d=P_0+\frac{4R_0(4^d-1)}3. \tag{7}
+$$
+The inserted five-cycles belong to the doubled trajectory. Equation (4) does
+not insert unprescribed microsteps into the original refused identity.
+
+#### Avoiding the simultaneous parity section
+
+Define
+$$
+H=\{(a,b,c):a-b\in2O,\ b-c\in2O\}.
+$$
+Membership is tested at whole-tick boundaries. In difference coordinates
+\(u=a-b,\ v=b-c\), the admitted actions are
+$$
+A(u,v)=(\rho u,v+(1-\rho)u/2),\qquad
+B(u,v)=(u+(1-\rho)v/2,\rho v). \tag{8}
+$$
+
+**No-H lemma and bounded search.** A cycle disjoint from \(H\) has least
+period one or five. From any state outside \(H\), either its complete
+one- or five-cycle is recognized, or a state in \(H\) occurs within eight
+ticks. Eight is sharp.
+
+**Proof.** If both differences are non-even, both contacts refuse and the
+state is fixed. The state is also fixed when its sole even difference is zero.
+
+If only \(v\) is even and nonzero, the left contact refuses. Under successive
+right contacts,
+$$
+v_k=\rho^k v,\qquad u_k=u+(1-\rho^k)v/2.
+$$
+Either \(u_k\) becomes even for some \(1\le k\le4\), reaching \(H\) at the
+end of that tick, or the five right contacts close the original cycle.
+A first entry into \(H\) cannot occur at \(k=5\), because the original
+non-even \(u\) has then returned.
+
+If only \(u\) is even and nonzero, the same argument applies to successive
+left contacts while the right one refuses. Either they close a five-cycle,
+or within four left contacts the intermediate state lies in \(H\). If the
+following right contact retains \(H\), the required whole-tick boundary
+has already been found.
+
+Otherwise that right contact leaves \(H\). Its input difference \(v_*\)
+then has exact common two-adic valuation one: the even left difference is
+changed by \((1-\rho)v_*/2\), which is non-even precisely in that case.
+After \(k=1,2,3,4\) right contacts from this intermediate \(H\)-state,
+the left difference is changed by \((1-\rho^k)v_*/2\) and is non-even.
+All intervening left contacts therefore refuse. The fifth right contact
+returns to that same intermediate \(H\)-state, now at a whole-tick boundary.
+At most four additional ticks were needed, giving the bound eight. \(\square\)
+
+For sharpness, take
+$$
+x_0=(1+\rho,1-\rho,-2),\qquad (u_0,v_0)=(2\rho,3-\rho).
+$$
+Its differences at times \(n=0,1,2,3\) are
+\((2\rho^{n+1},3-\rho^{n+1})\); at times \(n=4,5,6,7\) they are
+\((3-\rho^{n-3},2\rho^{n-3})\). Each of these eight states has exactly
+one non-even difference, since \(1-\rho^k\ne0\) modulo two for
+\(1\le k\le4\). At time eight the differences are \((2,2)\), and the
+sum-zero state is \((2,0,-2)\in H\). These exact formulas give an eight-tick
+first hit without relying on a search sample.
+
+#### Classification by maximal depth
+
+For \(z\in O\), let \(\nu_2(z)\) be the common divisibility exponent of its
+four coefficients, with \(\nu_2(0)=\infty\). Set
+$$
+h(a,b,c)=\min\{\nu_2(a-b),\nu_2(b-c)\},\qquad
+d=\max_{0\le n<P}h(F^n x). \tag{9}
+$$
+The fully diagonal state \((a,a,a)\) is separate:
+\(P=1,R=0,M=0,h=d=\infty\). A nondiagonal cycle never reaches the fixed
+diagonal, because \(F\) is bijective, and therefore has finite \(d\).
+
+At fixed conserved sum \(S\), center integrally by
+$$
+T_S(a,b,c)=(3a-S,3b-S,3c-S). \tag{10}
+$$
+Common translation commutes with each contact. Multiplication by the odd
+integer three preserves admission and commutes with its action. Therefore
+\(T_SF=FT_S\), with the same refusal sequence. The map is injective on a
+fixed-sum slice, so it preserves least period. Its differences are three times
+the original differences, preserving \(h\) and \(d\). It is not asserted
+to be injective on all of \(O^3\).
+
+On the sum-zero slice, common divisibility of all differences by \(2^e\)
+is equivalent to divisibility of all three entries by \(2^e\). The entries
+are congruent to a common value, and their zero sum gives three times that
+value zero modulo \(2^e\); three is invertible there. In particular \(H\)
+is exactly the even sublattice on this slice.
+
+Choose a phase attaining maximal \(d\) and write its centered state as
+\(2^d v\), with \(v\in O^3\) and sum zero. The cycle of \(v\) cannot meet
+\(H\). If it did, repeated use of the first-return lemma would place its
+corresponding \(2^d\)-multiple on the upper cycle with depth at least \(d+1\),
+a contradiction.
+
+The no-H lemma gives exactly three nondiagonal primitive types:
+
+| Primitive type | \(P_0\) | \(R_0\) |
+|---|---:|---:|
+| One refused contact and one admitted diagonal identity | 1 | 1 |
+| Both contacts refused | 1 | 2 |
+| One active edge cycles while the other always refuses | 5 | 5 |
+
+In the last row the other edge cannot be an admitted diagonal: both differences
+would then be even at an intermediate or initial state, and the no-H proof
+would force a whole-tick visit to \(H\). A nonzero admitted relative difference
+has exact order five, so this row is not a fixed state.
+
+Put \(A_d=(4^{d+1}-1)/3\) for \(d\ge0\). Equation (7) proves
+$$
+\boxed{(P,R)=(A_d,4^d),\quad(2A_d-1,2\cdot4^d),
+\quad(5A_d,5\cdot4^d).} \tag{11}
+$$
+All three classes are attained. Primitive preparations are \((1,0,0)\),
+\((0,1,0)\), and \((1,-1,0)\), respectively; multiply them by \(2^d\).
+Their primitive cycles have no \(H\), and the first-return construction
+increases maximal depth by exactly one at every doubling. Numerical periods
+alone do not identify a class: periods one and five occur in more than one
+row/depth combination.
+
+A short exact classifier follows. Center as in (10), seek an even state or
+primitive cycle using at most eight ticks, divide an even state by two, and
+repeat. Every division reduces the positive relative account by four. This
+terminates at a primitive type and computes (11) without enumerating the
+potentially long upper cycle. Translation, centering and division are
+mathematical coordinate operations, not free apparatus operations or a
+physical measurement protocol.
+
+#### Sharp relative-account bounds
+
+**RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS [T].** At every finite maximal
+depth, the following class-specific relative-account minima are sharp.
+Every nondiagonal cycle, including a nondiagonal fixed state, satisfies
+\(3P\le2M-5\). The fully diagonal fixed states are excluded from that
+inequality. These are state-account minima, not costs of preparing those
+states by contacts.
+
+At a phase of maximal depth, subtract its third entry and divide by \(2^d\):
+$$
+z=((a-c)/2^d,(b-c)/2^d,0)\in O^3,\qquad M(x)=4^dM(z). \tag{12}
+$$
+Centering \(z\) produces exactly the primitive centered state above.
+Consequently \(z\) has the same primitive type and its cycle avoids \(H\).
+Every nondiagonal triple has at least two nonzero pair differences; (1) gives
+\(M(z)\ge4\).
+
+For primitive type III an active pair has integral form \((s+t,s-t)\),
+with \(t\ne0\). If the third entry is \(c\), the quadratic identity gives
+$$
+M(z)=Q(2t)+Q(s+t-c)+Q(s-t-c)
+     =6Q(t)+2Q(s-c)\ge12. \tag{13}
+$$
+These bounds are attained:
+
+| Class at depth \(d\) | Sharp minimum of \(M\) | Attaining preparation |
+|---|---:|---|
+| I: \(P=A_d\) | \(4^{d+1}\) | \((2^d,0,0)\) |
+| II: \(P=2A_d-1\) | \(4^{d+1}\) | \((0,2^d,0)\) |
+| III: \(P=5A_d\) | \(12\cdot4^d\) | \((2^d,-2^d,0)\) |
+
+Substitution into (11) gives, for every nondiagonal cycle,
+$$
+\boxed{3P\le2M-5.} \tag{14}
+$$
+The lower bounds on \(2M-5-3P\) in classes I, II, III are respectively
+\(4^{d+1}-4\), zero, and \(4^{d+1}\). Thus every minimum-account class-II
+preparation attains equality. It is also attained at \(d=0\) in class I
+with \(M=4\). Nondiagonal fixed states are included; only the fully diagonal
+case is excluded.
+
+These are minima of the account of states in a specified class, not minimum
+costs of a contact preparation procedure. Odd integer multiplication preserves
+admission and least periods while multiplying \(M\) and \(E\) by its square.
+The account does not uniquely determine a period.
+
+#### Deepest marks and an unresolved fivefold phase
+
+**RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE [T].** Classes I and II have one
+deepest mark in each least cycle, while class III has five equally spaced
+deepest marks. The exact states below have the same complete \(E,S,M\),
+all local residues modulo \(1-j\), and the entire depth history, but have
+least periods five and twenty-five. This obstruction concerns that stated
+reading, not every possible local observation.
+
+On the centered sum-zero slice, each inserted intermediate state in (4) has
+depth zero. Doubled lower return states have the lower depth plus one.
+Induction shows that deepest upper phases are exactly the \(2^d\)-multiples
+of primitive phases. Classes I and II have one per least cycle; class III
+has exactly five.
+
+For their spacing in class III, begin with any primitive tick. It has length
+one and one refusal. Its lifted segments obey the additive first-return count
+\((L,R)\mapsto(L+4R,4R)\). Starting at \((1,1)\), after \(d\) lifts the
+length is \(A_d\). Every one of the five primitive ticks has this count.
+
+| Class | Interval between deepest marks | Least period of full state |
+|---|---:|---:|
+| I | \(A_d\) | \(A_d\) |
+| II | \(2A_d-1\) | \(2A_d-1\) |
+| III | \(A_d\) | \(5A_d\) |
+
+This includes class III at \(d=0\), when every phase is deepest and the mark
+is constantly one. A return of a mark need not be a return of the full state.
+
+For example, \((4,0,2)=2(2,0,1)\) has \(E=40,S=6,M=48,d=1,P=25\).
+Its five deepest states are
+$$
+(2+2\rho^k,2-2\rho^k,2),\qquad k=0,1,2,3,4,
+$$
+at times \(0,5,10,15,20\). Intermediate phases have depth zero.
+
+A stronger pair keeps the specified accounts and local invariant residues
+identical. Define
+$$
+w=1-j,\qquad v=2-j-j^2,\qquad
+X=(6w,0,0),\qquad Y=(2w+2v,2w-2v,2w). \tag{15}
+$$
+Here \(Q(w)=5,Q(v)=15\). The quadratic identities give
+$$
+E(X)=E(Y)=180,\quad S(X)=S(Y)=6w,\quad M(X)=M(Y)=360.
+$$
+The state \(X/2=(3w,0,0)\) is a primitive class-I fixed state since
+\(3w\notin2O\). The state \(Y/2=(w+v,w-v,w)\) is a primitive class-III
+cycle: after \(k\) left contacts it is
+\((w+\rho^kv,w-\rho^kv,w)\), whose right difference
+\(-\rho^kv\notin2O\). Formula (4) therefore proves analytically
+$$
+P(X)=5,\quad P(Y)=25,\quad d(X)=d(Y)=1,
+$$
+$$
+h(F^nX)=h(F^nY)=
+\begin{cases}1,&5\mid n,\\0,&5\nmid n.\end{cases} \tag{16}
+$$
+Let \(\sigma(z)=\sum_i z_i\pmod5\), the residue modulo the ideal \((1-j)\).
+Each slot's \(\sigma\) is preserved: an admitted increment is
+\((\rho-1)t\in(1-j)O\), and refusal changes nothing. Both \(w\) and \(v\)
+have \(\sigma=0\), so every local residue of both trajectories is zero.
+
+Thus even the full infinite depth history, supplemented by these accounts
+and local residues, does not determine full-state period. The stronger
+coefficient residues in \(O/5O\) already differ at time zero:
+$$
+X:\ (1,4,0,0),(0,0,0,0),(0,0,0,0),
+$$
+$$
+Y:\ (1,1,3,0),(3,0,2,0),(2,3,0,0).
+$$
+The initial local slot accounts also differ: they are \((180,0,0)\) for
+\(X\) and \((140,20,20)\) for \(Y\). Thus the witness does not equate
+every local observation. The invariant \(O/(1-j)\cong\mathbb F_5\)
+must not be confused with
+coefficient reduction in \(O/5O\), which has 625 elements per slot.
+
+#### Sufficient injectivity of coefficient readings
+
+**RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY [T].** On any fixed
+\(S,M\) slice of \(O^3\), reduction of all twelve marked coefficients
+modulo a positive integer \(m\) is injective if \(3m^2>M\). Reduction
+of the two adjacent differences is also injective under the additional
+hypothesis \(\gcd(3,m)=1\). The inequality is sufficient; no universal
+necessity or smallest modulus is asserted.
+
+Fix \(S\) and \(M\), and reduce all twelve state coefficients modulo a
+positive integer \(m\). If distinct states collide, then \(x-y=mz\), with
+\(z\ne0\) and \(\sum_i z_i=0\). At least two slots of \(z\) are nonzero:
+$$
+E(x-y)=m^2E(z)\ge4m^2. \tag{17}
+$$
+For centered triples \(X_i=3x_i-S,\ Y_i=3y_i-S\), equation (3) gives
+\(E(X)=E(Y)=3M\). The parallelogram identity yields
+$$
+9E(x-y)=E(X-Y)\le2E(X)+2E(Y)=12M. \tag{18}
+$$
+Hence a collision requires \(3m^2\le M\), proving
+$$
+\boxed{3m^2>M\ \Longrightarrow\
+\text{coefficient reduction modulo }m\text{ is injective at fixed }S,M.}
+\tag{19}
+$$
+This is sufficient, not a universal necessary condition. For the difference
+reading \(u=a-b,v=b-c\), the same conclusion holds when \(\gcd(3,m)=1\):
+\(3b=S-u+v,\ a=b+u,\ c=b-v\) reconstruct the absolute residues.
+
+#### Scope of the arithmetic classification
+
+The contact and its order are supplied. The trace account is not identified
+with measured energy, and a tick is not assigned physical duration. The
+centering, division and residue readings used in these proofs are
+mathematical coordinate operations. They do not by themselves construct a
+contact-built mark, interval counter, retained record, funded renewal or
+native-U implementation. Any same-carrier apparatus theorem has its own
+complete contract and evidence.
+
+No finite shell census, minimum-modulus computation, finite marker partition
+or sample-count audit is used as a premise of these four theorems.
+
+### A common finite apparatus with an independently variable second input
+
+**RELATIVE-CONTACT-COMMON-APPARATUS-OPEN [T].** at L1 the supplied total relative contact and five declared whole-slot transpositions admit one complete fixed program on O^56, with O=Z[j], that processes every ordered pair from the ten-input prepared family {0,1} times Z/5 through the same read core; the 46 designated auxiliary coordinates have one common initial state of positive half-trace account 128 and the complete account is 156; the current four archive banks distinguish all 100 input pairs, the first archives retain their addresses and values throughout reload and the second experiment, the shared controls become ready with initially funded fresh second banks, and every spent input and bank remains in the exact final state; the construction positively decides the common-apparatus existence question at the declared two-experiment horizon, with within-stage retention at complete read and step boundaries, and asserts no raw-input synthesis, arbitrary external post-start loading, contact-only implementation of the transpositions, regeneration of used memory, unbounded reuse, resource minimum, native-U realization or physical interpretation
+
+The carrier, input interface, common initial resources, complete word, output
+equality, retention interval and final resource disposition are specified
+together below. Preparation means the displayed common-ready loading map.
+Both prepared inputs and the finite stock are supplied initially. Their
+independence is the full Cartesian input domain, not a probability law.
+
+#### Carrier, operations and common preparation
+
+Let O=Z[j], where j is a primitive fifth root of unity, and put
+
+```text
+rho = j^2,  u_e = 1-rho^e,  w_e = 1+rho^e,
+u = u_1,   w = w_1,        b = w_2.
+```
+
+Indices on u_e and w_e are modulo five; u_0=0 and w_0=2. For a in O,
+written uniquely as a=sum(i=0..3) a_i j^i, the positive half-trace account
+and the residue at j=1 are
+
+```text
+Q(a) = (5 sum_i a_i^2 - (sum_i a_i)^2)/2,
+epsilon(a) = sum_i a_i mod 5.
+```
+
+For z in O^56 write E(z)=sum_i Q(z_i), Sigma(z)=sum_i z_i and
+H(z)=sum_i z_i conjugate(z_i). The total contact is
+
+```text
+C(x,y) = (x,y)                                      if x-y is not in 2O,
+C(x,y) = ((x+y+rho(x-y))/2, (x+y-rho(x-y))/2)        if x-y is in 2O.
+```
+
+This is the contact of RELATIVE-CONTACT-INTEGRAL-LAW. On its admitted
+branch the sum is fixed and the difference is multiplied by rho, so
+admission persists and C^5=id. Its refused branch is fixed. Thus C^-1=C^4
+on the entire pair carrier. It preserves the pair sum, Hermitian account,
+positive half-trace account and each labelled residue epsilon. A supplied
+SWAP(i,h) exchanges whole coordinates and is its own inverse; it preserves
+the complete accounts and sum while generally permuting labelled residues.
+SWAP is an additional admitted primitive, not a contact compilation.
+
+All slot addresses are zero based. A product acts chronologically from
+left to right. Exponents mean literal repetition of the displayed primitive
+or word. The only data-dependent branch is the contact's own admission rule.
+
+Define F=C(0,1)C(1,2) on three source slots, T=C(3,4) on two clock slots,
+and the following exact source and clock states:
+
+```text
+Y_0 = (0,2,0),
+Y_e = (u_e,w_e,0)             for e=1,2,3,4,
+Y_(4+e) = (0,w_e,u_e)         for e=1,2,3,4,
+X_k = (rho^k w,-rho^k w)      for k in Z/5.
+```
+
+The source index is modulo nine. The displayed states satisfy
+F(Y_a)=Y_(a+1) and T(X_k)=X_(k+1). To verify the source identity, use
+C(u_e,w_e)=(u_(e+1),w_(e+1)) and its reversed-pair version. For e=1,2,3,4,
+contact between w_e and zero is refused. At e=4 the first source contact
+produces (0,2), enabling the second contact and entering the other branch;
+the last contact from Y_8 returns Y_0. All nine source states and all five
+clock states are distinct.
+
+A fresh ten-slot memory is M_empty=(-b,b)^5. For p in Z/5, M[p] replaces
+only its pair p by (-rho b,rho b). The five pairs are labelled. Thus M[0]
+is a present zero-labelled record and is different from M_empty.
+
+The admitted input domain and complete loading map are
+
+```text
+I = {0,1} x Z/5,
+(n,k,m,l) in I x I,
+L(n,k,m,l) =
+  (Y_n,X_k,0,u,0,0,w,0,
+   M_empty,M_empty,M_empty,M_empty,Y_m,X_l).
+```
+
+| Slots | Role | Initial account |
+| --- | --- | ---: |
+| 0..2 | First source Y_n | 8 |
+| 3..4 | First clock X_k | 6 |
+| 5 | Marker g=0 | 0 |
+| 6..8 | Selector A, B, skip: (u,0,0) | 5 |
+| 9 | Helper h=w | 3 |
+| 10 | Sampling gate t=0 | 0 |
+| 11..20, 21..30 | First experiment's two fresh banks | 60 |
+| 31..40, 41..50 | Second experiment's two fresh banks | 60 |
+| 51..53 | Queued source Y_m | 8 |
+| 54..55 | Queued clock X_l | 6 |
+
+Ten coordinates are allocated to the two input systems. Eight coordinate
+values actually vary over this family: initial source coordinates 2 and 53
+are always zero. The 46 designated auxiliary coordinates are identical for
+every one of the 100 input pairs. This is the declared interface partition,
+not a claim that exactly 46 coordinates are literally constant.
+
+Direct evaluation gives Q(u)=5, Q(w)=Q(b)=3, Q(Y_a)=8, Q(X_k)=6,
+Sigma(Y_a)=2 and Sigma(X_k)=0. Multiplication by rho preserves Q, so every
+fresh or valid recorded bank has account 30 and sum zero. Consequently
+
+```text
+E_aux = 8 + 4*30 = 128,
+E(L) = 128 + 2*(8+6) = 156,
+Sigma(L) = 2+2+(u+w) = 6.
+```
+
+All sources have residue vector (0,2,0), all clocks have (2,3), and every
+bank has (3,2)^5. The complete common labelled residue vector is
+
+```text
+(0,2,0,2,3,0,0,0,0,2,0,(3,2)^20,0,2,0,2,3).
+```
+
+#### One explicit read word
+
+The following zero-based blocks completely specify the oriented contacts.
+The symbol O_1 denotes a word, distinct from the coefficient ring O.
+
+```text
+O_1 = C(1,5),      A_0 = C(5,9),      B_c = C(c,9),
+O_2 = C(9,10),     T = C(3,4),
+E_c = A_0 B_c A_0^4 B_c^4,
+E_c^-1 = B_c A_0 B_c^4 A_0^4.
+```
+
+For memory base q=11 or 21 and p=0,1,2,3,4, let a_p=q+2p and b_p=q+2p+1.
+Define
+
+```text
+K_p = C(3,a_p)^4 C(a_p,b_p)^4 C(3,a_p) C(a_p,b_p),
+SCAN_q = product_(p=0..4) (C(3,10) K_p C(3,10)^4 T),
+W_A = E_6 O_2 SCAN_11 O_2^4 E_6^-1,
+W_B = E_7 O_2 SCAN_21 O_2^4 E_7^-1,
+D(c,d) = C(9,c)^3 C(9,d)^3 C(9,c) C(9,d) C(9,c),
+V(c,d) = A_0 D(c,d) A_0^4 D(c,d),
+R = O_1 W_A W_B V(7,8) V(6,7) O_1^4,
+F = C(0,1) C(1,2),       F^-1 = C(1,2)^4 C(0,1)^4,
+S = R F^-1 R F F T.
+```
+
+The SCAN product is in increasing p order. Its length is 5*(1+10+4+1)=80.
+The respective lengths of E, W_A, W_B, D, V, R and S are
+10, 105, 105, 9, 23, 261 and 535 contacts.
+
+We prove the complete read action from these local operations. No abstract
+write, selector or expected endpoint is substituted for a contact.
+
+First, O/2O is the field with sixteen elements: Phi_5 is irreducible over
+F_2 because 2 has order four modulo five. The image of rho has order five.
+Every w_e for e=1,2,3,4 is nonzero there, and u_e=w_e there. For the barred
+value of w, one has w^3=rho^4. If w were rho^s, this would force s=3; but
+1+rho=rho^3 and Phi_5(rho)=0 would then imply rho^2=rho^4, contrary to
+order five. Thus w is not in the subgroup <rho>. Since b=w^2 modulo two,
+the cosets <rho>w and <rho>b are disjoint. These observations decide all
+refusals used below.
+
+**Marker and selected sampling gate.** At Y_0, O_1 changes the source's
+middle coordinate and g from (2,0) to (w,u). At every other source phase
+that middle coordinate is a nonzero w_e modulo two, so O_1 refuses and
+g stays zero. With h=w and g,c in {0,u}, the complete E_c action is
+
+| Initial (g,c,h) | Final (g,c,h) |
+| --- | --- |
+| (0,0,w) | (0,0,w) |
+| (u,0,w) | (u,0,w) |
+| (0,u,w) | (0,u,w) |
+| (u,u,w) | (u,0,2) |
+
+Indeed, in the last row A_0 produces (u_2,u,w_2), B_c refuses,
+A_0^4 restores (u,u,w), and B_c^4 produces (u,0,2). In the second row
+B_c and B_c^4 refuse, so the A_0 powers cancel. In the third row the
+temporary (c,h)=(u_2,w_2) makes A_0^4 refuse and the B_c powers cancel.
+The first row consists entirely of refusals. Therefore O_2, with t=0,
+produces (h,t)=(w,u) exactly in the fourth row. In every other row it
+refuses on (w,0). The work token is borrowed through this reversible
+helper interaction; it is not copied.
+
+**Active write and inactive occupied continuation.** For a raw clock
+coordinate rho^r w and t=u, the sampling contact C(3,10) is admitted
+exactly at r=0 modulo five. It then changes (w,u) to (b,u_2). For t=0
+it is refused at every clock phase.
+
+On a raw clock coordinate and a memory pair (-rho^v b,rho^v b), the
+clock-to-memory contacts in K_p refuse, since the two cosets above are
+disjoint. The memory fourth power temporarily changes v to v+4; the
+following memory contact returns it to v. Thus ungated K_p is identity
+for any v, including an occupied pair v=1.
+
+At a gated phase-zero scan of a fresh selected pair, the actual K_p states,
+listed as (clock,a_p,b_p) after its four displayed blocks, are
+
+```text
+(b,-b,b)
+  -> (rho^4 b,-rho^4 b,b)
+  -> (rho^4 b,-rho^4 b,b)
+  -> (b,-b,b)
+  -> (b,-rho b,rho b).
+```
+
+The second block refuses because (1+rho^4)b is nonzero modulo two.
+The inverse sampling contact restores (w,u), and T advances the full raw
+clock phase. Five successive scan positions encounter clock phase zero
+exactly once, at p=-r, and return the clock to its starting phase. With an
+active gate and a fresh bank the scan writes M[-r]. With an inactive gate
+it preserves both fresh and occupied banks. Later scan positions do not
+revisit the pair just written.
+
+At a complete W_A or W_B boundary the scan has returned t and h to their
+values just after O_2. Thus O_2^4 followed by E_c^-1 restores g, c, h and
+t exactly. A selected fresh bank alone has changed. The other bank's
+module is inactive, even if that other bank is already occupied. No active
+overwrite formula for an occupied selected bank is used.
+
+**Selector.** The action of D(c,d) on the only admitted token pairs is
+fully fixed by the following table. Its columns follow the five displayed
+blocks of D; the entries are (h,c,d).
+
+| Initial | After C(9,c)^3 | After C(9,d)^3 | After C(9,c) | After C(9,d) | After C(9,c) |
+| --- | --- | --- | --- | --- | --- |
+| (w,u,0) | (w_4,u_4,0) | (w_4,u_4,0) | (2,0,0) | (w,0,u) | (w,0,u) |
+| (w,0,u) | (w,0,u) | (w_4,0,u_4) | (w_4,0,u_4) | (2,0,0) | (w,u,0) |
+| (w,0,0) | (w,0,0) | (w,0,0) | (w,0,0) | (w,0,0) | (w,0,0) |
+
+These entries use C^a(w_e,u_e)=(w_(e+a),u_(e+a)) and refusal of
+C(w_e,0) for e nonzero. With initial helper w_2, D is identity on all
+three token pairs: w_2 is congruent modulo two to neither zero nor u.
+If g=u and h=w, the first A_0 in V gives (g,h)=(u_2,w_2), so the first
+D is identity; A_0^4 restores (u,w) and the second D swaps the tokens.
+If g=0, both A_0 blocks refuse and the two identical D transpositions
+cancel. Hence V swaps its token pair exactly when g=u, restoring g and h.
+The ordered pair V(7,8)V(6,7) therefore cycles the one-token selector
+A -> B -> skip -> A on an event, and fixes it otherwise.
+
+Finally O_1^4 restores the source and marker to their presented state.
+For a phase-zero source the borrowed (w,u) returns to (2,0); otherwise
+the closing contact still refuses. This proves all five complete read facts:
+
+1. R restores the presented source, clock, g=t=0 and h=w.
+2. Away from source phase zero it preserves selector and both banks.
+3. At source phase zero, selection A or B with that selected bank fresh
+   writes only its pair -r and preserves the other bank, occupied or fresh.
+4. Source phase zero with skip preserves both banks, including two records.
+5. On that event the selector cycles A, B, skip; otherwise it is unchanged.
+
+These facts concern exactly the ready token states and admitted fresh or
+occupied histories used below. They make no assertion about an arbitrary
+active overwrite, an arbitrary marker value or a binary marker at every
+intermediate primitive boundary.
+
+#### Stage evolution and the complete reload
+
+At a step start with source/clock phases (a,r), the first R sees a and the
+second R, following F^-1, sees a-1. Both restore the phases they receive.
+The two final F factors and T leave step-boundary phases (a+1,r+1).
+Starting at (s,r), s in {0,1}, step t therefore begins at
+(s+t mod 9,r+t mod 5). The first read is active when the step-start source
+phase is zero; the second is active when it is one. The complete event list
+within ten steps is
+
+| Initial source s | Event step and read | Selected action |
+| --- | --- | --- |
+| 0 | (0,first), (1,second), (9,first) | A, B, skip |
+| 1 | (0,second), (8,first), (9,second) | A, B, skip |
+
+There is no fourth event in the stage. The two selected acquisitions occur
+while their banks are fresh, and all occupied continuations use the inactive
+or skip actions already proved. Set Delta_0=1 and Delta_1=8. One stage
+writes the two labels (-r,-r-Delta_s) modulo five, ends at Y_(s+10),X_r,
+and restores the six controls (g,A,B,skip,h,t)=(0,u,0,0,w,0).
+The records persist at every subsequent complete R and S boundary of that
+stage. They need not remain constant inside the constituent read contacts.
+
+Let S_A be the displayed word on addresses 0..30. For S_B, replace each
+memory address i in 11..30 by i+20 and fix every address 0..10. This is a
+fixed second embedding of the same program; it is not a runtime relabelling
+of stored values. Both stages use the same eleven core slots.
+
+Define the five actual transpositions and the common complete word
+
+```text
+Pi = SWAP(0,51) SWAP(1,52) SWAP(2,53) SWAP(3,54) SWAP(4,55),
+P = S_A^10 Pi S_B^10.
+```
+
+There is no input-dependent edge or schedule choice. Every future input
+and fresh memory used by P already belongs to L. For
+
+```text
+a = -k,  a' = -k-Delta_n,  c = -l,  c' = -l-Delta_m   (mod 5),
+```
+
+the complete states are
+
+```text
+after S_A^10:
+  (Y_(n+10),X_k,0,u,0,0,w,0,
+   M[a],M[a'],M_empty,M_empty,Y_m,X_l),
+
+after Pi:
+  (Y_m,X_l,0,u,0,0,w,0,
+   M[a],M[a'],M_empty,M_empty,Y_(n+10),X_k),
+
+after P:
+  (Y_(m+10),X_l,0,u,0,0,w,0,
+   M[a],M[a'],M[c],M[c'],Y_(n+10),X_k).
+```
+
+To justify these equalities on the same carrier, project onto the support
+of S_A. Each of its contacts commutes with that projection and fixes its
+complement, so the first stage implication applies while leaving the second
+banks and queued input untouched. Pi then places the actual queued input
+in the shared ports and parks the actual evolved first input, Y_(n+10),X_k.
+It touches neither controls nor archives. The shared core and second banks
+are precisely the ready preparation required for the same stage implication
+with input (m,l). Applying that implication proves the final equality.
+
+Every second-stage edge excludes slots 11..30 and 51..55. The first archives
+therefore keep their original addresses and are literally unchanged after
+the first stage, through all five reload primitives and every second-stage
+primitive. The parked old input is likewise unchanged during the second
+stage. This support argument holds even for arbitrary values in the excluded
+slots; the admitted histories themselves are the ten-by-ten Cartesian family.
+No separate disconnected state array or omitted spent resource is needed.
+
+Each reload swap exchanges equal residues, since every source phase has
+(0,2,0) and every clock phase has (2,3). Thus the full labelled residue vector
+above, Sigma=6, E=156 and the complete Hermitian account are conserved along
+each admitted trajectory. The supplied word respects the fixed-word residue
+boundary. Its four-slot preparation minima are not being applied as minima
+for this different complete loading contract.
+
+#### Reading, funded reuse and exact inverse
+
+The output reader receives only the forty current archive coordinates
+11..50, partitioned into four banks. A valid bank must equal exactly one
+of M[0],...,M[4]; M_empty and every other bank value are rejected. These
+five states are distinct because their changed pair positions differ and
+rho b is not b. For a valid pair of bank labels (x,y), define
+
+```text
+decode(x,y) = (0,-x mod 5)     if x-y = 1 mod 5,
+decode(x,y) = (1,-x mod 5)     if x-y = 3 mod 5,
+decode(x,y) = INVALID         otherwise.
+```
+
+The complete reader returns (decode(a,a'),decode(c,c')). Since
+Delta_0=1 and Delta_1=3 modulo five, this returns exactly
+((n,k),(m,l)) for every admitted preparation. Hence the four-bank output
+map is injective on all 100 inputs. The reader has no access to the initial
+input label, parked or current sources, clocks, event counters or expected
+answer. It distinguishes only the two admitted gap alternatives; no general
+interval recovery from a residue modulo five is asserted.
+
+The reusable part is the shared read core. The first stage restores its
+six controls; the fixed cartridge exchange supplies the independently chosen
+second prepared source and clock, and the second pair of banks is fresh.
+The four initially fresh banks are consumed in order 4 -> 3 -> 2 -> 1 -> 0.
+Each used bank still has account 30. The final state keeps all four records,
+both evolved input systems and every control. This is funded reuse through
+two experiments, with the full changing stock accounted for. It is not a
+return of all resources to their initial states while retaining records.
+Returning the selector to A does not make a used bank fresh. The retained-bank
+capacity boundary is therefore respected without claiming regeneration.
+
+The word has 20*535=10700 contacts and five supplied transpositions.
+Its exact inverse reverses the entire mixed word, replaces each contact by
+four contacts, and uses each transposition as its own inverse. It has 42800
+contacts and five transpositions, and restores every one of the 56 initial
+coordinates. This inverse removes the records; it is distinct from the
+record-preserving forward reuse just proved.
+
+An exhaustive finite audit of all 100 preparations consequently has 4000
+complete R boundaries, 2000 complete S boundaries, 100 complete reloads,
+600 designated events and 100 full inverse restorations. Forward and inverse
+trajectories use 5350000 contacts and 1000 swaps. Source-orbit setup and local
+identity calculations are outside these trajectory counters. These counts
+describe the finite witness; the displayed algebra proves its assertions
+without relying on a successful execution marker.
+
+For completeness, the two R onsets in S have contact ordinals 1 and 270;
+their completions are 261 and 530. The first two acquisition onsets are
+(1,805) for s=0 and (270,4281) for s=1, with completions (261,1065) and
+(530,4541). The respective within-stage gaps are 804 and 4011 contacts.
+The second stage adds 5350 to contact-only ordinals, or 5355 when the five
+transpositions count as elementary operations. These are program ordinals,
+not a physical time calibration.
+
+This complete construction supplies a positive witness for the finite L1
+common-apparatus question. Its conclusion includes every admitted input and
+occupied continuation of the declared two-experiment horizon. It supplies no
+third experiment on the spent endpoint, arbitrary external input stream,
+thermal or raw-input preparation, contact-only swap compiler, autonomous
+unbounded renewal, minimum resource account, occurrence law or cross-layer
+transfer. QDD-INSTRUMENT-APPARATUS and QUADRATIC-MEMORY-NATIVE-CONTACT retain
+their separate unresolved physical and native contracts.
+
+### Copying a positional bank into a fresh bank
+
+**RELATIVE-CONTACT-POSITIONAL-BANK-COPY [T].** at L1 on O=Z[j], rho=j^2 and b=1+rho^2, the supplied total integral relative contact admits one fixed 60-contact word on two disjoint ten-slot positional banks taking (M[p],M_empty) to (M[p],M[p]) for every p in Z/5; the source is restored at each 12-contact module boundary, exactly 41 contacts are admitted, the complete two-bank account is 60 and sum zero, and the literal 240-contact inverse restores the complete state; the target must be fresh, source constancy inside a module and arbitrary occupied-target writes are not asserted, and neither minimum length nor physical copying is claimed
+
+Use the ring and total contact of RELATIVE-CONTACT-INTEGRAL-LAW. Write
+O=Z[j], where j is a primitive fifth root, and set
+
+```text
+rho=j^2,  u_e=1-rho^e,  w_e=1+rho^e,
+u=u_1,    w=w_1,        b=w_2=1+rho^2.
+```
+
+The subscripts are modulo five; u_0=0 and w_0=2. A word below acts in
+chronological order from left to right. Exponents denote literal repetition.
+Addresses are zero based except for the explicitly numbered six-place
+module. The contact's own admission rule is the only state-dependent choice:
+
+```text
+C(x,y)=(x,y)                                      if x-y is not in 2O,
+C(x,y)=(s+rho*d,s-rho*d),
+    s=(x+y)/2, d=(x-y)/2                         if x-y is in 2O.
+```
+
+On the admitted branch s,d lie in O and the output difference is 2*rho*d.
+Admission therefore persists. Since rho^5=1, C^5=id and C^-1=C^4 on the
+whole pair carrier, including the fixed refused and diagonal pairs. This
+is a total bijection; the formula on one branch is not a claim of global
+O-linearity.
+
+For z=sum(i=0..3) z_i*j^i define
+
+```text
+Q(z)=(5*sum_i z_i^2-(sum_i z_i)^2)/2,
+epsilon(z)=sum_i z_i mod 5,
+E(x)=sum_i Q(x_i),  Sigma(x)=sum_i x_i,
+H(x)=sum_i x_i*conjugate(x_i).
+```
+
+The half-trace identity can be seen directly. The field trace of j^m is
+4 for m=0 and -1 for nonzero m between -3 and 3. Thus
+
+```text
+Tr(z*conjugate(z))
+  =4*sum_i z_i^2-sum_(i!=h) z_i*z_h
+  =5*sum_i z_i^2-(sum_i z_i)^2,
+E(x)=Tr(H(x))/2.
+```
+
+The numerator is even, and (sum_i z_i)^2<=4*sum_i z_i^2 proves positive
+definiteness. The admitted formula preserves the pair sum, and
+rho*conjugate(rho)=1 gives
+
+```text
+(s+rho*d)*conjugate(s+rho*d)+(s-rho*d)*conjugate(s-rho*d)
+  =2*s*conjugate(s)+2*d*conjugate(d).
+```
+
+Consequently every contact preserves Sigma,H,E. The residue map is the
+ring homomorphism j->1 into F5. The changes to the two labelled entries
+are multiples of rho-1, so both labelled residues are fixed. A supplied
+whole-slot SWAP is a separate involution preserving Sigma,H,E; generally
+it transports the two residues with their entries.
+
+The fresh bank and five present records are
+
+```text
+M_empty=(-b,b)^5,
+M[p]=M_empty with pair p replaced by (-rho*b,rho*b), p in Z/5.
+```
+
+The pairs are labelled and ordered negative entry first. Since
+b=(0,-1,-1,-1) in the j basis, Q(b)=3. Multiplication by rho preserves
+Q and H, so each fresh or valid recorded bank has account 30, sum zero,
+and labelled residue vector (3,2)^5. The five M[p] are distinct from each
+other and from M_empty: b is nonzero and rho*b differs from b. In particular
+M[0] is a present zero-labelled record, not an empty bank.
+
+To decide the contacts used in copying, reduce modulo two. The polynomial
+Phi_5(X)=X^4+X^3+X^2+X+1 has no root in F2 and is not divisible by
+X^2+X+1, the only irreducible quadratic over F2. It is therefore irreducible,
+O/2O is F16, and the image of rho has order five. In particular b=1+rho^2
+is nonzero there. For two oppositely signed entries
+(-rho^P*b,+rho^Q*b), admission is equivalent to P=Q modulo five: their
+difference vanishes modulo two exactly when rho^P=rho^Q. An admitted pair
+has center zero and both phases increase by one. The same phase rule holds
+when the positive entry is first.
+
+Number six local places 1 through 6. Places 1,2 are source pair p, places
+3,4 are source pair q, and places 5,6 are fresh target pair p. Define
+
+```text
+A=C(1,4), B=C(4,5), D=C(1,6),
+W6=A^2 B A^3 D^4 A D
+  =C14 C14 C45 C14 C14 C14 C16 C16 C16 C16 C14 C16.
+```
+
+Only places 1,4,5,6 are touched. Denote their phases by (P,Q,R,S); their
+signs are (-,+,-,+). A increments P,Q exactly when they are equal, B
+increments Q,R exactly when equal, and D increments P,S exactly when equal.
+The complete block calculation is therefore
+
+| Initial phases | A^2 | B | A^3 | D^4 | A | D |
+| --- | --- | --- | --- | --- | --- | --- |
+| (0,0,0,0) | (2,2,0,0) | (2,2,0,0) | (0,0,0,0) | (4,0,0,4) | (4,0,0,4) | (0,0,0,0) |
+| (1,0,0,0) | (1,0,0,0) | (1,1,1,0) | (4,4,1,0) | (4,4,1,0) | (0,0,1,0) | (1,0,1,1) |
+| (0,1,0,0) | (0,1,0,0) | (0,1,0,0) | (0,1,0,0) | (4,1,0,4) | (4,1,0,4) | (0,1,0,0) |
+
+The rows have respectively 10,6,5 admitted contacts. A source mark at p is
+copied; a source mark at q or elsewhere leaves the target pair fresh.
+Both complete source pairs are restored because places 2,3 never move and
+places 1,4 recover their original phases. Restoration is at the twelve-contact
+boundary; intermediate source pairs need not have the balanced pair form.
+
+The fresh-target premise matters. For example the same rule sends the
+occupied-target phases (0,0,1,1), successively at the displayed block
+boundaries, to
+
+```text
+(2,2,1,1), (2,2,1,1), (0,0,1,1),
+(0,0,1,1), (1,1,1,1), (2,1,1,2).
+```
+
+Thus the positive local identity does not extend to arbitrary occupied
+targets. This counterexample is not a classification of all occupied words.
+
+For disjoint ten-slot source and target banks with bases a,d, concatenate
+W6 for p=0,1,2,3,4, always taking q=p+1 modulo five and relabelling
+
+```text
+(1,2,3,4,5,6)
+  -> (a+2p,a+2p+1,a+2q,a+2q+1,d+2p,d+2p+1).
+```
+
+Call this fixed word K(a,d). At module p an input M[r] lies in exactly one
+of the three rows: r=p, r=q, or neither. Since the whole source bank is
+restored at each module boundary, the same classification applies at the
+next module. The current target pair is fresh because only earlier target
+pairs have been addressed. No completed target pair is touched again.
+Induction over the five modules proves
+
+```text
+K(a,d)(M[r],M_empty)=(M[r],M[r])  for every r in Z/5.
+```
+
+Exactly one module has r=p and one has r=q. Hence 6+5+3*10=41 of the
+60 contacts are admitted for each code input. A constant count is not a
+claim that every input has the same full admission trace. The complete
+two-bank account is 60 and sum zero; the primitive conservation identities
+hold throughout. The source is restored at all five module boundaries.
+
+Reverse the sixty edges and replace each contact by four copies of itself.
+This 240-contact literal inverse restores every complete input on the whole
+carrier, and in particular returns (M[r],M[r]) to (M[r],M_empty). The
+construction does not require K itself to be an involution, and its word
+length is an explicit upper bound, not an optimum.
+
+### A four-place obstruction to literal copying
+
+**RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION [T].** at L1 for any nonzero b in O=Z[j] with rho=j^2, no fixed word of the supplied total relative contacts on four places satisfies both G(E)=E and G(A)=T for E=(-b,b,-b,b), A=(-rho*b,rho*b,-b,b) and T=rho*E; guard-preserving global rho equivariance and bijectivity give the obstruction; the carrier has no additional changing reference, and a different output code or the twenty-place positional-bank copier is outside the obstruction
+
+Here b may be any nonzero element of O, not only the bank parameter above.
+Consider exactly four places, with no additional changing reference, and
+set
+
+```text
+E=(-b,b,-b,b),
+A=(-rho*b,rho*b,-b,b),
+T=(-rho*b,rho*b,-rho*b,rho*b)=rho*E.
+```
+
+Multiplication of every coordinate by rho commutes with every total
+contact. Indeed rho is an integral unit, so x-y lies in 2O if and only if
+rho*(x-y) does; admission and refusal agree before and after multiplication.
+The admitted formula commutes with that multiplication and so does the
+refused identity. Every fixed contact word G is therefore rho-equivariant
+and bijective on the complete four-place carrier.
+
+If G(E)=E, equivariance implies G(T)=rho*G(E)=T. If also G(A)=T,
+injectivity gives A=T. Their last two coordinates would give rho*b=b,
+impossible in the domain O when b is nonzero and rho!=1. This proves the
+obstruction without an orbit search. For b=0 the three states coincide,
+which is why the nonzero hypothesis is necessary.
+
+This statement requires the exact two endpoint conditions, four-place
+carrier and contact alphabet. It does not exclude a different output code,
+an added reference pair, or the twenty-place copier above. In that copier
+the unchanged neighbouring pairs belong to the explicitly funded source
+bank, and the admitted complete prepared family is not closed under global
+multiplication by rho. The four-place contradiction therefore does not
+apply to it. This is distinct from a four-auxiliary-slot preparation minimum.
+
+### Finite reuse of one work core with retained archives
+
+**RELATIVE-CONTACT-FINITE-WORKBANK-REUSE [T].** at L1, for every k>=1 fixed in advance, one supplied contact/SWAP word P_k on 26+25k slots accepts all 10^k tuples from ({0,1} times Z/5)^k with one common preparation of the 26+20k auxiliary slots; each cycle writes two records, copies them to fresh archive banks and reverses the complete 31-slot work core, restoring the same work-bank addresses and the current prepared source and clock; fixed swaps load prequeued inputs and retain all actual earlier inputs, the 2k archive banks alone decode the ordered input tuple, and each completed archive is untouched through the remainder of the forward P_k; total account is 68+74k, auxiliary account 68+60k and ring sum 2(k+1); P_k has 26870k contacts and 5(k-1) swaps, and its unreduced inverse has 107480k contacts and 5(k-1) swaps and restores every initial coordinate while removing the records; B five-valued marked banks alone require 5^B>=10^k, so 2k is a construction upper bound and not a storage minimum; no one finite carrier retaining unlimited history, occupied-archive regeneration, post-start external loading, autonomous schedule, contact-only swap compilation, native-U realization or physical interpretation follows
+
+Fix k>=1 before selecting the input values. The quantifiers are: for each
+such finite k there is its complete carrier and fixed program P_k, and the
+same program satisfies the endpoint identity for every tuple in
+({0,1} times Z/5)^k. No one finite carrier or word is being used for all k.
+
+Use the canonical read construction in
+RELATIVE-CONTACT-COMMON-APPARATUS-OPEN, restricted to its first 31 slots.
+Its whole ready core for s in {0,1}, r in Z/5 is
+
+```text
+I(s,r)=(Y_s,X_r,0,u,0,0,w,0,M_empty,M_empty),
+Y_0=(0,2,0),
+Y_e=(u_e,w_e,0), Y_(4+e)=(0,w_e,u_e), e=1,2,3,4,
+X_r=(rho^r*w,-rho^r*w).
+```
+
+The source index is modulo nine. Source slots are 0..2, clock slots 3..4,
+controls 5..10 are (g,A,B,skip,h,t)=(0,u,0,0,w,0), and the two work banks
+are 11..20 and 21..30. The canonical definition specifies every contact of
+its read R and tick
+
+```text
+F=C(0,1) C(1,2),   F^-1=C(1,2)^4 C(0,1)^4,
+T_clock=C(3,4),   S=R F^-1 R F F T_clock,   W=S^10.
+```
+
+The canonical local read proof applies to the actual occupied states here:
+R restores its presented source, clock, marker, helper and sampling gate;
+away from source phase zero it preserves the selector and both valid banks;
+on phase zero it writes only the selected fresh bank or skips both banks,
+and cycles the selector A->B->skip->A. It permits an occupied bank only in
+the inactive or skip branch, not an arbitrary active overwrite.
+
+For clarity, two algebraic details used by that construction are explicit
+here. Modulo two, b=w^2 and
+
+```text
+w^3=(1+rho)(1+rho^2)=rho^4.
+```
+
+If w=rho^a, then 3a=4 modulo five forces a=3. Together with Phi_5(rho)=0,
+1+rho=rho^3 would imply rho^2=rho^4, contradicting order five. Thus
+w is not in the subgroup generated by rho. If the nonzero cosets
+<rho>*w and <rho>*b met, b=w^2 would imply w is in that subgroup.
+Their disjointness proves the inactive clock-memory refusals used in the
+canonical read; it supplies no active occupied-bank overwrite.
+
+Also, with the canonical A_0=C(5,9), B_c=C(c,9), the helper word is
+E_c=A_0 B_c A_0^4 B_c^4. Reversing its individual contacts gives the
+unreduced inverse B_c^16 A_0^16 B_c^4 A_0^4. By the global identity
+C^5=id this equals B_c A_0 B_c^4 A_0^4, the exact ten-contact inverse
+used by R. The sampling inverse is likewise C(9,10)^4. These equalities
+hold on the complete carrier, so they may act on the actual occupied
+checkpoint without an assumed reset.
+
+The block-defined R has 261 contacts and S has
+261+8+261+2+2+1=535. Its expansion is the mathematically defined word.
+Identification with `probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/WORD535.txt`
+is a separate finite comparison of all 535 ordered edges, using the
+stated one-based to zero-based conversion. That exact list identification
+is checked by the frozen probe and separately reported by the review
+comparison. Byte identity of a fixture is not inferred from a group
+identity, and the proof below uses the canonical block-defined word.
+
+The source and clock satisfy F(Y_a)=Y_(a+1) and
+T_clock(X_r)=X_(r+1). At step t of S^10, starting from (s,r), their phases
+are (s+t modulo 9,r+t modulo 5). The first R is active exactly when
+s+t=0 modulo nine; the second, after F^-1, exactly when s+t-1=0 modulo
+nine. Solving these equations for 0<=t<=9 gives all events:
+
+| Initial s | Events in chronological order | Selected actions |
+| --- | --- | --- |
+| 0 | (0,first), (1,second), (9,first) | A, B, skip |
+| 1 | (0,second), (8,first), (9,second) | A, B, skip |
+
+Both reads see clock phase r+t. With Delta_0=1 and Delta_1=8, the first
+two events write -r and -r-Delta_s modulo five; the third skips. All
+selected writes have fresh targets. The controls are ready after the three
+selector events. Consequently the complete 5350-contact stage identity is
+
+```text
+W I(s,r)=
+  (Y_(s+10),X_r,0,u,0,0,w,0,M[-r],M[-r-Delta_s]).
+```
+
+Within this forward stage the written work records persist at subsequent
+complete R and S boundaries, not necessarily inside their constituent
+contacts. The unreduced literal W^-1 has 21400 contacts and restores
+I(s,r) from this complete occupied output.
+
+#### One cycle restores the same work-bank addresses
+
+Take two disjoint fresh archive banks with bases a,d outside slots 0..30.
+Define the chronological word
+
+```text
+U(a,d)=W K(11,a) K(21,d) W^-1.
+```
+
+It has 5350+60+60+21400=26870 contacts. W first creates its actual two
+work records. The two K words copy these records to their fresh targets
+and restore both work banks. They touch neither source, clock nor controls.
+Thus the complete 31-slot core immediately before W^-1 is exactly W's
+complete output, not just a state with equal record labels. The inverse
+therefore restores every core coordinate. Its support excludes both
+archives. This proves the full identity
+
+```text
+U(a,d)(I(s,r),M_empty,M_empty)
+  =(I(s,r),M[-r],M[-r-Delta_s]).
+```
+
+The same work addresses 11..30 are fresh again, and the source, clock and
+controls return to the original preparation. No coordinate is assigned an
+expected endpoint by an external reset. The record copies remain in two
+separate counted banks. Every other coordinate is untouched: the identity
+extends with an arbitrary O-valued complement, including all older archives
+and queued or parked inputs. It does not make its two used archives fresh.
+
+#### Induction on the actual occupied carrier
+
+For k inputs (s_j,r_j), j=0..k-1, allocate
+
+```text
+core:                    0..30;
+archive A_j:             base 31+20j, j=0..k-1;
+archive B_j:             base 41+20j, j=0..k-1;
+queued input j:          base 31+20k+5(j-1), j=1..k-1.
+```
+
+Each queued input stores the five coordinates (Y_(s_j),X_(r_j)). The core
+starts at I(s_0,r_0), every archive starts at M_empty, and the controls and
+both work banks have the same initial values for every input tuple. Put
+U_j=U(31+20j,41+20j). For j=1..k-1 let Pi_j be the five fixed whole-slot
+transpositions exchanging core slots 0..4 with the five corresponding
+coordinates of queued input j. The common program is
+
+```text
+P_k=U_0 Pi_1 U_1 Pi_2 U_2 ... Pi_(k-1) U_(k-1).
+```
+
+All later inputs are present before execution. Their values are independent
+choices from the full Cartesian domain; no probability law or post-start
+loading is assumed. The alphabet and address schedule are supplied and do
+not branch on those values.
+
+Inductively, immediately after U_j the complete state has:
+
+- core I(s_j,r_j), including ready controls and both fresh work banks;
+- archives A_i,B_i equal to M[-r_i],M[-r_i-Delta_(s_i)] for i<=j;
+- every archive for i>j still fresh;
+- input compartment i, for 1<=i<=j, holding the actual restored earlier
+  input (Y_(s_(i-1)),X_(r_(i-1)));
+- input compartment i>j still holding its original queued input.
+
+The first cycle proves the base case. Pi_(j+1) exchanges only the current
+five input coordinates with the next untouched input. It leaves the ready
+controls, fresh work banks and all archives unchanged. The following U
+therefore receives exactly its proved ready core and two fresh target
+banks. All older occupied data belong to its untouched complement. The
+cycle identity proves the next induction step on that actual used state.
+At no step is a used auxiliary state replaced by the initial one.
+
+The final core is I(s_(k-1),r_(k-1)); all k archive pairs hold the displayed
+records; input compartment i holds the restored input indexed i-1. This
+accounts for every coordinate. During the forward P_k, after an archive's
+own copy word has completed, no later primitive addresses it. Its values
+and original addresses are literally retained through the remainder of
+that forward program. The work banks are different: their source roles
+are restored only at copy-module boundaries and W^-1 intentionally erases
+their records.
+
+There are 26870k contacts and 5(k-1) supplied swaps in P_k. Reverse the
+whole mixed word, replace each contact by C^4 and keep each swap as its
+own inverse. The resulting unreduced inverse has 107480k contacts and
+5(k-1) swaps and restores every initial coordinate, including all fresh
+archives. It intentionally removes the retained records; forward retention
+is not asserted during inverse execution. Counts are word lengths, not
+optimal lengths or calibrated physical durations.
+
+#### Complete accounts and an archive-only reader
+
+The source has account 8 and sum 2, the clock account 6 and sum zero,
+the six controls account Q(u)+Q(w)=8 and sum u+w=2, and both work banks
+account 60 and sum zero. Thus I(s,r) has account 82 and sum 4. The complete
+initial preparation has
+
+```text
+slots = 31+20k+5(k-1) = 26+25k,
+E_total = 82+60k+14(k-1) = 68+74k,
+Sigma_total = 4+2(k-1) = 2(k+1).
+```
+
+The 5k designated input addresses contribute 14k. The remaining 26+20k
+auxiliary addresses have one common initial state of account 68+60k.
+One source coordinate in each initially prepared five-slot input is zero,
+so only four coordinate values per input vary. Allocated input addresses
+and variable coordinate values are different counts. All parked inputs
+and used archives remain included in E,H,Sigma throughout.
+
+The source residue vector is (0,2,0), the clock's is (2,3), the controls'
+is (0,0,0,0,2,0), and each bank's is (3,2)^5. Consequently each reload swap
+exchanges equal corresponding residues on this family. Besides contact
+conservation, even the supplied swaps therefore preserve the full labelled
+residue vector here. These are complete initial stock accounts, not energy
+consumed by execution.
+
+A reader is given only the current coordinates of the 2k archive banks.
+For each ten-coordinate bank it checks equality with the five exact M[p]
+patterns and rejects M_empty or any other pattern. If one pair of present
+labels is (a,a'), put d=a-a' modulo five and decode
+
+```text
+(s,r)=(0,-a mod 5) if d=1,
+(s,r)=(1,-a mod 5) if d=3,
+INVALID otherwise.
+```
+
+On the proved outputs d=Delta_s, with Delta_0=1 and Delta_1=3 modulo five,
+so this recovers (s_j,r_j) for every archive pair. It recovers the ordered
+k-input tuple using no initial label, parked input, current source, counter
+or saved trajectory. The archive output map is therefore injective on all
+10^k inputs.
+
+If a different reader is restricted to B marked five-valued banks and no
+other readable datum or empty-state option, injectivity necessarily gives
+5^B>=10^k. For k=3, four banks offer only 625 states, so at least five are
+needed in that restricted code. This construction uses six. Its 2k-bank
+allocation is an explicit upper bound, not a storage optimum and not an
+obstruction for different alphabets or output codes.
+
+The k=3 instance has 101 slots, total account 290, auxiliary account 248,
+sum 8, six archive banks, 80610 forward contacts and 10 swaps; its inverse
+has 322440 contacts and 10 swaps. Exhaustive execution of all 1000 input
+triples audits this finite instance with 403050000 contact applications and
+20000 swaps across forward and inverse trajectories. The universal finite-k
+claim follows from the preceding occupied-state induction, not from that
+finite corpus.
+
+After cycle U_j the remaining fresh archive stock is 2(k-j-1). This is a
+property of the declared forward prefix, not a monotone quantity under all
+further contact words or under the inverse. The construction restores its
+work banks while spending fresh archive capacity. It does not regenerate
+occupied retained archives, retain unbounded independent history in one
+finite carrier, synthesize the admitted inputs, choose a schedule
+autonomously, compile the supplied swaps into contacts, or realize native U
+or a physical apparatus. The relative-contact and native receiver/carry
+carriers retain their separate contracts.
+
+### A finite height input compiled to a retained clock phase
+
+**RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER [T].** at L1 on the supplied integral contact carrier O^15, O=Z[j], rho=j^2, lambda=1-j, B=1-rho and J=1+rho, one explicit fixed 95-contact word with seven common stock coordinates Z takes (G_t,J,-J,Z) to (G_t,rho^(t+2)J,-rho^(t+2)J,Z) for every t in {-2,-1,0,1,2}, where G_t=(lambda+tB,lambda-tB,0,0,1+j-2j^3,2); every non-clock coordinate returns exactly, the common stock has Q=80, Hermitian account 33+14phi and sum (-4,-10,-6,-10), and the literal 380-contact inverse restores the entire initial state; all primitive sum, Hermitian, positive half-trace and labelled-residue invariants hold; the preparation, seven stock values and schedule are supplied, no word or stock minimum or classification of success at other individual integers is asserted, and no autonomous control, native-U realization or physical interpretation follows
+
+Use the total contact of RELATIVE-CONTACT-INTEGRAL-LAW on marked slots.
+To distinguish the height coordinate from the earlier contact notation,
+write
+
+```text
+lambda=1-j, B=1-rho, J=1+rho, X=1+j-2j^3, rho=j^2,
+phi=-j^2-j^3, phi^2=phi+1.
+```
+
+Here the earlier read core's u and w are B and J respectively. For
+h(z)=z conjugate(z)=a+b phi, the positive half-trace is Q(z)=2a+b.
+Coordinates below use the basis (1,j,j^2,j^3). All word products are
+chronological, acting left to right; addresses are zero based.
+
+The complete input before adding stock is
+
+```text
+I_t=(lambda+tB,lambda-tB,0,0,X,2,J,-J),
+t in {-2,-1,0,1,2}.
+```
+
+Slots 0..5 form G_t, and 6,7 are the common clock seed. Define the fixed
+stock in slots 8..14 by
+
+```text
+a_1=lambda, a_2=lambda-JB, a_3=lambda-B,
+x_-2=lambda-JB, x_-1=lambda-B, x_0=lambda,
+x_1=lambda+rho B, x_2=lambda+rho JB,
+d_s=-B x_s/J, s=-1,0,1,2,
+Z=(a_1,a_2,a_3,d_-1,d_0,d_1,d_2).
+```
+
+All references are integral: J^-1=-rho-rho^3, since multiplying by
+1+rho and using Phi_5(rho)=0 gives one. There is no choice of a reference
+or a contact edge after learning the actual height.
+
+#### The full stock and three parity separators
+
+| Slot | Value | Hermitian square | Q |
+| --- | --- | --- | ---: |
+| 8 | (1,-1,0,0) | 3-phi | 5 |
+| 9 | (-1,-2,-1,-1) | 2+phi | 5 |
+| 10 | (0,-1,1,0) | 3-phi | 5 |
+| 11 | (-2,-3,-3,-2) | 5+5phi | 15 |
+| 12 | (1,1,0,-2) | 5+5phi | 15 |
+| 13 | (-2,-2,0,-1) | 5 | 10 |
+| 14 | (-1,-2,-3,-4) | 10+5phi | 25 |
+
+Indeed -B/J=1+2j+2j^2 gives the last four coordinates directly.
+The identities h(B/J)=3+4phi,
+h(x_-1)=h(x_0)=3-phi, h(x_1)=7-4phi and
+h(x_2)=10-5phi give their Hermitian squares. In particular
+x_2=(1-j)^2. Summing the seven entries proves
+
+```text
+Q(Z)=80, H(Z)=33+14phi, Sigma(Z)=(-4,-10,-6,-10).
+```
+
+Modulo 2O the ring is F16: Phi_5 has no F2 root and is not divisible by
+the only irreducible quadratic T^2+T+1. The image of rho has order five,
+so B and J are nonzero units. Apply
+
+```text
+P=C(0,8) C(0,9) C(0,10).
+```
+
+Initially x=lambda+tB at slot 0 has parity lambda for even t and
+lambda+B for odd t. C(0,8), with reference lambda, admits exactly the
+even heights and gives x=lambda+(t/2)JB. C(0,9), with reference
+lambda-JB, admits exactly t=-2,2. It fixes x_-2 and sends the positive
+height to lambda-JB+J^2B=lambda+rho JB. Finally C(0,10), with reference
+lambda-B, admits exactly t=-1,1. It fixes x_-1 and sends the positive
+height to lambda-B+JB=lambda+rho B.
+
+The five resulting values are exactly the displayed x_t, with parities
+
+```text
+t=-2: 1+j^2+j^3
+t=-1: j+j^2
+t= 0: 1+j
+t= 1: j^3
+t= 2: 1+j^2.
+```
+
+They are distinct and nonzero. Before the second contact the two extreme
+even heights share 1+j^2+j^3, distinct from the zero and odd classes.
+Before the third contact the two odd heights still share j+j^2, distinct
+from all completed even classes. These identities prove every guard in P.
+The three reference slots may change with t during preprocessing; their
+actual states are kept and later reversed, not reset.
+
+#### A marker for exactly one member of the finite family
+
+Let g be original slot 5, initially 2. Reference d_s occupies slot 12+s.
+Define
+
+```text
+M_s=C(0,12+s) C(12+s,5), s=-1,0,1,2.
+```
+
+Since B=J modulo 2O, d_s has the same nonzero parity as x_s.
+For t different from s the first contact refuses, and the second also
+refuses because d_s is odd and g=2 is even. For t=s the second output
+of the first contact is
+
+```text
+(B x_s+J d_s)/2=0.
+```
+
+The first output is x_s+d_s. The next contact takes (0,2) at (d_s,g)
+to (B,J). Thus g is J precisely for the selected member, and remains 2
+on the other four. If a subsequent word leaves x,d_s unchanged and
+restores g, the exact inverse
+M_s^-1=C(12+s,5)^4 C(0,12+s)^4 restores all marker coordinates.
+
+#### A controlled writer preserving every inactive clock phase
+
+Put E=C(5,7), T=C(6,7), and, for p=1,2,3,4, set
+
+```text
+V_p=E T^(5-p) E^4 T^p.
+```
+
+This has ten contacts. If g=J and the clock is (J,-J), E produces
+(g,clock_minus)=(rho J,-rho J), while clock_plus remains J.
+T then refuses, since its clock difference is J+rho J=J^2, nonzero
+modulo 2O. All 5-p attempts refuse. E^4 restores g=J and the phase-zero
+clock, then T^p writes (rho^p J,-rho^p J).
+
+If g=2 and the clock is (rho^r J,-rho^r J) for any r, E refuses.
+After T^(5-p), E^4 still refuses because every clock phase is nonzero
+modulo 2O. The final T^p completes five rotations and restores that
+entire clock pair. The gate remains 2. The inactive action therefore
+preserves already written phases, not just the initial seed.
+
+#### One word, complete endpoint, and inverse
+
+The common compiler is
+
+```text
+A=P [product_(s=-1,0,1,2) M_s V_(s+2) M_s^-1] P^-1.
+```
+
+At each marker boundary x retains its preprocessed value, g=2 and the
+marker references retain their preparation. For actual t=s, all earlier
+markers were inactive, so the clock is still at phase zero. The active
+writer's hypothesis is therefore satisfied; it writes s+2, restores g,
+and permits marker uncomputation. Every later marker is inactive and
+preserves the written phase. Height -2 is never selected and retains
+phase zero. Finally P^-1 restores the actual four-slot preprocessing
+state; it has no clock support. This proves the complete identity
+
+```text
+A(G_t,J,-J,Z)=(G_t,rho^(t+2)J,-rho^(t+2)J,Z).
+```
+
+P and its unreduced inverse contribute 3+12 contacts, and each marker,
+writer and inverse contributes 2+10+8. Hence |A|=95 and its unreduced
+literal inverse has 380 contacts. The full initial account is
+119+10t^2 and its Hermitian account is
+52+15phi+(4+2phi)t^2. Every primitive preserves all complete invariants.
+Restoring a reference does not remove its supplied initial account.
+
+The construction concerns these five prepared heights and supplied
+constants. It asserts neither shortest length nor least stock, nor
+success or failure at each other individual integer. It derives no
+physical preparation mechanism, clock calibration or autonomous schedule.
+
+### A finite apparatus accepting prepared height inputs
+
+**RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS [T].** at L1 for every k>=1 fixed before choosing inputs, one supplied contact/SWAP program on 39+25k slots processes all 10^k sequences (n_i,t_i) in ({0,1} times {-2,-1,0,1,2})^k, with independently supplied Y_(n_i) and prepared height pairs, through the same source, translated clock and read core; each A U_i A^-1 cycle restores the complete translator and work core, keeps two fresh-target archive records and parks every earlier raw input through five fixed reload swaps; the 2k current archive banks alone decode the ordered input tuple and every completed archive is untouched during the remaining forward program; common auxiliaries number 39+20k with account 177+60k, the total account is 177+78k+10 sum_i t_i^2, H=70+37phi+k(30+18phi)+(4+2phi)sum_i t_i^2 and sum=(1+4k,-9-2k,-6,-12); forward counts are 27345k contacts and 5(k-1) swaps, and the unreduced inverse has 109380k contacts and the same swaps and restores all initial coordinates while removing the records; the result is finite-k induction with supplied prepared inputs and growing archives, not input synthesis, arbitrary post-start loading, occupied-archive regeneration, unlimited history on one finite carrier, autonomous scheduling, contact-only swap compilation, native-U realization or physical interpretation
+
+Use the compiler just proved and the complete cycle of
+RELATIVE-CONTACT-FINITE-WORKBANK-REUSE. Retain its contact notation and
+bank code, with the explicit translations u=B and w=J. Write
+b=1+rho^2, M_empty=(-b,b)^5, and M[p] for the bank whose p-th pair is
+(-rho b,rho b) and whose other four pairs are fresh. Define
+
+```text
+Y_0=(0,2,0), Y_1=(B,J,0),
+X_r=(rho^r J,-rho^r J),
+I(n,r)=(Y_n,X_r,0,B,0,0,J,0,M_empty,M_empty).
+```
+
+The established 26870-contact cycle U(a,d) has the exact identity
+
+```text
+U(a,d)(I(n,r),M_empty,M_empty)
+  =(I(n,r),M[-r],M[-r-Delta_n]),
+Delta_0=1, Delta_1=8,
+```
+
+with its two archive banks based at a,d. It writes with the canonical
+535-contact block-defined step, copies both actual records, then reverses
+the read word. It restores all 31 core coordinates and touches no other
+coordinates. Its exact proof therefore applies with any retained occupied
+translator state, older archives and queued inputs as an untouched
+complement. Equality of two labels or two scalar accounts would not suffice.
+
+#### Complete preparation and address layout
+
+Fix k>=1 before choosing values (n_i,t_i). Every n_i is independently
+chosen in {0,1}, and every t_i in {-2,-1,0,1,2}; this is a Cartesian
+domain with no statistical-independence assertion. All inputs are present
+at initialization. Allocate
+
+```text
+old core:            0..30, initially I(n_0,0);
+current G_t:         31..36, initially G_(t_0);
+shared stock Z:      37..43;
+archive A_i:         base 44+20i, i=0..k-1;
+archive B_i:         base 54+20i, i=0..k-1;
+queued input i:      base 44+20k+5(i-1), i=1..k-1.
+```
+
+Each queue compartment contains the three source coordinates Y_(n_i)
+and two raw height coordinates (lambda+t_i B,lambda-t_i B). All archives
+are M_empty. The four constant G-tail coordinates, the stock Z, clock
+seed, old controls and work banks have one common initial state for all
+10^k inputs.
+
+Embed the compiler's fifteen local addresses, in order, as
+
+```text
+(31,32,33,34,35,36,3,4,37,38,39,40,41,42,43).
+```
+
+It has no source, work-bank or archive support. Put
+U_i=U(44+20i,54+20i), and let the complete stage be
+L_i=A U_i A^-1. Between stages i-1 and i, the five fixed transpositions
+Pi_i exchange (0,1,2,31,32), in that order, with queued input i.
+The common chronological program is
+
+```text
+P_k=L_0 Pi_1 L_1 Pi_2 L_2 ... Pi_(k-1) L_(k-1).
+```
+
+Its address schedule depends only on k and never on any input value.
+
+#### Exact cycle and occupied-state induction
+
+A prepares X_(t_i+2), restoring G_(t_i) and Z. The old core is thus
+exactly I(n_i,t_i+2). U_i receives this core and two fresh archive
+targets, writes their two records and restores the complete core.
+The input to A^-1 is exactly A's full output on all fifteen addressed
+coordinates, including the translated clock. A^-1 restores the common
+clock seed, current G_(t_i), and Z. The archives lie outside its support.
+
+Inductively, just after L_i the full state consists of:
+
+- core I(n_i,0), with fresh work banks and ready controls;
+- current G_(t_i) at 31..36 and the original stock Z at 37..43;
+- archives A_j,B_j equal to M[-r_j],M[-r_j-Delta_(n_j)] for j<=i,
+  where r_j=t_j+2;
+- fresh archives for j>i;
+- queue compartment j, 1<=j<=i, containing the actual restored input
+  (Y_(n_(j-1)),lambda+t_(j-1)B,lambda-t_(j-1)B);
+- untouched initial queued inputs for j>i.
+
+The cycle identity proves the base case. Pi_(i+1) exchanges only the
+current source and raw height pair with the next input, keeping the
+common G-tail, clock seed, stock, controls, work banks and all archives
+unchanged. The next cycle therefore meets the same proved hypotheses on
+its actual occupied carrier. This proves the induction for every finite
+k and every admitted input tuple.
+
+Once an archive's own copy word completes, no later primitive addresses
+it during the forward program. This is exact preservation of its current
+coordinates and original addresses. Work banks are uncomputed; retained
+archive banks are not made fresh. Reversing the entire mixed word,
+replacing each C by C^4 and each SWAP by itself, restores every initial
+coordinate and removes the archives. Forward retention is not claimed
+during that inverse.
+
+#### Full accounts and archive-only decoding
+
+There are 44+20k+5(k-1)=39+25k slots. The designated 5k input slots
+contribute, per input,
+
+```text
+Q=18+10t_i^2,
+H=10-2phi+(4+2phi)t_i^2,
+Sigma=2+2lambda.
+```
+
+The common old auxiliaries, clock seed, G-tail and Z have Q=177,
+H=70+37phi, and sum (1,-9,-6,-12). Every pair of archive banks
+contributes Q=60, H=20+20phi and sum zero. Thus
+
+```text
+common auxiliary slots =39+20k,
+common auxiliary Q=177+60k,
+Q_total=177+78k+10 sum_i t_i^2,
+H_total=70+37phi+k(30+18phi)+(4+2phi)sum_i t_i^2,
+Sigma_total=(1+4k,-9-2k,-6,-12).
+```
+
+The auxiliary state is common even though different input tuples can
+have different total account. All source, parked input, work, stock and
+archive coordinates remain included. Contacts preserve the full
+invariants. Each reload exchanges corresponding source residues
+(0,2,0) and height residues (0,0), so even these supplied swaps preserve
+the labelled residue vector on the admitted family.
+
+Each L_i has 95+26870+380=27345 contacts. P_k therefore has
+27345k contacts and 5(k-1) swaps. Its unreduced inverse has 109380k
+contacts and the same swaps. These are lengths of the displayed words,
+not minima or physical time units.
+
+A reader uses only the current 2k archive banks. It rejects any bank
+not equal to one of the five M[p], including an empty bank. For one pair
+of labels (a,a'), set d=a-a' modulo five and decode
+
+```text
+n=0 if d=1; n=1 if d=3; otherwise INVALID,
+r=(-a mod 5) in {0,1,2,3,4},
+t=r-2 in {-2,-1,0,1,2}.
+```
+
+This recovers every ordered input pair without consulting the initial
+labels, current core, parked inputs, execution counter or trajectory.
+The archive map is injective on all 10^k preparations. The universal
+statement follows from the exact local identities and occupied-state
+induction; finite replay cases audit only their declared finite instances.
+
+The inputs Y_n and G_t are already prepared. No raw-input or thermal
+bootstrap, input stream arriving after initialization, regeneration of
+retained occupied archives, indefinite operation with unbounded history
+on one finite carrier, autonomous program source, contact-only reload
+compiler, native-U realization or physical event law is supplied.
+
+### The all-integer boundary of a finite phase compiler
+
+**RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION [T].** at L1, for every finite m, affine all-integer preparation A+tD in O^m with arbitrary finite common stock included, and finite fixed word of total integral contacts and whole-slot SWAPs, the integer domain admits a finite partition into dyadic cylinders on each of which the full output is affine in its integer parameter; any designated output coordinate whose positive half-trace account is bounded for all t is constant on each cylinder and hence dyadic-periodic; therefore no such word produces the exact output rho^(t+c)J for every integer t, for any fixed integer c, even with unrestricted retained remainder coordinates; this excludes the stated all-integer finite-word class only and neither obstructs the five-height compiler nor classifies its success at other individual integers, nonlinear input preparation or unbounded programs
+
+The successful finite compiler does not extend the same target equation
+to the entire affine integer line. Let the complete preparation be
+A+tD in O^m for every t in Z, with m finite. This includes any finite
+common stock by assigning zero slope to its coordinates. Allow any finite
+fixed word of the total contacts and whole-slot SWAPs. Remainder
+coordinates are unrestricted and retained.
+
+For a cylinder t=r+2^e n, suppose the current state is affine in n with
+integral constant and slope. A contact difference has form a+n b.
+Modulo 2O its admission depends only on the parity of n. Either both
+parities admit, both refuse, or exactly one admits. In the last case
+replace the cylinder by the disjoint children n=2q and n=2q+1. After
+this substitution each child is uniform. On an admitted child the
+constant and slope of both sum and difference numerators are even, so
+the accepted formula remains an integral affine map. Refusal is the
+identity; SWAP is linear and creates no split.
+
+Induction on a word with L contacts gives a finite exact partition of Z
+into cylinders t=r+2^e n with e<=L, on each of which every output is
+affine in n. The statement is mathematical and does not depend on
+actually enumerating the partition.
+
+For a designated coordinate a+n b, the positive half-trace has form
+
+```text
+Q(a+n b)=Q(a)+2n g(a,b)+n^2 Q(b),
+```
+
+where g is the rational polarization of Q. If this account is bounded
+for all integers n, the quadratic coefficient vanishes. Positive
+definiteness forces b=0, so the output is constant on that cylinder.
+Choosing the maximum exponent K among the finitely many cylinders
+shows that every globally bounded output is periodic with period 2^K:
+adding 2^K stays in the same cylinder.
+
+For the proposed output rho^(t+c)J the account is constantly Q(J)=3.
+But on every cylinder the step 2^e is invertible modulo five, so t+c
+visits all five residues and the five values rho^a J are distinct.
+This contradicts constancy on that cylinder. Equivalently a
+nonconstant five-periodic output cannot also have power-of-two period.
+
+This excludes precisely the all-integer affine-input finite-word class,
+with arbitrary finite common stock and arbitrary retained outputs.
+It does not exclude a finite five-input converter, nonlinear input
+encoding, unbounded iteration, or an externally selected program. It
+also does not assert that the displayed finite compiler fails at every
+individual integer outside its declared five-input domain.
+
+### First-tick transfer and the current trace boundary
+
+**U-FIRST-TICK-AFFINE-TRACE-TRANSFER [T].** At L1, use the unchanged
+native law on `N_0 x F5^6`, with coordinates `x=(A,B,C,D,q,r)`,
+`z(x)=A+B+C+D+q+r`, and
+
+$$
+U(n,x)=(n+1,g_{z(x)+2\theta_n}(x)),\qquad
+\theta_n=\operatorname{popcount}(n)\bmod 2.
+$$
+
+The ordered generators are `(g_0,g_1,g_2,g_3,g_4)=(a,b,c,d,e)`:
+
+```text
+a(x)=(B,A,D,C,q,r),
+b(x)=(-C,-D,-A,-B,-q,-r),
+c(x)=(2-C,1-D+r,2-A,1-B-r,1-q,-r),
+d(x)=(2-A,1-B,3-C,4-D,1-q,1-r),
+e(x)=(2-A,1-B,3-C,4-D,2-q,1-r).
+```
+
+All checkpoint arithmetic is in F5. Start at counter zero with
+`(A,B,C,D,0,1)`, put `s=A+B+C+D+1`, and admit exactly `s!=0`.
+There are 500 admitted preparations, 125 for each nonzero s. The actual
+first receiver satisfies `s=q_1+r_1+2`. This transfer is unique among
+scalar affine maps of the current receiver on the four admitted rows.
+It needs neither the original pistons nor a separately loaded source sum.
+
+**First-tick proof.** Since `theta_0=0`, the actual selected generator is
+g_s. Substitution in the displayed generators gives the complete table:
+
+| s | Generator | `(q_1,r_1)` | `q_1+r_1+2` |
+| ---: | :---: | :---: | ---: |
+| 0 | a | `(0,1)` | 3 |
+| 1 | b | `(0,4)` | 1 |
+| 2 | c | `(1,4)` | 2 |
+| 3 | d | `(1,0)` | 3 |
+| 4 | e | `(2,0)` | 4 |
+
+For each fixed s, three pistons are arbitrary and the fourth is then
+unique, proving the multiplicities. The five receiver pairs are distinct.
+The excluded sheet `s=0` is the 125-input sheet with piston sum 4; the
+zero piston tuple instead has `s=1` and is admitted. Exclusion of the zero
+trace is therefore a restriction of this transfer, not an absence rule or
+a prohibition of zero input.
+
+If `alpha*q+beta*r+gamma` takes the admitted rows to s, subtracting the
+s=1 row from the s=2 row gives `alpha=1`. Subtracting the s=2 row from the
+s=3 row gives `beta=1`, because `0-4=1` in F5. The first admitted row, s=1, then gives
+`gamma=2`, and the fourth row satisfies this choice. This proves the
+claimed uniqueness only in the affine scalar class. A different reader
+can distinguish all five rows, including the excluded one.
+
+Let `chi` be the quadratic character, with
+`chi(0)=0`, `chi(1)=chi(4)=1`, and `chi(2)=chi(3)=-1`.
+Define the receiver convention `R_q(0)=R_q(2)=1`, `R_q(1)=-1`.
+Its values elsewhere are outside this contract. The table proves
+`R_q(q_1)=chi(s)` on the admitted rows. Omitting the transfer offset
+instead supplies `s-2`, a wrong marked digit on every admitted row.
+Nevertheless `chi(s-2)=chi(s)` holds for s=1 and fails for s=2,3,4.
+Thus a sign-only check would miss the wrong mark on 125 preparations.
+
+**Current-trace obstruction.** The same generators send the total trace
+z to `z,-z,2-z,2-z,3-z`, respectively, on the complete checkpoint space.
+Thus for a common supplied bit t the map `T_t(x)=g_(z(x)+2t)(x)` has a
+closed trace update. In input order `0,1,2,3,4`, the two trace maps are
+
+```text
+tau_0=(0,4,0,4,4),
+tau_1=(2,1,1,3,1).
+```
+
+Each has image size two on `{1,2,3,4}`. Every later common bit applies
+another function to that image and cannot increase its size. Consequently
+no nonempty fixed binary clock word makes the actual current trace equal
+the four-valued permutation `s -> 2s` on all admitted initial sheets. The
+origin-zero native driver is included in this common-word class. This
+obstruction concerns the current trace port only. It does not concern
+the full receiver, which already distinguishes five first-tick rows,
+a saved history, added registers, or the supplied affine transfer.
+
+### Marked carry pairing and a reversible register circuit
+
+**J-MARKED-CARRY-MIRROR [T].** At L1, let `O=Z[j]`,
+`Phi_5(j)=0`, `lambda=1-j`, and `J=1+j^2`. Multiplication by J and its
+inverse on `O/(lambda^2)` gives two mutually inverse digit maps
+
+$$
+F(\ell,h)=(2\ell,3\ell+2h),\qquad
+I(\ell,h)=(3\ell,3\ell+3h).
+$$
+
+On four registers `(q,r,h,k)` in F5, let
+`S(q,r,h,k)=(q+r+2,r,h,k)`, let `F_hat` apply F to `(q,h)` and leave
+r,k fixed, and let `P` swap h and k. Composition in the following
+formula is right-first. Set `M=F_hat o S`. Then
+
+$$
+L=M^{-1}\circ P\circ M,
+\qquad
+L(q,r,h,k)=(q,r,b+3k,3b+2h),\qquad b=q+r+2,
+$$
+
+and `L^2=id` on all 625 states, including occupied h and k. With `h=k=0`,
+L restores q,r and retains the two carry residues `h=b`, `k=3b`.
+For the first-tick receiver above, b is the actual recovered s. The
+primary pistons are untouched, so this circuit restores its complete
+six-coordinate post-tick checkpoint.
+
+**Digit and inverse proof.** The exact identities are
+
+$$
+J^{-1}=-j-j^2,\qquad
+J=2-2\lambda+\lambda^2,\qquad
+J^{-1}=-2+3\lambda-\lambda^2.
+$$
+
+The first follows from
+`(1+j^2)(-j-j^2)=-(j+j^2+j^3+j^4)=1`; the other two follow by
+substituting `j=1-lambda`. Evaluation at j=1 identifies `O/(lambda)`
+with F5. Also
+
+$$
+5=\prod_{t=1}^{4}(1-j^t)\in(\lambda^4),
+\qquad 5/\lambda\in(\lambda^3),
+$$
+
+because each factor is divisible by lambda. Substitution of j in an
+integral polynomial shows that every class modulo lambda squared is
+`lo+hi*lambda` for two F5 digits. For uniqueness, reduction modulo
+lambda first fixes lo modulo 5. A difference of its integer lifts is
+a multiple of 5 and hence vanishes modulo lambda squared. Cancellation
+of lambda in the remaining difference fixes hi modulo 5. This proves
+the two-digit representation. Reducing the exact expressions for J and
+its inverse now gives F and I; either composition has low `6lo=lo` and
+high `15lo+6hi=hi` in F5.
+
+The chronological circuit is `S`, then `F_hat`, then `P`, then
+`F_hat^-1`, then `S^-1`. Starting from arbitrary h,k, its intermediate
+low/high/archive triples are
+
+```text
+(b,h,k) -> (2b,3b+2h,k) -> (2b,k,3b+2h)
+        -> (b,b+3k,3b+2h).
+```
+
+The final inverse shear restores q. Substitution into the displayed L
+formula gives new high `b+3(3b+2h)=h` and new archive
+`3b+2(b+3k)=k` on a second application. This proves the complete inverse
+without a blank-register assumption. With blank h,k, the inverse
+multiplier receives the actual forward low `a=2b`, after its actual
+forward high `v=3b` has moved into the archive. It receives `(a,0)`,
+not the complete forward pair `(a,v)`. Applying I to that complete
+forward pair instead gives `(b,0)` and erases the high digit. Applying
+L twice likewise removes the two records. Neither operation restores
+all resources while retaining those records elsewhere for free.
+
+**Exact integral pairing.** Fix one integer digit section, either
+`D={0,1,2,3,4}` or `D={-2,-1,0,1,2}`. For `b in D`, let a be the
+representative of `2b mod5` in the same D and set
+
+$$
+C=(Jb-a)/\lambda.
+$$
+
+Its numerator has zero residue modulo lambda, so C lies in O. The
+inverse multiplier at this actual a returns the same representative b,
+since `3a=b mod5`. Its integral carry therefore satisfies the exact,
+untruncated identity
+
+$$
+C_{\rm pair}=(J^{-1}a-b)/\lambda=-J^{-1}C.
+$$
+
+The integer term `(2b-a)/lambda` lies in `(lambda^3)`. The exact
+expansion of J thus gives `v=res(C)=3b`. Since `res(-J^-1)=2`, the
+paired residue is `w=res(C_pair)=2v=b`. These identities agree with
+the two simultaneous digit registers above, for either section.
+
+For every nonzero representative b in the chosen section, the
+convention-free character relations are
+
+$$
+\chi(v)=-\chi(b),\qquad
+\chi(w)=\chi(b),\qquad
+\chi(a)=-\chi(b).
+$$
+
+They use specifically `chi(2)=chi(3)=-1` in F5. Marked inverse pairing
+alone does not force a character reversal for an arbitrary unit. With
+the declared carry-sign convention `-chi(res C)`, the forward and paired
+readings become `chi(b)` and `-chi(b)`. Their comparison with the chosen
+native q-reader is a definitional sign convention. It is not an
+independent confirmation of the Legendre-symbol identity.
+
+The same-input control is different: if J inverse receives unchanged b
+with blank carry, its residue is again 3b, so its first-carry character
+agrees with the forward one. This control, the complete inverse on
+`(a,v)`, and the marked pairing on `(a,0)` are three different inputs.
+For b=0 all the stated marked carries and digit records are zero.
+
+**A separately initialized second native observation.** Prepare another
+native device at its own counter zero with fixed checkpoint
+`(4,0,0,0,0,1)`. A reversible SUM adds the actual live a to its first
+piston and leaves a unchanged. Its trace is now a, so one genuine origin
+tick selects g_a. Direct substitution gives the complete secondary
+outputs:
+
+| a | Secondary output after its origin tick |
+| ---: | :--- |
+| 1 | `(0,0,0,0,0,4)` |
+| 2 | `(2,2,1,0,1,4)` |
+| 3 | `(0,1,3,4,1,0)` |
+| 4 | `(4,1,3,4,2,0)` |
+
+Its same q-reader equals `chi(a)=-chi(b)` when `a=2b` is nonzero.
+This is another use of `chi(2)=-1`, not a second independent sign
+mechanism. The ready device is source independent and its later change
+comes from the declared SUM on an existing wire. The extra receiver,
+write and enabled first-step origin are nevertheless supplied operations.
+The construction does not invert the native tick or derive this wiring
+from unchanged U. Two forward low-digit multiplications would give
+`4b=-b`, rather than the marked return b supplied by I.
+
+### The next carry coefficient distinguishes the fixed multipliers
+
+**J-FIXED-INPUT-CARRY-PRECISION [T].** Compare J and J inverse at the
+same tick, with zero initial carry and the same input representative
+`b in D`, where D is either digit section just specified. Assume
+`b mod5!=0`, equivalently b is a nonzero member of D. Let each operation
+choose its own output representative `a_+` or `a_-` in that same D.
+For their first integral carries, the coefficients modulo lambda squared
+are
+
+| Multiplier | Output residue | `v=res(C)` | `u=res((C-v_lift)/lambda)` | `u/v` |
+| --- | --- | --- | --- | --- |
+| J | `2b` | `3b` | `b` | 2 |
+| J inverse | `3b` | `3b` | `-b` | 3 |
+
+One fixed reader of `(v,u)`, without b, output letter, multiplier label
+or clock direction as arguments, distinguishes the two multipliers.
+Modulo lambda alone their carry observations coincide for every fixed b,
+so no reader of that residue and the common tick can distinguish them.
+This is the minimum among ideal-power precisions of this first-carry
+observation on this declared input family.
+
+**Proof.** The exact unit expansions above give
+
+$$
+C_+=(2b-a_+)/\lambda-2b+b\lambda,
+\qquad
+C_-=(-2b-a_-)/\lambda+3b-b\lambda.
+$$
+
+The integer numerators in the first terms are multiples of 5. Their
+quotients by lambda lie in `(lambda^3)`, so modulo lambda squared the
+two carries are `3b+b*lambda` and `3b-b*lambda`. To read u from either
+integral carry, subtract any integer lift of its residue v, divide by
+lambda, and reduce modulo lambda. Changing that lift by `5m` changes
+the quotient by `5m/lambda`, which has zero residue. Thus the reading is
+well defined and independent of the two digit-lift conventions.
+
+For the admitted b, `v=3b` is nonzero. Division gives slopes `1/3=2`
+and `-1/3=3`, which are distinct. The two sets of carry observations
+at this precision are therefore disjoint even when b is unknown to the
+reader. At the preceding precision the observations are identical for
+each fixed b, proving the stated lower bound. The slopes are properties
+of this pair of multipliers; the reader identifies their labels and does
+not recognize inversion in general.
+
+For b=0, both output representatives and both integral carries are zero;
+no precision of this carry distinguishes the operations, and u/v is
+undefined. A nonzero integer divisible by 5 is not an admitted nonzero
+digit representative. No claim is made for arbitrary non-integer sources
+or nonzero initial carry.
+
+The two-digit product circuit records the output letter a and v, not u.
+The carry-only restriction is essential: its own stored pair (a,v) is
+(2b,3b) for J and (3b,3b) for J inverse, so the fixed reader v/a gives
+4 and 1, respectively, for every admitted b. It needs neither the input
+letter nor a clock-direction label. Thus this device can distinguish the
+multipliers in F5 when both stored digits may be read. If both original
+and output letters are available, their ratio also distinguishes them.
+These are different observation contracts. Obtaining the next coefficient
+from the carry alone requires its lambda-squared precision, supplied by
+the product modulo lambda cubed or the integral carry. This coefficient
+theorem supplies neither a new output of the compiled device nor a
+physical time-direction reading.
+
+### Finite compiled receiver and carry circuit
+
+**U-CARRY-MIRROR-FINITE-CIRCUIT [C].** The public evidence bundle is
+`probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/RESULT.md`, resolved to that
+complete probe directory. Its byte-identical local compiler
+`arithmetic_compiler.py` has 13728 bytes and SHA-256
+`0e3668a7e664f572e6c6c34c49bf454e8d931e6dd05b8f2ebaf3c1b0cd761027`.
+Together with `compiled_audit.py`, `verify.py` and
+`RUNTIME_SOURCES.json`, this fixes the executable witness. The
+preregistration, exact expected output, run record and result complete
+its evidence. No wider compiler claim or another source branch is
+adopted by this bounded use of the hash-bound copy.
+
+The word is the primitive expansion of `multiplier_blocks(2,app)` with
+`app=layout(2)` from that compiler. Its six discrete basis-register
+primitives have distinct control and target wires and the following
+semantics in F5, with all unmentioned registers unchanged:
+
+| Primitive | Target update |
+| --- | --- |
+| SUM | `t <- t+c*x` |
+| EQ | `t <- t+c*[x=d]` |
+| MUL | `t <- t+c*x*y` |
+| SHIFT | `t <- t+c` |
+| REFLECT | `t <- 4-t` |
+| SCALE | `t <- c*t`, `c!=0` |
+
+Every primitive is a bijection. The inverse of an additive primitive
+negates its coefficient; REFLECT is its own inverse; SCALE uses the
+inverse coefficient. The forward word W has 40348 such primitives:
+
+| EQ | MUL | REFLECT | SCALE | SHIFT | SUM |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 30368 | 5840 | 1168 | 2 | 112 | 2858 |
+
+The inverse used here is literally W in reverse order with each primitive
+inverted. It is not a second independently compiled J-inverse circuit.
+The finite component audit executes all 25 low/high inputs in each
+direction, compares the complete endpoints with F and I, requires all
+48 work cells to return to zero, and keeps a nonzero extra archive
+sentinel unchanged. It also executes all five marked mirrors and their
+literal complete undo. These finite checks concern clean initial work
+cells; they do not assert cleanup of arbitrary occupied workspace.
+
+The integrated carrier has exactly 62 addressed F5 registers:
+
+```text
+compiler low/high:     0,1
+compiler work:         2,...,49
+forward carry archive: 50
+primary native wires:  (51,52,53,54,0,55)
+secondary native wires:(56,57,58,59,60,61)
+```
+
+The primary q cell is compiler low 0 from initialization onward.
+Only the four primary pistons at 51..54 vary. Initialize primary
+`(P,0,1)`, secondary `(4,0,0,0,0,1)`, high and archive zero, and all
+48 work cells zero. The remaining 58 cells consequently have identical
+initial values in every admitted preparation.
+
+The chronological schedule is:
+
+1. Execute the primary native origin tick and retain its actual checkpoint
+   for the endpoint comparison.
+2. Apply the shear `q <- q+r+2`, then the complete W on low/high and work.
+3. SUM the live low into secondary piston 56, then execute that device's
+   own native origin tick.
+4. Exchange high 1 and archive 50 using `k+=h`, `h-=k`, `k+=h`, `h*=-1`.
+5. Execute the literal inverse word, then undo the receiver shear.
+
+The four-operation exchange sends arbitrary `(h,k)` successively to
+`(h,k+h)`, `(-k,k+h)`, `(-k,h)`, `(k,h)`, proving the swap without a
+blank-register assumption. The secondary SUM preserves low; it and the
+secondary tick write only addresses 56..61. The compiler is confined to
+0..49 and the exchange to 1,50. Thus the added secondary operations
+preserve every register needed by the four-register circuit proof.
+
+For all 500 admitted piston tuples, the finite audit confirms the complete
+62-cell endpoint: the primary six-coordinate state equals its actual
+post-tick checkpoint, high 1 is s, archive 50 is 3s, work 2..49 is zero,
+and secondary 56..61 equals the complete displayed native output at
+`a=2s`. The workspace is zero at both multiplier boundaries. The actual
+first receiver supplies s through the shear; no source sum or character
+is loaded into the multiplier. Four carry/receiver boundary classes each
+occur 125 times; these are not 500 independent carry predictions.
+
+Each integrated preparation uses `2*40348+9=80705` discrete primitives
+and two separately enabled native origin ticks. The nine routing
+primitives are two for the shear, one secondary SUM, four for the swap,
+and two for the inverse shear. The 500 integrated runs use 40352500
+primitives and 1000 native ticks. Component checks add 2824400 primitives,
+so the specified audit total is 43176900. These are properties of this
+exact witness, not minimal counts, physical pulses, energy or measured
+time. Two-architecture byte agreement is bound to this same public probe.
+
+The algebraic composition proves why the audited interfaces give the
+claimed endpoint; the finite C statement supplies the executed primitive
+word and its complete endpoint checks. It does not supply the extra carry
+coefficient of the preceding theorem. The two native origins, interconnection
+and schedule are additional supplied controls, so 62 counts F5 registers
+rather than the complete resources of an autonomous controller. The
+native updates have not been globally inverted. The retained archive
+and secondary output are not regenerated ready resources. No physical
+realization, native time reversal, indefinite finite-capacity operation,
+contact-bank identification or L1-to-L4 bridge follows from this circuit.
+
+### Exact state representations, reference slices and native continuation
+
+The statements in this subsection are mathematical L1 claims. A physical interpretation, occurrence law or cross-layer identification is not part of any theorem here.
+
+#### 1. A computable section with no discarded scalar
+
+Let K be an effective field, r a positive integer and v in K^r nonzero. The coordinates have a fixed order. Let m(v) be the first index with v_m nonzero and set
+
+    A(v)=v/v_m,     c(v)=v_m.
+
+The zero vector has a separate tag carrying r. For a nonzero vector retain both A(v) and c(v). Since the first nonzero coordinate of A(v) is one,
+
+    decode(A,c)=c*A,     decode(encode(v))=v.
+
+For every lambda in K^x, m(lambda*v)=m(v) and A(lambda*v)=A(v). Conversely, A(v)=A(w) implies w=(w_m/v_m)*v. Thus A is a complete invariant and a computable section of the K-ray relation. The pair (A,c), including the tagged zero case, is a bijective encoding of the original vector. The proof uses finitely many zero tests, division and multiplication. It needs no ideal theorem or preferred physical normalization.
+
+In particular K^1 has exactly one nonzero K-ray. The nonzero scalar information then resides entirely in c. The encoding K=Q(j) by four rational coefficients does not replace multiplication by K^x with multiplication by Q^x. Projective spaces over these two fields are different objects.
+
+For any complete state X consisting of a vector and additional data, retain the additional data literally. Geometry, matching phase, preparation contract, context and stage remain state or contract fields with their declared types. Apply encode only to the chosen vector component. Let E denote this injective complete-state encoding and D its inverse on the image. For every permitted native transition F define
+
+    F_tilde = E o F o D.
+
+Then F_tilde o E=E o F. For two transitions F,G, cancellation D o E=id gives
+
+    G_tilde o F_tilde = E o G o F o D.
+
+If F is invertible, its transported inverse is E o F^-1 o D. Every observation O transports as O o D, including each exact account, guard, input predicate, output, retained record and readiness test. All finite forward and reverse histories are preserved by induction. No linearity or homogeneity of F is required. This is a genuine conjugacy on complete encoded states; equality of a few accounts alone would not establish it.
+
+A simpler scalar update is available only under an additional hypothesis. If F is K-homogeneous and does not send the considered nonzero state to zero, write F(r)=a_F(r)*f_F(r), with f_F(r) its section. Then
+
+    (r,c) -> (f_F(r),c*a_F(r)),
+    a_(G o F)(r)=a_F(r)*a_G(f_F(r)).
+
+For sigma-semilinear F, replace c by sigma(c); if G is tau-semilinear, the composition scalar is tau(a_F(r))*a_G(f_F(r)). An integer contact law with parity and exact-resonance branches has no such homogeneity merely because its state can be written as a field vector. Its general conjugacy must decode the full scalar before evaluating those guards.
+
+**COMPLETE-STATE-OBSERVATION-CONTRACT, lossless clause (T).** Falsifier: a supplied effective-field vector or permitted complete-state transition violating the reconstruction, section or conjugacy identity under these exact hypotheses. A different output quotient or a physical reading is outside this theorem.
+
+#### 2. Primitive integral normalization is an optional stronger representation
+
+For O=Z[X]/Phi_5(X), j the image of X and K=Q(j), a primitive integral representative is possible using three already registered arithmetic premises: CYCLOTOMIC-CLASS-NUMBER-ONE, J-HARMONIC-SEAM and J-UNIT-STRIP-NORMAL-FORM. Their use is explicit; the field chart in section 1 does not depend on them.
+
+Clear denominators of v to obtain x in O^r. The nonzero coordinate ideal I=sum_i O*x_i is principal. Select a nonzero coordinate z of minimum positive absolute field norm n. Every common divisor g has N(g)<=N(z). A generator of I has a J-power associate in the oriented strip. The registered coefficient bound
+
+    25*|g_i|^4 < 256*N(g) <= 256*n
+
+therefore supplies a finite complete search box. Enumerate its strip elements, keep those dividing every x_i, maximize N(g) and break ties lexicographically. Divisibility is tested by division in K and integrality of four coefficients. A strip generator of I is in the list. If g_0 generates I and g divides every x_i, then g_0=g*h with h in O, so N(g_0)=N(g)N(h). Maximality forces N(h)=1; h is a unit and g generates I. Thus x/g is primitive. This proves finite termination without a Euclidean remainder assumption or a polynomial complexity claim.
+
+Any two primitive integral representatives of one K-ray differ by a unit: their coordinate ideals give O=lambda*O. The full unit group is mu_10 times the powers of J=1+j^2=j/phi, phi=-(j^2+j^3). For a nonzero first coordinate z with h(z)=u+v*phi, the unique J-power placing the two positive embedded norms A,B in 1<=A/B<phi^4 is characterized by v>=0 and u-v>0. Among the ten remaining root-of-unity multiples select the lexicographically least entire vector. This defines C(v) independently of all intermediate choices. Then C(v)=C(w) exactly when v,w are on the same K-ray, and c=v_m/C(v)_m gives v=c*C(v). General c retains nonunit content and denominators; for primitive integral v it is a unit, uniquely epsilon*J^n.
+
+This optional C is a convention for exact representation. It is not a physically selected state or a globally continuous coordinate map.
+
+#### 3. The precise condition for discarding information
+
+Let pi:X->Y be any specified observation or quotient and O:X->Z a specified output. An O_bar on pi(X) with O=O_bar o pi exists if and only if
+
+    pi(x)=pi(y) implies O(x)=O(y).
+
+Necessity is substitution; sufficiency assigns to a fibre its common output. No arbitrary representative is needed. A deterministic step F has a descended quotient-state transition if and only if equal pi states have equal pi successors, including identical definedness where the step is partial. Current-output constancy together with this congruence for each allowed context preserves every finite output history by induction.
+
+The condition for equality of future output histories alone is weaker: every admitted future output must agree. Quotient successor states could differ while remaining forever observationally equivalent. Transition congruence is necessary for a descended state transition, not for every conceivable history-only equivalence. The preparation class, retained memory, references, context, allowed controls and time convention determine which claim is being made.
+
+The observation clause uses the same fibre criterion already applied by QDD-PASSIVE-NATIVE-MEMORY on its different native domain. Falsifier: failure of either stated iff criterion on its specified maps; the stronger state-transition criterion must not be advertised as necessary for history-only equivalence.
+
+#### 4. Fixed references turn selected rays into faithful charts
+
+Fix b in K^x and consider only the slice S_b={(a,b):a in K}. If (a',b)=lambda*(a,b), the second coordinate forces lambda=1. Thus a -> [a:b] is injective on S_b. Its inverse chart is a=b*(a/b). For any exact ray section C, the scalar can also be recovered as b/C(a,b)_2. Changing b changes the slice and inverse. Joint rescaling of source and reference leaves the ray unchanged but leaves this fixed-reference contract unless the rescaling is one.
+
+Fix either complex embedding sigma and put z=sigma(a), beta=sigma(b), B=|beta|^2>0 and M=|z|^2+B. The Hermitian rank-one projector P of (z,beta) satisfies
+
+    P22=B/M,     P12=z*conj(beta)/M,
+    z=beta*P12/P22.
+
+For two archives a,a' with the same reference, direct expansion of the two projectors and the two-dimensional determinant identity give
+
+    ||P-P'||_F^2 = 2*B*|z-z'|^2/(M*M').
+
+If the supplied budget implies |z|^2,|z'|^2<=L separately in this embedding, then
+
+    P22 >= B/(L+B),
+    2*B*|z-z'|^2/(L+B)^2 <= ||P-P'||_F^2
+                              <= 2*|z-z'|^2/B.
+
+These are exact two-sided bounds on a fixed-reference slice. They are not an error estimate for the native propagation producing a or for a changing reference. Apply them separately to both inequivalent embeddings, with their own B and L. A positive lower bound for a joint two-place norm alone need not bound a particular embedding away from zero.
+
+For cyclotomic h(a)=a*conj(a) define q(a)=Tr(h(a))/2. If a=sum_(i=0)^3 a_i*j^i, then
+
+    2*q(a)=5*sum_i a_i^2-(sum_i a_i)^2
+          =sum_(0<=i<j<=4)(a_i-a_j)^2,     a_4=0.
+
+The second form proves positivity; for a nonzero integral element at least four differences are nonzero, hence q(a)>=2. Also q(a)=|sigma_1(a)|^2+|sigma_2(a)|^2. Therefore q(a)<=Q provides L=Q in each embedding.
+
+In that fixed-reference budget slice b=8*rho^4, B=64, q(b)=128 and complete Q=27392. Conservative inequalities are P22>=1/429 and
+
+    128*|z-z'|^2/27456^2 <= ||P-P'||_F^2 <= |z-z'|^2/32.
+
+If the complete positive account includes both distinct archive and reference coordinates, one may deduct q(b)=128 first: q(a)<=27264. This improves the guaranteed denominator to 27328 and P22>=1/427. It is a conservative consequence of the fuller budget, not a sharpness theorem and not a measurement. Either valid bound may be retained; the weaker bound remains correct.
+
+**COMPLETE-STATE-OBSERVATION-CONTRACT, fixed-reference clause (T).** Falsifier: failure of injectivity, reconstruction or a displayed metric inequality on the specified fixed-reference budget slice. A varying/zero reference, indefinite native preservation, apparatus realization or probability law is outside scope.
+
+#### 5. A local chart is not a complete field
+
+Even a losslessly represented archive pair does not encode other field coordinates. Equal current archive/reference values and equal global, row, rail or role account totals can coexist with distinct complete preparations. In the finite native referenced-record construction below the PLUS and MINUS fields already have a=b at their initial cut and all these account views agree, while CORR(0,0) is respectively 32 and -32. Their later signed records differ. Complete continuation therefore uses section 1 on the complete field with matching phase and context, not on its archive pair alone.
+
+This separates three valid assertions: a ray is a legitimate output for a ray-invariant question; an anchored ray is faithful on its fixed-reference slice; and a section plus retained scalar is lossless on the complete encoded vector. None identifies different native laws, chooses a physical dictionary, or closes an occurrence or calibration obligation.
+
+### Native law, full accounts and a funded long-wave sector
+
+The claims in this subsection are at L1. The analytic bound follows from the displayed proof at its exact stated mathematical scope; it is not inferred from finite trajectory samples and does not assign a physical interpretation.
+
+#### 1. The whole native state and its exact law
+
+Let O=Z[X]/(1+X+X^2+X^3+X^4), let j denote the image of X, and let K=Q(j), rho=j^2, J=1+rho, I=J^-1=-j-j^2, phi=-(j^2+j^3), and T=h(J)=2-phi, where h(z)=z*conj(z). Thus rho^5=1, h(rho)=1, phi^2=phi+1, h(I)=T^-1 and T^2 is not one. On a torus of even sizes nx,ny>=2 a complete state has four O coordinates (r0,r2,CLK,CORR) per site and a matching bit p in {0,1}.
+
+C transports the first three rails vertically and CORR horizontally. In each rail and row/column the disjoint oriented edges are (p+2k,p+2k+1), taken modulo the corresponding even size. On a pair (a,b), if a-b is coefficientwise even, C gives
+
+    ((a+b+rho*(a-b))/2, (a+b-rho*(a-b))/2).
+
+Otherwise it is the identity. The admitted formula fixes the center and rotates the half-difference by rho. It preserves its own parity admission, so the inverse uses rho^-1 with the same guard.
+
+Next apply B simultaneously at every site. If either r0-r2 or CLK-CORR is odd, B is the identity. Otherwise put
+
+    d=(r0-r2)/2, f=(CLK-CORR)/2,
+    mc=(r0+r2)/2, fc=(CLK+CORR)/2.
+
+The ordered branches are
+
+    1: d!=0 and h(f)=T*h(d),     (d',f')=(J*d,I*f);
+    2: f!=0 and h(d)=T*h(f),     (d',f')=(I*d,J*f);
+    else:                       (d',f')=(d,f).
+
+Reconstruct (mc+d',mc-d',fc+f',fc-f') and flip p. Nonzero tests and branch order are part of the law. An active B branch swaps the two norm contributions h(d),h(f); its image satisfies the other branch, which reverses the multiplication. Simultaneous active resonances would give T^2=1 with nonzero differences, so cannot occur. Inactive states remain fixed, and the reversed active image has preserved parity. B is an involution. A whole-tick inverse is B followed by inverse C at the recovered old bit.
+
+The complete ring accounts are
+
+    Qm=sum_sites(r0+r2), Qr=sum_sites(CLK+CORR),
+    Qh=sum_all_coordinates h(value), Q=Tr(Qh)/2.
+
+C preserves pair sums and pair h sums, since h(u+d)+h(u-d)=2h(u)+2h(d) and h(rho*d)=h(d). B fixes both centers and exchanges the resonant difference contributions, hence preserves Qm,Qr,Qh and Q. Identity branches do as well. For v=sum_(i=0)^3 v_i*j^i,
+
+    2*q(v)=5*sum_i v_i^2-(sum_i v_i)^2 >= sum_i v_i^2,
+    q(v)=Tr(h(v))/2.
+
+The scalar account is strictly positive off zero and controls every integer coefficient. On a fixed finite torus a fixed Q shell has finitely many full states including p. Bijectivity therefore makes every complete trajectory periodic from its initial state. This elementary finite-shell conclusion does not bound its period or say that a usable output is continuously retained.
+
+A fixed exhaustive disjoint coordinate-role partition recovers the full account by summing all roles, including initially zero coordinates. Individual role accounts may change; the changes sum to zero. A write cannot be declared unfunded from one role's increase when the full transfers are available, nor declared undisturbing from zero change of one projected scalar. These statements preserve the exact native law; no cross-law identity follows from common account names.
+
+#### 2. An admitted signed pair defeats the ray-only continuation
+
+For every even N>=2 take nx=2N,ny=2 and p=0. Define W(2n,0)=W(2n+1,0)=(-1)^n. Put a=J-rho^3 and prepare, for k=+1 or -1,
+
+    row 0: (a+1,-a-1,0,2*k*W),
+    row 1: (a-1,-a+1,0,0).
+
+Every coordinate is specified. C admits the vertical matter differences twice a unit and the equal/opposite CORR pairs. Before a B write it gives d_top=a+rho^t, d_bottom=a-rho^t and CORR_top=2*k*rho^floor(t/2)*W. At ticks one and two the top matter norms are 9-5phi and 5-2phi; neither equals T or T^-1, while h(f)=1. The bottom has f=0 and cannot activate. Hence no B fires at these two ticks.
+
+At post-C tick three, d_top=J and f_top=-k*rho*W. Branch two fires and gives
+
+    d'=1, f'=-k*rho*J*W,
+    CLK=-k*rho^2*W, CORR=k*rho*(1+J)*W.
+
+This is a literal signed current-state write. The two histories have equal matter, matching phase, contact schedules and quadratic accounts: simultaneous reversal of both radiation rails commutes with every parity test, C map, norm guard and B output. It changes the signed radiation coordinates.
+
+Let V be the two-component mean of CORR after division by 2 and multiplication of each cell n by (-1)^n. At full cut zero V=k*(1,1), and at full cut two V=k*rho*(1,1). Their K-rays agree for the two signs. Retain in a context M the geometry, cut, phase, actual matter, all CLK, all CORR outside row zero, and the complete/global and matter/CLK/CORR quadratic accounts. At cuts zero and two M also agrees. The complete scalar stock is Q=88N and role stocks at preparation are (72N,0,16N).
+
+Thus pi=(M,[V]) loses the current signed value V already at cut zero. It also fails to carry a descended native step from cut two to cut three: the retained CLK(0,0) becomes -k*rho^2. Even equal tag logs do not repair this loss. The write's scalar transfers are (-4N,+4N,0); equality of the funding does not make the record signs equal. This is a concrete corollary of the observation criterion, restricted to this declared quotient. It says nothing against an exact complete-state encoding with its scalar or a fixed-reference slice.
+
+#### 3. A zero-matter invariant sector of the unchanged law
+
+On any even torus, zero matter makes B identically inactive for arbitrary CLK and CORR, by the same nonzero-guard argument below. The radiation dynamics then splits exactly into independent vertical CLK walks and horizontal CORR walks; it has no cross-axis interaction. Transposing the torus while exchanging CLK and CORR intertwines the steps, inverse steps and full accounts. This transfers the one-axis result to the other rail but does not produce an isotropic two-dimensional wave.
+
+For the precise one-axis theorem now take nx=2N,ny=2, N even, p=0, and allow only CORR on row zero to be nonzero. Every other ring coordinate is zero. C preserves this sector. At B, d=0. Branch one excludes d=0, while branch two would require 0=T*h(f) with f!=0, impossible in the field. Thus B is identically inactive on the sector without being externally disabled.
+
+On the admitted rational comparison carrier put alpha=(1+rho)/2 and beta=(1-rho)/2. Group consecutive sites into cells with two components. With Fourier convention exp(i*k*n), z=exp(i*k), the even matching and subsequent odd matching have symbols
+
+    E=[[alpha,beta],[beta,alpha]],
+    B(z)=[[alpha,beta*z^-1],[beta*z,alpha]],
+    M(z)=B(z)*E.
+
+Explicitly M has rows (alpha^2+beta^2*z^-1,alpha*beta*(1+z^-1)) and (alpha*beta*(1+z),alpha^2+beta^2*z). The z^d coefficient reads cell n+d, fixing orientation. At either inequivalent embedding sigma_a(j)=exp(2*pi*i*a/5), a=1,2, E has eigenvalues 1,rho and B(z) is a diagonal-unitary conjugate of E for |z|=1. Both and M are unitary. Direct multiplication gives
+
+    det M=rho^2, tr M=2alpha^2+beta^2*(z+z^-1), M(-1)=rho*Id.
+
+Define
+
+    nu=(2-rho-rho^-1)/4, gamma=(rho-rho^-1)/4,
+    G=[[-nu,-gamma],[gamma,nu]].
+
+For delta=z*d/dz, rho^-1*(delta M)(-1)=G. Conjugation fixes nu and negates gamma, so G is Hermitian at both embeddings, G^2=nu*Id, and 16G^4-20G^2+5Id=0. The exact squared speeds are
+
+    nu_1=(5+sqrt(5))/8, nu_2=(5-sqrt(5))/8.
+
+They are not the speeds themselves. Their positive square-root ratio is phi; a common unit rescaling cannot make them equal. No physical embedding selection is made.
+
+#### 4. Uniform finite-band state estimate
+
+Prescribe two complex two-component initial fields Psi_(a,0) on the unit circle, with common finite Fourier support S. Let N>2*max_(l in S)|l| be even, with the maximum zero for empty S. Define Psi_a by
+
+    partial_tau Psi_a=sigma_a(G)*partial_x Psi_a.
+
+This is a finite system of Fourier ODEs with unitary evolution. For sampled profiles use the joint norm
+
+    ||Z||_N^2=(1/N)*sum_n sum_(a=1,2) sum_(s=A,B)|Z_(a,s)(n)|^2.
+
+Full interpolation on I_N={-N/2,...,N/2-1} preserves this norm by Parseval. It includes rounding components outside S.
+
+The following estimate controls states, not merely dispersion curves. Since
+
+    (delta^2 M)^star*(delta^2 M)=nu*Id,
+
+where star conjugates coefficients, reverses Laurent powers and transposes, V(q)=rho^-1*M(-exp(i*q)) satisfies V(0)=Id, V'(0)=iG, and ||V''(q)||<=1 at both embeddings. Also ||G||<=1. Integral Taylor remainder for V and exp(i*q*G) yields
+
+    ||V(q)-exp(i*q*G)||<=q^2.
+
+For unitaries U,W, telescoping gives ||U^m-W^m||<=m||U-W|| without any commutation assumption. With m=5b and rho^(5b)=1,
+
+    ||M(-exp(i*q))^(5b)-exp(i*5b*q*G)||<=5b*q^2.
+
+Fixed staggering by (-1)^n shifts the carrier to -exp(i*q). It is periodic because N is even. At mode l put q=2*pi*l/N and tau_b=5b/N. Summing the squared mode bounds in the joint norm gives
+
+    ||walk_exact_initial(tau_b)-Psi(tau_b)||
+       <= (tau_b/N)*||partial_x^2 Psi_0||.
+
+The ten-tick observation removes the carrier phase by the dynamics: no time-dependent correction is inserted into the reader. The zero mode is exactly fixed. Squaring the PDE gives a wave equation with the displayed nu_a, but its initial velocity is G_a*partial_x Psi_(a,0). Independent arbitrary wave velocities, in particular a linearly growing spatially constant solution, are not included.
+
+#### 5. Legal integer preparation and its paid horizon
+
+The real-linear map from four coefficients to the two complex embeddings of K is invertible: a real polynomial of degree at most three vanishing at j and j^2 also vanishes at their distinct conjugates, hence is zero. For each staggered initial cell/component sample, invert this map and round each of its four real coefficients to a nearest multiple of 1/D, D a positive integer. The result is m/D with m in O. Each embedded component has error at most 2/D, so the whole joint initial norm error is at most 4/D. This is an exact existence construction, not a floating-point tie-decision algorithm or a native preparer.
+
+Fix a real macroscopic horizon Ttime>=0 and choose an integer H>=10*floor(Ttime*N/5) and set native active coordinates to 2^H*m, with A=D*2^H. After normalization by A they equal m/D. Inductively every coordinate at cut t<=H lies in 2^(H-t)*O. For t<H the pair differences are even, so every C gate admits; division by two costs at most one factor of two. B remains inactive by sector invariance. Hence the normalized integer history equals the rational comparison through all H native ticks, not merely at observations.
+
+The complete N-mode unitary walk preserves the rounding norm, including its high-frequency components. The fixed reader takes the two row-zero CORR coordinates per cell, divides by A, unstaggers by (-1)^n, applies both embeddings and interpolates on all I_N. It does not depend on b. Therefore at every tau_b=5b/N<=Ttime,
+
+    ||R_N X_(10b)-Psi(tau_b)||
+        <=4/D+(Ttime/N)*||partial_x^2 Psi_0||.
+
+For the piecewise-held interpolation taking the last strobe at any tau in [0,Ttime], the PDE derivative norm is at most ||Psi_0'|| and the additional time error is at most 5||Psi_0'||/N. This is a declared interpolation of the strobe data, not convergence of raw states at every intermediate tick.
+
+Only one row is active. If Z is the rounded normalized profile, the exact full account is
+
+    Q=N*A^2*||Z||_N^2.
+
+Thus the supplied family pays amplitude D*2^H and quadratic scale D^2*4^H. For nonzero fixed limiting data and fixed Ttime>0, taking D proportional to N makes error O(1/N) while the required H is proportional to N, giving an exponentially growing raw quadratic stock for this construction. The zero field and zero horizon are exceptions. No optimality or universal lower preparation cost is claimed. Uniform backgrounds and special structured fields can have admitted differences without this dyadic cost.
+
+**H3-FUNDED-LONGWAVE-SECTOR (T).** Exact falsifiers are a legal state in the declared sector leaving it, an admitted symbol or Gram identity failing, or specified prepared data violating the stated bound and account. The proof does not assert arbitrary-data three-dimensional propagation, isotropy, native source/preparer, physical detector, action calibration, qIKA, SI units or a unique photon carrier.
+
+#### 6. What can be composed
+
+The lossless complete-state representation above can encode every integer history above with its phase, preparation and fixed reader. Conjugacy then preserves the accounts and observation error without changing the law. A projective output-processing bound is also available where each target embedded vector is separately bounded away from zero. Neither operation creates a native detector for the free sector. Conversely, a finite interacting record fixture does not inherit the free-sector long-wave estimate merely because it uses the same ring and conserves the same Q. A proved intertwiner, output equality or controlled error estimate on one common declared domain is needed for such a bridge.
+
+
+#### 7. Exact guard boundary for an unrestricted coupled limit
+
+A free-sector convergence estimate cannot be extended to every normalized full-native preparation by continuity alone. On every site of a fixed even torus place, for an arbitrary positive integer A,
+
+    X_A=(A,-A,A*J,-A*J),
+    Y_A=(A,-A,A*J+1,-A*J-1).
+
+Spatial constancy makes C the identity. Branch one fires on X_A. On Y_A it would require A*T+1=0, while branch two would require
+
+    (2*A^2+A)-(3*A^2+3*A+1)*T=0.
+
+Neither holds: T is positive irrational and the latter has nonzero rational coefficients. All differences are even, so these are resonance refusals rather than parity refusals. The native outputs are therefore
+
+    F(X_A)=(A*J,-A*J,A,-A),     F(Y_A)=Y_A
+
+with the same flipped bit. From q(1)=q(rho)=2 and Tr(rho)=-1, the per-site joint quadratic distances divided by A^2 are exactly
+
+    d_A(X_A,Y_A)^2=4/A^2,
+    d_A(F(X_A),F(Y_A))^2=8-2/A+4/A^2.
+
+The corresponding per-site stocks are 10*A^2 and 10*A^2+6*A+4. Thus the normalized input distance and normalized stock difference tend to zero while the output distance does not. No common continuity modulus exists on a scale-changing class containing these preparations. The argument does not exclude a separately controlled guard itinerary, a particular interacting limit, or the finite referenced-record construction. It preserves the distinction between exact complete-state conjugacy and a stability claim after normalization.
+
+### A finite native record with a counted fixed reference
+
+**H3-FINITE-REFERENCED-RECORD (C).** Use the complete H3 law and cyclotomic conventions above. The carrier is nx=8 and ny in {4,6}, with four ring rails at every site, matching phase initially zero and full horizon 14. Put y_a=ny-1, b=8*rho^4, m=24*rho*J^-1 and W(x)=(-1)^floor(x/2). The common initial apparatus is
+
+- matter (16*J,-16*J) at (0,0) and (0,1);
+- matter (m,-m) at (0,ny-2) and (0,y_a);
+- CORR=b at every site of row y_a;
+- zero at every other apparatus coordinate.
+
+On CORR row zero supply one of three inputs: ABSENT_ROW0 is the pattern 16*(2+rho,-2-rho,2+rho^2,-2-rho^2) repeated twice; PLUS is 32*W; MINUS is -32*W. The names label verification inputs and are not available to the record reader. This is a supplied complete preparation, not a native preparation mechanism.
+
+A full cut t has matching bit t mod 2. The post-C cut of tick t has the old transport bit (t-1) mod 2. Retain all full cuts 0..14 and all post-C cuts 1..14: 29 cuts per history, 174 across the six histories. There are 84 full forward transitions. The exact verifier checks native inverses and reverse histories, not merely output recurrence.
+
+The archive/reference pair is
+
+    a=CORR(2,y_a),       b_current=CORR(4,y_a),
+    R(a,b_current)=Tr((rho-rho^2)*(a-b_current))/30.
+
+Both are actual native coordinates. The complete scalar stock is Q=27392, and b_current=b through both stages of cut 14. It is counted once as its own coordinate, contributing linear b, h(b)=64 and q(b)=128. The exact initial global tuple is
+
+    Qm=0, Qr=64*rho^4, Qh=13056+1280*phi, Q=27392.
+
+It agrees among the three preparations at each geometry, as do the initial global, row, rail, row-and-rail and specified role account views. The absent pattern's row account follows from h(2+rho)+h(2+rho^2)=8; its linear sum vanishes just as the signed wave's does. These are assertions for the named preparation and partition, not a claim about every absent-field control.
+
+The roles are exhaustive and disjoint: W is the two matter rails at (0,0); M_aux is the six matter rails at the other three supplied matter sites; K_0 is CLK(0,0); K_rem is all CLK on rows 1..y_a; A_rem is the archive singleton; R_wave is CORR row zero; R_ref is the reference singleton; R_rem is all other CORR on rows 1..y_a; E contains every remaining coordinate. Initially zero coordinates are retained. Each role account includes its cardinality, linear sum, sum of h and scalar q. The current local account views need not stay constant; their complete sums do.
+
+At both stages of every cut 4..13 the archive is literally stationary. For signed s in {+1,-1} put Delta_s=1+s*(rho^2-rho^3). The archive is b+(1-rho)^2*Delta_s; for ABSENT_ROW0 it is b. In the integral basis (1,j,j^2,j^3),
+
+| Input | Archive a on the hold | q(a) | R(a,b) |
+|---|---|---:|---:|
+| ABSENT_ROW0 | (0,0,0,8) | 128 | 0 |
+| PLUS | (-2,-5,-4,9) | 313 | 1 |
+| MINUS | (2,3,-2,5) | 73 | -1 |
+
+The two signed native writes occur at tick 1 at (0,0) and tick 2 at (0,y_a), both with B tag 2. No further B event occurs in the retained signed histories through 14. The named absent histories have no B event through 14. No all-time absence is inferred for ny=6.
+
+The hold ends at cut 14. Its signed deviation becomes (1-rho)*(1-rho^2)*Delta_s, giving archives (3,-1,-2,8) and (1,5,2,10). Both have q=163, while R returns 1/6 and -1/2. Neither value is a retained signed label. The unchanged reference does not imply an unchanged archive.
+
+The exact field chart stores a first-nonzero-normalized representative and its scalar for the pair and for the whole flattened field. Zero has its separate dimension tag. The complete encoding also retains geometry, matching phase and cut context; native guards act only after decoding the integer field. Round trips reproduce every coordinate and account. Applying the native transition between decode and encode gives the same successor and intermediate C field as the direct law. This is an exact representation of the same finite dynamics.
+
+The general fixed-reference theorem applies to (a,b). In each embedding P22>=1/429 and z=beta*P12/P22; deducting the already counted reference stock gives the stronger conservative 1/427 bound, with no sharpness claim. The exact projector-distance identity distinguishes signed archived values. The archive-only K^1 ray loses nonzero scalar information, and at the signed cut-14 boundary even adding local q does not recover the trace. The archive's current singleton linear account would itself reveal a and is not part of that reduced key.
+
+Even the losslessly encoded pair and every listed account view are insufficient for complete continuation: at full cut zero all three archive pairs and account views agree but complete fields differ, including PLUS/MINUS CORR(0,0)=+32/-32. Later records distinguish them. The complete-field encoding retains this information; the pair is only its output.
+
+The minimal reproduction is `reproduce/h3-referenced-record`. Its fixed horizon establishes finite stationary retention and its explicit unlock boundary. It supplies no indefinite record or reference isolation, native implementation of the trace reader, source-preparation circuit, arbitrary-input renewal, interacting long-wave error bound, physical probability, SI calibration or action interpretation.
+
+### H3-SECOND-WORD-WRITE [C]
+
+Use the supplied family of 85 four-wire launches on the 8 by 4 H3 torus,
+with site index 4x+y and initial matching bit one. Each tick applies C,
+then B, then flips the bit. The full field carries M=(-9,2,-2,-3),
+U=(19,7,5,19), H=(463,0,152,152) and Q=774. On the three qualifying
+ranks 0, 22 and 43 the worker at site 28 reads the ordered antipodal
+material word W with first rail (1,0,1,1) at site 31 and executes B2 on
+tick 159. Its first later qualifying write is at 181. On rank 43 the
+uninterrupted restoration of W leading to that read starts at 179 C.
+The worker's incident clock is restored at 180 C. Its four pre-C rails,
+two incoming post-C radiation rails and four post-B rails at 181 agree
+with the first write. Exchanging the stored material pair at 31 with the
+reserve pair at (4,1) immediately before 181 C preserves the full accounts
+and changes the worker outcome to B0. This is a reversible comparison
+copy. The original field evolves without replacement or external reset.
+
+The 82 other ranks are audited to 8192 ticks, ranks 0 and 22 to 65536, and
+rank 43 to 1048576. On rank 43 the count after tick 159 is 12938
+qualifying writes, of which 10331 also have the original worker readiness.
+The observed delay of 22 ticks refers to the first two qualifying events.
+This finite census has no all-input or periodic-write rate implication.
+
+### H3-WORD-BRANCH-CHOICE [C]
+
+On one unchanged rank-43 launch from the same family, worker 28 emits an
+antipodal pair with first rail O=(0,1,0,1) at 134 B and a second pair
+with first rail JO=(1,1,0,2) at 669 B. Their encounters at receiver 31
+have identical four pre-C rails and identical post-C incoming CLK and
+CORR. The O contact refuses at 135 C and the receiver executes B1, giving
+first rail (-1,-1,-1,-1). The JO contact admits at 671 C and B2 gives
+(-1,0,0,0). Equality applies to the stated receiver coordinates. Each
+event occurs in its own full-field state. The 181 B write also emits O.
+It supplies neither of these encounters. Its intended immediate neighbor stays idle at 182.
+
+A separate two-tick comparison uses two specified layouts in columns 5
+and 7. Each adds a writer, reader, encoded input and compensating bank to
+each of the 85 bare clock launches. At the first B the writer emits a
+pair with first rail O or rho^3 O according to the supplied bit, where
+rho=j^2. At the second B the same receiver executes B1 or B2 respectively,
+with matched pre-C receiver and post-C radiation. Swapping only the
+writer's emitted material pair reverses the decision in both directions
+with the full ledger preserved. This controlled swap belongs to the
+prepared two-tick circuits. All statements are finite and conditional
+on their specified preparations. A source for the preparation, an
+arbitrary-input apparatus, and a physical reading remain open.
+
+### C-H3-RENEWED-WORD-CHOICE-N [C]
+
+On the same 85 four-wire H3 launches, define a locally repeated native B2
+by an earlier material-changing B2 on the same trajectory, writer and
+matching bit. At both emissions C changes the material pairs of the writer
+and its upstream donor. The episodes agree on all four pre-C writer rails,
+the ordered pre-C donor material, the post-C writer radiation and the
+ordered post-B writer material. The earliest such predecessor gives the
+source reference. A downstream encounter retains this provenance only while
+the emitted pair remains at the writer through every intervening C and B
+cut, including the pre-C cut of the encounter.
+
+On the unchanged rank-43 trajectory, edge 1 to 0 with matching bit zero
+carries the following ordered antipodal pairs, specified by their first
+rails in the integral j basis.
+
+| Earlier repeat reference | Writer 1 emission | Emitted rail | Read | Receiver material after C | Receiver B | Receiver material after B |
+| --- | --- | --- | --- | --- | --- | --- |
+| 330940 | 598058 B2 | (2,0,0,0) | 598060 | (-1,-1,-2,-2) | B1 | (-1,1,-1,-1) |
+| | 720019 B1 | (0,2,0,2) | 720028 | (-3,0,-1,-2) | B2 | (-1,0,0,-2) |
+
+Both contacts change the receiver material. All four pre-C receiver rails
+and both incoming post-C radiation rails agree between the encounters.
+The B2 emission has the locally repeated source specified above. The B1
+emission is a native comparator on the same trajectory. The complete
+histories differ outside the matched local inputs.
+
+The census covers all 32 sites on the 85 launches for 8192 ticks each
+except ranks 0 and 22 at 65536 and rank 43 at 1048576, totaling 1851392
+ticks. There are 104259 locally repeated B2 emissions. There are 60
+matched opposite-branch pairs with at least one locally repeated source.
+Eight have a material transfer on a repeated-source arm, including the
+sole pair with transfers on both arms. Four pairs have two repeated
+sources and each of those has a transfer on exactly one arm.
+
+Separately, the original compensated functional-write test at writer 28
+qualifies 842, 826 and 12938 later writes on ranks 0, 22 and 43. The 14,613
+contacts with continuously held words from these writes have zero
+material transfers during contact C and zero material-changing receiver
+operations during B. At all three 181-to-182 encounters the contact
+refuses both material rails and the receiver executes B0. The actual fields evolve without word
+exchange. A supplementary independent replay checks the four reported
+certificate encounters from launch. These counts apply to the stated
+family and horizons.
+
+### C-H3-DOUBLE-RENEWED-TRANSFER-N [C]
+
+Extend the preceding two-repeated-source, two-transfer test on the
+original launches. The search stops on its first launch, rank 43,
+through tick 9915383 of its 16777216-tick ceiling. At writer 1, two
+locally repeated B2 emissions retain their distinct ordered antipodal
+pairs through every intervening C and B cut to receiver 2 at matching
+bit one. The table again gives the first rail of each ordered pair.
+
+| Earlier B2 | Repeated B2 | Emitted rail | Read | Receiver material after C | Receiver B | Receiver material after B |
+| --- | --- | --- | --- | --- | --- | --- |
+| 7316785 | 7390473 | (0,0,0,2) | 7390475 | (0,0,1,2) | B1 | (1,-1,0,1) |
+| 8176761 | 9915381 | (0,-2,0,-2) | 9915383 | (2,-1,1,1) | B2 | (1,0,1,2) |
+
+Both contacts change both material rails. All four pre-C receiver rails
+and both incoming post-C radiation rails agree. Put s=j^2+j^3 and
+Theta=h(J)=2+s. The common radiation half-difference f has h(f)=4+s.
+The two post-C material half-differences d_1 and d_2 have h(d_1)=3-2s
+and h(d_2)=9+5s. The identities Theta h(d_1)=h(f) and
+h(d_2)=Theta h(f) select B1 and B2, respectively. The fields need only
+agree in the stated receiver coordinates. Both encounters occur without
+intervention on the same trajectory.
+
+Through the stop there are 784474 locally repeated B2 emissions and 3222
+encounters in which the held output changes the receiver's material during
+contact C and the following B operation changes it again. The full inverse recovers the
+launch field and matching bit. The default verifier independently
+checks both local certificates. A separate full five-coordinate replay
+from launch confirms both named earlier episodes, both emissions,
+both holding intervals and both reads. Both reads lie beyond the
+preceding rank-43 horizon of 1048576 ticks. This is a finite existence
+result on one trajectory. Q9 remains open.
+
+### C-H3-RECEIVER-OUTPUT-RELAY-N [C]
+
+Use the original rank-43 launch and the recurrent B2 source condition
+above. Scan native ticks 1 through 67108864. Site 1 supplies a held
+ordered word to cell 2 on the bit-1 contact. Each eligible read changes
+both material rails of cell 2 during contact C and changes its material again at
+B1 or B2. Follow that ordered B output through every subsequent C and B
+until its first material change. A delivery is a C contact with cell 3
+that changes the material there while the word is still held at cell 2.
+The local branch at cell 3 places no condition on delivery.
+
+There are 153059 recurrent source writes and 554 B1 and 159 B2 eligible
+reads. The respective delivery counts are 102 and 13. The other 452
+B1 holds and 146 B2 holds end on a C contact with cell 1 or by a local B
+overwrite at cell 2. No hold remains at the ceiling.
+
+The six-word readiness key at cell 2 comprises its four pre-C rails and
+its two incoming post-C radiation rails in order. Across all eligible
+reads, there are 44 B1 keys and 48 B2 keys, with three shared keys. Among
+successful deliveries there are 17 B1 keys and nine B2 keys, and their
+intersection is empty. Therefore no pair has equal readiness, opposite
+B branches, distinct source words, distinct arrivals and distinct
+outputs, and two deliveries to cell 3.
+
+The two fixed read outputs at 7390475 B1 and 9915383 B2 each face refusal
+on both material rails at the following contact with cell 3, at ticks
+7390476 and 9915384 respectively. Cell 2 overwrites the held output
+later in each of those ticks. At 36442233 B2 the
+read matches the local input, arrival and output of 9915383 B2. This
+later word delivers on 36442234 C, changing both rails of cell 3 from
+the ordered pair with first rail (-1,0,-1,0) and its negative to the
+pair with first rail (0,1,0,2) and its negative. Cell 3 then takes B0.
+The two B1 reads at that readiness, 7390475 and 7390687, both meet
+refusal and local overwrite. This is a finite census of the stated
+path and window.
+
+### C-H3-RELAY-CONTINUATION-N [C]
+
+Continue the same native rank-43 trajectory including its original
+prefix and source history. Classify new reads by the originating tick
+t in 67108864 < t <= 1073741824. There are 3657170 additional recurrent
+source writes. The table separates the terminal outcomes of the held
+site-2 words.
+
+| Branch | Eligible reads | Delivery to cell 3 | Ended on C contact with cell 1 | Local overwrite at B | Held at ceiling |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| B1 | 6940 | 702 | 885 | 5353 | 0 |
+| B2 | 2852 | 188 | 32 | 2632 | 0 |
+
+At site 1 the B2 emission at 36442231 repeats the source episode at
+8176761. Site 2 reads its word at 36442233 B2. The output changes both
+material rails at site 3 at 36442234 C. Across all 503316480
+bit-1 contacts from 1 to 2 in the new interval, the four pre-C rails at
+cell 2 match the fixed reference zero times and the full six-word
+readiness matches zero times. These two counts precede every source,
+transfer or branch filter.
+
+Each successful new B1 delivery is compared with the fixed B2 reference
+alone, with the 13 successful B2 reads in the prefix, and with all 201
+through tick 1073741824. The last comparison allows either read to come
+first. Each pool gives zero compatible pairs under the preceding
+readiness, distinctness and delivery predicates. The comparison excludes
+old B1 reads paired with new B2 reads. The endpoint has the launch
+account and matching bit one. Its 512-coefficient field in complete
+site and rail order, with single spaces and a final LF, has SHA-256
+`b05fee6196a0be63a6ab150a2db111114633a66a8c74dc76c8945964c1c7acfa`.
+The result covers the executed rank, window, path and pairing rule.
+Q9 remains open.
+
+### C-H3-ROW0-PULSE-RETURN-N [C]
+
+Use the periodic 288 by 2 H3 station defined in the frozen code of
+P-H3-ROW0-PULSE-RETURN-1, with scattering receivers at x12 and x13, the
+common reference at x23, and the predecessor reader with its
+exact-control veto and row-1 onset correction as frozen there. Observe
+at the x13 to x14 port both transfer words on even ticks 98 through 256,
+reducing each word by the positive gcd of its integer coefficients and
+preserving its sign and zero. For an abstention that passes the veto,
+add a positive decision at tick 256 if the row-0 activity on even ticks
+98 through 120 spells `000111110001`.
+
+In the two preregistered fresh panels the predecessor correctly signs
+1597 of 1600 intact packets and abstains on three positives. The rule
+recovers all three, each directed 0 to 1 at mask phase 2, at signed
+gains -1216, +1088 and +1216. Every prior sign is kept, by construction
+of the rule. Each of the 20 directed intact groups scores 80 of 80. The
+1600 exchanged tails score 1600 correct donor signs. The 3200 isolated
+presentations and 20 quiet controls receive no write.
+
+Of the 3226 fresh abstentions before the rule, 224 pass the veto: the
+three intact packets, their three exchanged copies and 218 isolated
+tails. The six eligible intact or exchanged cases receive the six new
+writes. No control matches the pattern and no true negative abstains, so
+the forecast against a new plus on a negative had no opportunity. Among
+intact packets the pattern occurs on 120 of 800 positives and on 0 of
+800 negatives.
+
+All six silent positives of the opened and fresh panels share one raw
+late row-0 sequence. Each fresh rescue pairs with an opened rescue whose gain
+has the opposite sign and differs by exactly 2048. Each pair has the
+same first late row-1 tick: -1216 with +832 at 144, +1088 with -960 at 186, +1216 with -832
+at 238. The three full two-row primitive projections differ from one
+another and fall outside the 735 distinct projections from the 6420
+presentations in the two opened panels. They differ from their opened
+counterparts only in row 1, which the added rule does not read. Of the
+600 fresh stress intact presentations with an opened counterpart of the
+same direction and phase and gain congruent modulo 2048, 536 repeat the
+complete raw two-row port trace at all 123 recorded ticks.
+
+The rule, the verifier and the fresh rosters were public before the
+result was published. The reader is deterministic, so the committed
+answer order is a custody check. The opening audit checked all 6420
+answers against the committed bytes and matched the canonical answer
+hash produced by the verifier. All eleven registered predicates pass.
+The reader preserves signed calls and enforces the veto by construction.
+Complete correctness on intact and exchanged presentations implies zero
+wrong additions in those arms. This is finite L1 orientation decoding for
+this station and these rosters. Q9 remains open.
+
+### C-H3-P7-QUINTIC-MATERIAL-READER-N [C]
+
+On the native $8\times6$ H3 torus at L1, start at full tick 0 with
+the even matching. The fixed 94-word receiver costs $Q=82523$.
+The two reserved material slots $r_0(0,0),r_0(0,1)$ receive
+$(\phi-\beta\rho^n,\phi+\beta\rho^n)$ in both orders, with
+$\rho=j^2$, $\phi=-j^2-j^3$, $0\le n<5$, and
+$\beta\in\{1,1+7j,1+7j^{-1}\}$. The external mark $\chi_7$
+is the 480th power of the source product modulo 7. H3 evolves
+the literal field and matching. The mark is used to score the output.
+
+In the 30 specified fields, native C transport and B collision give
+a trigger at $(7,3)$ and capture at $(6,3)$. At full16 the
+ordered material rails at $(6,3)$ are $(w,-w)$.
+The four action ports $(t,x,y)$ are $(17,6,2),(18,6,1),(19,6,0),
+(20,6,5)$, in that order. They have common incoming CLK and CORR
+across all 30 fields. The words use the basis $(1,j,j^2,j^3)$.
+Tags 0, 1 and 2 are quiet, B1 and B2.
+
+| $n$ | $\chi_7$ | $w$ | Action tags |
+| ---: | --- | --- | --- |
+| 0 | $1$ | $(8,-8,0,-8)$ | 0200 |
+| 1 | $j^4$ | $(16,8,8,0)$ | 0000 |
+| 2 | $j^2$ | $(16,0,8,8)$ | 2000 |
+| 3 | $j^3$ | $(24,0,8,0)$ | 0010 |
+| 4 | $j$ | $(16,0,16,0)$ | 0001 |
+
+The source prices 10 and 192 give total prices 82533 and 82715.
+The ordered host/donor comparisons at full16 exhaust the two
+within-account blocks, including diagonals, with $10^2+20^2=500$
+comparisons. Each funded substitution puts the donor pair into the
+register and the displaced host pair into a compensating material pair.
+It preserves the host's two linear sums, Hermitian account, scalar
+account, every material column sum and all radiation at the cut.
+All ten payment slots lie outside the 106-slot union of the four
+action ports' backward input cones. At all four ports, the funded and
+register-only comparisons reproduce the donor's full pre- and
+post-B quartets and its tags. The payment-only comparisons reproduce
+the corresponding host values. The natural and intervention trajectories
+reverse to their entire starting fields and matchings, with the stored
+C cuts recovered and B1 and B2 interchanged in reverse. Source removal
+gives no B event through tick 20, blank material
+$\pm(16,0,0,0)$ and code 0000.
+
+For the ten prescribed $\beta=8$ preparations the ordered source
+residues and external marks persist, but the same receiver gives
+the blank material and code 0000 at the specified ports, with the
+same incoming radiation. In the original source order, $n=1$ and
+$n=4$ have equal initial slotwise Hermitian and absolute norms and
+equal complete ledgers at source $Q=262$ and total $Q=82785$.
+Their marks are $j^4$ and $j$. This is a counterexample to universal
+reading of integral representatives by this receiver at these cuts and
+ports. The positive statement covers the specified finite fields and
+funded interventions. The price is the recorded receiver cost. A price
+minimum and physical interpretation lie outside this finite claim.
+
+[Exact finite reproduction and fixed receiver](../probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/RESULT.md)
+
+### H3-SIGNED-CURRENT-PHASE-READ [T]
+
+Let \(R=\mathbb Z[j]\), \(1+j+j^2+j^3+j^4=0\), \(\rho=j^2\), \(J=1+\rho\), \(D=1-\rho\), \(v=1-J^2\), \(b=-(1+J^2)D\), and \(\varphi=-(\rho+\rho^{-1})\). Use native H3 on the periodic \(8\times4\) field with rail order \((r_0,r_2,\mathrm{CLK},\mathrm{CORR})\) and matching bits \(0,1\). Prepare \((0,b,0,0)\) at \((0,0)\). Put the material pair \((2av,2av)\) at \((0,1),(3,2),(5,2)\) with \(a\) cycling through \((-1,0,1)\) from \(s\). Put \(-4J\rho^{k+i}\) in CORR at the \(i\)-th of \((1,0),(2,2),(3,3),(5,3),(6,2)\), indexing from zero. All other rails are zero. Here \(s\in\{-1,0,1\}\) and \(0\le k<5\).
+
+On an oriented matching pair \((a,c)\), transport acts only when \(a-c\in2R\), sending the first rail to \(a+D(c-a)/2\) and preserving the pair sum. At the receiver in the first matching this gives \(r_0=sDv\) and leaves \(r_2=b\), whose residue is nonzero modulo \(2R\). Thus the signed intake \(I=[j^3](sDv)-[j](sDv)=-s\) since \(Dv=-1-3j^2-j^3\). All preparations have equal complete initial accounts. In the order of the matter sum, radiation sum, Hermitian total and scalar trace these are \((b,0,250+117j^2+117j^3,383)\). The sums follow from the complete donor rotations. With \(h(x)=x\bar x\), the Hermitian total is \(h(b)+16h(v)+80h(J)\).
+
+The transported radiation at the receiver is \((0,-2JD\rho^k)\), with half-gap \(f=JD\rho^k\) and mean \(-f\). The material half-gap is \(D\) when \(s=1\) and \(J^2D\) when \(s=-1\). At \(s=0\) the odd difference prevents collision. In the first case \(h(f)=h(J)h(D)\), so B1 changes \(f\) to \(f/J\). In the second case \(h(J^2D)=h(J)h(f)\), so B2 changes \(f\) to \(Jf\). Taking the mean minus the new half-gap gives the table.
+
+| Intake \(I\) | First post-B CORR word \(c\) | \(h(c)\) | \(\operatorname{Tr}_{\mathbb Q(\varphi)/\mathbb Q}h(c)\) |
+| --- | --- | --- | --- |
+| \(-1\) | \(-(J+1)D\rho^k\) | \(8-\varphi\) | \(15\) |
+| \(0\) | \(-2JD\rho^k\) | \(12-4\varphi\) | \(20\) |
+| \(1\) | \(-J(J+1)D\rho^k\) | \(17-9\varphi\) | \(25\) |
+
+Indeed \(\varphi^2=\varphi+1\), \(\operatorname{Tr}(\varphi)=1\), and \(h(D)=2+\varphi\), \(h(J)=2-\varphi\), \(h(J+1)=5-2\varphi\). The scalar trace \(20+5I\) recovers the intake independently of the phase. Each row gives five distinct words since \(\rho\) has order five and the row multiplier is nonzero. The raw word therefore recovers \((I,k)\) in the marked basis.
+
+At the next matching take \((w,c)\) at the \((7,0),(0,0)\) CORR pair, with the same \(w\in R\) used for all 15 codewords. Read only the first rail after C, before its collision. The field \(R/2R\) is \(\mathbb F_{16}\) because the order of 2 modulo 5 is 4. With \(G=\langle\rho\rangle\), the zero-intake row reduces to zero and the other rows reduce bijectively to \(JG\) and \(J^2G\). In this field \(D=J\), \(J+1=\rho\), and \(J^5=\rho+\rho^{-1}\), which satisfies \(x^2+x+1=0\) and differs from 1. Hence \(J\notin G\) and the two cosets differ. For each fixed \(w\), the matching admits at most five words, with distinct outputs by the nonzero slope \(D/2\), and every refusal returns \(w\). The bound is six. At the actual blank site \(w=0\), the five zero-intake words give \(-JD^2\rho^k\), and the ten refusals give zero.
+
+At fixed \(s\), changing \(k\) rotates all radiation words by a common power of \(\rho\). Transport commutes with the rotation because the rotation preserves parity compatibility. The collision decisions are unchanged since the radiation norm is unchanged. The collision maps multiply radiation half-gaps by scalars in \(R\), so induction gives identical material histories and collision tags at every cut for the five common rotations. The marked basis is part of the raw read. The result uses supplied preparations and gives no particle identification, physical charge, or reference-independent phase read.
+
+[Prepared fields and derivation](../notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/README.md)
+
+### H3-SIGNED-CURRENT-PHASE-CONTROLS [C]
+
+In the fifteen preparations above, replay the original field and three changes separately: remove only the active incoming CORR word, remove only the receiver material reference, or reverse all initial material including the reference. Both exact implementations check all 60 fields at four poststage cuts and reverse both ticks. Each field preserves its own complete initial accounts. Removing the active word leaves the first post-B receiver CORR zero. Removing the reference makes the opposite nonzero material cases give the same first post-B CORR at each fixed phase. Reversing all prepared material keeps the full radiation field and every collision tag unchanged through both ticks.
+
+[Complete control replay](../reproduce/h3-signed-current-phase-read/README.md)
+
+### H3-C-CONTACT-CURRENT-QUANTIZATION [T]
+
+Use the L1 H3 law and accounts in part 1 of the native-law subsection.
+Orient an edge by increasing coordinate, including the wrap. Its current
+is the head gain in a C contact. For an admitted pair a=m+u, b=m-u in
+O, the head becomes m-rho u. Put z=m(1-conj(rho))conj(u). Expanding
+h gives head gain z+conj(z), hence scalar gain Tr(z). The reduction
+j -> 1 in F_5 kills z. In the basis 1,j,j^2,j^3 this says sum z_i is
+zero modulo five. As Tr(z)=5z_0-sum z_i, the scalar gain belongs to 5Z.
+A refusal fixes both words and has zero gain. A different gain on any
+legal pair refutes this statement. The formula concerns C only.
+
+### H3-REFERENCE-CIRCULATION [T]
+
+Use all four rails and the matching bit of the L1 H3 law above. At every
+site supply (r0,r2)=(d,-d), with d in {1,J^2,I^2}, I=J^(-1).
+Write s=(1,0,-1,0), r=rho^k with k modulo five and p in {0,1}.
+On the 4 by 2 torus put CLK=-2s_x on both rows. Set CORR=2s_x r on
+row zero and zero on row one. For each d call the five fields ready,
+allowing either bit at a full tick boundary.
+
+The first positive ready hit sends (k,p) to (e,p+A_e mod 2), where
+e=k+1 mod 5 and A_e indicates a nonzero entry in the tag column at e.
+It takes 2+A_e ticks. The table gives second-tick B tags at both peaks,
+least complete period P, scalar stock Q and full-period scalar gain W
+on each horizontal bond of row zero. The two lists have indices 0 to 4.
+For initial p=1 negate W. All vertical and row-one currents vanish.
+
+| d | Tags by e | P | Q | W by initial k at p=0 |
+|---|---|---|---|---|
+| 1 | 0,1,2,2,1 | 14 | 80 | 5,-5,5,-5,5 |
+| J^2 | 0,2,0,0,2 | 12 | 160 | -5,5,5,5,-5 |
+| I^2 | 0,0,1,1,0 | 12 | 160 | 15,15,-15,15,15 |
+
+Here and below the same two-contact identity applies to any travelling
+loop c+z(2,0,-2,0) with z a power of rho. Put D=1-rho and
+epsilon=(-1)^p. The first matching gives c+z(J,epsilon D,-J,-epsilon D),
+and the complementary matching gives c+rho z(2,0,-2,0). This follows
+by substituting in the midpoint rotation, using J^2-D^2=4rho.
+Both matchings admit, since the four mixed deviations agree modulo two.
+For the unshifted row the first B is idle because its odd moving words
+meet even CLK. The other row has radiation half-gap zero or a signed
+unit of norm one, which never resonates for these d.
+
+At the second C cut the two peaks have half-gaps f=+/-(1+rho^e).
+Write T=h(J)=2-phi. The five values of h(f) are
+4,T,T^(-1),T^(-1),T. For h(d)=T^a with a=0,2,-2 respectively, B1
+requires T^(a+1) and B2 requires T^(a-1). The comparison gives the
+tags above. The other row-zero sites have zero gap. On an active peak
+both half-gaps change by nonzero residues modulo two. Indeed O/2 is
+F_16 since 2 has order four modulo five, J and I differ from one
+there, and neither active gap vanishes there. Thus all four words at
+the peak change parity. The next C refuses on each incident matched
+pair and fixes every remaining pair. B then undoes the exchange.
+This proves the extra tick and bit change. Neither a mixed row nor
+an active material cut is ready. The five ready phases are distinct.
+The three materials give four, two and two delays per round. Each count
+is even, proving the least complete returns.
+
+For c=0 each of the four bonds gains epsilon (2+phi) in h over the two
+matchings, by h(D)=2+phi and h(J)=2-phi. Its scalar gain is 5 epsilon,
+since Tr(2+phi)/2=5. Recovery adds zero.
+Starting with p=0,k=0 the block-start bits are 01010, 01110, 00100
+respectively. Rotate the word by k and complement when its first bit
+differs from p. Summing the five signed gains gives W. Both linear
+sector sums are zero and Qh=24+16h(d), giving the displayed Q. For
+d=J^2,p=0 the launches k=0,1 preserve every initial slot h and q and
+residue modulo two and 1-j, since the changed even words rotate by rho.
+Their complete accounts agree while W changes from -5 to +5. Any
+incorrect ready cut, tag, stock, return, bond gain or matched input
+refutes the corresponding assertion.
+
+### H3-RECIPROCAL-AXIS-PHASE-CONTROL [T]
+
+On the supplied 4 by 4 torus use the same material, phases and bit with
+
+    CLK  = -2s_x     + 2s_y rho r,
+    CORR = -2s_y rho + 2s_x r.
+
+The same ready map, tags on x+y odd, periods and W table hold. Each
+horizontal CORR bond and vertical CLK bond contributes W over a whole
+period, so either complete cut carries 4W. Material gives no C current.
+The two linear sums vanish. Each radiation rail contributes 64 to Qh
+by cancellation of its mixed term. Hence Qh=128+32h(d), respectively
+160, 288-96phi and 192+96phi. The Q values are 320,480,480.
+
+Apply the loop identity above to each column and row. After first C the
+radiation residues modulo two are rho r J and r J respectively, so B is
+idle. After second C the local half-gap is
+(s_y rho-s_x)(1+rho^e). At odd x+y its norm gives the same tags as for
+the two peaks above. At odd-odd sites the gap vanishes. At even-even
+sites the extra factor in its norm is T or 2+phi. The latter has real
+quadratic norm five. Multiplying either factor by 4 has norm 16 or 80.
+The remaining products have norm five or are even powers of T, so none
+can be a required odd power of T. In an active block every matched
+pair now joins a changed site to an unchanged one. All C contacts
+refuse and B restores the field. The mixed and active cuts exclude
+earlier returns as before.
+
+A constant offset c on a loop adds c conj(delta)+conj(c) delta to
+each unshifted h gain, where delta is the linear head increment.
+For either bit, the four increments over the two matchings in source
+order are D z (1,1,-1,-1), by the displayed loop identity. They sum
+to zero **on each bond over five blocks** since z traverses all fifth
+roots. This cancellation need not hold on a single block.
+For example at d=J^2,k=p=0 the first C across x=0 to x=1 has
+delta=D on each row. The offsets -2s_y rho add 10s_y to the scalar
+gain. In row order the gains are 15,5,-5,5, totalling 20, whereas
+the full-period sum across that cut is -20.
+
+Fix d=J^2,k=p=0. In launch H multiply just the CORR row y=1 by rho^2.
+In a separate launch V multiply just the CLK column x=1 by rho^2.
+Each modified loop has zero offset and sum zero. The rotations retain
+each slot norm and both residues, both linear sums, Qh and Q. In H all
+vertical inputs agree with the base. In V all horizontal inputs agree.
+First-tick radiation residues still differ on the changed sites
+(rho^2 versus rho in H, rho^3 versus 1 in V, times J).
+Through second C the observed rails therefore agree with the base.
+
+At (0,1) in H and (1,0) in V the second C half-gaps are respectively
+-(1+rho^3) and rho(1+rho^3), replacing the corresponding factors
+1+rho. Their norms change from T to T^(-1). B2 becomes B0 while
+(0,0) stays at B0. The third C in the base refuses both observed
+contacts. In H the vertical CLK pair from (0,0) to (0,1) now has inputs
+(-2+2rho^2,-2). Its head increment rho^2-rho^3 is purely imaginary
+with norm 2+phi, giving scalar gain +5. In V the horizontal CORR pair
+from (0,0) to (1,0) has inputs (0,-2rho). The head becomes -J rho,
+giving scalar gain -5. With B removed the rails evolve separately,
+so the respective gains are +5 in both horizontal-perturbation runs
+and -5 in both vertical-perturbation runs. An unmatched preparation,
+wrong native or control gain, or failed baseline period, account or
+bond table refutes the indicated claim.
+
+These interventions concern only three ticks. Neither modified launch
+inherits a period or winding. All these L1 results assume the site
+torus and initial stock. They supply no preparation mechanism, physical
+space, electromagnetic dictionary or occurrence law.
+
+### H3-ONE-SEED-MEETING [C]
+
+Two inputs in one occupied cell suffice for the first active collision
+to occur elsewhere. Use the [native H3 law](#1-the-whole-native-state-and-its-exact-law)
+on an even torus of width nx and height ny, both at least two. The
+graph, rail directions and initial matching bit p are supplied. Put
+(16u,0,8v,0) at (0,0) with u,v signed odd integers. All other words
+are zero. A meeting means a nonidentity B. Cut t is the state after B
+and the bit flip in tick t, with cut zero the initial state. We also
+distinguish the intermediate state after C.
+
+Write kappa=1-rho, E=1-rho^2, D=rho E=rho-j, V=(2+rho)E, M=2JE and
+R=2E. For ny at least six a meeting occurs exactly when |u|=|v|.
+For p=0 the neighbour (0,1) already receives 8u kappa and 4v kappa
+on r0 and CLK in tick 1. Their norm ratio is rational, while T and
+its inverse are irrational. B is inactive. In the matched case the
+first meeting is a single B2 at that neighbour in tick 11, with
+
+    (uM,0,vR,0) -> (uV,uD,vV,-vD).
+
+The new r2 and CORR words are opposite for u=v and identical for u=-v.
+For initial p=1 reflect both coordinates. Heights two and four have
+no meeting in this family.
+
+Up to and including C before a first active B, only r0 and CLK
+can be nonzero and both stay in column zero. Each signed odd multiplier
+preserves the parity test and scales the C output. For the two free
+rails started at 16 and 8, take even nonzero words a,b at the same
+site after C. The two guards respectively require
+
+    (v/u)^2 h(b) = T h(a)    or    (v/u)^2 h(b) = T^(-1) h(a).
+
+The [free-rail certificate](../probes/P-H3-ONE-SEED-MEETING-1/EXPECTED.txt)
+uses complete first returns including the bit. The two distances are
+the greatest distances reached by the respective free rails. The last
+column totals the sizes of the Cartesian products of the two norm
+sets at each site and tick parity before testing either guard.
+
+| Height | Period from 16 | Period from 8 | Distances | Norm pairs |
+|---|---:|---:|---|---:|
+| 6 | 426578 | 11858 | 3, 3 | 2400 |
+| 8 | 5458 | 338 | 4, 3 | 468 |
+| 16 | 5458 | 338 | 4, 3 | 468 |
+
+Each period pair has gcd two. Two free samples can therefore recur
+simultaneously exactly when their ticks have the same parity. In each
+guard a nonzero coordinate of h(b) fixes the possible rational ratio.
+Cross multiplication checks equality in all four coordinates. The
+positive ratios whose reduced numerator and denominator are odd
+squares yield only |v/u|=1. This exhausts possible first meetings
+without assuming a period for the coupled motion.
+
+At height 16 the free supports stay within [-4,4] and [-3,3].
+An exterior zero paired with an endpoint must stay zero after C,
+so that pair is unchanged. For all even heights at least ten, the
+interior matchings agree in signed coordinates. At height ten the
+two sites 5 and -5 coincide. Only one of (4,5) and (5,-4) is paired
+per tick, and each agrees with its unchanged boundary pair at height
+16. Induction transfers both free paths. At heights two and four
+separate complete ten-tick returns verify a=2b throughout at unit
+input. This proportionality needs its own check because doubling can
+change parity admission. The scaled norm ratio is again rational
+where defined, excluding either guard.
+
+The verified prefix through tick 11 supplies the first time, site
+and incident words. Given those words, B2 takes half-differences
+uJE,vE to uE,vJE, which gives the displayed output. More generally
+scaling the matter and radiation sectors separately by signed odd
+u,v with equal squares preserves both parity tests and both norm
+guards. The branch maps are linear within each sector, so the scaling
+commutes with every step. Reflection exchanges matchings because C
+commutes with pair reversal and B acts sitewise.
+
+### H3-ONE-SEED-TRANSVERSE [C]
+
+Fix p=0. Compare the 4 by 12 torus with u=v=9 and the 12 by 12 torus
+with u=v=1. Their scalar accounts are 51840 and 640. Through tick
+3131 the nonzero sites agree in signed coordinates after each C and
+each B, with every word on the smaller board nine times its counterpart.
+The bits and all 139 active B events agree in time, site and branch.
+
+B1 clears the opposite pair at (0,1) in tick 12. The first active B
+at (0,-1) and (0,2) occurs at ticks 217 and 290 respectively. A
+different pair at (0,-1) keeps its values at the nine consecutive
+cuts 917 through 925. On the smaller board they are
+
+    r2 = (18,0,18,9),    CORR = (9,18,0,18) = -rho r2.
+
+Each costs 810. Their sum is nonzero. Both words vanish at cut 926.
+This temporary memory is equality of sampled words at a fixed site.
+
+The first active B at the origin is B1 in tick 3112. At unit scale it
+writes CORR from zero to 2rho. In tick 3113 the next horizontal C sends
+(2rho,0) to (J rho,kappa rho) on the edge from (0,0) to (1,0). This
+is the first off-column transfer. The opposite side first receives a
+word at (-1,0) in tick 3122. Only CORR is occupied outside the seed
+column. These [two histories](../probes/P-H3-ONE-SEED-MEETING-1/RESULT.md)
+end at tick 3131. Interventions omitting a collision use a different
+rule and supply no further native history.
+
+### H3-ONE-SEED-METRIC-AMBIGUITY [T]
+
+For the single seed (16u,0,8v,0) with signed odd u,v of equal
+magnitude, every occupied site stays within graph distance five of
+the origin on every even torus, for either initial bit, after both C
+and B at all times. Distance counts nearest-neighbour edges without
+regard to schedule. The proof uses the native law alone.
+
+Put delta=1+2(j+j^(-1)). Direct reduction gives
+
+    delta^2 = 5,    kappa^2 = delta (1+j^(-1)),    h(1+j^(-1)) T = 1.
+
+Thus 1+j^(-1) is a unit and (kappa^4)=(5) as ideals. For m>=1 the
+ideal kappa^m O contains 5^m, which is coprime to 2. Hence taking an
+exact integral half preserves membership in that ideal.
+
+At distance r each word belongs to kappa^r O. Initially this holds
+by construction. At r>=1 both inputs to an incident C belong to
+kappa^(r-1) O. Its change is zero or plus or minus kappa times an
+exact half-difference. Adding that change preserves kappa^r O.
+B uses local sums, admitted halves and integral multipliers, proving
+the induction at both stages.
+
+Start with u=v=1. Since B fixes a blank site, the first entry at
+distance six or more would require C from distance five into a zero
+word. Admission requires an even nonzero sender x. Then
+x/2 belongs to kappa^5 O = 5 kappa O, so x=10z with nonzero z in
+kappa O. Both real images of the total Hermitian account equal 320.
+Every contribution is nonnegative in each image. Thus the two
+positive images a,b of h(z) each satisfy a,b <= 320/100 = 16/5.
+
+Reduction modulo kappa sets j=1 and gives the field of five elements,
+since rho generates O and Phi_5(1)=5. For z=sum_i c_i j^i with five
+integral coefficients, 5 divides sum_i c_i. Hence
+
+    2q(z) = 5 sum_i c_i^2 - (sum_i c_i)^2,    a+b = q(z) in 5Z.
+
+Also ab is the field norm of z, a positive multiple of five because
+the norm of kappa is five. Now a+b <= 32/5 < 10 forces a+b=5.
+Then ab <= 25/4 < 10 forces ab=5. The larger root (5+sqrt(5))/2
+exceeds 16/5, a contradiction. The sector scaling proved directly
+from the guards extends the bound to every matched signed odd pair.
+
+Compare 12 by 24 with 16 by 18 at the same seed and bit. Each torus
+has 288 sites. Since each side is at least twelve, the radius-five
+balls have the same signed coordinates, interior edges and matching
+colours. Every nonidentity C changes both endpoints. Each must be
+nonzero before or after C, so both belong to the ball. Pairs crossing
+the boundary leave both words unchanged. Identify the balls by coordinates
+and extend once by any bijection of their always blank complements.
+Induction now matches every word at every stage, the bit, all nonzero
+C transfers with their endpoints and every active B with its branch.
+
+The graph diameters are 6+12=18 and 8+9=17. Thus this entire record
+under one fixed site bijection cannot determine the ambient graph
+metric. The observation excludes unused adjacencies, dimensions and
+independently supplied distances. The [confinement proof](../probes/P-H3-ONE-SEED-MEETING-1/PROOF.md#3-confinement-and-an-ambiguity-in-the-complete-record)
+requires no trajectory samples.
+
+### H3-BALANCED-PAIR-PROJECTION [T]
+
+For general H3 states retain the bit, the four global accounts and,
+at each fixed address, r0, CLK, r2+CORR and each word's h, q and
+residue modulo two. Equal observations can have different next
+observations, even when r2+CORR vanishes everywhere.
+
+On a 2 by 2 board place A=(V,D,V,-D) and A'=(V,-D,V,D) on opposite
+diagonal sites, leaving the other two blank. Exchange A and A' for
+the second board. Both have Qm=Qr=2V and Q=120, and Qh agrees by
+permutation. Sign reversal preserves h, q and residues modulo two.
+The initial observations agree site by site for either common bit.
+
+Both V=(4,1,3,2) and D=(0,-1,1,0) are nonzero modulo two, so C
+against zero is refused in either matching. Since V-D=2E and
+V+D=2JE, B1 sends A to (M,0,R,0) and B2 sends A' to (R,0,M,0).
+At the same address the next r0 and CLK differ because M differs
+from R. Both sums remain zero. Dropping addresses would give the
+same multiset of successor readings in this example. The
+[diagonal witness](../probes/P-H3-ONE-SEED-MEETING-1/PROOF.md#4-a-zero-sum-can-lose-information-used-at-the-next-step)
+assumes no reachability from the single seed.
+
+These results concern L1 on a supplied graph with two prepared inputs.
+They establish neither a mechanism for generating spatial axes nor
+a permanent archive or a physical reading.
+
 ## 3. The kernel and the census
 
 F_5^6, 15625 checkpoint states; the Klein-100 typology; 313
@@ -7338,6 +19816,52 @@ on `C` (CARRY-J-CHECKPOINT [T] at L1,
 probes/P-CARRY-J-CHECKPOINT-1). The theorem decides no restricted carrier,
 selector offset, physical carry, phase, time, or gravity reading, decoder
 completeness, parity on all of `Z_2`, or lift to L2-L6.
+
+### U-J-POWER-CHECKPOINT-NOGO [T]
+
+Let `O=Z[j]`, `1+j+j^2+j^3+j^4=0`, `J=1+j^2`, and let m>=1.
+On any declared family of origin-zero native trajectories, suppose one
+fixed checkpoint-only function `X:F5^6->O/(5^m O)` satisfies
+
+```text
+X(psi_(n+1))=J*X(psi_n)  for every admitted head and every n>=0.
+```
+
+Then X is zero on every checkpoint of those trajectories. In particular,
+increasing the rational residue depth from five to 25 or any `5^m` cannot
+produce a nonzero such reading of the unchanged finite checkpoint.
+
+**Proof.** Native synchronization gives z3=1 for every origin-zero head.
+The driver values at steps 3,4,5 are `0,1,0`, selecting b at all three
+steps and alternating the phase `1,4,1,4`. Since b is an involution,
+`psi4=psi6` on each trajectory. Single-valuedness and the proposed
+recurrence give `(J^2-1)X(psi4)=0`. The exact integral certificate is
+
+```text
+(J^2-1)*(-2+j+2j^2+6j^3)=11.
+```
+
+Indeed `J^2-1=2j^2+j^4`; multiplying and using j^5=1 gives
+`13+2(j+j^2+j^3+j^4)=11`. Since 11 is invertible modulo `5^m`,
+the collision forces `X(psi4)=0`. Also `J^(-1)=-j-j^2` is integral,
+so the all-step recurrence propagates zero backwards to the head and
+forwards to every later checkpoint. This proves the claim for every m,
+without a finite-depth extrapolation.
+
+For a scalar `h:F5^6->F5` with the all-step law
+`h(psi_(n+1))=2h(psi_n)`, the same collision gives
+`3h(psi4)=0`, hence the same zero conclusion. This scalar law is a
+constant chronological multiplier; it is not the distinct inherited
+digit-count lift `Theta_n=2^popcount(n) mod 5`.
+
+The obstruction concerns checkpoint-only functions and the stated
+every-step law starting at n=0. The early collision alone does not prove a
+ban on recurrences imposed only after an arbitrary waiting period. It does
+not apply to a reader also receiving the native
+counter. For example the recovered raw-sum payload multiplied by `2^n`
+satisfies that scalar law from n>=3. Such an assigned time dependence
+does not identify U with multiplication by J or supply a physical law,
+apparatus realization or lift beyond L1.
 
 ### RAMIFIED-TM-SYMPLECTIC-ORIENTATION [T]
 
@@ -8455,6 +20979,63 @@ the complete norm-one subgroup exactly for `p=2` and `p=3`; at every other
 prime in the frozen range its order is a proper divisor of `(p+1)(p^2+1)`.
 This statement is finite-range only. It is not an all-prime theorem.
 
+### J-INERT-NORM-ORDER [T]
+
+ Let \(p\) be a rational prime congruent
+to \(2\) or \(3\) modulo five. Write \(j\) and \(J=1+j^2\) also for their
+residue classes, \(\pi(p)\) for the Pisano period modulo \(p\), and
+\(H_p=\ker(N_{\mathbb F_{p^4}/\mathbb F_p}\colon \mathbb F_{p^4}^{\times}\to
+\mathbb F_p^{\times})\). Then \(J\in H_p\) and
+\(\operatorname{ord}(J)=5\pi(p)\). For odd \(p\),
+\[
+ [H_p:\langle J\rangle]=
+ \frac{p^2+1}{10}\,\frac{2(p+1)}{\pi(p)},
+\]
+where both factors are integers and the second is odd and coprime to five.
+Consequently \(J\) generates \(H_p\) exactly for \(p=2,3\).
+
+**Proof.** The order of \(p\) modulo five is four. The four primitive fifth
+roots thus form one Frobenius orbit and \(\Phi_5\) stays irreducible
+modulo \(p\). Hence \(\mathbb Z[j]/(p)=\mathbb F_{p^4}\), and \(j\) has
+order five. The norm on the cyclic multiplicative group is the
+\((p^3+p^2+p+1)\)-th power map. Its kernel has order
+\(M=(p+1)(p^2+1)\). The norm of \(J\) is
+\(\prod_{a=1}^4(1+j^a)=\Phi_5(-1)=1\).
+
+Set \(\varphi=-j^2-j^3\). Reducing powers by \(j^5=1\) and
+\(1+j+j^2+j^3+j^4=0\) gives \(\varphi^2=\varphi+1\) and \(J\varphi=j\).
+The two exponents \(2p,3p\) reduce to \(1,4\) in some order, so
+\(\varphi^p=-(j+j^4)=1-\varphi\). It follows that
+\(\varphi^{p+1}=-1\). These identities hold at \(p=2\), where \(-1=1\).
+
+The coefficients in the quartic basis show \(\varphi\notin\mathbb F_p\).
+For Fibonacci numbers \(F_0=0,\ F_1=1\), induction gives
+\(\varphi^n=F_{n-1}+F_n\varphi\) for \(n\ge1\). Independence of
+\(1,\varphi\) gives \(\varphi^n=1\) exactly when
+\((F_n,F_{n+1})=(0,1)\) modulo \(p\). Thus the order of \(\varphi\) is
+\(\pi(p)\), and \(\pi(p)\mid 2(p+1)\) by the signed return. Since
+\(5\nmid 2(p+1)\), the orders of \(j\) and \(\varphi^{-1}\) are coprime.
+Their commuting product \(J\) has order \(5\pi(p)\).
+
+For odd \(p\), if \(2(p+1)/\pi(p)\) were even then \(\pi(p)\mid p+1\),
+contrary to \(\varphi^{p+1}=-1\ne1\). This integer divides \(2(p+1)\),
+so it is also coprime to five. The odd inert residues give
+\(10\mid p^2+1\). Dividing \(M\) by \(5\pi(p)\) gives the displayed
+index. At two, \(\varphi^3=1\) and \(\varphi\ne1\), so the orders are
+\(\pi(2)=3\) and \(\operatorname{ord}(J)=15=|H_2|\). At three,
+\(\varphi^4=-1\ne1\) and \(\varphi^8=1\), so \(\pi(3)=8\) and
+\(\operatorname{ord}(J)=40=|H_3|\). For every larger prime in scope the
+first factor of the index exceeds one.
+
+The pinned proof-first, result-exposed audit checks 4,814 inert primes
+below 100,000, including direct first returns and conjugate orders at the
+89 inert primes below 1,000. The separate finite census
+J-BINARY-NORM-ORDER-CENSUS retains its registered scope. This result
+concerns the absolute field norm and the multiplicative group of the
+inert residue field.
+
+[Proof and inert-prime audit](../probes/P-J-INERT-NORM-ORDER-1/RESULT.md)
+
 ### Exact record quotient calculus
 
 RECORD-QUOTIENT-CALCULUS [T] is the exact L1 theorem for finite quotient
@@ -8864,6 +21445,278 @@ supplies neither a native-Hodge intertwiner nor a physical clock or gravity
 law. SQRT-PHI-TIME-GRAVITY remains open.
 
 The exact public audit and its scope are in [P-J-HODGE-COUNTER-CARRY-FACTOR-1](../probes/P-J-HODGE-COUNTER-CARRY-FACTOR-1/RESULT.md).
+
+### U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS [T]
+
+**Scope.** Exact arithmetic of the unchanged native update on the complete
+trace sheets \(X_1,X_4\), with the fixed origin-zero Thue–Morse counter.
+These are densities of sets of starting counters. They are not physical
+outcome probabilities, independent prepared contacts or reset rates.
+The return translation is already present in CENSUS-HOSTING, and the
+clock factor frequencies are already established by
+TT-NATIVE-FOUR-WORD-LAW. The result here classifies their whole-sheet
+return windows and distinguishes two source admissions.
+
+Write \(x=(p_1,p_2,p_3,p_4,q,r)\in\mathbf F_5^6\),
+
+$$
+z(x)=p_1+p_2+p_3+p_4+q+r,
+\qquad X_z=\{x:z(x)=z\},\qquad
+\theta_n=s_2(n)\bmod2.
+$$
+
+Here \(s_2(n)\) is the binary digit sum. The four \(p_i\) are the four
+native piston slots in their existing order.
+For \(L\ge1\), let \(F_{n,L}\) be the checkpoint map of \(L\) actual native
+ticks starting at counter \(n\). A whole-sheet return on \(X_z\) means
+
+$$
+F_{n,L}(x)=x+(0,0,0,0,-\delta,\delta)
+\quad\text{for every }x\in X_z,
+\tag{WR-1}
+$$
+
+for one \(\delta\in\mathbf F_5\). It is nonzero when \(\delta\ne0\)
+and an identity when \(\delta=0\). In particular the complete sheet,
+not a selected point or special piston configuration, is quantified.
+
+**Supplied-sheet admission.** Supply \(X_1\) separately at every start.
+Then (WR-1) holds if and only if \(L\) is even and
+\(\theta_{n+L-1}=1\). The least length admitting a nonzero return is four.
+Its only nonzero clock words and shifts are
+
+| Clock word | Chronological letters | \(\delta\) |
+| --- | --- | ---: |
+| \(0011\) | \(b,e,b,d\) | \(+2\) |
+| \(1001\) | \(d,b,e,b\) | \(-2\) |
+
+Their densities among all starting counters are respectively \(1/12\)
+and \(1/6\). At length two the returning words \(01,11\) give respectively
+\(b,b\) and \(d,d\), both identities.
+
+Count all starts \(0\le n<N\), permitting their windows to continue beyond
+\(N\). For \(N=2^k, k\ge3\), put \(\epsilon=(-1)^k\). The exact counts are
+
+| Length | Nonzero returns | Identity returns | Limiting nonzero density |
+| ---: | --- | --- | ---: |
+| \(2\) | \(0\) | \(N/2+1\) | \(0\) |
+| \(4\) | \(N/4-(1+\epsilon)/2\) | \(N/4+(\epsilon-1)/2\) | \(1/4\) |
+| \(6\) | \(11N/24-1-\epsilon/3\) | \(N/24+\epsilon/3\) | \(11/24\) |
+| \(8\) | \(N/2+1\) | \(0\) | \(1/2\) |
+
+The length-four nonzero count alone has the displayed formula already for
+\(k\ge2\). Its separate signed counts are
+
+$$
+C_{0011}(N)=\frac{N/4-\epsilon}{3},\qquad
+C_{1001}(N)=\frac{N-3-\epsilon}{6}.
+\tag{WR-2}
+$$
+
+In particular \(N=4096\) gives nonzero counts \(0,1023,1876,2049\),
+identity counts \(2049,1024,171,0\), and length-four signed counts
+\(341,682\).
+
+**Occupied-sheet admission.** Follow an uninterrupted origin-zero
+trajectory starting in \(X_1\cup X_4\). For every \(n\ge1\), its occupied
+sheet has
+
+$$
+z_n=4+2\theta_{n-1}\pmod5.
+\tag{WR-3}
+$$
+
+Apply (WR-1) to that entire sheet \(X_{z_n}\). A four-tick return then
+occurs exactly for these five-bit factors starting at \(n-1\):
+
+| Five-bit factor | \(\delta\) | Parity of \(n\) |
+| --- | ---: | --- |
+| \(00110, 11001\) | \(-2\) | even |
+| \(01100, 10011\) | \(+2\) | odd |
+
+Each factor has density \(1/12\). Thus the density of nonzero whole-sheet
+four-tick returns is \(1/3\), with each direction contributing \(1/6\).
+There are no identity four-tick returns in this class. Starts on \(X_1\)
+and starts on \(X_4\) each contribute \(1/6\) among all counters;
+conditioned on either occupied sheet, the return density is \(1/3\).
+This does not classify all pointwise returns of special trajectories.
+
+**Proof.** Put \(P(p_1,p_2,p_3,p_4,q,r)=(p_3,p_4,p_1,p_2,q,r)\),
+\(c=(2,1,3,4,1,1)\), and \(v_q=(0,0,0,0,1,0)\). On the admitted sheets
+the native generators are
+
+$$
+b(x)=-Px,\qquad d(x)=c-x,\qquad e(x)=c+v_q-x.
+$$
+
+On \(X_1\), bits \(0,1\) choose \(b,d\); on \(X_4\), they choose \(e,b\).
+Their next trace is always \(4+2t\) for the current bit \(t\). This proves
+(WR-3) and uniformity of the selected word on every admitted sheet.
+
+For the existing bijective chart, set
+
+$$
+A=p_1+p_3,\quad B=p_2+p_4,\quad
+C=p_1-p_3-2,\quad D=p_2-p_4-1,
+$$
+
+$$
+v=(A,B,\chi(z)C,\chi(z)D),\qquad
+\chi(1)=1,\quad\chi(4)=-1.
+$$
+
+The inverse recovers \(C,D\) by multiplication by \(\chi(z)\), then
+\(p_1=3(A+2+C), p_3=3(A-2-C), p_2=3(B+1+D),
+p_4=3(B-1-D)\), and \(q=z-A-B-r\). Thus \(v,r\) vary freely on each
+sheet. Write \(h=0\) for \(X_1\), \(h=1\) for \(X_4\). Substitution gives
+
+$$
+h'=1-t,\qquad v'=-v,\qquad r'=-r+(h\mathbin{\mathrm{xor}}t).
+\tag{WR-4}
+$$
+
+For a supplied \(X_1\) and clock word \(t_0,\ldots,t_{L-1}\), define
+\(c_0=t_0\) and \(c_i=1_{t_{i-1}=t_i}\) for \(i\ge1\). Iteration gives
+
+$$
+v_L=(-1)^L v_0,\qquad h_L=1-t_{L-1},\qquad
+r_L=(-1)^L r_0+\sum_{i=0}^{L-1}(-1)^{L-1-i}c_i.
+\tag{WR-5}
+$$
+
+An odd length cannot translate freely varying \(r\). At an even length
+the piston sums return, while returning every piston also requires the
+same sheet: otherwise both freely varying centered differences change
+sign. Conversely the same sheet and returned \(v\) recover all pistons
+by the chart inverse. The trace determines the opposite \(q\) shift.
+This proves the qualification criterion and
+
+$$
+\delta=-c_0+c_1-c_2+\cdots+c_{L-1}\pmod5.
+\tag{WR-6}
+$$
+
+The native four-bit language is
+\(0010,0011,0100,0101,0110,1001,1010,1011,1100,1101\).
+The five words ending in one give shifts \(2,0,-2,0,0\), respectively
+for \(0011,0101,1001,1011,1101\). At length two both qualifying words
+give zero. This proves minimality. In particular bits at counters
+\(5,6,7,8\) are \(0011\), so the actual word \(b,e,b,d\) gives
+
+$$
+U^4(5,x)=(9,x+(0,0,0,0,3,2))\qquad(x\in X_1).
+$$
+
+The checkpoint translation \(dbeb\) is the previously identified
+CENSUS-HOSTING translation; its actual timing follows here from the
+selector, not from freely commanding its letters.
+
+For longer even length \(L=2m\), split starts by parity using
+\(\theta_{2j}=\theta_j\), \(\theta_{2j+1}=1-\theta_j\). Let \(N_{10}(a)\)
+count adjacent descents in a parent word \(a\). For an even start the
+parent has length \(m\); for an odd start it has length \(m+1\). Equation
+(WR-6) gives
+
+$$
+\begin{array}{lll}
+\text{even start:}&\text{return iff last}(a)=0,&\delta=-2N_{10}(a),\\
+\text{odd start:}&\text{return iff last}(a)=1,&\delta=+2N_{10}(a).
+\end{array}
+\tag{WR-7}
+$$
+
+Indeed the unreduced even displacement is
+\(-a_0-\sum_{i\ge1}1_{a_{i-1}\ne a_i}\); the odd displacement is
+\(-(1-a_0)+\sum_{i\ge1}1_{a_{i-1}\ne a_i}\). Counting rises and descents
+under the indicated last-bit condition gives (WR-7).
+For length six the even parents \(010,100,110\) each have one descent;
+among four-bit parents ending in one only \(0011\) has none.
+For length eight every admitted four-bit parent ending in zero has
+one or two descents. A five-bit parent ending in one has at most two
+descents and cannot have zero, since a nondecreasing five-bit word
+contains \(000\) or \(111\), both absent from the clock. This proves the
+identity classifications at lengths six and eight.
+
+For completeness, the clock's one-letter imbalance is at most one.
+In pair order \(00,01,10,11\), the normalized pair-count vector \(p_N\)
+satisfies
+
+$$
+p_{2M}=(0,1/4,1/4,0)+\tfrac12 P_2p_M+O(1/M),
+$$
+
+where \(P_2\) is the odd-child permutation
+\(00\mapsto10, 01\mapsto11, 10\mapsto00, 11\mapsto01\).
+An odd terminal start adds \(O(1/N)\). Contraction by \(1/2\) gives the
+all-prefix limit \((1,2,2,1)/6\), with error \(O(\log N/N)\).
+The even and odd triples from a parent pair \(ab\) are
+\(a,(1-a),b\) and \((1-a),b,(1-b)\). Each of the six admitted triples
+therefore has frequency \(1/6\). The four-bit parity forms are
+\(a,(1-a),b,(1-b)\) and \((1-a),b,(1-b),c\). They give frequency \(1/6\)
+to \(0110,1001\), and \(1/12\) to each other admitted word, as in
+TT-NATIVE-FOUR-WORD-LAW. Formula (WR-7) now gives all four density rows.
+The length-six identity density is \(\tfrac12\cdot\tfrac1{12}=1/24\).
+
+For the finite formulas, let \(p_h^{00}\) count \(00\) pairs at starts
+below \(2^h\), including the endpoint pair. Balance of the first \(2^h\)
+bits, \(\theta_0=0\), and \(\theta_{2^h}=1\) imply that the \(11\) count
+is \(p_h^{00}+1\). Parity splitting gives the following recurrence for
+\(h\ge2\), with its closed form valid for \(h\ge1\):
+
+$$
+p_1^{00}=0,\qquad
+p_h^{00}=2^{h-2}-p_{h-1}^{00}-1
+=\frac{2^h-3-(-1)^h}{6}.
+$$
+
+For \(C_w(M)\) counting word starts below \(M\), the same splitting gives
+
+$$
+C_{1001}(2M)=C_{10}(M),\quad
+C_{0011}(2M)=C_{101}(M),\quad
+C_{101}(2K)=C_{00}(K)+C_{11}(K).
+$$
+
+Substitution proves (WR-2), including its initial \(k=2\) case.
+The total qualifying count at length \(L\) is
+\(\sum_{0\le n<N}\theta_{n+L-1}\). For \(N=2^k\), use
+\(\theta_{N+j}=1-\theta_j\) for \(0\le j<N\): the boundary corrections
+are \(+1,-1,-1,+1\) at lengths \(2,4,6,8\). The length-six identity count
+is \(C_{0011}(N/2)=N/24+\epsilon/3\). Subtracting these identities from
+the qualifying counts proves the finite table.
+
+For occupied-sheet admission, (WR-4) gives
+\(h_n=1-\theta_{n-1}\). An even four-tick window returns that entire
+sheet exactly when \(\theta_{n+3}=\theta_{n-1}\).
+The even and odd five-bit substitution forms are
+\(a,(1-a),b,(1-b),c\) and \((1-a),b,(1-b),c,(1-c)\).
+Equality of the end bits requires \(a=c\), leaving parent triples
+\(010,101\). These give exactly the four displayed factors, each in
+one parity and each of density \((1/2)(1/6)=1/12\).
+Substitution in (WR-4) gives the stated shifts and excludes identities.
+Two factors start from each occupied sheet. Each sheet itself has density
+\(1/2\), proving both the unconditional and conditional sheet counts.
+
+**Affine certificate.** For any fixed \(n,L\), the uniform selected word
+makes \(F_{n,L}|_{X_1}\) affine. The six standard unit vectors \(e_i\)
+are an affine basis of \(X_1\); for every \(x\in X_1\),
+
+$$
+F_{n,L}(x)=\sum_{i=1}^6 x_iF_{n,L}(e_i).
+$$
+
+Hence identical displacements \(F_{n,L}(e_i)-e_i=w\) certify translation
+by \(w\) on the entire sheet. Requiring its first four entries to vanish
+and its last two to sum to zero certifies (WR-1). An unspecified number
+of sampled points is insufficient without their affine span or another
+complete discrimination proof.
+
+The two admissions quantify different entire sheets at each start.
+Their densities cannot be interchanged. The counted windows overlap;
+no coherent source, independent repeated uses, permanent record, energy
+account or physical occurrence law follows from this theorem.
+
+<!-- END NATIVE-WHOLE-SHEET-RETURN-WINDOWS -->
 
 ## 4. The two places
 
@@ -10647,6 +23500,971 @@ L1-to-L6 lift is adopted.
 
 
 
+### SCALAR-HERMITIAN-NORM-IMAGE [T]
+
+At L1 put `K=Q(j)`, `j=zeta_5`, `F=Q(sqrt5)`, `O_K=Z[j]`,
+`O_F=Z[phi]`, and `H(alpha)=alpha bar(alpha)=N_(K/F)(alpha)`.
+This is the relative norm, not the absolute norm to Q. The exact image is
+
+```text
+h in H(O_K)
+  iff h=0, or h is totally positive and
+       v_q(h) is even at every prime q of F inert in K/F.
+```
+
+The same statement holds for `H(K)` on `F`, allowing negative valuations
+at finite primes. In particular `H(K) intersect O_F=H(O_K)`.
+
+For `p!=5`, Frobenius acts by `j -> j^p`, while complex conjugation is
+the element `-1` of `(Z/5Z)^*`. Thus the relative inert primes are precisely
+those above rational primes `p=2,3,4 mod5`: for `p=2,3` there is one
+degree-two prime in F, and for `p=4` there are two degree-one primes.
+Primes above `p=1 mod5` split in K/F. The prime `q=(sqrt5)` ramifies,
+with relative ramification index two and residue degree one, and has no
+valuation parity restriction.
+
+Necessity follows because both real embeddings of a nonzero H(alpha)
+are positive, and at an inert prime `v_q(H(alpha))=2v_P(alpha)`.
+For sufficiency construct an ideal A of O_K with `A bar(A)=(h)O_K`.
+At a split prime of valuation m choose exponents `(m,0)` on its conjugate
+pair; at an inert prime choose `m/2`; at the ramified prime choose m.
+For integral h these exponents are nonnegative. The registered
+CYCLOTOMIC-CLASS-NUMBER-ONE makes `A=(beta)`, with beta integral in
+that case. The ratio `epsilon=H(beta)/h` is an O_F unit: its extension
+to O_K has trivial principal ideal, so every valuation in F vanishes.
+It is totally positive. The registered fundamental unit phi, whose
+other real value is `-phi^-1`, gives exactly
+
+```text
+O_F^(times,+)=<phi^2>,        epsilon=phi^(2k)=H(phi^k).
+```
+
+Consequently `alpha=beta/phi^k` has `H(alpha)=h`; division preserves
+integrality because phi is a unit. The same construction with fractional
+ideals proves the field statement. This proves sufficiency without an
+additional unproved local-global norm premise.
+
+For a positive rational integer m the criterion reduces to even exponent
+at every prime `p=2,3,4 mod5`; primes `p=1 mod5` and 5 are unrestricted.
+The dependencies retain their registered arithmetic scopes:
+CYCLOTOMIC-CLASS-NUMBER-ONE, REGULATOR-TWO-LOG-PHI,
+QUARTIC-CYCLOTOMIC-TOTAL-RAMIFICATION-CENSUS, and J-UNIT-STRIP-NORMAL-FORM.
+No physical metric,
+length unit, dimension, occurrence law, or time interpretation is supplied.
+
+### RAMIFIED-HERMITIAN-NORM-OBSTRUCTION [T]
+
+The homomorphism `rho_K:O_K -> F_5`, `j -> 1`, is well defined since
+`Phi_5(1)=5` and has kernel `P=(1-j)`. Its restriction to O_F sends
+`phi=-j^2-j^3` to 3 and has kernel `q=(sqrt5)`. Conjugation is the
+identity on the residue field. Therefore
+
+```text
+rho_F(H(alpha))=rho_K(alpha)^2 in {0,1,4}.
+```
+
+A zero residue means membership in `(sqrt5)`, not necessarily in `5O_F`:
+`H(1-j)=3-phi` is an explicit distinction. Since `phi^2=-1 mod q`,
+for every integer n,
+
+```text
+L_(2n)=phi^(2n)+phi^(-2n)=2(-1)^n mod q in {2,3}.
+```
+
+Neither value is a square, so `L_(2n)` is not H(alpha) for any alpha
+in O_K or even K. For the latter assertion the target is a q-unit;
+the relative residue degree one gives `v_q(H(alpha))=v_P(alpha)`,
+forcing alpha to be a P-unit. Reduction in the local ring gives the
+same contradiction. Denominators do not remove it.
+
+The vector `(phi^n,phi^(-n))` in `O_K^2` nevertheless has standard
+Hermitian squared norm `L_(2n)`. Already `(1,1)` has squared norm 2,
+which is not in H(K). Hence no function `K^2 -> K`, linear or otherwise,
+preserves that Hermitian norm on every vector. This distinguishes a
+scalar norm from a vector norm, not a physical spatial dimension.
+
+For three integral carriers let `r_i=rho_F(H(alpha_i))`. If all three
+pairwise sums of their norms are scalar norms, the residue tuple is a
+permutation of
+
+```text
+(0,0,0), (0,0,1), (0,0,4), or (0,1,4).
+```
+
+Indeed `1+1` and `4+4` are nonsquares, whereas `1+4=0`; these four
+patterns exhaust `{0,1,4}^3` under the pairwise condition. At most two
+carriers can be P-units, and their norm residues must differ if there
+are two. In particular three lengths `phi^a,phi^b,phi^c`, with integer
+exponents, have at least one pair whose squared sum is not a scalar
+norm: two exponents have the same parity. These are necessary local
+conditions, not a global construction of three admissible pairwise sums.
+
+For `Q_n=L_(2n)+1`, even n are excluded by residue 3; odd n merely
+pass this local filter. Exact examples are
+
+```text
+Q_1=4=H(2),
+Q_3=19 not in H(K),
+Q_5=124=H(-6+6j+2j^2+6j^3),
+Q_7=844=H(-18+12j+12j^2-8j^3),
+Q_9=5779 not in H(K).
+```
+
+The positive cases follow by direct multiplication. The negative cases
+follow from SCALAR-HERMITIAN-NORM-IMAGE: 19 and 5779 are primes equal
+to 4 modulo 5, each appearing to exponent one. Since 76^2<5779<77^2, trial division by every prime through 76 proves
+primality. For primes 2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,
+the respective remainders are 1,1,4,4,4,7,16,3,6,8,13,7,39,17,45,2,56,45,17,28,12,
+all nonzero.
+An independent integral proof for 19 is
+
+```text
+Phi_5(X)=(X^2+5X+1)(X^2+15X+1) mod19.
+```
+
+Both factors are irreducible, with nonsquare discriminants 2 and 12,
+and reciprocal, so conjugation preserves each factor field. If
+`H(alpha)=19`, reduction forces alpha to vanish in both fields, hence
+`alpha in 19O_K` and `H(alpha) in 19^2 O_F`, a contradiction.
+
+There is no claim that all odd n are admissible. These exclusions do
+not prohibit the displayed vector carriers or real cuboids and do not
+solve the classical perfect-cuboid problem, identify Hodge memory, or
+provide physical measurement, contact, dimension, or occurrence laws.
+
+### J-TWO-TRACE-SCALAR-NORM-IMAGE [T]
+
+Retain the exact pure-J reading of J-TWO-TRACE-RESIDUE-INVERSE:
+`s=S(alpha)=Tr_(K/Q)(H(alpha))/2`, `t=S(J alpha)`, and `J=1+j^2`.
+For `H(alpha)=u+v phi` its registered identities are
+
+```text
+s=2u+v,                     t=3u-v,
+u=(s+t)/5,                 v=(3s-2t)/5,
+N=u^2+uv-v^2=(3st-s^2-t^2)/5.
+```
+
+The complete image of these two traces alone consists of `(0,0)` and
+exactly those integer pairs satisfying
+
+```text
+s+t=0 mod5,    s>0,    N>0,
+g=gcd(|u|,|v|),
+p=2,3 mod5:   v_p(N)=0 mod4,
+p=4 mod5:     v_p(N) and v_p(g) are both even.
+```
+
+The first congruence makes u and v integral. Their two real values have
+sum s and product N, so `s>0,N>0` is exactly total positivity. For
+`p=2,3 mod5`, `(p)` is prime in O_F, its valuation on h is `v_p(g)`,
+and `v_p(N)=2v_p(g)`. For `p=4 mod5`, let a,b be the two prime
+valuations; then `v_p(N)=a+b` and `v_p(g)=min(a,b)`. Both a,b are
+even precisely when their sum and minimum are even. The equivalence
+now follows from SCALAR-HERMITIAN-NORM-IMAGE. The gcd condition is
+essential: `h=19` has `N=19^2` but `g=19` and is not a scalar norm.
+
+The ramified residue lemma also gives the faster necessary condition
+
+```text
+2s-t=u+3v=rho_K(alpha)^2 mod5,
+(s,t) mod5 in {(0,0),(2,3),(3,2)}.
+```
+
+These three residue pairs are all realized by `alpha=0,1,2`, respectively,
+but residue membership alone is not global realizability. Given coefficients
+`r_0,...,r_3` of alpha modulo 5, the consistency test is
+`2s-t=(sum r_i)^2 mod5`. Modulo-25 data are sufficient but not required
+for this checksum. The complete trace-plus-residue inverse already checks
+the reconstructed scalar; the new criterion does not repair its distinct
+modulo-five collision or select a scalar from a trace pair.
+
+For every integer n, `S(J^n)=L_(2n)` while `L_(2n) not in H(K)`.
+Thus an allowed integer trace need not be a scalar squared modulus.
+Only the declared pure-J step is used, not an affine driven update or
+an independently asserted physical measurement.
+
+The supplemental reproduction at `reproduce/scalar-hermitian-norm`
+checks these identities and witnesses. Its finite norm-19 check is complete:
+for the coefficient vector x,
+
+```text
+2S(alpha)=x^T Gx,    G=5I-11^T,    G^-1=(I+11^T)/5,
+x_i^2 <= (4/5)S(alpha).
+```
+
+The inequality is Cauchy-Schwarz in G. `H(alpha)=19` forces `S=38`,
+hence `x_i^2<=152/5<36`; the box `[-5,5]^4` contains every candidate.
+The general norm and trace-image proofs are independent of that finite
+audit. This adds arithmetic image recognition, not apparatus, native
+continuation, physical time, dimension, noise tolerance, or occurrence law.
+
+### CM5-POLARIZATION-DICTIONARY [T]
+
+**Specified model and statement.** Work over $\mathbb C$. Let $C$ be the
+smooth projective model of $y^2=x^5-1$, let $B=\operatorname{Jac}(C)$,
+and let $\lambda_0:B\to B^\vee$ be its canonical principal polarization.
+Fix $\zeta=\exp(2\pi i/5)$ and the action of
+$T:(x,y)\mapsto(\zeta x,y)$. Put
+$K=\mathbb Q(\zeta)$, $F=\mathbb Q(\sqrt5)$,
+$\phi=(1+\sqrt5)/2$, and $L=\log\phi$.
+Then $\mathcal O_K=\mathbb Z[\zeta]$,
+$\mathcal O_F=\mathbb Z[\phi]$, and the following dictionary is exact:
+
+$$
+\operatorname{End}_{\mathbb C}(B)=\mathcal O_K,\qquad
+\beta^\dagger=\lambda_0^{-1}\beta^\vee\lambda_0=\bar\beta,
+\qquad
+\operatorname{NS}(B)\simeq\mathcal O_F,\quad
+D_\eta\longleftrightarrow\lambda_0^{-1}\lambda_{D_\eta}=\eta.
+                                                               \tag{B1}
+$$
+
+Here polarizations mean ample Neron--Severi classes, equivalently
+polarization homomorphisms, rather than line bundles retaining a
+$\operatorname{Pic}^0$ parameter. For $\eta=x+y\phi$,
+
+$$
+D_\eta\text{ is ample}\ \Longleftrightarrow\ \eta\gg0,\qquad
+q(D_\eta):=D_\eta^2/2=N_F(\eta)=x^2+xy-y^2,\qquad
+\deg\lambda_{D_\eta}=q(D_\eta)^2.                              \tag{B2}
+$$
+
+Ample classes modulo the full origin-preserving automorphism group
+are in norm-preserving bijection with nonzero integral ideals:
+
+$$
+\mathcal P(B):=\{\text{ample }D\}/\operatorname{Aut}(B,0)
+ \simeq\mathcal O_F^{++}/\phi^{2\mathbb Z}
+ \xrightarrow[\ [D_\eta]\mapsto(\eta)\ ]{\ \sim\ }
+ \{\mathfrak a\subset\mathcal O_F:\mathfrak a\ne0\}.             \tag{B3}
+$$
+
+The first elementary divisor of $D_\eta$ is
+$c=\gcd(|x|,|y|)$; its type is $(c,N_F(\eta)/c)$. Every orbit has a
+unique representative $x\ge1$, $0\le y<x$. Its rapidity
+$t=\tfrac12\log(\sigma_1\eta/\sigma_2\eta)$ lies in $\lbrack0,2L)$,
+and $x^2\le q\le5x^2/4$. Integral endomorphism pullback has the
+explicit rule $\beta^*D_\eta=D_{\beta\bar\beta\eta}$.
+
+This establishes one specified mathematical reading and its domain,
+equivalence and formulas. Its existence and correctness do not require
+it to be the only possible reading of an algebraic carrier.
+
+**Proof.** The curve has genus two. Its holomorphic differentials
+$dx/y$ and $x\,dx/y$ have $T^*$-eigenvalues $\zeta,\zeta^2$;
+their conjugates supply $\zeta^4,\zeta^3$ in complex cohomology.
+Thus the faithful rational homology action of $T$ has minimal
+polynomial $\Phi_5$, embeds $K$ in $\operatorname{End}^0(B)$, and
+makes $H_1(B,\mathbb Q)$ a rank-one $K$-module. Its CM type is
+$\Phi=\{1,2\}$, up to the corresponding dual convention.
+
+One can determine the full endomorphism algebra directly.
+For the Galois field $K$, every rational linear map $K\to K$ has a
+unique expression $\sum_{g\in\operatorname{Gal}(K/\mathbb Q)}a_g g$
+with $a_g\in K$: the distinct field automorphisms are linearly
+independent over $K$ and both spaces have rational dimension sixteen.
+Over $\mathbb C$ a nonzero summand $a_g g$ has a nonzero matrix entry
+in every embedding position associated to $g$. Different $g$ occupy
+different positions, so entries cannot cancel between them.
+Preservation of the Hodge decomposition therefore permits $a_g\ne0$
+only if $g\Phi=\Phi$. The four translates are
+$\{1,2\},\{2,4\},\{3,1\},\{4,3\}$, with trivial stabilizer.
+Every endomorphism consequently lies in $K$; multiplication by $K$
+already acts. The integral endomorphism ring is an order containing
+the maximal order $\mathbb Z[\zeta]$, hence is exactly that order.
+
+The curve automorphism preserves the canonical Jacobian polarization,
+so $T^\vee\lambda_0T=\lambda_0$, giving $T^\dagger=T^{-1}=\bar T$.
+Since $T$ generates $K$, Rosati is conjugation on the entire
+endomorphism ring. Its integral fixed ring is $\mathcal O_F$.
+
+The classical complex-abelian-variety identifications used here are
+the homology description of maps, the identification of Neron--Severi
+classes with symmetric maps to the dual, the Riemann positivity
+criterion and Riemann--Roch for the degree. Their hypotheses hold for
+this complex Jacobian and its principal polarization; see
+[Conrad, Theorems 1.2.1, 3.1.3, 5.1.4, Corollary 5.1.5 and Lemma 5.2.1](https://math.stanford.edu/~conrad/papers/cmchina.pdf).
+The kernel of the line-bundle map is $\operatorname{Pic}^0(B)$.
+Because $\lambda_0$ is an isomorphism, symmetric homomorphisms
+identify integrally with the Rosati-fixed ring; this proves (B1).
+The Hermitian form for $D_\eta$ is the positive principal form with
+$\eta$ inserted. Its two real eigenvalues are
+$\sigma_1(\eta),\sigma_2(\eta)$, proving the ampleness criterion.
+On rational homology the determinant of multiplication by $\eta$ is
+$N_K(\eta)=N_F(\eta)^2$. Riemann--Roch identifies this degree with
+$(D_\eta^2/2)^2$. Both $D_\eta^2/2$ and $N_F(\eta)$ are positive
+on the ample cone, giving (B2). Translating $\eta$ by large positive
+integers and comparing quadratic polynomials extends the intersection
+identity to all of $\mathcal O_F$.
+
+For completeness, the elementary arithmetic supplies the orbit
+statement without a narrow-class ambiguity. The Minkowski ideal-class
+bound $\sqrt5/2<2$ gives $h_F=1$. The unit group is
+$\mathcal O_F^\times=\{\pm\phi^j:j\in\mathbb Z\}$. To see the latter
+directly, make the first embedding of a unit positive and multiply by
+a power of $\phi$ until its value $r$ lies in $\lbrack1,\phi)$. Its other
+embedding is $\pm r^{-1}$. In norm $+1$ its integer trace is in
+$\lbrack2,\sqrt5)$, forcing trace two and $r=1$. In norm $-1$ its integer
+trace is in $\lbrack0,1)$, forcing trace zero and $r=1$; the latter would
+give an element with embeddings $1,-1$, which is impossible.
+Thus the adjusted unit is one. The four units $1,-1,\phi,-\phi$
+realize all sign pairs, and the positive units are
+$\phi^{2\mathbb Z}$. Every ideal therefore has a positive generator.
+
+The full group $\operatorname{Aut}(B,0)$ is $\mathcal O_K^\times$.
+Functoriality of the polarization map gives
+$u^*D_\eta=D_{u\bar u\eta}$. Every $u\bar u$ is a totally positive
+unit of $F$, and every such unit occurs because
+$N_{K/F}(\phi^j)=\phi^{2j}$. Thus two positive generators give the
+same orbit exactly when they generate the same ideal. This proves
+(B3). The same functorial formula proves the stated rule for every
+nonzero integral endomorphism, not only for units.
+
+Let $E_0$ be the unimodular principal alternating form on integral
+homology and $M_\eta$ the integral matrix of $\eta$.
+The form for $D_\eta$ is $E_\eta=E_0M_\eta$. An integer $d>0$
+divides all entries of $E_\eta$ exactly when it divides all entries
+of $M_\eta$. The latter says that the complex-linear rational map
+$\eta/d$ preserves the lattice, hence is an integral endomorphism,
+and is equivalent to $\eta/d\in\mathcal O_F$ by (B1).
+The entry gcd is therefore $\gcd(|x|,|y|)$.
+The alternating elementary-divisor normal form has first divisor
+equal to that gcd and product of its two divisors equal to $q$,
+which proves the type formula.
+
+Positive-unit multiplication shifts $t$ by $2jL$, so choose its
+unique representative in $\lbrack0,2L)$. For a positive $\eta=x+y\phi$,
+$t\ge0$ is equivalent to $y\ge0$, while
+$t<2L$ is equivalent to $\eta/\eta'<\phi^4$, hence to $x>y$:
+$\phi^4\eta'-\eta=(\phi^4-1)(x-y)$.
+This proves the unique cone. The norm identity gives
+$q=x^2+y(x-y)$ and the stated bounds. At rational prime norm
+the type must be $(1,p)$; the quadratic splitting law gives two
+classes for $p\equiv1,4\pmod5$, one for $p=5$, and none for
+$p\equiv2,3\pmod5$. Conjugate ideals are distinct orbits.
+
+### CM5-HECKE-NORMALIZATION [T]
+
+**Specified family and statement.** Use the fields, embeddings and
+class dictionary of CM5-POLARIZATION-DICTIONARY. For $m\in\mathbb Z$
+put $\epsilon_m=m\bmod2\in\{0,1\}$ and $\mu_m=\pi m/(2L)$.
+On nonzero fractional ideals define
+
+$$
+\Xi_m((\alpha))=
+ \operatorname{sgn}(N_F\alpha)^m
+ \left|\frac{\sigma_1\alpha}{\sigma_2\alpha}\right|^{i\mu_m}.
+                                                               \tag{B4}
+$$
+
+This is a well-defined unitary Hecke character of finite conductor
+one. It has real sign parities $(\epsilon_m,\epsilon_m)$ and
+opposite archimedean imaginary parameters $(-\mu_m,+\mu_m)$.
+These are all finite-unramified unitary characters that are trivial
+on the positive diagonal archimedean subgroup; nonzero $m$ has
+infinite order. On positive generators,
+
+$$
+\Xi_m(\mathfrak a)=e^{\pi i m t(\mathfrak a)/L}
+                 =e^{2\pi i m\theta(\mathfrak a)},\qquad
+\theta=t/(2L)\pmod1.                                          \tag{B5}
+$$
+
+Let $L_m(s)=L_F(s,\Xi_m)$ and
+$\Gamma_{\mathbb R}(s)=\pi^{-s/2}\Gamma(s/2)$. The exact completion is
+
+$$
+\Lambda_m(s)=5^{s/2}
+ \Gamma_{\mathbb R}(s+\epsilon_m-i\mu_m)
+ \Gamma_{\mathbb R}(s+\epsilon_m+i\mu_m)L_m(s),\qquad
+\Lambda_m(s)=\Lambda_{-m}(1-s)=\Lambda_m(1-s).                  \tag{B6}
+$$
+
+The global root number is $+1$ for every $m$. For $m\ne0$, $L_m$
+and $\Lambda_m$ are entire. For $m=0$, $L_0=\zeta_F=\zeta L(s,\chi_5)$
+has a simple pole at one, and $\Lambda_0$ has simple poles at zero
+and one. Nonzero-mode trivial zeros are exactly the simple zeros
+
+$$
+-\epsilon_m-2k+i\mu_m,\quad-\epsilon_m-2k-i\mu_m
+\qquad(k=0,1,2,\ldots).                                      \tag{B7}
+$$
+
+The principal mode has a simple zero at zero and double zeros at
+the negative even integers. These statements make no hypothesis
+or conclusion about the location of all nontrivial zeros.
+
+**Proof.** For a unit $\pm\phi^j$, the sign in (B4) changes by
+$(-1)^{mj}$ and the exponential by $e^{i\pi mj}=(-1)^{mj}$.
+They cancel. Since $h_F=1$, the formula defines every ideal value
+and is multiplicative. Its finite local component is
+$\chi_{m,\mathfrak p}(x)=\Xi_m(\mathfrak p)^{v_{\mathfrak p}(x)}$,
+trivial on local units. Its real components are
+
+$$
+\chi_{m,1}(x)=\operatorname{sgn}(x)^{\epsilon_m}|x|^{-i\mu_m},
+\qquad
+\chi_{m,2}(x)=\operatorname{sgn}(x)^{\epsilon_m}|x|^{i\mu_m}.
+$$
+
+Their product on diagonal $F^\times$ cancels the finite product,
+so they define the global idelic character. Conversely, triviality
+on the positive archimedean diagonal leaves components
+$\operatorname{sgn}(x_1)^a\operatorname{sgn}(x_2)^b
+ |x_1/x_2|^{it}$. The unit $-1$ forces $a=b=\epsilon$; the unit
+$\phi$ forces $(-1)^\epsilon e^{2itL}=1$.
+Thus $t=\pi j/(2L)$ with $j\equiv\epsilon\pmod2$.
+Class number one leaves no extra finite unramified class character,
+proving completeness. For $m\ne0$, varying the real idele $(e^r,1)$
+gives the infinite image $e^{-i\mu_m r}$ and also excludes a pure
+idele-norm power.
+
+Conjugation of ideals gives
+$\Xi_m(\bar{\mathfrak a})=\Xi_{-m}(\mathfrak a)$, whence
+$L_m=L_{-m}$ and real Dirichlet coefficients.
+For $T_p=p^{-s}$, the finite Euler factors are
+
+$$
+L_{m,p}(s)=
+\begin{cases}
+[(1-z_pT_p)(1-z_p^{-1}T_p)]^{-1},
+ &p\equiv1,4\pmod5,\quad z_p=\Xi_m(\mathfrak p),\\
+(1-T_p^2)^{-1},&p\equiv2,3\pmod5,\\
+(1-(-1)^mT_p)^{-1},&p=5 .
+\end{cases}                                                   \tag{B8}
+$$
+
+The inert prime ideal is $(p)$ and has character value one.
+The different is $\mathfrak d_F=(\sqrt5)=\mathfrak p_5$,
+and (B4) gives $\Xi_m(\mathfrak p_5)=(-1)^m$.
+Absolute convergence and nonvanishing for $\Re s>1$ follow
+from the Euler product and comparison with $\zeta_F$.
+
+Here the classical Hecke continuation and local/global functional
+equations are used in the conventions of
+[Poonen, Tate's thesis, Theorems 4.18 and 5.22](https://math.mit.edu/~poonen/786/notes.pdf).
+Their pole exception is a pure norm character, already excluded
+for $m\ne0$. For an explicit normalization choose the global
+additive character with real component $e^{-2\pi ix}$ and the
+positive finite additive exponential, and self-dual additive
+measures. The local equation is normalized as
+
+$$
+\frac{Z_v(1-s,\chi_v^{-1},\widehat f)}{L_v(1-s,\chi_v^{-1})}
+ =\varepsilon_v(s,\chi_v)\frac{Z_v(s,\chi_v,f)}{L_v(s,\chi_v)}.
+$$
+
+At a real place, $f(x)=x^{\epsilon_m}e^{-\pi x^2}$ has Fourier
+transform $(-i)^{\epsilon_m}f$ and zeta integral
+$\Gamma_{\mathbb R}(s+\epsilon_m\mp i\mu_m)$. Thus the two real
+epsilon factors multiply to $(-1)^m$. At a finite place with
+different generator $\delta_v$ of valuation $d_v$ and residue
+size $q_v$, self-duality gives
+$\widehat{\mathbf1_{\mathcal O_v}}
+ =q_v^{-d_v/2}\mathbf1_{\delta_v^{-1}\mathcal O_v}$.
+The unramified zeta integrals then give exactly
+$\varepsilon_v(s)=\chi_{m,v}(\delta_v)q_v^{d_v(1/2-s)}$.
+Only the place above five has nontrivial different; its factor is
+$(-1)^m5^{1/2-s}$. Multiplying all local factors gives
+$5^{1/2-s}$, so extracting $5^{s/2}$ yields (B6) and root number
+one. The principal mode has the usual Dedekind-zeta pole exception.
+
+To determine the zeros forced by the gamma factors, first note that
+for $\sigma>1$ the Euler logarithms give
+
+$$
+\zeta_F(\sigma)^3
+ |L_m(\sigma+it)|^4|L_{2m}(\sigma+2it)|\ge1,
+$$
+
+by $3+4\cos v+\cos2v=2(1+\cos v)^2\ge0$.
+For $m\ne0$, a zero of $L_m$ on the line one would force
+the left side to zero: its fourth-order vanishing exceeds the
+zeta pole order three and $L_{2m}$ is entire. The same argument
+works for $m=0,t\ne0$; the remaining principal point is a pole.
+Thus there are no zeros on the line one.
+
+At a point in (B7), exactly one gamma factor has a simple pole.
+Reflection by (B6) gives a point of real part at least one with
+nonzero finite $L$-value, using the Euler product or the preceding
+line-one argument. The reflected gamma factors are finite and
+nonzero. Hence $\Lambda_m$ is nonzero at the original point,
+and the cancelling zero of $L_m$ is exactly simple.
+At other points of $\Re s\le0$ the same reflection excludes zeros.
+For $m=0$, the double gamma pole at zero cancels the simple
+completed pole, giving a simple zero of $L_0$; at each negative
+even integer the completed value is finite and nonzero, giving
+a double zero. Real coefficients and (B6) make the completed
+function real on the critical line, but do not establish RH.
+
+Finally the ideal bijection (B3) identifies the exact weighted
+polarization series, absolutely for $\Re s>1$, as
+
+$$
+\sum_{\lbrack D\rbrack\in\mathcal P(B)}
+ e^{\pi i m t(D)/L}q(D)^{-s}=L_m(s),\qquad
+\sum_{\substack{\lbrack D\rbrack\in\mathcal P(B)\\D\ \mathrm{primitive}}}
+ e^{\pi i m t(D)/L}q(D)^{-s}=\frac{L_m(s)}{\zeta(2s)}.          \tag{B9}
+$$
+
+Indeed every class is uniquely a positive integer content times
+a primitive class; multiplying by content $c$ multiplies $q$ by
+$c^2$ and leaves its angle unchanged, and $\Xi_m((c))=1$.
+Thus the full Fourier family observes the period $2L$;
+retaining only even $m$ projects it to period $L$.
+
+
+### CM5-INTEGRAL-PULLBACK-REACHABILITY [T]
+
+**Scope and definitions.** Put $K=\mathbb Q(\zeta_5)$,
+$F=\mathbb Q(\sqrt5)$, $\phi=(1+\sqrt5)/2$, and $L=\log\phi$.
+Conjugation on $K/F$ is denoted by a bar. The integral rings are
+$\mathcal O_K=\mathbb Z[\zeta_5]$ and $\mathcal O_F=\mathbb Z[\phi]$.
+Define the set of classes
+
+$$
+\mathcal P=\mathcal O_F^{++}/\phi^{2\mathbb Z},\qquad
+q([\eta])=N_{F/\mathbb Q}\eta,
+$$
+
+where $++$ means positive at both real embeddings. A class is primitive
+when $\eta=x+y\phi$ has $\gcd(|x|,|y|)=1$. This condition is invariant
+under units. The allowed integral operation is
+
+$$
+[\eta]\longmapsto[\beta\bar\beta\eta],
+\qquad 0\ne\beta\in\mathcal O_K.
+$$
+
+In the fixed CM dictionary for the canonically principally polarized
+$B=\operatorname{Jac}(y^2=x^5-1)$, these are its ample Neron--Severi
+classes modulo $\operatorname{Aut}(B,0)$, $q=D^2/2$, and the operation
+is the pullback $D\mapsto\beta^*D$. This specifies one mathematical
+model and operation. In particular, the operation contains no division
+by the rational content of a resulting parameter.
+
+**Theorem.** A class $[\eta]$ is reachable from $[1]$ by integral
+pullbacks if and only if
+
+$$
+v_{\mathfrak p}(\eta)\equiv0\pmod2
+\quad\text{for every prime }\mathfrak p\text{ of }F
+\text{ inert in }K/F.                                      \tag{R1}
+$$
+
+Equivalently, its specified positive integral representative has an
+integral factorization $\eta=\beta\bar\beta$. For arbitrary starting
+classes, each inert valuation modulo two is invariant under every finite
+sequence of allowed operations. No finite set of starting classes can
+reach every primitive class.
+
+**Proof.** The discriminants of $F,K$ are $5,125$. The Minkowski
+ideal-class bounds are respectively $\sqrt5/2<2$ and
+$15\sqrt5/(2\pi^2)<2$, so both rings have class number one. Here the
+standard ideal-class bound is the theorem stated in
+[Sutherland, Lecture 14, Theorems 14.13 and 14.15](https://math.mit.edu/classes/18.785/2016fa/LectureNotes14.pdf).
+The units of $F$ are $\{\pm\phi^j:j\in\mathbb Z\}$, and their
+totally positive subgroup is $\phi^{2\mathbb Z}$. The four units
+$1,-1,\phi,-\phi$ realize all sign patterns, so every ideal has a
+positive generator. Relative norms of $K$-units are positive units;
+conversely $N_{K/F}(\phi^j)=\phi^{2j}$. Thus the relative unit-norm
+image is the entire positive-unit group. These facts identify
+$[\eta]\mapsto(\eta)$ bijectively with the nonzero integral ideals of
+$F$.
+
+At a relatively inert prime, the unique prime $\mathfrak P$ above
+$\mathfrak p$ has residue degree two, so
+$v_{\mathfrak p}(\beta\bar\beta)=2v_{\mathfrak P}(\beta)$.
+This proves necessity and the parity invariant. For sufficiency, factor
+$(\eta)$. Above a split prime assign its full exponent to one of the
+two $K$-primes; above an inert prime assign half its even exponent;
+above a ramified prime assign its exponent. This gives an integral ideal
+$\mathfrak b\subset\mathcal O_K$ whose relative norm is $(\eta)$.
+Since $h_K=1$, write $\mathfrak b=(\alpha)$ with integral
+$\alpha$. Then $\alpha\bar\alpha/\eta=\phi^{2j}$ for some integer
+$j$. Setting $\beta=\alpha\phi^{-j}\in\mathcal O_K$ gives the exact
+factorization. A finite sequence of pullbacks equals the single pullback
+by the product of its integral factors.
+
+The splitting types follow from the order of $p$ in
+$(\mathbb Z/5\mathbb Z)^\times$: for $p\equiv1\pmod5$, the two
+$F$-primes are relatively split; for $p\equiv4\pmod5$, both are
+relatively inert; for $p\equiv2,3\pmod5$, the unique $F$-prime of
+norm $p^2$ is relatively inert. The prime above $5$ is relatively
+ramified. Consequently the existing/reachable counts at prime norm are
+$2/2$ for residue $1$, $2/0$ for residue $4$, $1/1$ at $5$,
+and $0/0$ for residues $2,3$. Conjugate ideals are separate classes.
+
+For the finite-seed assertion choose positive representatives
+$\eta_1,\ldots,\eta_k$. Let $S$ be the set of primes
+$p\equiv4\pmod5$ dividing their norms and let $M=\prod_{p\in S}p$.
+The Chinese remainder theorem supplies arbitrarily large integers
+$x\equiv0\pmod M$, $x\equiv4\pmod5$. The element
+$\eta=x+\phi$ is positive and primitive and has norm
+$N=x^2+x-1\equiv4\pmod5$. No prime congruent to $2$ or $3$ can
+divide $N$: its inert ideal $(p)$ would divide $\eta$, contrary to
+the coefficient $1$. Also $5\nmid N$, and $N\equiv-1\pmod p$
+for every $p\in S$. Thus some new prime $p\equiv4\pmod5$ has odd
+exponent in $N$. Primitivity prevents both $F$-primes over $p$
+from dividing $\eta$, so one has odd valuation, whereas every seed
+has valuation zero there. The invariant excludes all the seeds.
+
+Explicit checks are
+
+$$
+(2+\zeta_5)(2+\zeta_5^{-1})=3+2\phi,\quad N_F(3+2\phi)=11,
+\qquad N_{K/F}\bigl(\phi(1-\zeta_5)\bigr)=2+\phi.
+$$
+
+The positive primitive element $4+\phi$ has norm $19$ and odd
+valuation at a relatively inert prime; it has no integral norm
+factorization. Its polarization isogeny $\lambda_0m_{4+\phi}$
+nevertheless exists, with degree $19^2$. The obstruction concerns its
+factorization as $\beta^\vee\lambda_0\beta$, not its existence.
+Division by rational content would be a different operation: for
+example $19\mapsto1$ changes both inert parities above $19$.
+
+### CM5-REACHABLE-PRIMITIVE-DENSITY [T]
+
+**Scope.** Use the integral operation and class set of
+CM5-INTEGRAL-PULLBACK-REACHABILITY. Let $r(n)$ count reachable
+primitive classes of norm $n$, with each class counted once, and put
+$R_*(X)=\sum_{n\le X}r(n)$. Let $P_*(X)$ count all primitive
+classes of norm at most $X$. Define the positive absolutely convergent
+product, with congruences understood modulo five,
+
+$$
+\mathcal E=
+\prod_{p\equiv1}(1-p^{-2})
+\prod_{p\equiv4}(1+p^{-2})
+\prod_{p\equiv2,3}(1-p^{-4})^{1/2}.
+$$
+
+**Theorem.** Unconditionally,
+
+$$
+R_*(X)=C_R\frac{X}{\sqrt{\log X}}
+ \left(1+O((\log X)^{-1})\right),\qquad
+C_R=\frac{24\sqrt{\pi L}}{5^{11/4}}\mathcal E>0,             \tag{R2}
+$$
+
+$$
+P_*(X)=\frac{2L}{\sqrt5\zeta(2)}X+O(\sqrt X\log X),
+\qquad
+\frac{R_*(X)}{P_*(X)}=
+ \frac{2\pi^{5/2}\mathcal E}{5^{9/4}\sqrt L\sqrt{\log X}}
+ \left(1+O((\log X)^{-1})\right).                           \tag{R3}
+$$
+
+The density is among primitive polarization classes ordered by their
+integer norm. It specifies no transition probabilities or physical
+sampling distribution.
+
+**Proof.** Under the ideal correspondence, primitivity means that the
+ideal is not divisible by a rational integer greater than one. At a
+split rational prime it can therefore use at most one of the conjugate
+prime ideals. Combining this with (R1) gives the multiplicative table
+
+$$
+r(1)=1,\qquad
+r(p^\nu)=
+\begin{cases}
+2,&p\equiv1,\ \nu\ge1,\\
+2,&p\equiv4,\ \nu\ge2\text{ even},\\
+1,&p=5,\ \nu=1,\\
+0,&\text{otherwise}.
+\end{cases}                                                \tag{R4}
+$$
+
+At inert rational primes any factor would already have rational content;
+at $5$, the square of its prime ideal is $(5)$. Thus, for
+$\Re s>1$, the absolutely convergent Dirichlet series is
+
+$$
+R(s)=(1+5^{-s})
+\prod_{p\equiv1}\frac{1+p^{-s}}{1-p^{-s}}
+\prod_{p\equiv4}\frac{1+p^{-2s}}{1-p^{-2s}}.                 \tag{R5}
+$$
+
+Apply the nonnegative multiplicative mean theorem of
+[de la Breteche and Tenenbaum, arXiv:2010.12929v8, Theorem 2.1](https://arxiv.org/pdf/2010.12929v8),
+with prime mean $1/2$, logarithmic saving parameter $A=2$, and
+summability parameter $\sigma_0=3/4$. Its hypotheses hold here:
+the fixed-modulus prime number theorem gives
+
+$$
+\sum_{p\le x}r(p)\log p
+=2\sum_{\substack{p\le x\\p\equiv1\ (5)}}\log p+O(1)
+=\tfrac12x+O(x/\log^2x),
+$$
+
+and (R4) bounds the required sum
+$\sum_p\{r(p)^2p^{-2\sigma_0}+
+\sum_{\nu\ge2}r(p^\nu)p^{-\nu\sigma_0}\}$
+by a constant times $\sum_p p^{-3/2}<\infty$.
+The prime theorem used here is, for example,
+[Tao, 254A Notes 2, Exercise 64](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/)
+at the fixed modulus five; removing proper prime powers costs
+$O(\sqrt x\log^2x)$. The cited mean theorem now yields (R2), with
+
+$$
+C_R=\frac1{\sqrt\pi}\lim_{s\downarrow1}(s-1)^{1/2}R(s).
+$$
+
+To identify the theorem's ordered Euler-product constant with this
+limit, subtract half the ordinary weighted prime theorem from the
+displayed prime mean. Partial summation then makes
+$\sum_p(r(p)-1/2)/p$ convergent. The logarithm of each normalized local
+factor is $(r(p)-1/2)p^{-s}+O(p^{-2\Re s})$, uniformly near the real
+point one. Abelian convergence of the first sum and absolute convergence
+of the remainder identify the ordered product with
+$\lim_{s\downarrow1}\zeta(s)^{-1/2}R(s)$; the simple zeta pole gives
+the displayed formula.
+
+For an explicit evaluation let $\chi$ be the primitive quartic
+character modulo five with $\chi(2)=i$; put $\chi_5=\chi^2$.
+Multiplication of the local factors in (R5) gives
+
+$$
+R(s)=\zeta_K(s)^{1/2}H(s),\quad
+\zeta_K=\zeta L(s,\chi_5)L(s,\chi)L(s,\bar\chi),
+$$
+
+$$
+H(s)=(1+5^{-s})(1-5^{-s})^{1/2}
+\prod_{p\equiv1}(1-p^{-2s})
+\prod_{p\equiv4}(1+p^{-2s})
+\prod_{p\equiv2,3}(1-p^{-4s})^{1/2}.
+$$
+
+All branches in $\Re s>1$ are fixed by the positive real axis.
+The product for $H$ converges absolutely and is nonzero in
+$\Re s>1/2$; no zero-free square root of $\zeta_K$ throughout that
+half-plane is asserted. At one, $H(1)=12\mathcal E/(5\sqrt5)$.
+The finite Fourier identity for $\chi_5$ and the convergent
+logarithmic sine series give
+
+$$
+L(1,\chi_5)=\frac2{\sqrt5}
+ \log\frac{\sin(2\pi/5)}{\sin(\pi/5)}=\frac{2L}{\sqrt5}.
+$$
+
+Pairing residues $1,4$ and $2,3$ in the quartic series, the
+[cotangent partial fraction expansion](https://dlmf.nist.gov/4.22.E3)
+gives
+
+$$
+L(1,\chi)=\frac\pi5
+  \bigl(\cot(\pi/5)+i\cot(2\pi/5)\bigr),\qquad
+|L(1,\chi)|^2=\frac{2\pi^2}{25}.
+$$
+
+Substitution in $H(1)\sqrt{L(1,\chi_5)|L(1,\chi)|^2}/\sqrt\pi$
+is the constant in (R2).
+
+For completeness the denominator needs no prime theorem. The unique
+positive-unit fundamental cone is $x\ge1, 0\le y<x$, with
+$q=x^2+xy-y^2$. In positive embedding coordinates
+$u_1=\sqrt q\,e^t, u_2=\sqrt q\,e^{-t}$, its range is
+$0\le t<2L$. The Jacobian of $(q,t)\mapsto(u_1,u_2)$ has absolute
+value one; the embedding lattice has covolume $\sqrt5$. Its bounded
+piece $q\le X$ is the $\sqrt X$-dilate of a fixed region with
+piecewise smooth finite-length boundary. Covering the boundary by
+lattice fundamental cells gives
+$A(X)=2LX/\sqrt5+O(\sqrt X+1)$ for all classes. Every class is a
+unique positive integer content times a primitive class, and its norm
+is multiplied by the square of that content. Mobius inversion gives
+$P_*(X)=\sum_{d\le\sqrt X}\mu(d)A(X/d^2)$.
+The absolutely convergent main sum and the harmonic error sum prove
+(R3), including its displayed ratio.
+
+### CM5-PRIME-NORM-FULL-CIRCLE [T]
+
+**Scope and statement.** Retain $F,\phi,L,\mathcal P$ above. Every
+ideal has a totally positive generator; define
+
+$$
+\theta(\mathfrak a)=\frac1{4L}
+ \log\frac{\sigma_1\eta}{\sigma_2\eta}\pmod1,
+\qquad\mathfrak a=(\eta),\quad\eta\gg0.
+$$
+
+Positive units $\phi^{2j}$ shift the coordinate by integers, so it
+is well defined. The corresponding rapidity circle has period $2L$.
+Fix $0<a,b<1/5$, $0<\nu<1/3$, and let
+$h=X^{1-b}$, $r=X^{-a}$,
+$I_X(\theta_0)=\{\theta:\|\theta-\theta_0\|<r\}$.
+Uniformly for all centers, including centers depending on $X$,
+
+$$
+\sum_{\substack{\mathfrak p\ \mathrm{prime},\ N\mathfrak p=p\ \mathrm{prime}\\
+ X\le p<X+h,\ \theta(\mathfrak p)\in I_X(\theta_0)}}\log p
+=2X^{1-a-b}\bigl(1+O_{a,b,\nu}(e^{-c(\log X)^\nu})\bigr),   \tag{R6}
+$$
+
+for some $c>0$. The unweighted number is the right side divided
+by $\log X$, with the same form of relative error. Under the fixed
+CM dictionary these are distinct primitive polarization classes of
+type $(1,p)$. Conjugate ideals are counted separately. This is an
+unconditional application of the cited analytic theorems below; it does
+not identify this family with a decoder forced by an original operator.
+
+**Proof and external input.** For $m\in\mathbb Z$, put
+$\epsilon_m=m\bmod2\in\{0,1\}$, $\mu_m=\pi m/(2L)$, and
+
+$$
+\Xi_m((\alpha))=\operatorname{sgn}(N_F\alpha)^m
+ \left|\frac{\sigma_1\alpha}{\sigma_2\alpha}\right|^{i\mu_m}.
+$$
+
+Multiplication by $\pm\phi^j$ introduces two factors
+$(-1)^{mj}$, so this ideal character is independent of the generator.
+On positive generators it equals $e^{2\pi im\theta}$. Its finite
+conductor is one. The complete family, including odd modes, is exactly
+the rank-one norm-neutral character family on positive principal ideals:
+invariance under $\phi^2$ requires $4Lv\in2\pi\mathbb Z$.
+The narrow class group is trivial, so there is no further class twist.
+Thus $\Xi_1$, rather than its square, is a basis for the family in
+[Khale et al., arXiv:2008.09677v3, Section 1.1](https://arxiv.org/pdf/2008.09677v3).
+
+Write $L_m=L_F(s,\Xi_m)$. The Hecke normalization used here is
+
+$$
+\Lambda_m(s)=5^{s/2}
+ \Gamma_{\mathbb R}(s+\epsilon_m+i\mu_m)
+ \Gamma_{\mathbb R}(s+\epsilon_m-i\mu_m)L_m(s),
+\qquad\Lambda_m(s)=\Lambda_m(1-s).
+$$
+
+For $m\ne0$ this completion and $L_m$ are entire; $L_0=\zeta_F$
+has a simple pole at one. These are the usual Hecke continuation and
+functional equation with their explicit specialization: the real local
+epsilon factors multiply to $(-1)^m$, and the different
+$\mathfrak p_5=(\sqrt5)$, with $\Xi_m(\mathfrak p_5)=(-1)^m$,
+contributes $(-1)^m5^{1/2-s}$. Their signs cancel. Conjugation of
+ideals gives $L_m=L_{-m}$. The local/global functional equations in
+[Poonen, Tate's thesis, Theorems 4.18 and 5.22](https://math.mit.edu/~poonen/786/notes.pdf)
+give precisely this completion. Nonzero $m$ is not a pure norm power,
+so its pole exceptions do not occur.
+
+The analytic estimates imported from Khale et al. are Theorems 2.5
+and 2.6, with the full basis just identified, $n=2$, finite modulus
+one and trivial narrow-class twist:
+
+$$
+\sum_{|m|\le T}N_m(\sigma,T)
+ \ll T^{5(1-\sigma)}(\log T)^B,
+$$
+
+and a zero-free width of order
+$(\log V)^{-2/3}(\log\log V)^{-1/3}$,
+$V=\max(|m|,|\Im s|)$, outside bounded parameters. A possible
+exceptional zero belongs to the fixed principal mode. Their Lemma 2.7
+supplies a per-mode local zero count $O(\log(2+|t|+|m|))$.
+These are classical theorem inputs, not claims of a new proof of their
+zero-density estimates.
+
+Choose $\max(a,b)<\tau'<\tau<1/5$, $M=\lfloor X^\tau\rfloor$,
+and $u=X^{1-\tau'}$. Smooth radial minorants and majorants $g^\pm$
+of the window, with transition width $u$, are nonnegative, supported
+in $[X/2,2X]$, and have integrals $h+O(u)$. Their Mellin transforms
+$G^\pm$ satisfy, for $0\le\sigma\le1$,
+
+$$
+|G^\pm(\sigma+it)|\ll hX^{\sigma-1},\qquad
+|G^\pm(\sigma+it)|\ll_\ell
+hu^{-\ell}X^{\sigma+\ell-1}(1+|t|)^{-\ell}.
+$$
+
+Periodic interval majorants/minorants of degree $M$ have coefficients
+$c_0^\pm=2r+O(M^{-1})$ and $ |c_m^\pm|\ll r+M^{-1}\ll r$.
+They are the one-dimensional approximation in Khale et al.,
+Theorem 2.2 and Lemma 2.3. Translation of the center changes only
+coefficient phases. Positivity sandwiches the desired von Mangoldt
+ideal sum between the two products $g^\pm F^\pm$. A potentially
+negative angular minorant is harmless, because its radial factor is
+nonnegative and supported inside the window.
+
+Mellin inversion of $-L'_m/L_m$, followed by a contour shift, gives
+
+$$
+\sum_{\mathfrak a}g(N\mathfrak a)\Xi_m(\mathfrak a)
+ \Lambda_F(\mathfrak a)
+=\mathbf1_{m=0}G(1)-\sum_{\rho\ \mathrm{nontrivial}}G(\rho)-T_m(G),
+$$
+
+where $\Lambda_F(\mathfrak p^j)=\log N\mathfrak p$.
+The contour can be chosen separately for each mode; no simultaneous
+zero gap for all modes is used. For nonzero modes,
+$T_m(G)=\sum_{k\ge0}\{G(-\epsilon_m-2k+i\mu_m)+
+G(-\epsilon_m-2k-i\mu_m)\}$; for zero mode it is
+$G(0)+2\sum_{k\ge1}G(-2k)$. These exact multiplicities follow
+from the gamma factors and nonvanishing on $\Re s=1$. The latter
+also follows directly from
+
+$$
+\zeta_F(\sigma)^3|L_m(\sigma+it)|^4
+ |L_{2m}(\sigma+2it)|\ge1\quad(\sigma>1)
+$$
+
+using $3+4\cos v+\cos2v\ge0$; the pole order three cannot
+compensate a zero of order at least four. The principal case at $t=0$
+has its pole instead. Hence finitely many bounded-parameter zeros have
+a fixed positive distance from the line one.
+
+Let $Z=\sum_{|m|\le M}\sum_{|\Im\rho|\le M}X^{\Re\rho-1}$,
+with only nontrivial zeros. Functional-equation symmetry bounds this
+by twice the part $\Re\rho\ge1/2$. Set
+$\eta_M=c_0(\log M)^{-2/3}(\log\log M)^{-1/3}$.
+The identity
+$X^{\beta-1}=X^{-1/2}+(\log X)\int_{1/2}^{\beta}X^{\sigma-1}d\sigma$,
+the cited density bound, and the zero-free width imply
+
+$$
+Z\ll X^{-1/2}M^{5/2}(\log M)^B+
+(\log X)(\log M)^B
+\int_{1/2}^{1-\eta_M}X^{-(1-5\tau)(1-\sigma)}d\sigma
++O(X^{-\kappa})
+\ll e^{-c(\log X)^\nu}.
+$$
+
+This includes any fixed exceptional zero in the last term. It costs
+$O(rh e^{-c(\log X)^\nu})$ in the Fourier sum. For the high zeros
+the per-mode local count and repeated Mellin integration by parts give
+
+$$
+\sum_{|m|\le M}|c_m|\sum_{|\Im\rho|>M}|G(\rho)|
+\ll_\ell rh X^{2\tau-\ell(\tau-\tau')}\log X.
+$$
+
+Choose $\ell>2\tau/(\tau-\tau')$. The trivial-zero contribution
+is $O(rhM/X)$, since the support of $g$ gives
+$|T_m(G)|\ll h/X$ uniformly. The main term is
+$c_0G(1)=2rh+O(rh(X^{a-\tau}+X^{b-\tau'}))$.
+Every extra error is a negative power of $X$ relative to $rh$.
+The sandwich therefore proves the same asymptotic for the sharp ideal
+von Mangoldt sum.
+
+Proper prime-ideal powers and prime ideals of residue degree two have
+total weight $O(\sqrt X\log^2X)$ up to norm $2X$, by summing
+$\log p$ over $p^j\le2X$, $j\ge2$. This is negligible compared
+with $rh=X^{1-a-b}$, since $a+b<2/5$. Removing them proves (R6).
+On the remaining interval $\log p=\log X+O(X^{-b})$, giving the
+unweighted formula. All estimates were independent of the center.
+Endpoint changes are harmless: two prime-norm ideals with equal angle
+have positive generators whose quotient, after a positive unit change,
+has equal embeddings, hence is positive rational. Its squared value is
+a ratio of rational primes, forcing the same prime and the same ideal.
+Each angular endpoint thus contributes at most one ideal.
+
+The result concerns the full $2L$ circle for the strict bounds
+$a,b<1/5$. It does not extend the projected-circle exponent $0.235$
+to the full circle, include endpoint exponents $1/5$, or assert
+integral reachability of every prime-norm class. At a symmetric arc
+around $0$ or $1/2$, conjugate ideals occur together; replacing
+class counts by distinct rational-prime counts then requires division
+by two. No such division occurs in (R6).
+
 ## 5. The force is the curvature
 
 The finite Weyl commutator is exact on all five basis states
@@ -10728,9 +24546,26 @@ on the trace and conformal directions and 1 on the spatial base, with
 3/4 = d/(d + 1) (MEASURE-SPATIAL-ONLY [T]). STRONG-SEED [D] reads
 these weights as coupling roots on the spatial gauge sector:
 alpha* = 1/p and the strong root is 1 x 3/4 x 1 = 3/4; the seed
-ratio EM to strong is 15 : 4. Dark
-energy w = -14/15. Running and scheme are frontier rows
+ratio EM to strong is 15 : 4. The register form w = -14/15 survives
+at COSMOLOGY-REGISTER [D]. Its constant empirical reading failed
+(DE-W-CONSTANT [F]). Running and scheme are frontier rows
 (ALPHA-S-RUNNING, SCHEME-DICTIONARY).
+
+### RAMIFIED-AREA-WEYL-COVARIANCE [T]
+
+Let O=Z[j]=Z[X]/(X^4+X^3+X^2+X+1), J=1+j² and phi=−j²−j³. On O² define T=diag(J,phi) and omega((a,b),(c,d))=ad−bc. In the quotient O/(1−j), identify the residue of an integer with its class in F5. Separately choose the complex embedding j=exp(2pi i/5), V=C⁵ with basis |k>, k in F5, and
+
+    Z|k>=j^k|k>, X|k>=|k+1>, D|k>=|3k>,
+    W(a,b)=Z^a X^b.
+
+**Theorem.** The specified reciprocal map satisfies omega(T^n u,T^n v)=j^n omega(u,v) for every integer n; T⁵ preserves omega. Its ramified reduction is A=diag(2,3) in SL2(F5). The selected Weyl realization implements A exactly:
+
+    D W(a,b) D⁻¹=W(2a,3b),
+    W(u)W(v)=j^omega(u,v) W(v)W(u).
+
+The four characters chi_t(a)=j^(ta), t in F5 minus {0}, are distinct faithful additive characters compatible with A-area covariance. The rational diagonal matrices commuting with D are exactly diag(h0,h1,h1,h1,h1); a matrix commuting with both X and Z is scalar.
+
+**Proof.** The cyclotomic relation gives J phi=−(1+j²+j³+j⁴)=j, and J⁻¹=−j−j², phi⁻¹=phi−1. Thus T is an integral automorphism and its determinant gives the stated alternating-form identity, including negative n. Substitution X=1 identifies O/(1−j) with Z/5, where (j,J,phi) maps to (1,2,3); 2·3=1 in F5, so A preserves omega. In the chosen complex representation, D⁻¹|k>=|2k>; evaluation on each basis vector gives DZD⁻¹=Z² and DXD⁻¹=X³. Also ZX=jXZ, hence W(a,b)W(c,d)=j^(−bc)W(a+c,b+d), which gives the displayed commutator and conjugation. Each nonzero t yields a distinct faithful character because its value on 1 is j^t; invariance follows from omega(Au,Av)=omega(u,v). Finally multiplication by 3 on F5 has orbits {0} and {1,3,4,2}, proving the diagonal-cost classification. The five eigenvalues of Z are distinct, so a matrix commuting with Z is diagonal; commuting also with X makes all diagonal entries equal. In particular, choosing h0=0 permits any rational h1>=0 in the D-invariant class. These facts do not obstruct the specified representation or select its energy gap.
 
 ## 6. Alpha and the observable register
 
@@ -10790,11 +24625,23 @@ mu_tau = 3477 + 240 (89/5) alpha^2    (-0.011 sigma)      [measured comparison]
 exchange identity: delta mu_tau + 240 delta mu_mu = 0     [T, exact in Q]
          (MU-EXCHANGE-IDENTITY)
 mu_p   = 6 pi^5 (1 + alpha^2 / 3)     the single bare pi^5, an odd carrier
+         m_p/m_e, -1.074 ppm (about -61,650 u)          [measured comparison]
+         source SRC-CODATA-2022-PROTON
 mu_n   = mu_p + deg_v / chi - Delta_EM;  a numerical comparison is not
          retained until deg_v / chi and Delta_EM are public;
          Delta_EM stays open (NEUTRON-DELTA-EM)
 the electron at the Dirac step:  det = 1 + m_D^2 = 5 = p
 ```
+
+The proton witness compares the dimensionless mass ratio with CODATA
+2022, m_p/m_e = 1836.152673426 with standard uncertainty u = 0.000000032.
+Using ALPHA-FORM [D] within the ALPHA-VALUE-DIGITS [C] enclosure gives
+mu_p about 1836.150700637. The signed difference (form minus measured
+central value) is about -0.001972789. Divide it by the measured central
+value and multiply by one million for ppm, or divide by u for the quoted
+count of measurement uncertainties. This count assigns no uncertainty
+to the form and sets no decision threshold. It is outside
+PROTON-RESIDUAL-IS-QCD [O].
 
 PROTON-RESIDUAL-IS-QCD [O] is only a typed future residual between the
 registered formal proton expression and a future QCD dynamics output. It
@@ -10807,8 +24654,8 @@ exhibited derivation. It closes negatively only by an exact theorem
 `Der_QCD = empty`, equivalently by proving that every admissible derivation
 violates a named frozen law. Failure of one proposed derivation is STOP, not
 negative. The row is STOP while any part of the schema is incomplete.
-Empirical comparison would require a separately registered source,
-comparison window, and inference rule.
+An empirical decision on that residual would require a separately
+registered source, comparison window, and inference rule.
 
 The parity law (PARITY-LAW) [T] lives in a formal observable register,
 not under ordinary complex conjugation. Let
@@ -10825,7 +24672,8 @@ algebra automorphism, and a monomial `c pi^k u`, with `u` in `A`, has
 eigenvalue `(-1)^k`. This is a formal grading operation; it is not
 complex conjugation on the complex numbers, which fixes the real number
 pi. At this public scope, thirteen named entries are even and delta
-free: alpha^-1, sin^2 theta_W, w = -14/15, L, Omega_b = pi^2/200, the
+free: alpha^-1, sin^2 theta_W, w = -14/15 (formal parity only,
+see DE-W-CONSTANT [F] for the failed constant reading), L, Omega_b = pi^2/200, the
 slip X, mu_mu, mu_tau, G, PMNS, the dark matter ratio, the zeta_K
 residue, and the neutrino register 341/10. Three odd delta carriers sit
 at degrees pi^1, pi^3, and pi^5: the capacity 2 pi/phi^2, the Kahler
@@ -12112,49 +25960,137 @@ blocking, RG or universality bridge. It proves no Gibbs state, thermodynamic
 limit, roughening, Coulomb or massless phase, propagator, continuum limit or
 physical photon.
 
-### Photon successor roots
+### PHOTON-FOUR-SITE-VACUUM-SPECTRA [C]
 
-The preceding theorems do not repair or reopen `PHOTON-KAPPA-LEMMA [F]` or
-`PHOTON-WINDOW-PROOF [F]`. They delimit two separate successor roots.
+On periodic spatial size 4 by 1 by 1 take normalized Haar sums over
+Z/5 link fields and the product over plaquette curls s of
+w0(s) = 1 + cos(2 pi s/5). This is half the five-vector of
+PHOTON-WINDOW-COORDINATES. A constant factor per plaquette cancels in
+normalized expectations. Take periodic Euclidean time length to infinity
+at fixed lag. Retain the distinct links in the two length-one directions.
 
-`PHOTON-CONE-CONVERGENCE [O]` is now narrowed to the unresolved global
-carrier problem. The complete owner-adopted tuple
-`PHOTON-SPATIAL-TEMPORAL-TRANSFER [D]`, supported by
-`PHOTON-TEMPORAL-CHARACTERISTIC [T]`, yields the exact L5 characteristic
+For u_x the y link at site x, put b_x = sin(2 pi (u_(x+1)-u_x)/5) and
+O_k = sum_x exp(i k x) b_x / 2. Add the autocorrelations of its real and
+imaginary parts to obtain C_k. Normalize by the full C_k(0), including
+the kernel of the transfer. Each integer a denotes the open interval
+(a,a+1) divided by the column scale. Weights follow increasing transfer
+ratio, with the contact at ratio zero first.
+
+| k | Positive ratios, scale 10^12 | Weights, scale 10^10 |
+|---|---|---|
+| pi/2 | 12907615297, 21249525425, 261904368638 | 173124118, 18351985, 116529310, 9691994585 |
+| pi | 7266328986, 168629038340 | 221979511, 5008492, 9773011996 |
+
+The xy and yt plaquettes see the spatial and temporal differences of u.
+The z ring, xt integral and constant yz factors cancel from these ratios.
+On the active ring put W(u) = product_x w0(u_(x+1)-u_x) and
+K(u,v) = 5^(-4) product_x w0(v_x-u_x). The transfer sqrt(W) K sqrt(W)
+has strictly positive entries and is positive semidefinite. The one-site
+Fourier multipliers are (1,1/2,0,0,1/2). Its simple Perron vacuum is
+translation invariant, even under charge conjugation and invariant under
+a common spin shift. The last symmetry is preserved by each insertion.
+On supported neutral Fourier modes e in {-1,0,1}^4, sum e_x = 0 leaves
+19 modes. The fixed-point counts for powers 0 through 3 of translation R
+are (19,1,3,1), and with charge conjugation applied they are (1,3,9,3).
+Projecting onto even zero momentum, the odd pi/2 pair and odd pi gives
+ranks 5,6,2. The middle sector consists of conjugate rank-three blocks.
+
+Use the real sources O = sum c_x b_x with c = (2,-3,-2,3) and
+(-7,7,-7,7), respectively. In the first plane each spectral Gram matrix
+is symmetric and commutes with the quarter turn, hence scalar. In the
+first source 2(b_0-b_2)-3(b_1-b_3) the squared coefficients sum to 13,
+while the two components of O_(pi/2) contribute 1/4 each. The second
+source equals -14 O_pi. Thus C_k is 1/26 or 1/196 of the real-source
+correlation, respectively. These factors cancel on normalization.
+
+Form the supported neutral compressions M, A, B of 256 W K, 256 W (2iO) K and
+256 W (2iO)^2 K. Square the source before compression. In the neutral
+sector unsupported columns vanish because K acts first, so cyclic trace
+products reduce to this support. The vacuum limit selects neutrality.
+
+Projected power traces and Newton identities give the polynomials below
+per complex momentum, in the same sector order.
+
+    P0(t) = t^5 - 655t^4 + 48124t^3 - 1005552t^2 + 6642624t - 9123840
+    P1(t) = t^3 - 170t^2 + 3040t - 13600
+    P2(t) = t^2 - 101t + 404
+
+Unit sign brackets with left endpoints (1,9,18,51,574), (7,12,150)
+and (4,96) exhaust the degrees. The supported matrix is similar to
+a positive definite Hermitian matrix. For root x in the relevant sector
+take its projector by restricting the polynomial
+(P(t)-P(x))/(t-x) at t=M to that sector and dividing by P'(x).
+Write V for the projector of the largest P0 root alpha and S for that
+of an odd root beta, including the conjugate partner where needed.
+In the periodic trace the equal-time and separated numerators use
+B M^(N-1) and A M^(d-1) A M^(N-d-1) with the same factor -1/4.
+Taking N to infinity gives, for d >= 1,
+
+    C_k(d)/C_k(0) = tr(A M^(d-1) A V) / (alpha^d tr(B V)),
+    r = beta/alpha,   weight(r) = tr(A S A V) / (beta tr(B V)).
+
+The remaining weight is 1 minus the positive-ratio sum. The frozen
+rational interval calculation gives the stated strictly positive cells
+and no further visible atom. Direct powers at d=19 for pi/2 and d=23
+for pi agree with the corresponding spectral sums in overlapping
+enclosures of combined width below 10^(-32). A rank, polynomial, root,
+atom, cell or lag failure on this carrier refutes the computation.
+This fixed-volume L4 result does not adopt a dispersion reading or
+take a thermodynamic limit. PHOTON-MASSLESS-PHASE remains open.
+
+### Photon global support and the separate phase question
+
+The earlier photon falsifiers retain their registered scopes. The selected
+L2-to-L5 transfer in `PHOTON-SPATIAL-TEMPORAL-TRANSFER [D]` and the exact
+`PHOTON-TEMPORAL-CHARACTERISTIC [T]` fix the operational null set on the
+temporal character circle times the reciprocal `D3` torus.
+
+`PHOTON-INCIDENCE-SUPPORT [D]` adopts the L2-to-L4 scalar incidence dictionary.
+It starts from the weighted `D3` shell graph with trivial connection and
+the primitive integer time line. The source action has the temporal
+difference square with coefficient one and the negative spatial pair
+squares with coefficients `w_v/324`. The paired L2 second moment
+`324 I_3` fixes the unit tangent normalization. The temporal line supplies
+the variational incidence and its translation character.
+
+The admissible set `B` is a subset of the 30 registered spatial shell pairs.
+It is invariant under all signed coordinate permutations and generates
+`D3`. Each finite-range rational
+factor `R` has identity rows on `B` and satisfies `R D_B = D_S` as a
+group-ring operator identity. Centered incidence gives spatial real sign
+lines and one temporal sign line. Averaging the spatial pullback metric
+over the point group preserves the scalar-gradient sector and its
+quadratic value. Literal character equality and the deck transitions fix
+the unit-character graph. The full-shell identity and a six-nearest-pair
+factorization are both admitted.
+
+`PHOTON-CONE-CONVERGENCE [D]` closes the global L4-to-L5 comparison in that
+class. Its map `iota` preserves both literal marked characters at every
+graph point. For each admitted presentation the source quadratic value is
 
 ```text
-K_op = {(omega,k) : det C(omega,k)=0},
+Q(omega,k) = 2 - lambda - lambda^(-1) - s(k),
+lambda = exp(-i omega),
+det(lambda I - T(k)) = -lambda Q(omega,k).
 ```
 
-on the selected `D3` quotient. The L2-to-L5 temporal-characteristic gate is
-closed positively as a dictionary lift. `PHOTON-HERM2-TANGENT-GERM [T]`
-also proves that the rescaled characteristic has the standard Hermitian
-Minkowski determinant as its exact quadratic germ, with an effective bounded-
-set modulus. That local/scaling comparison is closed mathematics and is not
-owned by an open gate.
+Thus `iota(K_quad)=K_op` on the whole periodic base, including both
+frequency branches and their common apex. The six-component spatial
+bundle plus the temporal line supplies an exact witness. The full
+fibrewise null cone is a different carrier because its zero section
+projects to every base point. A positive second-difference time term can
+preserve the quadratic germ while changing the global decision. The
+adopted local action and map are therefore part of the claim.
 
-Globally, `PHOTON-HERM2-SEPARATED-GLOBAL-OBSTRUCTION [T]` proves that the
-natural single-chart separated inversion-equivariant vector-square-root
-class is empty. The remaining obligation first requires a separately frozen
-complete admissible L4 class `A_global` of pairs `(X_quad,K_quad)`, with
-`K_quad` a null subset of its carrier `X_quad`; the class may include
-multichart or twisted-bundle, frequency-mixing, higher-rank or otherwise
-differently typed constructions. It then asks whether there exist
-`(X_quad,K_quad) in A_global` and an admissible total map
-
-```text
-iota : X_quad -> carrier(K_op)
-```
-
-with `iota(K_quad)=K_op` as exact equality of global null sets. This is
-`GATE-L4-L5-PHOTON-GLOBAL-CARRIER`, still `OPEN_LIFT`. Failure of the frozen
-separated class does not decide that broader class. `CENTRAL-LIFT-PHASE`
-supplies only L4 quadratic-support action, not a positive or causal Herm2
-cone. Here convergence means agreement of two typed routes, not a continuum
-limit. The two registered temporal branches are unit-modulus phases; they are
-not a contraction/expansion pair in transfer-amplitude sense. A broader
-contraction/expansion, matter/light or visible/invisible interpretation is
-neither assumed nor refuted by this closure.
+The complete proof and exact two-architecture audit are recorded in
+[P-PHOTON-INCIDENCE-GLOBAL-CARRIER-1](../probes/P-PHOTON-INCIDENCE-GLOBAL-CARRIER-1/RESULT.md).
+`PHOTON-HERM2-TANGENT-GERM [T]` and the empty ordinary separated
+single-chart class of
+`PHOTON-HERM2-SEPARATED-GLOBAL-OBSTRUCTION [T]` keep their original scopes.
+The global result compares two typed readings of the selected data.
+`CENTRAL-LIFT-PHASE` retains its own L4 support action. Physical time,
+Lorentz invariance, polarization, propagators, apparatus and a physical
+photon require their own evidence.
 
 `PHOTON-MASSLESS-PHASE [O]` separately owns the L4-to-L6 mathematical phase
 question. Before it can move, the exact five-vector must be embedded in a
@@ -12166,9 +26102,7 @@ theorem-preserving comparison with explicit constants. The finite
 Wilson/Villain nonmembership theorem is boundary information only; it is not
 negative closure of this broader obligation.
 
-Both successor roots are `ROOT / STOP / FORMAL`. Neither adopts a roughening
-slogan, an uncited Froehlich-Spencer import, Lorentz invariance, a continuum
-propagator, polarization, apparatus, physical readout or a physical photon.
+The separate massless-phase root remains `ROOT / STOP / FORMAL`.
 
 The electron: g = 2 = (2 pi/5) / (pi/5) is the vertex flux over the
 spinor half angle, the reading ELECTRON-G-TREE [D] on exact pillars:
@@ -13146,6 +27080,46 @@ character averages are algebraic definitions and adopt no L6 probability law.
 No action, source, Gibbs state, physical carrier or reading is adopted, and no
 infinite-volume tail, covariance screening, correlation decay, phase, cone,
 propagator, polarization, apparatus or SI claim follows.
+
+### D3-FLUX-VARIANCE-BOUND [T]
+
+Take the even-coordinate-sum sites of (Z/LZ)^3 for finite even L >= 2.
+At every site retain one oriented bond for each of (1,1,0), (1,-1,0),
+(1,0,1), (1,0,-1), (0,1,1), (0,1,-1). The bond label includes the
+lifted direction even when multiple bonds have the same endpoints at L=2.
+Write d_e for the x-component of that direction. Give each bond a current
+E_e in Z^4, the power-basis coordinates of Z[j]. Put G=5I_4-11^T with
+1 the column of four ones, and q(v)=v^T G v/2. At beta>0 give each
+divergence-free field weight exp(-beta sum_e E_e^T G E_e), summed over
+all winding sectors. Put M_x=(sum_e d_e E_e)/L. Conservation gives the
+same net flux through each x-slice, so this normalized winding is integral.
+
+Then Z_work,cont^var = beta <q(M_x)>/(8L) < 1/4. To prove the bound,
+twist the partition sum by exp(i phi^T M_x) and enforce each site constraint
+with a compact four-angle theta. Poisson summation in each bond gives
+dual integers m_e and a positive weight at phi=0 with action
+
+    S(phi) = sum_e ||theta_v-theta_u-2 pi m_e+d_e phi/L||^2_(G^-1)/(4 beta).
+
+Here ||x||^2_A means x^T A x. The finite graph, compact angle domains and
+positive definite Gaussian give summable bounds also for the first two
+twist derivatives near zero. Each site has four entering and four leaving
+positive-x bonds, so sum_e d_e(theta_v-theta_u)=0 and sum_e d_e^2=2L^3.
+Consequently S''(0)=L G^-1/beta and S'(0)=-pi G^-1 U/(beta L), where
+U=sum_e d_e m_e. The first moments vanish by sign symmetry. The negative
+log-partition Hessian is both <M_x M_x^T> in the primal ensemble and
+S''(0)-Cov(S'(0)) in the dual ensemble. Contracting with beta G/(16L)
+and taking the trace gives
+
+    Z_work,cont^var = 1/4 - pi^2 <U^T G^-1 U>_dual/(16 beta L^3).
+
+G^-1=(I_4+11^T)/5. Taking one positive-x bond with m_e=(1,0,0,0)
+and all other m zero gives U^T G^-1 U=2/5 and strictly positive
+integrated weight. The deficit is therefore strictly positive for every
+stated beta and L. This is a variance of the all-sector equilibrium
+measure. Fixed-sector free-energy differences, dynamical phase rates,
+infinite-volume photon phases and the physical coupling require their
+own derivations.
 
 ## 10. Relativity as counting
 
@@ -14435,6 +28409,159 @@ claim. The universal conclusions follow from the proof; the bounded
 exact audit, including its negative controls, is recorded in
 [the target-reconstruction result](../probes/P-RAPIDITY-TARGET-RECONSTRUCTION-1/RESULT.md).
 
+### A declared permanently bound two-stream model
+
+Let G be a real symmetric positive-definite 2 by 2 matrix, Pi a real symmetric matrix, r in R^2 and rho in R^2\{0}. Use the canonical one-form
+
+    theta = tr(Pi dG) + rho^T dr
+
+and fix kappa>0. The explicit Hamiltonian is
+
+    h = K+E+V,
+    K = tr(G Pi G Pi)/2,
+    E = sqrt(rho^T G rho),
+    V = kappa r^T G^(-1)r.
+
+This is the zero-total-momentum reduction of two occupied streams with x1=X+r, x2=X-r, p1=rho/2 and p2=-rho/2 and the positive interaction kappa(x1-x2)^T G^(-1)(x1-x2)/4. The interaction is a declared model input. Frobenius differentiation of the common action gives
+
+    Gdot = G Pi G,
+    Pidot = -Pi G Pi-rho rho^T/(2E)+kappa G^(-1)r r^T G^(-1),
+    rdot = G rho/E,
+    rhodot = -2 kappa G^(-1)r.
+
+Both h and the matrix j=2G Pi+r rho^T are conserved. Indeed, differentiating j makes the stream and interaction terms cancel pairwise; differentiating K,E,V gives respectively -A+Z, A-W and W-Z, where A=rho^T G Pi G rho/(2E), W=2 kappa r^T rho/E and Z=kappa r^T Pi r. Put delta=det j-(tr j)^2/4.
+
+**RELATIONAL-ELLIPTIC-BOUND-PAIR [T].** Every initial point with delta>0 has a unique complete trajectory for all real time. With h=h0 its proper pair separation d=2 sqrt(r^T G^(-1)r) satisfies
+
+    4 sqrt(delta)/h0 <= d <= 2 sqrt(h0/kappa),
+    E >= 2 sqrt(kappa delta/h0)>0.
+
+These bounds hold uniformly in a neighborhood whose delta is bounded away from zero and whose energy is bounded above.
+
+**Proof.** Whiten by B=G^(1/2)Pi G^(1/2), y=G^(-1/2)r and q=G^(1/2)rho. Then jhat=G^(-1/2)jG^(1/2)=2B+yq^T. Writing jhat=[[s+u,v+a],[v-a,s-u]], symmetry of B gives 2a=y1q2-y2q1 and delta=a^2-u^2-v^2. Therefore
+
+    E^2 V=kappa |q|^2 |y|^2 >=4 kappa delta.
+
+Since K,E,V are nonnegative and no larger than h0, this proves the displayed lower bounds and the upper separation bound. Also ||B||op<=sqrt(2h0), hence -cG<=Gdot<=cG with c=sqrt(2h0). On every finite time interval, G and G^(-1) are bounded. Energy then bounds Pi,r,rho, while the positive lower bound for E keeps rho away from zero. Thus no finite endpoint reaches either boundary of the smooth vector-field domain; local uniqueness and continuation give a complete flow. The uniform neighborhood statement follows by continuity of delta and h. This theorem concerns the reduced P=0 sector; it does not assert arbitrary nonzero-P stability.
+
+### A stable periodic rest minimum
+
+**RELATIONAL-STABLE-REST-ORBIT [T].** At kappa=3 and the exact charge
+
+    j* = [[0,4],[-2,0]],
+
+the global minimum of h is ten. It is attained at
+
+    z* = (G=I, Pi=[[0,-1],[-1,0]], r=e1, rho=6e2).
+
+The solution through z* has proper separation two, period sqrt(2) pi and nonlinear orbital stability on the exact fixed-j* level modulo the centralizer Z(j*) in GL(2,R).
+
+**Proof.** For a traceless elliptic charge, define in the whitened variables z=y^Tq, w=|y||q|, a=|y1q2-y2q1|/2 and b=sqrt(a^2-delta). Orthogonal decomposition into scalar and traceless symmetric parts and the reverse triangle inequality give
+
+    K >= z^2/16+(w/2-b)^2/4.
+
+Since w^2=z^2+4a^2 and E+V=E+kappa w^2/E^2,
+
+    h >= f(a) = 3 kappa^(1/3)a^(2/3)
+                         +(a-sqrt(a^2-delta))^2/4,
+    a >= sqrt(delta).
+
+Its stationary equation, with u=sqrt(1-delta/a^2), is delta^2(1-u)^4=64 kappa u^3(1+u)^2. The left side strictly decreases and the right side strictly increases on 0<u<1. Since f' tends to minus infinity at the lower endpoint and f tends to infinity, this gives the unique global minimum. At kappa=3,delta=8 it occurs at a=3,b=1; all inequalities are saturated at z* and h=1+6+3=10.
+
+Set Omega=[[0,-2],[1,0]], A(t)=exp(t Omega). The explicit trajectory is
+
+    G=A A^T, Pi=A^(-T)Pi* A^(-1),
+    r=A r*, rho=A^(-T)rho*.
+
+At t=0 its derivatives satisfy the displayed Hamilton equations; GL covariance and [Omega,j*]=0 prove this for all t. Omega^2=-2I gives the full labeled period sqrt(2)pi. At half the period r and rho change sign, so the full state has not returned.
+
+The equality conditions in the bound characterize the entire minimum set as Z(j*)z*. To see compactness of sublevels modulo that group, write j*=nu S R S^(-1) with nu=sqrt(8), S=diag(sqrt(2),1) and R=[[0,1],[-1,0]], and put Gbar=S^(-1)G S^(-T). Then
+
+    ||G^(-1/2)j*G^(1/2)||F^2
+       =nu^2(lambda1(Gbar)/lambda2(Gbar)+lambda2(Gbar)/lambda1(Gbar)).
+
+The left side is bounded on an energy sublevel by jhat=2B+yq^T. Scalar matrices lie in Z(j*), allowing det Gbar=1. Consequently G,G^(-1),Pi,r,rho have compact normalized sublevels inside the smooth domain. If arbitrarily small positive h-10 sublevels escaped a neighborhood of the minimum orbit in the quotient, normalized convergent representatives would limit to a minimum outside that neighborhood, a contradiction. Conservation of h-10 proves the stated stability. It does not assert attraction or position stability against free rescaling.
+
+### The original full center has a precise transport boundary
+
+Restore canonical X,P and the original full Hamiltonian
+
+    H_old=K+(|P+rho|G+|P-rho|G)/2+V,
+    J=j+XP^T,
+
+where |v|G=sqrt(v^TGv) and the smooth domain excludes P+rho=0 and P-rho=0. P,J,H_old are conserved and jdot=-Xdot P^T.
+
+**RELATIONAL-OLD-CENTER-TRANSPORT-BOUNDARY [T].** Every forward-complete smooth finite-energy trajectory at P!=0 has finite total longitudinal displacement and zero longitudinal mean velocity:
+
+    integral_0^infinity E_P Xdot^T G^(-1)Xdot dt < infinity,
+    lim_(T->infinity) P^T[X(T)-X(0)]/T=0,
+
+where E_P=(|P+rho|G+|P-rho|G)/2.
+
+**Proof.** For u=G^(1/2)P, q=G^(1/2)rho, a=|u+q|, b=|u-q| and n_+=(u+q)/a,n_-=(u-q)/b,
+
+    P^T Xdot=E_P |(n_++n_-)/2|^2
+            =E_P Xdot^T G^(-1)Xdot>=0.
+
+The triangle inequality gives |q|<=E_P, so at H_old=H0
+
+    |tr j|<=4sqrt(H0)+H0sqrt(H0/kappa)=C.
+
+Since P^TX=tr J-tr j, longitudinal displacement is monotone and bounded by 2C. Integration proves the assertion. This does not exclude transverse drift or all possible bound trajectories. It explains why the following moving model changes the center Hamiltonian explicitly.
+
+### An explicit stable moving completion and model inertia
+
+Declare a fixed SPD inverse metric gamma, c>0 and a separate canonical center X,P while retaining the intrinsic system above. Set
+
+    H=sqrt(h^2+c^2P^T gamma P).
+
+**RELATIONAL-DECLARED-BOOST-INERTIA [T].** On the intrinsic elliptic sector delta>0, this declared model has complete bound free trajectories and an explicit stable moving minimum family
+
+    E*(P)=sqrt(100+c^2P^T gamma P),
+    z(t)=z*((10/E*)t), Xdot=c^2gamma P/E*.
+
+Stability is on fixed intrinsic j*,P modulo the inherited intrinsic symmetry and center translations. Its energy curvature and rest acceleration under a declared center force give the same model mass m=10/c^2.
+
+**Proof.** Since h and P are constant, the intrinsic vector field is (h/H)X_h and the center velocity is c^2gamma P/H. Thus free intrinsic motion is a constant time-rescaling of the complete h-flow. At fixed j*,P, H strictly increases with h, so the same minimum set and conserved h-10 establish the stated quotient stability. Expanding E* gives 10+(c^2/20)P^Tgamma P+O(|P|^4). For H_total=H+W(X,t), f=-grad W gives
+
+    Xddot=(c^2gamma/H-c^4(gamma P)(gamma P)^T/H^3)f,
+
+which at rest is gamma f/(h/c^2). A smooth compactly supported force pulse from P=0 has the exact preparation P(t)=integral f, intrinsic clock tau(t)=integral 10/H(t), and z=z*(tau). It keeps the intrinsic minimum unchanged and yields work Delta H=integral Xdot^T f dt. The pulse and gamma,c are specified inputs.
+
+The law has actual canonical planar Poincare generators. In orthonormal coordinates x=gamma^(-1/2)X,p=gamma^(1/2)P, put R=[[0,-1],[1,0]], S=tr(jR), ell=x1p2-x2p1 and
+
+    L=ell+S, K=(H/c^2)x-SRp/(H+h).
+
+With epsilon12=1, direct Poisson differentiation gives {Ki,pj}=deltaijH/c^2, {Ki,H}=pi, {K1,K2}=-L/c^2, {L,pi}=epsilonijpj and {L,Ki}=epsilonijKj. The nontrivial spin contribution to the boost bracket is (2HS/c^2)(f+qf_q)=-S/c^2 for f=-1/(H+h), q=p^2. The exact Casimirs are H^2-c^2p^2=h^2 and HL-c^2(K1p2-K2p1)=hS.
+
+Within the expressly restricted class H=F(h,q), F(h,0)=h,F>0,F_h>0, the boost premises {Ki,pj}=deltaijH/c^2, {Ki,H}=pi and {Ki,h}=0 force 2FF_q=c^2, hence this same H. This conditional uniqueness within a declared class is optional evidence, not a requirement for the existence theorem. No uniqueness across all readings is asserted. The old simultaneous active GL charge j+XP^T is not conserved in the fixed-gamma model; its derivative is c^2gamma PP^T/H.
+
+### Closed recoil and a finite-clock mass ratio
+
+At the same kappa=3 there is a second stable intrinsic minimum
+
+    G_B=I, Pi_B=[[0,-3],[-3,0]], r_B=2e1,rho_B=24e2,
+    j_B=[[0,42],[-6,0]], delta_B=252,
+    (K_B,E_B,V_B,h_B)=(9,24,12,45).
+
+The preceding sharp bound applies with a=24,b=18: f'(24)=0, f(24)=45 and all equality conditions are attained. Its relative-equilibrium generator [[0,-7/2],[1/2,0]] gives the exact labeled period 4pi/sqrt(7), and the same centralizer compactness argument proves fixed-charge quotient stability.
+
+**RELATIONAL-CLOSED-RECOIL-RATIO [T].** Two such stable objects with h_A=10 and h_B=45, each using the common declared dispersion, admit a complete autonomous finite-energy recoil preparation. A specified finite common reference and calibrated intrinsic clocks read the exact model inertia ratio m_B/m_A=9/2.
+
+**Proof.** Use H_AB=epsilon_A+epsilon_B+W(X_A-X_B), epsilon_i=sqrt(h_i^2+c^2P_i^Tgamma P_i), with smooth nonnegative bounded finite-range repulsive W and bounded force. Then h_i,j_i and total P_A+P_B are conserved; intrinsic motion remains the original bound orbit with clock rate a_i=h_i/epsilon_i. Energy bounds both momenta and center speed is bounded, so the interacting flow is complete. For the explicit radial potential and gamma=I below, the bodies start at rest under a nonzero outward force and remain on the common radial line. After a short positive time their outward momenta are positive and nondecreasing until exit, so separation reaches the edge of the finite-range interaction in finite time. If initial W=w and M=h_A+h_B+w, outgoing momenta are opposite and
+
+    epsilon_A=(M^2+h_A^2-h_B^2)/(2M),
+    epsilon_B=(M^2+h_B^2-h_A^2)/(2M),
+    v_A=c^2gamma p/epsilon_A, v_B=-c^2gamma p/epsilon_B.
+
+Therefore |v_A|a_B/(|v_B|a_A)=h_B/h_A=9/2 in any common vector norm. A finite spectator C on the h_C=10 minimum with P_C=0 has constant center and tau_C=t; using relative positions against C supplies the two velocities and common clock without inserting a measured mass of C.
+
+For c=1,gamma=I and Q=|X_A-X_B|^2, choose W=22exp[1/3-Q/(1-Q)] for Q<1 and zero otherwise. Initial separation e1/2 gives w=22, total AB energy 77, outgoing energies (26,51), opposite momenta of length24, speeds (12/13,8/17) and calibrated clock rates (5/13,15/17). Thus the ratio is exactly9/2. The exact checks are 26^2-24^2=10^2, 51^2-24^2=45^2 and 26+51=77.
+
+For a free covariant center reading use Y=x+c^2S Rp/(h(H+h)). It has {Y_i,H}=c^2p_i/H, {Y_i,K_j}=Y_jp_i/H and {Y1,Y2}=c^2S/(hH). Its free shift from x is constant, so the velocity ratio is unchanged. The interaction above uses canonical X; interacting Lorentz locality is not asserted. Clock rates require a calibrated finite phase-tracking window or retained cycle history. An instantaneous periodic state alone is not an unbounded clock.
+
+These theorems establish existence and correctness of the specified models, preparations and readings. They neither require nor establish that U uniquely forces the declared Hamiltonian, physical clock calibration, species assignment, detector coupling, SI mass or equality of inertial and gravitational mass.
+
 ## 11. The pentit ring and the magic boundary
 
 In F_25 = F_5[tau]/(tau^2 - 2), the ramified images are J = 2 and
@@ -15560,6 +29687,170 @@ compatible with the frozen action and observables; negative closure requires
 an exhaustive exact classification yielding no lift or more than one
 inequivalent lift under every registered constraint.
 
+### DECLARED-CONTACT-MERIDIAN-ALGEBRA [T]
+
+**Scope.** The following statements concern exact permutations of the
+specified finite carriers. They distinguish the group of fixed words in
+six one-cell operations from an explicitly enlarged two-cell interface.
+The carrier and the chosen operations are the premises of this
+existence theorem.
+
+Work over F5. A complete cell is x=(p1,p4,p1p,p4p,q,r), with
+p=(p1,p4,p1p,p4p). Define the permutations
+
+    a(x)=(p4,p1,p4p,p1p,q,r),
+    b(x)=(-p1p,-p4p,-p1,-p4,-q,-r),
+    c(x)=(-p1p+2,-p4p+1+r,-p1+2,-p4+1-r,1-q,-r),
+    d(x)=((2,1,3,4)-p,1-q,1-r),
+    e(x)=((2,1,3,4)-p,2-q,1-r).
+
+Applying any one of these five maps twice gives x, so each is
+a permutation of the complete cell.
+
+Supply the additional involution Ucal(p,q,r)=(p,q,P_q(r)),
+where P_q acts on the ordered set (0,1,2,3,4) as follows:
+
+| q | P_q |
+|---|---|
+| 0 | (0,2,1,3,4) |
+| 1 | (0,1,2,3,4) |
+| 2 | (2,1,0,3,4) |
+| 3 | (1,0,2,3,4) |
+| 4 | (1,0,2,3,4) |
+
+Composition is from right to left. Let
+Gamma_plus=<a,b,c,d,e,Ucal> be the group of their complete
+permutations on F5^6. It contains every finite fixed word and its
+inverse; the word can have arbitrary length but is selected
+independently of the input state.
+
+There is an exact S3 subgroup generated by M=Ucal and
+N=e Ucal e. Both fix p and q, and
+
+    M_q=P_q,                 N_q(r)=1-P_(2-q)(1-r).
+
+The complete transposition table is
+
+| q | M_q | N_q |
+|---|---|---|
+| 0 | (1 2) | (1 4) |
+| 1 | I | I |
+| 2 | (0 2) | (0 4) |
+| 3 | (0 1) | (0 1) |
+| 4 | (0 1) | (0 1) |
+
+Consequently M²=N²=(MN)³=I and MNM=NMN on the entire
+carrier, including occupied r registers. These relations give
+at most six elements: put t=MN, so t³=I, M²=I and
+MtM=t^(-1), reducing every word to t^i or t^i M.
+The q=0 fiber realizes all six distinct permutations of
+{1,2,4}, so the complete generated group is exactly S3.
+In particular it is a noncyclic image of the abstract braid
+presentation <s,t | sts=tst>, with both generators of order two.
+
+Nevertheless every homomorphism
+
+    rho:SL2(F5) -> Gamma_plus
+
+kills the central matrix -I. Thus this fixed-word group contains
+no faithful copy of SL2(F5), the binary icosahedral group
+identified in COLOR-CORE-2I.
+
+Here is a proof for all fixed words, without a word-length search.
+Every element of Gamma_plus has the form
+
+    q'=epsilon q+k,
+    r'=pi_q(r),
+    p'=L p+t(q,r),
+
+where epsilon is ±1, k is in F5, each pi_q is a permutation
+of F5, t:F5²->F5^4, and L is independent of p,q,r.
+The possible L lie in the abelian group generated by
+
+    A_p(p)=(p4,p1,p4p,p1p),
+    B_p(p)=(-p1p,-p4p,-p1,-p4), and -I4.
+
+These are commuting involutions. Each named generator has
+this form; in particular c has translation
+(2,1+r,2,1-r), so its r-dependence is retained. Composition
+and inversion preserve the form: in a product F G the
+translation is L_F t_G(q,r)+t_F(q_G,r_G).
+The q action lies in the solvable dihedral group of order ten.
+After projecting simultaneously to (q,r,L), the kernel consists
+of p translations t(q,r), a subgroup of the additive group
+(F5^4)^(F5²). This kernel has exponent five.
+
+Put G=SL2(F5). It is perfect. To prove this directly, let
+u(t)=[[1,t],[0,1]], l(t)=[[1,0],[t,1]] and H=diag(2,3).
+Using comm(A,B)=ABA^(-1)B^(-1),
+
+    comm(H,u(t))=u(3t),           comm(H,l(t))=l(3t).
+
+The elementary matrices generate G: row additions eliminate
+the lower-left and upper-right entries whenever the first pivot
+is nonzero; a row interchange handles a zero pivot. All needed
+diagonals are elementary products, since
+
+    w(a)=u(a)l(-a^(-1))u(a)
+        =[[0,a],[-a^(-1),0]],
+    w(a)w(-1)=diag(a,a^(-1)).
+
+As 3 is invertible, every elementary generator is a commutator.
+Therefore G=[G,G].
+
+Every homomorphism G->S5 kills -I. Its image is perfect and
+has trivial sign, hence lies in A5. If the image of -I were
+nontrivial, it would be a double transposition. As -I is
+central, the whole image would lie in its centralizer in A5.
+For (1 2)(3 4) that centralizer is the four-element group
+{I,(1 2)(3 4),(1 3)(2 4),(1 4)(2 3)}: a commuting
+permutation fixes the unique fixed letter5, and the even
+elements in the eight-element centralizer on the other four
+letters are precisely these. It is abelian, contradicting a
+nontrivial perfect image.
+
+Now rho(G) has trivial projection to both the abelian L group
+and the solvable q group, since a perfect solvable image is
+trivial. It fixes each q fiber and gives five homomorphisms
+G->S5 on r. Each kills -I by the preceding argument.
+Thus rho(-I) lies in the exponent-five p-translation kernel,
+while its order divides two. It is the identity, as claimed.
+This argument concerns homomorphisms into Gamma_plus. It
+does not automatically classify arbitrary quotient groups of
+Gamma_plus, state-selected programs, or additional interfaces.
+
+There is a complementary positive construction on two complete
+cells x,y in F5^6. Explicitly supply the full-cell shears
+
+    C0(x,y)=(x+2y,y),
+    D0(x,y)=(x,y+2x).
+
+On the cell index these are the matrices
+C0=[[1,2],[0,1]] and D0=[[1,0],[2,1]]. Direct multiplication gives
+
+    C0 D0 C0=D0 C0 D0=[[0,2],[2,0]],
+    C0^5=D0^5=I,
+    (C0 D0)^3=-I.
+
+Their powers include every upper and lower elementary matrix,
+since 2 generates the additive group F5. The elimination above
+therefore proves <C0,D0>=SL2(F5). Its order is 120: there
+are 24 nonzero choices for the first column, and exactly five
+choices of second column with determinant one. Its action on
+the pair of complete cells is faithful. Indeed, evaluating an
+index matrix on (v,0) and (0,v), for any nonzero cell vector v,
+recovers both columns. In particular -I sends (x,y) to
+(-x,-y) and is nontrivial. The shears preserve x wedge y by
+bilinearity and alternatingness of the exterior product.
+
+Thus the specified two-cell interface has a faithful order-five
+braid-generator pair with nontrivial central involution, whereas
+the six specified one-cell fixed-word operations cannot supply
+such a faithful group action. These are statements about two
+explicitly different operation classes. A faithful algebraic
+action alone does not supply a spatial embedding or topological
+stability of a knot.
+
 ## 13. Gravity and cosmology
 
 The bridge law alpha B g = 1; G proportional to alpha^20 with the
@@ -15613,9 +29904,10 @@ permits induced tensor power at quadratic field order
 (TT-QUADRATIC-INDUCED) [D]; a numerical r_T(k) is supplied separately by the adopted complete
 TT-VECTOR-STATE-NORMALIZATION [D] witness below. Its planar induced
 field and scalar-clock context differ from the isotropic linear-zero
-reading above. Dark
-energy w = -14/15; Omega_b = pi^2 / 200; Omega_DM / Omega_b =
-18 p^3 ln^2(phi) / pi^4, and the dark matter ratio 5 : 1 follows from
+reading above. The register retains w = -14/15 as a form. Its constant
+empirical reading failed (DE-W-CONSTANT [F]). The other forms include
+Omega_b = pi^2 / 200 and Omega_DM / Omega_b = 18 p^3 ln^2(phi) / pi^4.
+The dark matter ratio 5 : 1 follows from
 Thue-Morse pair statistics (COSMOLOGY-REGISTER at D, the committed
 forms with fenced comparisons). For DE-CONFORMAL-WEIGHT [O], its
 `w = -14/15` entry is only a committed target and consistency witness.
@@ -16342,6 +30634,622 @@ emission theorem.
 The exact proof is the complete construction and first-variation argument
 above, together with the separately proved K1 bound in this Canon. No
 external draft or numerical source fixture is a premise of this closure.
+
+### Explicit source, reversible occupied record and finite funding
+
+Let O=Z[j], where 1+j+j²+j³+j⁴=0 and conjugation sends j to j⁻¹. Put phi=−j²−j³, J=1+j², A=diag(J,phi), B(q)=[[1,q],[0,1]]. Herm_2(O) has eight integer coordinates: for H=[[a,c],[c*,d]], write a=a0+a1 phi, d=d0+d1 phi, c=sum_(i=0)^3 c_i j^i. Define
+
+    N(H)=Tr_(Q(j)/Q)(tr(H²))
+        =4a0²+4a0a1+6a1²+4d0²+4d0d1+6d1²
+         +10sum_i c_i²−2(sum_i c_i)².
+
+The full core x=(s,q,H,R,Z,p) has s,q in Z, H,R,Z in Herm_2(O), and phase p in Z/6. At phases0,…,5, respectively, apply
+
+    (s,q) <- (s−q,s),
+    H <- B(−q) H B(−q)†,
+    H <- A⁻¹ H A⁻†,
+    H <- B(q) H B(q)†,
+    H <- A H A†,
+    Z <- Z+H−R,
+
+then increment phase modulo6; unmentioned coordinates are retained. This is one autonomous bare map T. Its declared positive account is
+
+    E(x)=1+s²−sq+q²+N(H)+N(R)+N(Z).
+
+For b>=0 and epsilon=±1, attempt y=T^epsilon x. Accept with bank b'=b+E(x)−E(y) if b'>=0; otherwise retain x,b and reverse epsilon. Denote this full transition F and direction reversal Rev.
+
+**INTEGER-HERMITIAN-OCCUPIED-SOURCE [T].** T and F are bijections on their complete declared carriers, F⁻¹=Rev F Rev, E+b is conserved, and every fixed-total-account shell is finite with purely periodic complete F orbits. On the two ready states
+
+    s=a in {−1,+1}, q=0, H=R=diag(0,1),
+    Z=Z0=[[1,j],[j*,1]], p=0, epsilon=+1,
+
+both with the same initial bank772 and core account26, six accepted microsteps produce an occupied record whose fixed reading coeff_j(Z01)−1 is exactly a. The sharp required banks are716 and772, respectively; final banks at common bank772 are56 and0. The old detector state remains exactly recoverable.
+
+**Proof.** The identities phi²=phi+1, phi⁻¹=phi−1, J⁻¹=−j−j² and J phi=j show that every transport and its inverse are integral. The source kick has inverse(s',q')↦(q',q'−s'), and the last gate has inverse Z↦Z−H+R. The phase identifies the preceding gate, so T is a bijection. Accepted funded edges reverse with bank exactly b. A rejected edge yields the same rejection when tested in the reversed inverse construction, proving F⁻¹=Rev F Rev. Both branches preserve E+b.
+
+The displayed trace polynomial gives N(H)>=2||H_8||², since (sum c_i)²<=4sum c_i² and each diagonal pair is at least2(a0²+a1²). Also s²−sq+q²>=(s²+q²)/2. Thus every fixed E+b shell has finitely many integer states; its bijection F is a finite permutation.
+
+Write v=J/phi−1=−2+j−j² and w=v v*=9−5phi. The four transport gates compose to C_q=A B(q) A⁻¹ B(−q)=[[1,qv],[0,1]]. After the source kick q=a, so H_final=[[w,av],[av*,1]] and
+
+    Z_final=[[1+w,j+av],[j*+av*,1]].
+
+The j coefficient changes from1 to1+a, proving the source reading. Direct trace reduction gives N(H) through the four transport gates as16,36,120,350; N(Z0)=16 and N(R)=4. At the last gate N(Z_final)=414+28a, since Tr(w)=26, Tr(w²)=294 and Tr(jv*+j*v)=14. Hence the full prefix account lists are
+
+    a=−1: 26,26,38,58,142,372,742;
+    a=+1: 26,26,38,58,142,372,798.
+
+Their prefix maxima prove the sharp banks and final balances. The inverse last gate reconstructs Z_old=Z_final−H_final+R without overwriting any source/reference coordinate. This theorem uses all Hermitian detector states: positive cost N does not require a positive-semidefinite detector matrix. The occupied a=+1 output may be indefinite.
+
+### A primitive integer sourced metric reader
+
+Let m=324, e=(1,1,1,1,1), ell=(1,−1,0,0,0), and let S shift five cyclic sites. Put
+
+    C=460I+29(S+S⁻¹)+65(S²+S⁻²), L=2I−C/m.
+
+Extend the preceding core by P,Q in Z⁵ and k>=1, replace the phase set by Z/7, and retain the same first six gates. At phase6, read the retained source coefficient chi=coeff_j((H−R)01) and set, for the fixed coupling lambda in {0,1},
+
+    P'=CP−a(k)Q+2lambda chi ell, Q'=P, k'=k+1,
+    a(1)=m, a(k)=m² for k>=2.
+
+Increment phase modulo7. The full core now has38 coordinates and the funded carrier40. Its account is E_field=E+k+||P||²+||Q||². Use the same domain-and-bank reflection, with undefined backward core moves refused.
+
+For any listed word
+
+    w in {0010,0011,0100,0101,0110,1001,1010,1011,1100,1101},
+
+set u_t=w_(t+2)−w_t for t=0,1, read site indices modulo5, and let P_t be the two-one vector at sites u_t,u_t+1. Initialize P=P1,Q=P0,k=1 and the preceding ready source, now allowing a=0 as well. Let D0=2 and D_n=2m^(n−1) for n>=1. The metric reading at a reached field counter n is
+
+    h_n=P_n/D_n,
+    g_n(r)=diag(−1,1+h_n(r),1−h_n(r),1).
+
+The free K1 theorem already in Canon gives sum h_n^free=1 and −59/100<h_n^free(r)<99/100 for these ten initial words at all counters. It is the sole imported analytical bound below.
+
+**INTEGER-PRIMITIVE-SOURCED-METRIC [T].** The extended core map is injective with its exact stated congruence inverse, and its funded completion is a total bijection conserving E_field+b with finite shells. The current-state reader reproduces exactly
+
+    (Delta_c²+L)h_n=lambda chi_n ell/m^n,
+    chi_n=a(1,2,2,1,0,0) periodically.
+
+For every integer forcing sequence lambda chi_n, the minimal common denominator is exactly d_n=2m^(n−1) at n>=1. On the ready-source histories the displayed metric is Lorentzian at every reached counter, including retraced funded prefixes. At equal word and reached counter2, source signs±1 with lambda1 give the nonzero exact difference h_2^(+)−h_2^(−)=ell/162. Thus this specified occupied source, exact integer transition and primitive reader produce a definite sourced metric response.
+
+**Proof.** The six source inverses are already explicit. A candidate field image(P',Q',k',0) has a predecessor precisely when k'>=2 and every coordinate of CQ'−P'+2lambda chi ell is divisible by a(k'−1). The unique predecessor has P=Q', Q=(CQ'−P'+2lambda chi ell)/a(k'−1), k=k'−1, phase6; chi remains available because the field gate retained H,R. Distinct output phases cannot collide. Domain-and-bank reflection therefore satisfies the preceding two inverse compositions. Properness of E_field gives finite shells. The height7(k−1)+p strictly increases under bare forward gates, so every admitted component of L vertices is a path and its full reflected period is2L.
+
+The successive loop parameters are a,a,0,−a,−a,0, so the cumulative shears are a,2a,2a,a,0,0. Because C_q C_t=C_(q+t) and coeff_j(v)=1, the source coefficient is exactly the displayed chi_n. Dividing the first field step by D2 and subsequent ones by D_(n+1) gives the displayed rational recurrence. Since e^TC=2m e^T and e^Tell=0, induction gives sum P_n=D_n.
+
+Modulo2, C=J5+I, all P_n have even sum and the other terms are even; hence P_n=P1 modulo2 for n>=1. Thus at least one numerator is odd. Modulo3, C=−I−J5. Select a site r* among2,3,4 outside the two-one support of P1; ell(r*)=0. The first step gives P2(r*)=1 modulo3. For n>=2, sum P_n=D_n=0 modulo3, so P_(n+1)(r*)=−P_n(r*) modulo3 and this entry never vanishes. Since D_n has only prime factors2,3, no common factor cancels; d_n=D_n. The numerator vector is primitive because its sum is D_n. Consequently any common-integer-pair representation h=Ptilde/Dtilde has Dtilde>=d_n and ||Ptilde||²+Dtilde²>=(6/5)d_n². The actual account does not charge a separately stored denominator, so its own lower bound is E_field>=||P_n||²>=d_n²/5.
+
+On e-perp, L has eigenvalues(235±18sqrt5)/324 in(1/2,1). Writing cos omega=1−mu/2 gives sin²omega=mu(1−mu/4)>3/8, so the zero-initial-data Green operator satisfies ||G_j||<sqrt(8/3). Since |chi1|<=1, later |chi_t|<=2 and ||ell||=sqrt2,
+
+    ||h_n−h_n^free||_infinity
+      <(5/2)(1/m+2sum_(t>=2)m^(−t))
+      =1625/209304<1/125.
+
+Together with the imported free bound this gives −299/500<h_n(r)<499/500 and det g_n(r)=−(1−h_n(r)²)<−999/250000. Reversal retraces the same field readings. Unrestricted integer core states can yield degenerate/non-Lorentz metrics, so this signature conclusion is restricted to ready histories. Finally P2^(+)−P2^(−)=4ell and D2=648 give ell/162. A sufficiently large finite prefix bank exists by the explicit proper account; an unlimited forward history from one finite bank is not asserted.
+
+
+### A reciprocal autonomous action and its exact energy
+
+On five cyclic sites let e=(1,1,1,1,1), ell=(1,-1,0,0,0), m=324, g=1/m and
+
+    C5=460I+29(S+S^(-1))+65(S^2+S^(-2)),
+    L=(648I-C5)/324,
+    V=((L,-g ell),(-g ell^T,1)).
+
+Here S is the cyclic shift. Fix a in {-1,0,1}, f=(0,0,0,0,0,a/4), and a real six-component field x=(h,chi). The declared reduced discrete action is
+
+    A=sum_n (||x_(n+1)-x_n||^2/2-x_n^T V x_n/2+f^T x_n),
+
+with fixed endpoints or finite-support interior variations. It gives exactly
+
+    (Delta_c^2+L)h_n=g chi_n ell,
+    (Delta_c^2+1)chi_n=a/4+g ell^T h_n.
+
+Both kinetic signs are positive and both source/field feedback terms come from the same interaction. Summing the first equation preserves a constant spatial mean when the initial two means agree. The following positive-definiteness assertions restrict to the fixed-mean difference space E=e^perp x R.
+
+**INTEGER-JOINT-ACTION-ENERGY [T].** There is a unique coupled equilibrium x* on every fixed spatial mean. With z_n=x_n-x*, the interaction-inclusive bond quantity
+
+    H_n=||z_n-z_(n-1)||^2/2+z_(n-1)^T V z_n/2
+
+is exactly conserved and positive definite on E x E. The discrete action gives a canonical symplectic kick-and-drift map. Its conserved alternating pairing applies to tangent solutions or solutions centered at the same equilibrium.
+
+**Proof.** On e^perp, the eigenvalues of L are (235+/-18sqrt(5))/324, each twice, between 1/2 and1. The coupling perturbation has norm sqrt(2)/324. Therefore every eigenvalue of V on E lies strictly between0 and2, while its full kernel is span((e,0)). Hence V is invertible on E and gives the unique equilibrium there. For mean sum h=1, define q=8683757; direct substitution yields
+
+    chi*=(a/4)8684010/q,
+    h*=e/5+(a/4)(40986,-40986,5832,0,-5832)/q.
+
+The centered equation is z_(n+1)-2z_n+z_(n-1)+Vz_n=0. For arbitrary slices,
+
+    H_(n+1)-H_n
+      =(z_(n+1)-z_(n-1))^T
+        [z_(n+1)-2z_n+z_(n-1)+Vz_n]/2.
+
+It vanishes on every solution. Put u=z_n-z_(n-1), v=(z_n+z_(n-1))/2. Then
+
+    H_n=u^T(I-V/4)u/2+v^T Vv/2,
+
+which proves positivity on E x E; on the unrestricted two-slice space it is semidefinite because of the constant spatial mode. The one-bond Lagrangian gives p'=p-Vx+f and x'=x+p'. Its derivative is symplectic by direct block multiplication, since V=V^T. For centered solutions the conserved pairing is z_(n-1)^1 dot z_n^2-z_n^1 dot z_(n-1)^2. On uncentered affine solutions its difference is f dot(x_n^1-x_n^2), so conservation of that uncentered expression is not asserted. A symplectic form is alternating, not positive; the positive energy and positive kinetic metric are separate forms. The exact discrete map is not identified with the unit-time continuous flow of H_n.
+
+### A complete integer realization with funding
+
+Let B=m(2I6-V)=((C5,ell),(ell^T,m)), which is integral. An integer core has Z,R in Z^6, D>=1 and a Hermitian matrix H in Herm_2(Z[j]), where 1+j+j^2+j^3+j^4=0. Decode the current and previous fields as Z/D and R/D. Let Y be the sixth coordinate of Z and define
+
+    Z'=BZ-mR+81aD e6, R'=mZ, D'=mD,
+    H'=M(Y'-Y)H M(Y'-Y)^dagger,
+    M(t)=[[1,t(-2+j-j^2)],[0,1]].
+
+**INTEGER-JOINT-FUNDED-REALIZATION [T].** This integer core step is an injection whose exact inverse image is decided by thirteen divisibility conditions. With the proper positive integer account
+
+    Ecore=1+D+||Z||^2+||R||^2+N(H),
+    N(H)=Tr_(Q(j)/Q)(tr(H^2)),
+
+adjoin b>=0 and epsilon in {+1,-1}. Attempt the core step in direction epsilon. If the inverse is undefined or the new bank b+Ecore(x)-Ecore(y) would be negative, fix the core and bank and reverse epsilon; otherwise execute it and update the bank. This is a total bijection. It separately conserves Ecore+b and the decoded H_n. Every fixed-account shell is finite and every complete orbit is periodic.
+
+**Proof.** Dividing the integer step by mD gives exactly the preceding reciprocal field/source equations. A proposed image forces D=D'/m, Z=R'/m and R=(BZ+81aDe6-Z')/m. Thus divisibility of D', the six R' entries and the six final numerators is necessary and sufficient. M(t)^(-1)=M(-t) supplies the occupied Hermitian inverse. There is no overwritten source or pointer.
+
+For H=[[a,c],[c*,d]], write a=a0+a1phi,d=d0+d1phi, phi=-j^2-j^3, and c=sum_(i=0)^3 c_i j^i. Then
+
+    N(H)=4a0^2+4a0a1+6a1^2+4d0^2+4d0d1+6d1^2
+                       +10sum c_i^2-2(sum c_i)^2
+         >=2||(a0,a1,d0,d1,c0,c1,c2,c3)||^2.
+
+This proves properness. An accepted edge is reversed with exactly the old nonnegative bank. A refused edge is again refused after conjugating by direction reversal Rev. Consequently F^(-1)=Rev F Rev on the entire carrier; F itself need not be an involution. Accepted edges preserve both accounts, and refusals change neither decoded slice. Properness makes the fixed Ecore+b shell finite. Along bare forward edges D strictly grows by m, so each component is a path; an L-vertex funded path has period exactly2L including its endpoint reflections. This does not identify arithmetic storage cost with the quadratic field energy or assert an unlimited finite-bank forward trajectory.
+
+### An exact scalar-lapse action and Ward identity
+
+For the same rational symmetric V define
+
+    C=I6-V/2, D=I6-C^2,
+    K=[[0,I6],[-D,0]], M0=((C,I6),(-D,C)),
+    H(q,p)=(p^Tp+q^TDq)/2.
+
+C,D commute and C^2+D=I6. Since0<V<2 on E, D is positive on E and has kernel span((e,0)). Direct block multiplication proves M0 is symplectic and preserves H, K is its Hamiltonian generator and [M0,K]=0. Set
+
+    R(s)=exp(sK), M(s)=M0R(s)=[[U(s),B(s)],[-DB(s),U(s)]].
+
+The block functions are symmetric and commute, U'=-DB, B'=U, U(0)=C, B(0)=I6 and U^2+DB^2=I6. On every regular chart det B(s)!=0, put E(s)=B(s)^(-1), A(s)=E(s)U(s), and
+
+    F_s(q,Q)=(q^TA(s)q+Q^TA(s)Q)/2-q^TE(s)Q.
+
+**SCALAR-LAPSE-EXACT-WARD-FAMILY [T].** F_s is an exact type-1 generating family for M(s), with rational coefficients at every formal order. The action S=sum_b F_(s_b)(x_(b-1),x_b)+(x_0^TVx_0+x_T^TVx_T)/4 is nearest-bond and separable in its lapse parameters at every order. It admits the following exact off-shell Ward symmetry for endpoint-zero t:
+
+    delta s_b=t_b-t_(b-1),
+    delta x_n=t_n(l_n+r_n)/2,
+    l_n=A(s_n)x_n-E(s_n)x_(n-1),
+    r_n=E(s_(n+1))x_(n+1)-A(s_(n+1))x_n.
+
+**Proof.** E'=-AE, A'=-E^2 and E^2-A^2=D follow from the block identities. Thus p=-partial_q F_s=EQ-Aq and P=partial_Q F_s=AQ-Eq give exactly (Q,P)=M(s)(q,p), and partial_s F_s=-H(q,p)=-H(Q,P). The interior field gradient of S is l_n-r_n. Summation by parts turns lapse work into sum_n t_n(H(x_n,r_n)-H(x_n,l_n))=-sum_n t_n(l_n-r_n) dot(l_n+r_n)/2, exactly cancelling field work. No field equation was used. Each action term has only one bond's fields and lapse, proving locality and separability. The formal inverse exists since B(0)=I6. Analytic configuration claims retain det B!=0; a global configuration chart or global rational exponential is not asserted. Full phase maps themselves are entire.
+
+Adding any specified skew operator A_t(s) times the field gradient preserves this Ward identity because f^TA_t f=0. It does not automatically make the generators commute. The adjustment acts only on interior vertices 1,...,T-1; endpoint rows and columns are absent. In neighbor formulas set f0=fT=0, without imposing endpoint field equations. In the particular nearest-neighbor adjustment with upper block [A_t(s)]_(n,n+1)=s_(n+1)(t_n+t_(n+1))I6/8 and antisymmetric lower block, generators commute through order two for the scaled fields delta_t=epsilon V_t, where
+V_t s_b=t_b-t_(b-1) and V_t x_n=t_n(l_n+r_n)/2+[A_t(s)f]_n,
+with f_n=l_n-r_n and s_b=epsilon alpha_b. The convention for the bracket is
+[V_t,V_r]=V_t V_r-V_r V_t on coordinate functions. They have the following boundary.
+
+**SCALAR-LAPSE-CUBIC-COMMUTATOR-BOUNDARY [T].** For T=4, x3=u=(1,0,-1,0,0,0), all other fields zero, alpha3=1 and vertex parameters t1=1,r2=1, the specified adjusted bracket has degree-three coefficient -Cu/8 at slice1 and zero elsewhere, namely
+
+    (-395/5184,0,395/5184,-1/144,1/144,-1/5184).
+
+**Proof.** Differentiating the raw mean-momentum generators gives
+
+    [delta_t,delta_r]x_n=-epsilon^2/4 *
+      [(r_n t_(n-1)-t_n r_(n-1)) E_n f_(n-1)
+       +(r_n t_(n+1)-t_n r_(n+1)) E_(n+1) f_(n+1)],
+
+where r in the vertex coefficients denotes the second fixed parameter,
+not the right momentum. The upper neighboring entry contributed by the
+adjustment at degree two is
+
+    [(t_(n+1)-t_n)(r_n+r_(n+1))
+      -(r_(n+1)-r_n)(t_n+t_(n+1))]/8
+      =(r_n t_(n+1)-t_n r_(n+1))/4.
+
+It cancels the displayed raw bracket at E_b(0)=I; the lower entry is its
+negative transpose, and all lapse components vanish. This proves degree-two
+commutation for every state and endpoint-zero parameter pair.
+At s3=a, write A=A(a),E=E(a). The exact gradients are f1=0,f2=-Eu,f3=(A+C)u. Differentiating the full neighboring generator expressions, including terms whose values vanish at this witness, gives [V_t,V_r]x1=-a(A+C)u/16 and other components zero. Substitution a=epsilon and the overall epsilon^2 factor give -epsilon^3Cu/8+O(epsilon^4). This proves noncommutation of this particular extension; it does not exclude later higher-range or higher-order corrections.
+
+### What fixed total lapse determines
+
+**SCALAR-FIXED-DURATION-CLASSIFICATION [T].** At fixed horizon T>=3, field-stationary phase histories of the displayed scalar family, modulo the specified endpoint-fixed finite lapse redistribution, are completely classified by their initial phase z0 and total lapse Lambda. Fixing Lambda before variation imposes no numerical energy. For prescribed configuration endpoints and an additional energy shell, the solution fiber is explicitly an affine kernel intersected with a sphere.
+
+**Proof.** Field stationarity matches left and right momenta, so z_b=M(s_b)z_(b-1). If a_n=sum_(b<=n)s_b, commutation gives z_n=M0^nR(a_n)z0. Under s'_b=s_b+theta_b-theta_(b-1), z'_n=R(theta_n)z_n and theta0=thetaT=0, z0 and Lambda are invariant. Conversely equal z0,Lambda give the required unique theta_n=a'_n-a_n. The invariant dressed phases are R(-a_n)z_n=M0^nz0. This is the declared finite phase equivalence, not an assertion that all regular representatives can be joined without crossing a configuration caustic.
+
+Since partial_(s_b)F=-H and every stationary bond has the same H, independently varying all s_b in S forces H=0. In S+Efixed sum s_b it forces H=Efixed. Under the prior constraint sum delta s_b=0, however, lapse work is (-H+Efixed)sum delta s_b=0 for every H. Therefore adding Efixed Lambda to a fixed-Lambda variational problem cannot select energy.
+
+Write the total phase map M0^T R(Lambda) with upper blocks U_T,B_T, where the superscript T here denotes the integer horizon power. Given configuration endpoints q,Q, the initial momentum must satisfy B_Tp0=Q-U_Tq. If inconsistent there is no history. Otherwise write p0=p*+w with p* the minimum-norm solution perpendicular to ker B_T. On the separately imposed shell H=Efixed one has ||w||^2=2Efixed-q^TDq-||p*||^2=rho^2. If k=dim ker B_T=0 there is one solution exactly when rho^2=0. If k>0, negative rho^2 gives none, zero gives one and positive rho^2 gives S^(k-1). These are real phase-space classifications, not rational point counts or a physical measurement law.
+
+
+### SCALAR-LAPSE-QUARTIC-STENCIL-CLOSURE [T]
+
+Scope: the declared six-component scalar-lapse family, every finite horizon
+`T>=3`, fixed endpoint configurations, and endpoint-zero gauge parameters.
+The Ward symmetry below is exact on every regular configuration chart and
+as a formal series. The adjusted off-shell bracket vanishes through degree
+four in the scaled lapse expansion. The stated stencil widths concern the
+skew operators acting on interior field gradients.
+
+Use the symmetric matrix V and the scalar generating family already defined
+in `SCALAR-LAPSE-EXACT-WARD-FAMILY`. Thus `C=I6-V/2`, `D=I6-C^2`,
+`M(s)=M0 exp(sK)`, `E(s)=B(s)^(-1)`, `Acoef(s)=E(s)U(s)`, and
+
+```
+F_s(q,Q)=(q^T Acoef(s)q+Q^T Acoef(s)Q)/2-q^T E(s)Q,
+S(q,s)=sum_(b=1)^T F_(s_b)(q_(b-1),q_b)
+                   +(q_0^T Vq_0+q_T^T Vq_T)/4.
+```
+
+All operators below have interior rows and columns `1,...,T-1`; no endpoint
+field equation is imposed. Set the endpoint components of an interior gradient
+to zero when a neighbor formula needs them. Put
+
+```
+l_n=Acoef(s_n)q_n-E(s_n)q_(n-1),
+r_n=E(s_(n+1))q_(n+1)-Acoef(s_(n+1))q_n,
+g_n=l_n-r_n,                    W_t(q)_n=t_n(l_n+r_n)/2,
+partial_t=sum_(b=1)^T (t_b-t_(b-1)) partial/partial s_b,
+t_0=t_T=0.
+```
+
+Let H be the interior Hessian of S and `L_t=partial W_t/partial q_int`.
+For arbitrary fixed endpoints, g and W_t are affine functions of the interior
+fields: `g=Hq_int+c(s;q_0,q_T)`. They are not silently replaced by their
+linear parts. Their nonzero Hessian and Jacobian blocks are
+
+```
+H_nn=Acoef(s_n)+Acoef(s_(n+1)),
+H_(n,n-1)=-E(s_n),              H_(n,n+1)=-E(s_(n+1)),
+(L_t)_nn=t_n[Acoef(s_n)-Acoef(s_(n+1))]/2,
+(L_t)_(n,n-1)=-t_n E(s_n)/2,   (L_t)_(n,n+1)=t_n E(s_(n+1))/2.
+```
+
+For any specified skew interior matrix series `J_t(s)=-J_t(s)^T`, linear in
+t, define a vector field by
+
+```
+V_t s_b=t_b-t_(b-1),       V_t q_int=W_t(q)+J_t(s)g.
+```
+
+It satisfies `V_t S=0`, `V_t g=-(L_t+J_t H)^T g`, and
+
+```
+[V_t,V_r] q_int=F_(t,r)g,
+F_(t,r)=Omega_(t,r)+partial_t J_r-partial_r J_t
+       +L_r J_t+J_t L_r^T-L_t J_r-J_r L_t^T
+       +J_r H J_t-J_t H J_r,
+(Omega_(t,r))_(n,n+1)=-(r_n t_(n+1)-t_n r_(n+1))E(s_(n+1))/4.
+```
+
+Omega has the negative-transpose lower band and zero other blocks. F is
+skew. Every lapse component of the bracket is zero.
+
+Here is an explicit skew choice `J_t=J_t^1+J_t^2+J_t^3`, with the superscript
+denoting homogeneous degree in s. The following are its upper blocks;
+lower blocks are their negative transposes and all other blocks are zero:
+
+```
+(J_t^1)_(n,n+1)=(t_n+t_(n+1))s_(n+1) I6/8,
+(J_t^2)_(n,n+1)=-(t_n+t_(n+1))s_(n+1)^2 C/16,
+(J_t^2)_(n,n+2)=-[s_(n+1)^2 t_(n+2)
+              +4s_(n+1)s_(n+2)t_(n+1)+s_(n+2)^2 t_n] I6/32.
+```
+
+For the cubic choice, write `x=s_(n+1)`, `y=s_(n+2)` and, in the third band,
+`z=s_(n+3)`. Then
+
+```
+(J_t^3)_(n,n+1)=(t_n+t_(n+1))x^3 C^2/48+(W_L(n)+W_R(n))I6,
+
+W_L(n)=s_n[s_n^2(t_(n-1)-t_(n+1))
+           +3s_n x(t_(n-1)-3t_(n+1))+6x^2 t_(n-1)]/384  (n>=2),
+W_L(1)=-s_1^2(s_1+3s_2)t_2/96,
+
+W_R(n)=s_(n+2)[s_(n+2)^2(t_(n+2)-t_n)
+           +3s_(n+2)x(t_(n+2)-3t_n)+6x^2 t_(n+2)]/384 (n<=T-3),
+W_R(T-2)=-s_T^2(s_T+3s_(T-1))t_(T-2)/96,
+
+(J_t^3)_(n,n+2)=[4x^3 t_(n+2)+3x^2 y(5t_(n+1)+3t_(n+2))
+                  +3xy^2(3t_n+5t_(n+1))+4y^3 t_n] C/384,
+
+(J_t^3)_(n,n+3)=[4y^3(t_(n+1)+t_(n+2))
+     +12y^2[x(t_(n+2)+t_(n+3))+z(t_n+t_(n+1))]
+     +24xyz(t_(n+1)+t_(n+2))
+     +3xz[x(3t_(n+2)+t_(n+3))+z(t_n+3t_(n+1))]] I6/768.
+```
+
+These definitions apply only when both block indices are interior. At `T=3`
+the single neighbor block uses both displayed boundary wings.
+
+With `J^1+J^2`, `F_(t,r)=O(s^2)`; with all three terms,
+`F_(t,r)=O(s^3)`. More explicitly put `s_b=epsilon alpha_b` and define
+the scaled derivation `delta_t=epsilon V_t` on `(q,s)`, equivalently
+`delta_t alpha_b=t_b-t_(b-1)` and
+`delta_t q=epsilon[W_t(q)+J_t(epsilon alpha)g]`. Then
+
+```
+[delta_t,delta_r]q=O(epsilon^4) for J=J^1+J^2,
+[delta_t,delta_r]q=O(epsilon^5) for J=J^1+J^2+J^3.
+```
+
+The nonzero third-degree witness of the specified neighbor-only extension
+is therefore canceled by an explicit two-band correction. With J^1 fixed,
+no additional degree-two skew operator supported only at distance at most
+one can make its degree-one curvature coefficient zero for all horizons.
+The nonlinear term `J_r H J_t-J_t H J_r` is needed in the fourth-degree
+curvature equation: omitting it makes the equation for a cubic primitive
+inconsistent on horizons containing a distance-three interior pair.
+
+Proof. The exact Ward identity gives `partial_t S+g^T W_t=0`. Adding
+`g^T J_t g=0` preserves it. Differentiating with respect to the interior
+fields, including the affine endpoint terms, gives the stated covariant
+gradient transformation. Differentiating its quadratic coefficients gives
+`partial_t H=-HL_t-L_t^T H`. Direct differentiation of the raw momenta
+using `E'=-Acoef E`, `Acoef'=-E^2` and `E^2-Acoef^2=D` gives the raw
+bracket Omega g. Expanding the adjusted bracket cancels
+`-J_r H L_t+J_r H L_t` and `J_t H L_r-J_t H L_r` and leaves exactly Fg.
+This argument uses no inverse of H and remains valid at singular interior
+Hessians. Skewness follows term by term.
+
+For completeness the curvature cancellation is a finite local polynomial
+identity. The required Taylor coefficients are
+
+```
+E=I6-sC+s^2(I6+C^2)/2+O(s^3),
+Acoef=C-sI6+s^2 C+O(s^3),
+(H0)_nn=2C,                 (H0)_(n,n+1)=-I6,
+(L_t^0)_(n,n+1)=t_n I6/2, (L_t^0)_(n,n-1)=-t_n I6/2,
+(L_t^1)_nn=t_n(s_(n+1)-s_n)I6/2,
+(L_t^1)_(n,n-1)=t_n s_n C/2,
+(L_t^1)_(n,n+1)=-t_n s_(n+1)C/2.
+```
+
+Define `dJ_(t,r)=partial_t J_r-partial_r J_t` and
+`P(L,J)_(t,r)=L_r J_t+J_t L_r^T-L_t J_r-J_r L_t^T`. The three equations
+to check are precisely
+
+```
+Omega^0+dJ^1=0,
+Omega^1+P(L^0,J^1)+dJ^2=0,
+Omega^2+P(L^0,J^2)+P(L^1,J^1)
+        +J_r^1 H0 J_t^1-J_t^1 H0 J_r^1+dJ^3=0.        (*)
+```
+
+For the first equation the upper entry of dJ^1 is
+`(r_n t_(n+1)-t_n r_(n+1))I6/4`. In the second, the distance-one
+entry Omega^1 is `(r_n t_(n+1)-t_n r_(n+1))s_(n+1)C/4` and the only
+other upper band is
+
+```
+P(L^0,J^1)_(n,n+2)=
+ {s_(n+2)[r_n(t_(n+1)+t_(n+2))-t_n(r_(n+1)+r_(n+2))]
+ +s_(n+1)[t_(n+2)(r_n+r_(n+1))-r_(n+2)(t_n+t_(n+1))]}I6/16.
+```
+
+Differentiating the two displayed blocks of J^2 gives their negatives.
+The distance-two block is not identically zero, while d preserves matrix
+band support. This proves the stated curvature obstruction for a further
+neighbor-only term. At the earlier T=4 witness its contribution at slice
+one is `-Cu/8`, explaining the retained cubic boundary claim.
+
+To verify the last equation of (*), substitute its displayed H0,L0,L1
+blocks and differentiate J^3. On distance one, its C^2 part cancels
+separately, and the I6 coefficients split into a left path and a right
+path, canceled by dW_L and dW_R. On distances two and three, the C and I6
+coefficients respectively cancel by the last two displayed blocks of J^3.
+There is no diagonal or wider coefficient: the products of symmetric
+polynomials in C commute, the diagonal skew blocks vanish, and the maximum
+path length is three. At the left endpoint, replacing the formal bulk
+value with t_0=0 by W_L(1) adds exactly
+
+```
+-s_1^2(s_1+s_2)t_2 I6/128.
+```
+
+Its parameter curl is
+`+s_1(s_1+s_2)(r_1t_2-r_2t_1)I6/64`, canceling the missing path through
+vertex zero. The right endpoint is the reversed identity. The only local
+patterns are a bulk pair, either boundary pair, and the single pair with
+both boundary wings for horizon T=3; thus the identity holds for every horizon.
+All these checks are polynomial identities in the commuting symbol C,
+so they apply to the specified matrix C without spectral assumptions.
+
+Writing R^2 for the last left side before dJ^3, (*) gives `R^2=-dJ^3`.
+Consequently its cyclic parameter derivative is zero by commuting partial
+derivatives, without an invertibility assumption on H0. In contrast the
+distance-three part of the quadratic term Q is
+
+```
+Q_(t,r;n,n+3)=-s_(n+1)s_(n+3)
+ [(r_n+r_(n+1))(t_(n+2)+t_(n+3))
+ -(t_n+t_(n+1))(r_(n+2)+r_(n+3))]I6/64.
+```
+
+For `t=e_n,r=e_(n+1),u=e_(n+2)`, the cyclic derivative of `R^2-Q`
+is `s_(n+3)I6/32`, which is not zero. Since d squared is zero, no cubic
+primitive solves that omitted-term equation. This tests the incomplete
+curvature expression, not the exact expression in (*). The construction
+proves no commutation coefficient beyond the stated fourth degree.
+
+### SCALAR-LAPSE-FORCED-AFFINE-SHELL [T]
+
+Scope: the same declared scalar family on every finite horizon, forcing
+`a in {-1,0,1}`, fixed endpoint configurations, and free independent bond
+lapse variations on regular charts. Formal Ward identities hold to all
+orders; the explicitly adjusted bracket has the fourth-degree bound above.
+
+Let `f_*=(0,0,0,0,0,a/4)`. On `E=1_5^perp x R`, the unique equilibrium
+`Vx_*=f_*` and its equilibrium energy are
+
+```
+x_*=(a/17367514)(20493,-20493,2916,0,-2916,4342005),
+E_*=f_*^T x_*/2=(4342005/8683757)(a/4)^2.
+```
+
+Set `tilde q_n=q_n-x_*` and define the action with its additive constant
+fixed explicitly:
+
+```
+S^a(q,s)=(tilde q_0^T V tilde q_0+tilde q_T^T V tilde q_T)/4
+       +sum_(b=1)^T [F_(s_b)(tilde q_(b-1),tilde q_b)+(1+s_b)E_*]-E_*.
+```
+
+At zero lapse this is exactly
+
+```
+sum_(b=1)^T ||q_b-q_(b-1)||^2/2
+ -sum_(n=1)^(T-1) (q_n^T Vq_n/2-f_*^T q_n).
+```
+
+The affine generator obtained by applying the preceding W_t and skew
+correction to the full shifted history tilde q preserves S^a exactly.
+Its scaled commutator is `O(epsilon^5)` with the displayed three skew
+terms. This assertion includes arbitrary fixed endpoints; the shifted
+interior gradient includes their affine boundary contribution.
+
+For a field-stationary history let `tilde z_0=(q_0-x_*,tilde p_0)` be
+its initial phase. Then independent lapse stationarity is exactly
+
+```
+partial_(s_b) S^a=-H(tilde z_0)+E_*=0 for every b,
+H(tilde q,tilde p)=(||tilde p||^2+tilde q^T D tilde q)/2.
+```
+
+For the canonical zero-lapse cold-start history `q_(-1)=q_0=0`, this
+constraint holds even for `a=+/-1`, and that history is non-static:
+
+```
+q_1=f_*,    tilde q_0=-x_*,    tilde p_0=f_*/2,
+q_2=a(1/1296,-1/1296,0,0,0,1/2),
+h_2^(+)-h_2^(-)=(1/648)(1,-1,0,0,0).
+```
+
+It supplies a free-lapse stationary history for any horizon with the
+endpoint chosen from that trajectory. It does not assert compatibility
+with every prescribed endpoint pair. The selected energy is supplied by
+the explicit E_* term in the action.
+
+Proof. The already proved positivity of V on E implies the equilibrium is
+unique; multiplying the displayed rational vector by V gives f_*. Since
+`D=V-V^2/4`,
+
+```
+x_*^T D x_*/2=E_*-||f_*||^2/8
+             =(26052283/69470056)(a/4)^2.
+```
+
+Expanding F_0 and adding the displayed endpoint terms cancels the endpoint
+potentials. Each interior shifted potential contributes
+`-q_n^T Vq_n/2+f_*^T q_n-E_*`; the added `(T-1)E_*` cancels its last
+term exactly. This proves the zero-lapse action equality, including its
+constant. Because `sum_b(t_b-t_(b-1))=0`, the added E_* lapse term has
+zero gauge variation. Translation by the fixed x_* then transports both
+the exact Ward identity and the stated commutator identity.
+
+Field stationarity matches the generating momenta on adjacent bonds, hence
+`tilde z_n=M0^n exp((sum_(b<=n)s_b)K)tilde z_0`; all factors preserve H.
+The generating-family identity `partial_s F_s=-H` therefore gives the
+displayed lapse residual on every bond. At zero lapse the forced recurrence
+is `q_(n+1)=2Cq_n-q_(n-1)+f_*`. The cold-start values give q_1=f_* and
+
+```
+tilde p_0=tilde q_1-C tilde q_0
+          =f_*-(I6-C)x_*=f_*/2.
+```
+
+Thus its kinetic energy `||f_*||^2/8` exactly restores the subtracted amount
+in `x_*^T D x_*/2`, and `H(-x_*,f_*/2)=E_*`. Every later bond has the same
+energy. Applying the recurrence once more gives the stated q_2 and metric
+difference. Omitting the actual initial momentum or the E_* action term
+would change this lapse equation.
+
+
+### FIVE-SITE-LOCAL-CONTINUITY-CONSTRAINT [T]
+
+Let the vertices be Z/5 and the ten oriented edges be(r,r+1) and(r,r+2),
+with respective weights29/324 and65/324. Let Bf on an edge be its head
+value minus its tail value, W the diagonal weight matrix, e=(1,1,1,1,1)ᵀ
+and Π0=I−eeᵀ/5. The following local identity and constraint solution hold
+for the explicitly given coupled fields; they require no variational
+claim about a global multiplier action.
+
+Put L=BᵀWB=L_int/324, where, with indices modulo5,
+
+    (L_int f)_r=188f_r−29(f_(r−1)+f_(r+1))−65(f_(r−2)+f_(r+2)),
+    (L_adj f)_r=188f_r−65(f_(r−1)+f_(r+1))−29(f_(r−2)+f_(r+2)).
+
+Then
+
+    L_int L_adj=L_adj L_int=53605Π0,
+    ker L=span(e),  dim ker Bᵀ=6.
+
+To prove these statements, summing weighted edge products gives
+fᵀBᵀWBg=fᵀLg. Positivity and the connected weight29/324 cycle give
+ker L=ker B=span(e); rank B=4 implies dim ker Bᵀ=10−4. If S is cyclic
+shift and X=S+S^−1, then on e^perp, S²+S^−2=−I−X and X²=I−X.
+Consequently L_int=253I+36X and L_adj=217I−36X there. Their product is
+(54901−1296)I=53605I; both operators annihilate e, proving the full identity.
+
+For a in{−1,0,1}, set A=a/4, g=1/324, ell=(1,−1,0,0,0)ᵀ and
+σ=(1/2,1/2,0,0,0)ᵀ. Take any three rational slices h_−,h,h_+ in Q⁵ and
+χ_−,χ,χ_+ in Q. Define q_h=h_+−h_−, q_χ=χ_+−χ_− and residuals
+
+    R_h=h_+−2h+h_−+Lh−gχ ell,
+    R_χ=χ_+−χ+χ_−−A−g ellᵀh.
+
+For a bond joining(v,ξ) to(w,ζ), define vertex energy density
+
+    ε_h(r)=(w_r−v_r)²/2
+           +(1/4)sum_(edges incident to r) w_e(Bw)_e(Bv)_e,
+    ε_χ(r)=σ_r((ζ−ξ)²/2+ξζ/2−A(ξ+ζ)/2),
+    ε_int(r)=−(g/2)ell_r(ξw_r+ζv_r),
+    ε(r)=ε_h(r)+ε_χ(r)+ε_int(r).
+
+Let ε_− be this density on(h_−,χ_−;h,χ), and ε_+ on(h,χ;h_+,χ_+).
+The current on an edge with tail u and head v is
+
+    j_h(u,v)=(w_(u,v)/4)(h_v−h_u)(q_h,u+q_h,v),
+    j_int=−(g/4)q_χ(h_0+h_1) 1_(edge(0,1)),  j=j_h+j_int.
+
+The exact identity at all five vertices is
+
+    ε_+−ε_−+Bᵀj=(q_h ⊙ R_h+σ q_χ R_χ)/2.                 (1)
+
+Here ⊙ is coordinatewise multiplication. To verify it, the kinetic
+difference at r is q_h,r(h_+,r−2h_r+h_−,r)/2. On an edge(u,v), its
+endpoint energy-share difference is(w_e/4)(Bh)_e(q_h,v−q_h,u).
+Subtracting j_h at u gives−(w_e/2)(Bh)_e q_h,u; adding it at v gives
++(w_e/2)(Bh)_e q_h,v. Summing incident edges gives q_h,r(Lh)_r/2.
+Thus the field contribution is q_h⊙R_h/2+gχ ell⊙q_h/2.
+The scalar density difference is σ q_χ R_χ/2+gσ q_χ ellᵀh/2.
+The interaction difference is−gχ ell⊙q_h/2−g q_χ ell⊙h/2.
+Their remaining mismatch is g q_χ(σ ellᵀh−ell⊙h)/2. The bracket equals
+(−(h_0+h_1)/2,(h_0+h_1)/2,0,0,0)ᵀ, so it is cancelled exactly by
+Bᵀj_int. This proves(1) for arbitrary slices, without the field equations.
+
+Each edge contributes twice to sum_r ε_h(r), and sum_r σ_r=1. Therefore
+the total density is exactly
+
+    sum_r ε(r)=||w−v||²/2+vᵀLw/2
+               +(ζ−ξ)²/2+ξζ/2−A(ξ+ζ)/2
+               −g(ξ ellᵀw+ζ ellᵀv)/2.
+
+Adding any time-independent constant E_*/5 at each vertex preserves(1)
+and adds E_* to this total bond energy. On shell R_h=0,R_χ=0, both the
+pointwise continuity equation and conservation of the summed energy follow.
+
+For either adjacent bond define
+
+    τ_±=(162/53605)L_adj ε_±,
+    p=−j/2−WB(τ_+−τ_−).
+
+The Green identity proves that τ_± is the unique vector in e^perp solving
+2Lτ_±=Π0ε_±. Since Bᵀj has zero sum, applying Bᵀ to p and substituting
+these two constraints gives
+
+    Bᵀp=−(1/2)Π0(ε_+−ε_−+Bᵀj)
+        =−(1/4)Π0(q_h⊙R_h+σ q_χ R_χ).                    (2)
+
+Thus the explicitly solved momentum p is co-closed on every on-shell
+three-slice triple. Equations(1)–(2) are local algebraic continuity and
+constraint identities. They do not assert uniqueness of a gauge branch,
+full global action stationarity or a continuum gravitational field law.
 
 ## 14. The gravitational wave program
 
@@ -18045,8 +32953,8 @@ SI interpretation. The public probe `P-METRO-COMMON-BLOCKING-1` audits the
 written proofs; its finite censuses are not universal proofs by extrapolation.
 
 
-Second, METRO-ADMISSIBILITY-DIM [O] is the child on an `N^a`-indexed
-commuting digit-word system, not an additive action. Its input has
+Second, define the full dimensional class `C_dim` of `N^a`-indexed
+commuting digit-word systems, not additive actions. Each input has
 
 ```text
 q >= 2,  a >= 2,  r >= 1,  S finite,  empty != A0 subseteq S,
@@ -18090,17 +32998,20 @@ Soundness, completeness, and decision coherence require
 Adm_direct(P) = d  iff  exists c: Cert_joint(P,c,d),
 ```
 
-with one terminal `L` across all valid admissible certificates. The child
-alone owns GATE-L5-L6-METRO-NORMALIZATION and is STOP until the stream
-semantics, complete certificate schema, exact checker, reductions,
-all-parameter proof or fully bounded finite surface, translated-box theorem,
-and effective modulus are public. The fixed-length two-state factorwise
+with one terminal `L` across all valid admissible certificates.
+METRO-ADMISSIBILITY-DIM [O] and GATE-L5-L6-METRO-NORMALIZATION retain
+these requirements only on `C_dim` outside the common ENC4 subdomain
+defined below. Incomplete stream semantics, certificate schema, exact
+checker, reductions, general proof, translated-box theorem or effective
+modulus on that remaining class keeps the residual obligation at STOP.
+METRO-ENC4-NORMALIZATION [D] separately owns the common ENC4 lift. The fixed-length two-state factorwise
 counterexample is an inline control against replacing joint convergence by
 factorwise power convergence; it is not a child theorem or architecture
 report.
 
-Third, let `C_dim` be exactly the subclass of `U_RF` typed by
-METRO-ADMISSIBILITY-DIM [O]. Residual METRO-ADMISSIBILITY [O] owns exactly:
+Third, let `C_dim` retain the full subclass of `U_RF` typed above,
+including the common ENC4 part and the remaining outside-ENC4 part.
+Residual METRO-ADMISSIBILITY [O] owns exactly:
 
 ```text
 R1 = U_RF \ C_dim:
@@ -18124,6 +33035,3162 @@ Fourth, METRO-FINITE-STATE-RATIONALITY [T] is a base dependency only. It
 proves conditional rationality of an already existing one-dimensional limit
 inside part of R1. It proves neither convergence, R1 closure, the reduction
 calculus, nor the higher-rank child.
+
+### CONTACT-W-SPECTRAL-READING [T]
+
+**Scope.** This is an exact theorem about the following specified L1
+unitary model and energy reading. The carrier, contact and reading are
+construction data. Their existence and correctness do not require a
+uniqueness theorem or an identification with the original native update.
+
+Let X be the Pauli matrix with off-diagonal entries 1. On
+S=ell²(Z_R × Z_r) tensor C⁴, in coin order (++,+-,-+,--), define
+
+    G=((I+2iX) tensor (I+2iX))/5,
+    W_f=S_stream G,
+    W=Gamma W_f,
+    Gamma=exp(-ig P0),              g=2pi/5,
+
+where P0 projects onto r=0 in all four coin channels. The Fourier
+convention is f_hat(P,q)=sum_(R,r) exp[-i(PR+qr)] f(R,r), and streaming
+has symbol diag(exp(iP),exp(iq),exp(-iq),exp(-iP)). Thus contact acts
+after streaming. Each streaming displacement has lattice l1 length one.
+The normalized one-copy coin (I+2iX)/sqrt(5) is unitary, so G, W_f,
+Gamma and W are unitary.
+
+Put
+
+    a=atan(2),                    b=pi-2a=2atan(1/2),
+    delta=pi-2b=acos(7/25),      omega=(delta-g)/2,
+    alpha=(pi-g)/2=3pi/10.
+
+The full free spectrum is exactly
+
+    spec(W_f)={exp(i theta): theta in [-b,b] union [pi-b,pi+b]}.
+
+Indeed, writing k1=(P+q)/2 and k2=(P-q)/2 factors its symbol as
+U1(k1) tensor U1(k2), where
+U1(k)=exp(ikZ)(I+2iX)/sqrt(5). Its eigenvalues exp(±i theta(k)) obey
+cos(theta(k))=cos(k)/sqrt(5), with theta(k) ranging over [a,pi-a].
+The sums fill [2a,2pi-2a] and the differences fill [-b,b]. The map
+(k1,k2) -> (P,q)=(k1+k2,k1-k2) is onto the momentum torus; its
+twofold ambiguity changes both one-copy matrices by a minus sign and
+leaves their product unchanged. The continuous Fourier symbol therefore
+has exactly the displayed full direct-integral spectrum.
+
+Since P0 is an orthogonal projection,
+
+    ||exp(ig/2)W-W_f||=2sin(g/4).
+
+For normal B, dist(z,spec(B))>||A-B|| makes
+(z-A)=(z-B)[I-(z-B)^(-1)(A-B)] invertible by a Neumann series.
+Applying this to the last equality, and converting chord distance on
+the unit circle to angular distance, gives
+
+    spec(W) subset
+      {exp(i theta): theta in [-b-g,b] union [pi-b-g,pi+b]}.
+
+This is an inclusion for the entire contact operator, including all
+momenta and spectral sectors; equality with the enclosing arcs is not
+asserted. Both delta and g lie in (0,pi), and
+
+    cos(g)=(sqrt(5)-1)/4 > 7/25=cos(delta),
+
+because sqrt(5)>53/25 is equivalent to 3125>2809. Thus omega>0.
+The open arc (alpha-omega,alpha+omega) and its translate by pi are
+spectral gaps, each of guaranteed width 2omega.
+
+Choose Log_alpha with argument in (alpha-2pi,alpha). Analytic
+functional calculus defines the fixed bounded self-adjoint reading
+
+    H=i Log_alpha(W),
+    exp(-iH)=W,
+    spec(H) subset [-alpha+omega,2pi-alpha-omega].
+
+In particular 0<=H+alpha I<=2pi I. This scalar shift preserves
+energy differences and commutators; its exponential is
+exp(-i alpha)W. The exact logarithm of W in this definition is H.
+
+The reading has an explicit exponential spatial bound. Set
+
+    rho=sin(omega/2)/2,
+    mu=log(1+rho/2),
+    ell_C=4pi-2omega+4rho,
+    F_C=2pi-alpha-log(1-rho),
+    C0=ell_C F_C/(pi rho).
+
+Use the positively oriented boundary C of the annular sector
+
+    1-rho < |z| < 1+rho,
+    alpha-2pi+omega/2 < arg_alpha(z) < alpha-omega/2.
+
+It encloses spec(W), stays in the logarithm domain, has length ell_C,
+and is at least rho from the spectrum. The circular edges have radial
+distance rho; each radial edge has angular separation at least
+omega/2 and hence distance at least sin(omega/2)=2rho from the
+unit-circle spectrum. On C, |i Log_alpha(z)|<=F_C.
+
+For any spatial set F let d(x,F) be the lattice l1 distance and put
+M_N(x)=exp(mu min(d(x,F),N)), acting identically on the coin.
+These bounded invertible weights commute with G and Gamma. The unit
+streaming range gives
+
+    ||M_N W M_N^(-1)-W|| <= exp(mu)-1=rho/2.
+
+The resolvent bound on C and a second Neumann series imply
+||(z-M_NWM_N^(-1))^(-1)||<=2/rho. Cauchy's formula then gives
+||M_N H M_N^(-1)||<=C0 uniformly in N. If psi is supported in F,
+monotone convergence of the squared weighted norm yields
+
+    ||1_{d(x,F)>=l} H psi|| <= C0 exp(-mu l)||psi||,       l>=0.
+
+Thus the reading is exponentially local in both original coordinates.
+Strict finite range is not asserted.
+
+There is also a uniform bound for small momentum shifts. Let
+U=exp(-i alpha)W and K=i(I+U)(I-U)^(-1). The spectral gap gives
+dist(1,spec(U))>=2sin(omega/2); K is bounded self-adjoint, and scalar
+functional calculus gives
+
+    H=(pi-alpha)I-2atan(K).
+
+For bounded self-adjoint A,
+atan(A)=integral_0^infinity exp(-t) sin(tA)/t dt in operator norm.
+Duhamel's identity bounds ||sin(tA)-sin(tB)|| by |t| ||A-B||.
+Consequently ||atan(A)-atan(B)||<=||A-B||. The resolvent identity for
+K=i[2(I-U)^(-1)-I] therefore gives, for two operators with this gap,
+
+    ||H1-H2|| <= csc²(omega/2)||U1-U2||.
+
+Let W(P) denote the center-momentum fiber, an operator on
+ell²(Z_r) tensor C⁴. With Q=diag(1,0,0,-1), contact commutes with Q
+and W(P+eta)=exp(i eta Q)W(P). The same spectral gap holds in every
+fiber, by norm continuity of the fiber family. Therefore
+
+    ||H(P+eta)-H(P)|| <= 2 C_H |sin(eta/2)| <= C_H |eta|,
+    C_H=csc²(omega/2).
+
+The analytic functional calculus also makes H(P) norm analytic, so
+||H'(P)||<=C_H. With R=i partial_P on its natural periodic Sobolev
+domain, H preserves D(R) and (HR-RH) extends to a bounded operator of
+norm at most C_H. For the specified scalar kick V_eta=exp(i eta R),
+
+    ||V_eta* H V_eta-H|| <= 2 C_H |sin(eta/2)|.
+
+All these estimates concern the full space and the fixed chosen
+logarithm. No claim that the step or locality uniquely forces this
+energy reading is needed.
+
+### DEF-COHERENT-INTEGER-W
+
+This L1 architecture specifies a coherent coefficient walk, its localized
+amplitude carrier and a factor into coupled native cells. The carrier,
+coin, routing, target contact, coupling and retained clock are construction
+data. The following existence and identity results use those choices.
+
+Write X,Y,Z for the Pauli matrices, with
+Y=[[0,-i],[i,0]]. Set t=exp(i*pi/10), i=t^5, zeta=t^4, and
+
+    O=Z[t]=Z[t]/(t^8-t^6+t^4-t^2+1),
+    M=I+2iX,
+    H_space=ell2(Z_R x Z_r) tensor C^4,
+    M_raw=direct_sum_(R,r) O^4,
+    M_amp=direct_sum_(R,r) O[1/5]^4.
+
+Use the displayed principal complex embedding iota. Direct sums mean
+finite support. Algebraic zero is allowed; normalized readings and Rayleigh
+quotients require a nonzero input. Arithmetic precision is unbounded.
+
+In channel order (++,+-,-+,--), let
+
+    delta_0=(-1,0), delta_1=(0,-1),
+    delta_2=(0,1),  delta_3=(1,0).
+
+The local raw update and its amplitude reading are
+
+    (Aa)_(x,c)=g(x) sum_d (M tensor M)_(c,d) a_(x-delta_c,d),
+    g(R,r)=zeta^(-1) if r=0, and 1 otherwise,
+    W=A/5=Gamma S (M tensor M)/5.
+
+Coin, streaming and target contact occur in that order. The Z^2 lattice is
+the equal-parity two-particle configuration lattice:
+R=(x_1+x_2)/2 and r=(x_1-x_2)/2. It is a stipulated infinite lattice.
+
+The retained-phase variant uses
+
+    p=1+2i, c=p/sqrt(5), theta=arg(c)=atan(2),
+    A_LC=p^2 A, W_LC=A_LC/25=c^2 W.
+
+Its LC designation refers to the stationary matrix S_1=(X+2Z)/(1-2i)
+and the fixed port swap and basis change proved below. It does not identify
+the discrete evolution with the full finite-pulse response of a dispersive
+LC circuit.
+
+For the raw cover, retain the clock n>=0, finite-support static label field
+lambda_x in F_5^4 and a in M_raw. The clock increases by one; a is replaced
+by A a precisely when n+1 is divisible by three. All other ticks leave a
+unchanged. The LC variant substitutes A_LC. Put k(n)=floor(n/3).
+
+The unnormalized linear reading on a fixed clock sheet is
+
+    chi(n,a)=5^(-k(n)) iota(a),
+    chi_LC(n,a)=25^(-k(n)) iota(a).
+
+If a unit Hilbert vector is required, keep the raw preparation a_0 unchanged
+and attach one fixed preparation parameter s=1/||iota(a_0)||. Read s chi or
+s chi_LC along that trajectory. A coherent prepared superposition receives
+one common s for the entire state. Normalized vectors need not belong to
+M_amp: (1,1)/sqrt(2) is an example, since sqrt(2) is not in Q(zeta_20).
+Indeed Gal(Q(zeta_20)/Q)=C4 x C2 has exactly three quadratic subfields,
+Q(i), Q(sqrt(5)) and Q(sqrt(-5)). This normalization belongs to the Hilbert
+reading, not to raw-register arithmetic. Across arbitrary preparations it
+is nonlinear unless s is retained as a separate static parameter.
+
+### GOLDEN-CLIFFORD-COIN-IDENTITY [T]
+
+Let
+
+    L=[[0,1],[1,-1]], K=I+2L=2X+Z, N_1=X+2Z,
+    T=[[1,2],[-2,1]], D_0=diag(1,i).
+
+Then
+
+    L^2+L=I, L^3=K-2I,
+    K^2=N_1^2=5I,
+    ZK=N_1 X=T, KZ=T^T,
+    D_0^(-1) T D_0=M, M^dagger M=5I.
+
+Consequently the ordered normalized reflections Z and K/sqrt(5), and the
+routed normalized scattering numerator N_1 X/sqrt(5), give the same coin
+up to the fixed D_0 basis change. Keeping the complete scattering phase gives
+
+    D_0^(-1) [N_1/(1-2i)] X D_0=c M/sqrt(5).
+
+**Proof.** Multiply the displayed two-by-two matrices. The mixed terms in
+K^2 and N_1^2 vanish because XZ+ZX=0 and X^2=Z^2=I. Also
+1/(1-2i)=p/5, which gives the phase identity. The reverse order of the
+reflections is explicitly T^T. These are identities for the named matrices;
+no weight-selection or spatial magnetic-flux statement follows from them.
+
+**Falsifier.** An exact failure of one displayed identity with the declared
+basis, signs and order.
+
+### COHERENT-W-SPATIAL-CLIFFORD-PROPAGATION [T]
+
+For one particle let E|x>=|x-1>, so (Ef)(x)=f(x+1), and define
+
+    C_s=(E+E^dagger)/2, P_s=(E-E^dagger)/(2i),
+    V=diag(E,E^dagger) M/sqrt(5).
+
+Then [C_s,P_s]=0, C_s^2+P_s^2=I, and
+
+    V=I tensor C_s/sqrt(5)+iD,
+    D=X tensor (2 C_s/sqrt(5))
+      +[(Z-2Y)/sqrt(5)] tensor P_s.
+
+Thus gamma_1=X and gamma_2=(Z-2Y)/sqrt(5) are anticommuting Hermitian
+involutions, while P_1=2C_s/sqrt(5) and P_2=P_s commute. Their square is
+
+    D^2=I tensor (4I+P_s^2)/5
+       =I tensor [9I/10-(E^2+E^(-2))/20].
+
+It is not a scalar spatial operator. For every n>=0,
+
+    <-n,+|V^n|0,+>=5^(-n/2).
+
+The dispersion is cos(omega(k))=cos(k)/sqrt(5), with
+atan(2)<=omega<=pi-atan(2) and max |omega'(k)|=1/sqrt(5).
+D=(V-V^dagger)/(2i) is the local sine part. The corresponding branch
+generator is H_1(k)=-omega(k)D(k)/sin(omega(k)); D itself is not that
+logarithmic generator.
+
+For the specified two-particle W, write W_f=S(M tensor M)/5. Then
+
+    ||[Gamma,W_f]||=|zeta^(-1)-1|=2 sin(pi/5).
+
+For every n>=0 a separate two-particle witness is
+
+    <R=0,r=n,c=2|W^n|R=0,r=0,c=2>=5^(-n).
+
+**Proof.** Expanding V gives the displayed D. Pauli anticommutation cancels
+its mixed terms and the shift identity gives its square. At the leftmost
+point after n steps there is exactly one channel history; each diagonal
+coin coefficient is 1/sqrt(5). The trace and determinant of the Fourier
+matrix give its two eigenvalues exp(plus-or-minus i omega). Differentiation
+gives |omega'|=|sin(k)|/sqrt(4+sin(k)^2), whose maximum is attained at
+|sin(k)|=1.
+
+Let P_0 be projection to r=0. The local coin commutes with P_0, so
+[Gamma,W_f]=(zeta^(-1)-1)[P_0,S] (M tensor M)/5. On the two moving relative
+channels, [P_0,S] is a signed partial permutation on the entering and
+leaving contact edges. Its squared absolute value is a nonzero orthogonal
+projection; its norm is one. The other two channels contribute zero. This
+proves the norm on the infinite lattice as well as in each center-momentum
+fiber. Finally the two-particle extreme site (0,n) has a unique all-c=2
+history with diagonal coefficient 1/5; its target r is positive at every
+positive step, so no contact phase occurs on that history.
+
+The two particle factors commute across their tensor factors. This theorem
+does not replace them by one anticommuting two-dimensional Dirac family.
+The extreme-history witnesses establish unbounded support, without making
+a claim that all states lack bound components.
+
+**Falsifier.** An exact violation of the stated operator decomposition,
+square, dispersion, contact norm or extreme-history amplitude.
+
+### COHERENT-W-LOCALIZED-RING-CLOSURE [T]
+
+The chosen W is a finite-range automorphism of M_amp, with
+
+    A^dagger A=AA^dagger=25I,
+    W^(-1)=A^dagger/5,
+    <W psi,W phi>=<psi,phi>.
+
+Every output is an admissible next input. In the fixed eight-element basis
+of O, each port can be represented by eight integer numerators and a
+nonnegative denominator exponent. At a local node, align denominator
+exponents, apply the fixed coin, increase the exponent by one, route, and
+apply the target contact. Cancelling (5a,k+1) to (a,k) leaves that port's
+amplitude identical. No per-port norming or global gcd operation is needed.
+
+Among coefficient rings containing the declared O whose full free port
+modules admit W, O[1/5] is minimal. The raw map A on M_raw is injective
+but not onto, and must not be conflated with this amplitude automorphism.
+There is no unital ring map O[1/5] -> F_5.
+
+**Proof.** M^dagger M=5I makes the tensor coin a similitude of squared
+norm gain 25. Streaming and Gamma are unitary and preserve the integral
+coefficient module. The adjoint is also local and integral. Dividing A and
+A^dagger by five proves the two-sided automorphism on the localization.
+A unit ++ input at r!=0 has a neighboring ++ output exactly 1/5; every
+ring in the declared full-module class must contain this scalar.
+
+Injectivity of A follows from A^dagger A=25I. A unit output in a ++
+port at r!=0 has an inverse A^dagger/25 with a coefficient 1/25, which is
+not an algebraic integer, so it has no preimage in M_raw. Finally a unital
+map to F_5 would imply 1=rho(5*1/5)=0. Hence the native residues below
+belong to the raw cover with its retained scale; they do not descend to
+localized amplitudes. The normalization convention in the definition
+preserves this distinction.
+
+**Falsifier.** A failure of the two-sided inverse, Hermitian identity,
+finite-range closure, local arithmetic or stated minimality within the
+declared full-module class.
+
+### COHERENT-W-LOCAL-NATIVE-NETWORK [T]
+
+Define rho_j:O -> F_5 by t -> j for j=2,3. These are well-defined since
+Phi_20(j)=0 modulo five. At rho_2, i maps to 2 and zeta maps to 1. With
+h=(1,-1,-1,1)^T, direct reduction gives
+
+    rho_2(M tensor M)=h h^T,
+    q_x=h^T rho_2(a_x), z_x=sum_c rho_2(a_(x,c)),
+    rho_2(Aa)_(x,c)=h_c q_(x-delta_c),
+    q'=Adj q, epsilon_k=4^(-k)q_k,
+    epsilon_(k+1)=B epsilon_k, B=4 Adj.
+
+Here Adj is the sum over the four lattice neighbors. In F_5, four is its
+own inverse and the sum of all epsilon labels is conserved.
+
+We specify the native interfaces explicitly. For a head
+x=(p_1,p_4,p'_1,p'_4,Q,r) in F_5^6, let theta_n be the binary digit-sum
+parity of n, and set U_n(x)=g_j(x), j=(sum(x)+2theta_n) mod 5, where
+
+    g_0(x)=(p_4,p_1,p'_4,p'_1,Q,r),
+    g_1(x)=(-p'_1,-p'_4,-p_1,-p_4,-Q,-r),
+    g_2(x)=(2-p'_1,1-p'_4+r,2-p_1,1-p_4-r,1-Q,-r),
+    g_3(x)=(2-p_1,1-p_4,3-p'_1,4-p'_4,1-Q,1-r),
+    g_4(x)=(2-p_1,1-p_4,3-p'_1,4-p'_4,2-Q,1-r).
+
+Put F_n=U_(n-1)...U_0. For n>=3 the registered native chart J_n is the
+inverse of the label chart in U-NATIVE-CHART-AND-QDD-READBACK. Explicitly,
+
+    S(0)=0, S(m)=m-S(floor(m/2)),
+    t_n=(-1)^(n-3), h_n=(-1)^(n+theta_(n-1)),
+    N_n=S(floor((n-1)/2))-1,
+    A_0=t_n alpha, B_0=t_n beta,
+    C_0=2+h_n gamma, D_0=1+h_n delta,
+    r=t_n(epsilon+N_n), Q=4-3theta_(n-1)-A_0-B_0-r,
+    J_n(alpha,beta,gamma,delta,epsilon)
+      =(3(A_0+C_0),3(B_0+D_0),3(A_0-C_0),3(B_0-D_0),Q,r).
+
+Compute the clock functions, S and exponents on integers, and reduce the
+displayed chart coordinates modulo five. The theorem gives U_n J_n=J_(n+1) and
+bijectivity of J_n onto the synchronized sheet. For y on the sheet at
+time 3, the actual antecedents from initial sheet z are
+
+    x_0(y)=g_0 g_2 g_4(y), x_1(y)=g_3(y), x_2(y)=g_4(y),
+    x_3(y)=g_3 g_1 g_3(y), x_4(y)=g_4 g_1 g_3(y),
+
+with the rightmost map applied first. Substitution in the five displayed
+native maps verifies sum(x_z)=z and F_3 x_z(y)=y. Each x_z is an affine
+inverse on its sheet; together the five sheets exhaust F_5^6.
+
+Prepare each cell by
+
+    E_x=x_(z_x)(J_3(lambda_x,q_x)).
+
+Every residue pair (q_x,z_x) is realized by the two channel residues
+a_(x,0)=(q_x+z_x)/2, a_(x,1)=(z_x-q_x)/2, with the remaining two zero.
+Together with lambda_x this prepares every local native head. On the
+infinite lattice, the admissible network configurations have finitely many
+deviations from the specified reference configuration; the four lambda labels also have
+finite support. If a nonzero raw amplitude is required, adding five to one
+port realizes the same residues with a nonzero raw state. This construction
+couples the amplitudes and native heads; they are not independently chosen.
+
+Define U_net at tick n by first applying U_n to every cell and, when
+n+1 is divisible by three, then replacing the attained chart labels by
+(lambda_x,(B epsilon)_x). The first coupling occurs at the actual 2->3
+transition, after F_3. Define
+
+    (Pi_loc(n,lambda,a))_x=F_n E_x                         for n<3,
+    (Pi_loc(n,lambda,a))_x=J_n(lambda_x,4^(-k(n))q_x)      for n>=3.
+
+With the clock included in both source and target, this is a surjective
+semiconjugacy:
+
+    Pi_loc U_tilde = U_net Pi_loc.
+
+For the unrestricted time-tagged target, its n=0,1,2 sheets are the actual
+cellwise F_n images of the initial configuration space. Its n>=3 sheets
+are finite deviations in J_n, relative to J_n(0,0). The earlier reference configuration is
+F_n x_0(J_3(0,0)); it need not be the zero head. Surjectivity on each such
+sheet follows from the residue preparation above, including multiplication
+of a desired late epsilon by 4^k to choose q. If only trajectories starting
+at n=0 are admitted, restrict both systems to their reachable subsets;
+surjectivity there follows by intertwining the surjective preparation.
+This does not assert that all unrestricted late sheets are reachable from
+time zero.
+
+**Proof.** Rank-one reduction gives the channel formula. Multiplying by
+h_c and summing uses h_c^2=1, hence q'=Adj q and the compensated B rule.
+At ordinary ticks the raw field does not change and U_n J_n=J_(n+1).
+At the first coupling F_3 E_x=J_3(lambda_x,q_x), while the raw update reads
+4^(-1)Adj q=B q. At each later coupling,
+4^(-(k+1))Adj q=B(4^(-k)q). These establish all ticks. The preparation
+and the time-tagged domain statements give the asserted surjectivity.
+For n=0,1 the raw field is unchanged and F_(n+1)E=U_n F_n E verifies
+the two unsynchronized transitions directly. Conservation follows from
+sum_x(B epsilon)_x=16 sum_x epsilon_x=sum_x
+epsilon_x in F_5. No residue homomorphism on the localized ring is used.
+
+**Falsifier.** An admitted exact failure of the residue channel law,
+two-residue preparation, native antecedent, chart transport or all-tick
+semiconjugacy on the stated target sheets.
+
+### COHERENT-W-NATIVE-FROBENIUS-PROPAGATION [T]
+
+On finitely supported F_5 fields over Z^2, B is injective but not onto.
+For the prepared label epsilon_0=delta_(0,0), every k>=1 has value 4^k
+at the four extreme points (plus-or-minus k,0),(0,plus-or-minus k).
+For every m>=0, with N=5^m, the stronger complete-support identity is
+
+    epsilon_N=B^N delta_(0,0)
+      =4[delta_(N,0)+delta_(-N,0)+delta_(0,N)+delta_(0,-N)].
+
+These profiles occur at microscopic times n=3*5^m for preparation at n=0.
+Since J_n is injective, each nonzero epsilon produces a head different from
+the native reference configuration when lambda=0. This proves unbounded native-label
+propagation on the chosen infinite configuration lattice. The same result
+holds in the retained-phase variant below.
+
+The finite-support boundary has a precise formal alternative. Put
+R=F_5[u,u^(-1)] and define R((v)) to consist of formal series
+sum_(j>=j0) r_j v^j, with j0 an integer and each r_j in R. On this
+one-sided Laurent-series completion b=4(u+u^(-1)+v+v^(-1)) is a unit:
+
+    b^(-1)=4v [1+(u+u^(-1))v+v^2]^(-1)
+          =4v sum_(j>=0) (-1)^j [(u+u^(-1))v+v^2]^j.
+
+This inverse has infinite support. It is not an inverse on the original
+direct sum, a finite-range operation, or a prescription for arbitrary
+two-sided infinite fields. Choosing this completion changes the carrier.
+
+The four-point cancellation is a characteristic-five assertion. For the
+integer comparison B_Z=4 Adj, the coefficient at (3,0) in B_Z^5 delta_0
+is 25600, rather than zero. This comparison operator is not the raw
+coherent A or A_LC. Their coefficients lie in the characteristic-zero
+ring O; the Frobenius cancellation belongs to their stated F_5 residue
+readings, not to the raw amplitudes.
+
+**Proof.** Identify finitely supported fields with Laurent polynomials over
+F_5. Then B is multiplication by
+
+    b(u,v)=4(u+u^(-1)+v+v^(-1))
+          =4(uv)^(-1)(u+v)(uv+1).
+
+The Laurent ring is an integral domain, so multiplication by nonzero b is
+injective. It is not onto: evaluation at (u,v)=(1,-1) is defined on the
+Laurent ring and gives b=0, whereas the unit impulse is the constant
+polynomial 1. Thus no finite-support preimage of that impulse exists.
+
+Define T_R delta_(R,r)=delta_(R+1,r) and
+T_r delta_(R,r)=delta_(R,r+1). The four shifts commute. In characteristic
+five the Frobenius map gives
+
+    B^(5^m)=4^(5^m)[T_R^(5^m)+T_R^(-5^m)
+                         +T_r^(5^m)+T_r^(-5^m)].
+
+Since 4=-1 and 5^m is odd, 4^(5^m)=4. Applying this identity to delta_0
+proves the four-point formula, including cancellation at every other site.
+Their total label is 4*4=1. At general k, each extreme site has exactly one
+length-k nearest-neighbor history, of weight 4^k. The first coupling is
+at 2->3, so there have been exactly k couplings at microscopic time 3k.
+
+Finite support is essential to the injectivity assertion: on all infinite
+fields epsilon(R,r)=(-1)^R is a nonzero element of ker(B). This boundary
+does not affect the theorem on the declared direct-sum carrier.
+
+For the formal completion, factor
+b=4v^(-1)[1+(u+u^(-1))v+v^2]. The term in brackets has constant
+coefficient one, so its displayed geometric inverse is defined in R[[v]].
+At each fixed v degree only finitely many terms contribute; each
+coefficient remains a Laurent polynomial in u. The inverse of 4 is 4 in
+F_5. The kernel example above has support unbounded below in the v
+direction and is not an element of R((v)), so the two assertions are
+compatible. Finally, over the integers, the five-step paths to (3,0)
+consist of five arrangements of four right steps and one left step, and
+twenty arrangements of three right steps, one up and one down. Each has
+weight 4^5. Thus the coefficient is (5+20)4^5=25600, which vanishes
+after reduction modulo five but not in characteristic zero.
+
+**Falsifier.** An exact violation of the Laurent identity, finite-support
+injectivity/non-surjectivity, extreme-site value, four-point formula or
+specified clock conversion on the declared infinite lattice, or of the
+formal inverse or characteristic-zero coefficient on their stated carriers.
+
+### COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR [T]
+
+The full-phase step is an automorphism of M_amp and satisfies
+
+    A_LC^dagger A_LC=A_LC A_LC^dagger=625I,
+    W_LC^(-1)=A_LC^dagger/25.
+
+At rho_3, i maps to 3, zeta maps to 1, p^2 maps to 4, and
+rho_3(M tensor M)=e e^T for e=(1,1,1,1)^T. Put
+
+    q_x^+=e^T rho_3(a_x), z_x^+=h^T rho_3(a_x).
+
+Then q^{+prime}=B q^+ with the very same B, without a clock compensation.
+The local native preparation uses x_(z_x^+)(J_3(lambda_x,q_x^+)). At n>=3
+the projection is J_n(lambda_x,q_x^+). At earlier ticks it is the actual
+F_n of that preparation. It intertwines the retained-phase raw cover with
+the same U_net at every tick and has the same sheetwise surjectivity.
+
+**Proof.** p conjugate(p)=5, so |p^2|^2=25 and the raw squared gain is
+625. The scalar commutes with A, proving the inverse and closure after
+division by 25. Reduction at rho_3 gives each output channel
+4 q^+_(x-delta_c); summing gives B q^+. The independent initial pair
+(q^+,z^+) is obtained from channel residues (q^++z^+)/2 and
+(q^+-z^+)/2. Apply the preceding native proof, with no 4^(-k) factor.
+In contrast rho_2(p)=0, so using the old place would annihilate all new
+raw output residues. The two residue maps are not star homomorphisms;
+no Hilbert-norm interpretation over F_5 is claimed.
+
+After k common steps the two complex evolutions differ by c^(2k).
+For coherent alternatives with different passage counts this phase must
+remain, for example in diag(W_LC,I). The latter controlled block is an
+additional amplitude construction; the native factor above is not asserted
+for that enlarged controlled carrier.
+
+**Falsifier.** An exact violation of the gain, inverse, rho_3 identities,
+preparation or all-tick local factor, or a failure of the retained phase
+relative to a waiting branch.
+
+### INTEGER-W-SPECTRAL-ENERGY-PULLBACK [T]
+
+Let H=i Log_alpha(W) be exactly the fixed reading of
+CONTACT-W-SPECTRAL-READING, alpha=3pi/10, so exp(-iH)=W and
+0<=H+alpha I<=2pi I. For nonzero a in M_raw define
+
+    E_H(a)=<iota(a),(H+alpha I)iota(a)>/||iota(a)||^2.
+
+Then 0<=E_H<=2pi and E_H(Aa)=E_H(a). More strongly every normalized
+spectral measure of H is invariant under both A and A_LC. Also
+
+    H_LC=H-2theta I,
+    exp(-iH_LC)=W_LC,
+    H_LC+(alpha+2theta)I=H+alpha I.
+
+**Proof.** For a spectral projector E_H(Omega), functional calculus gives
+W^dagger E_H(Omega)W=E_H(Omega). Both numerator and denominator of its
+normalized expectation acquire the same factor 25 under A=5W. Under
+A_LC=25c^2W the common factor is 625. This proves the whole spectral
+measure identity and hence the energy statement. The scalar shift gives
+the phase identity. Between raw macrosteps a is unchanged, so the reading
+is invariant at every microscopic tick as well. Fixed preparation scalars
+cancel from these quotients.
+
+This is a conserved spectral reading, not a positive-definite quadratic
+energy of unbounded integer registers. It gives no bound on their magnitude
+or memory cost and includes no SI calibration.
+
+**Falsifier.** An exact failure of the raw-to-unitary identities, the cited
+spectral premise or one of the normalized spectral measure equalities.
+
+#### Coefficient and residue scope
+
+The archimedean amplitude realization and the native residue factor use
+different carriers. W is a two-sided automorphism of M_amp. The residues
+rho_2 and rho_3 are defined on O, send zeta to one, and do not extend to a
+unital ring map on O[1/5]. Thus the full coherent amplitude and its fifth-root
+phase are retained in the coefficient cover; a faithful residue counterpart
+of that complete amplitude carrier or of its spectral Hamiltonian is not
+provided by this construction.
+
+The native correspondence contains the original cellwise U and the separately
+specified intercell coupling B every third tick. The unbounded coefficient
+field, the retained clock and the static labels remain explicit resources.
+The factor is not a derivation of that extra coupling from the original
+checkpoint update. The scalar convolution B on finite-support F_5 fields is
+injective and not onto. This is not an injectivity claim for the complete
+four-channel reduction of A. The one-sided formal-series inverse of B
+belongs to a different carrier.
+
+These seven L1 results do not extend the factor to the complete capture,
+current and occupied-receiver apparatus. They supply no physical occurrence,
+selective finite detector, persistent record, reset or renewable apparatus.
+The conserved normalized spectral measure does not bound raw integer size
+and is not a storage-energy account. All existing open apparatus, native
+contact, reading-selection and photon obligations retain their stated scope.
+
+<!-- END COHERENT-INTEGER-W -->
+
+### SELECTED-SPECTRAL-ENERGY-SOURCE [T]
+
+**Scope.** For any specified bounded system energy and specified unitary
+target there is the following explicit source with finite nonnegative
+energy capacity, exact additive energy conservation and controlled
+implementation error. The source is a continuous, infinite-dimensional
+Hilbert register. Its initial coherent state, the target and the energy
+reading are part of the construction.
+
+Let H_S be bounded self-adjoint on a separable Hilbert space S, with
+0<=H_S<=hI and h>0. Let V be unitary on S. Define
+
+    D=V* H_S V-H_S,
+    C_V=||D||=||[H_S,V]||,
+    a_D=sup spec(D)-inf spec(D).
+
+For any L>0 set
+
+    A=L+2h,
+    B=L²([0,A],de),
+    (H_B b)(e)=e b(e),
+    b_L(e)=sqrt(2/L) sin[pi(e-h)/L]  for h<=e<=h+L,
+           0                        otherwise.
+
+Then ||b_L||=1, its initial mean energy is h+L/2=A/2, and the weak
+derivative of its zero extension to R has squared norm pi²/L².
+In particular the extension is in H¹(R). The source energy obeys
+0<=H_B<=AI, even though B has infinite dimension.
+
+The spectral theorem writes
+S=integral^oplus K_E dnu(E), with E in [0,h]. In the tensor product
+with the battery, replace e by the total-energy variable t=E+e.
+Fubini's theorem defines a unitary transformation T onto
+integral^oplus S_t dt, where
+
+    S_t=1_[max(0,t-A),min(h,t)](H_S)S.
+
+An empty interval means the zero space. This construction uses the
+original spectral measure dnu(E), so it includes point, absolutely
+continuous and singularly continuous system spectra. It does not
+postulate normalizable eigenvectors at sharp continuous energies.
+In these coordinates H0=H_S tensor I+I tensor H_B is multiplication
+by t. For h<=t<=A, the fiber S_t is the complete system space S.
+
+Define a measurable unitary family on the entire direct integral by
+
+    (T U T*)_t=V       for h<=t<=A,
+               I_S_t otherwise.
+
+Every fiber action is unitary and preserves t; hence U is unitary and
+
+    U* H0 U=H0.
+
+On every input psi tensor b_L, all total energies lie in [h,A]:
+E lies in [0,h] and the initial battery energy in [h,h+L]. Thus only
+the full-fiber action V is used. After any system transition E -> E',
+the battery energy becomes e'=t-E' in [0,A]. No boundary amplitude
+is discarded, measured or renormalized.
+
+For quantitative estimates, embed the battery by zero extension into
+L²(R) and use the Fourier convention
+b_hat(tau)=(2pi)^(-1/2) integral exp(-i tau e)b(e)de. The full-line
+total-energy construction agrees exactly with U on these prepared
+inputs; its outputs remain inside [0,A]. In Fourier coordinates its
+conditional system action is
+
+    K_tau=exp(i tau H_S)Vexp(-i tau H_S).
+
+This follows directly because E -> E' shifts battery energy by E-E'.
+The Fourier coordinate is an auxiliary proof variable, not a claimed
+canonical self-adjoint time operator on the bounded energy interval.
+With p_L(tau)=|b_hat_L(tau)|², Parseval's identity gives
+
+    integral p_L=1,
+    integral tau² p_L=pi²/L².
+
+The density p_L is even because b_L is real. Duhamel's identity gives
+||K_tau-V||<=|tau| C_V. Integrating its squared norm proves, also
+after adjoining any passive auxiliary Hilbert space,
+
+    ||U(psi tensor b_L)-(Vpsi) tensor b_L|| <= pi C_V/L.
+
+Thus the worst-case entanglement infidelity of the reduced system
+channel is at most min(1,pi² C_V²/L²). Exact return of the battery
+state is not assumed; small correlations can accompany the energy
+transfer.
+
+The reduced channel is exactly
+
+    E_L(rho)=integral p_L(tau) K_tau rho K_tau* dtau.
+
+Let F_tau=Ad_(K_tau) and let mathcal L(X)=i[H_S,X] on trace class.
+Subtracting the center of the interval [0,h] gives
+||mathcal L||_diamond<=h. Moreover
+
+    F_tau=exp(tau mathcal L) F_0 exp(-tau mathcal L),
+    F_0^(-1) mathcal L F_0-mathcal L=(X -> i(DX-XD)).
+
+Subtracting the spectral midpoint of D gives
+||[mathcal L,F_0]||_diamond<=a_D and consequently
+||F_tau''||_diamond<=2h a_D. Unitary conjugations preserve these
+norms, including after adjoining an arbitrary passive reference.
+Taylor's formula with integral remainder and the evenness of p_L
+cancel the first derivative term. Hence the half-diamond error obeys
+
+    d_L=(1/2)||E_L-Ad_V||_diamond
+        <=min(1,pi² h a_D/(2L²)).
+
+Energy conservation gives the exact actual account
+
+    Delta<H_B>=-Delta<H_S>.
+
+The target work on input rho is Tr(D rho). Since
+
+    E_L*(H_S)=H_S+integral p_L(tau)
+                         exp(i tau H_S)Dexp(-i tau H_S)dtau,
+
+the same even Taylor argument bounds the difference between actual
+and target work by pi²||(H_S²D-2H_SDH_S+DH_S²)||/(2L²). Center H_S and D
+as above to obtain
+
+    |Tr(H_S E_L(rho))-Tr(H_S rho)-Tr(D rho)|
+        <=pi² h² a_D/(4L²).
+
+This estimate applies to every density operator rho, with no finite
+dimensional or commensurate-energy hypothesis. Conservation is exact;
+the target unitary is approximated with the displayed error.
+
+For position readout, let X be self-adjoint, assume that H_S preserves
+D(X) with bounded commutator ||[H_S,X]||<=C_X, and that V preserves
+D(X) and commutes with X. Duhamel's identity then gives
+||[X,K_tau]||<=2|tau|C_X. The finite second Fourier moment proves
+that U preserves the joint position domain on psi tensor b_L for
+psi in D(X). Integrating the commutator expectation and using
+Cauchy-Schwarz yields the separate unbounded-observable estimate
+
+    |Delta<X> during U|<=2pi C_X/L.
+
+For the contact walk of CONTACT-W-SPECTRAL-READING, one may take
+H_S=H+alpha I, h=2pi and V=exp(i eta R). A moving reference is
+obtained by using a second full copy of that same walk, with
+coordinates Y,s, and setting
+
+    W_pair=W_R tensor W_Y,
+    H_pair=H_R tensor I+I tensor H_Y,
+    H_S=H_pair+2alpha I,             h=4pi,
+    V_eta=exp[i eta(R-Y)].
+
+Then exp(-iH_pair)=W_pair and
+
+    ||D_eta||<=4 C_H |sin(eta/2)|<=2 C_H|eta|,
+    a_D<=2||D_eta||.
+
+The source accounts for the energy of both moving copies. Common
+translations of R and Y commute with H_S and V_eta; their spectral
+action therefore also commutes with T, every energy-boundary fiber
+projection, and U. Total quasimomentum is conserved modulo 2pi.
+Each K_tau shifts the two momentum densities by +eta and -eta;
+for every bounded measurable circular function f,
+
+    K_tau* f(P,Q)K_tau=f(P+eta,Q-eta).
+
+This exact identity persists after tracing out the battery. A global
+operator identity for the sum of principal angular coordinates is
+not asserted.
+
+In particular the fixed schedule q=5^ell, ell>=1,
+eta=2atan(1/q), L=q has capacity q+8pi and initial battery mean
+energy q/2+4pi. For all inputs, including entangled inputs, it gives
+joint vector error O(q^-2), entanglement infidelity O(q^-4),
+half-diamond error O(q^-3), and work error O(q^-3)=o(eta²).
+After any subsequent free evolution, a bounded current observable
+of norm at most one differs from its ideal-kick expectation by at
+most 2d_L. Each center coordinate has the separate apparatus
+displacement bound 2pi C_H/q. These estimates do not alone select
+a particular particle preparation or identify a particle species.
+
+There is also an explicit bounded autonomous generator for one
+combined intervention period. Choose by Borel functional calculus
+0<=K0<=2pi I with exp(-iK0)=V. Define K by K_t=K0 in the full
+fibers h<=t<=A and K_t=0 elsewhere. Then K commutes with H0,
+exp(-iK)=U, and
+
+    H_tot=H0+K>=0,
+    H_tot<=(A+h+2pi)I,
+    exp(-iH_tot)=exp(-iH0)U.
+
+The interaction energy K is included and is separately conserved.
+For the contact application, the free factor is the selected W
+(or W_pair), the free battery phase and the explicitly stated
+scalar energy-origin phase. Further autonomous periods repeat U;
+an intrinsic switch to later purely free periods is not constructed.
+
+The chosen logarithm, coherent source and intervention law specify
+one concrete realization. Neither uniqueness among all readings nor
+derivation from the original native update is required by this
+theorem. Exponential locality of H does not by itself establish
+uniform spatial locality of the full battery interaction, a finite
+integer carrier, or intrinsic stopping clocks.
+
+
+### CONTACT-W-BOUND-PAIR-RESPONSE [T]
+
+**Scope.** For the specified contact walk W of
+CONTACT-W-SPECTRAL-READING there is a simple exponentially localized
+relative eigenbranch at zero center momentum, with an exact positive
+curvature. Finite, unprojected binomial packets have the corresponding
+mean displacement response after a specified scalar kick. Two moving
+copies, acted on by SELECTED-SPECTRAL-ENERGY-SOURCE with the nominated
+energy H, have the same limiting relative response with exact energy
+and circular total-momentum conservation. All preparations, kicks,
+energy readings and source states in this theorem are construction
+data.
+
+Here is a complete local dispersion calculation. Temporarily let
+mu>0, 0<g<2atan(mu), z=exp(-ig), and set
+
+    C_mu=(I+i mu X)/sqrt(1+mu²),
+    M_mu=C_mu tensor C_mu,
+    F_mu(P,q)=diag(exp(iP),exp(iq),exp(-iq),exp(-iP)) M_mu,
+    V0=|r=0><r=0| tensor I4,
+    W_mu,g(P)=[I+(z-1)V0] F_mu(P).
+
+F_mu(P) is the relative Fourier multiplier with displayed matrix
+F_mu(P,q). All four coin channels and every r in Z are included.
+The fixed walk in the theorem is mu=2, g=2pi/5. The Fourier and
+position conventions are exactly those in
+CONTACT-W-SPECTRAL-READING.
+
+The complete free characteristic polynomial is
+
+    p(P,q;lambda)
+      =lambda⁴
+       -[2(cos(P)+cos(q))/(1+mu²)](lambda³+lambda)
+       +[2(1-mu²)+4cos(P)cos(q)]lambda²/(1+mu²)+1.       (1)
+
+Indeed F_mu(P,q)=U_mu((P+q)/2) tensor U_mu((P-q)/2), with
+U_mu(k)=exp(ikZ)C_mu. Its eigenvalues are exp(±i theta_j),
+cos(theta_j)=cos(k_j)/sqrt(1+mu²); their four pairwise products
+give (1) by multiplication. Thus no unstated dispersion polynomial
+is needed.
+
+Use the orthonormal Bell vectors
+
+    A=(++ - --)/sqrt(2),      S=(++ + --)/sqrt(2),
+    T=(+- + -+)/sqrt(2),      B=(+- - -+)/sqrt(2).
+
+Put d=(1-mu²)/(1+mu²), c=2mu/(1+mu²),
+b=1-d and ell=1+d. At P=0 the entire A channel of F_mu is the
+identity, and its complement in the order (S,T,B) is
+
+    F_b(q)=[[d, i c, 0],
+            [i c cos(q), d cos(q), i sin(q)],
+            [-c sin(q), i d sin(q), cos(q)]].
+
+Its characteristic polynomial is
+
+    det(lambda-F_b(q))
+      =(lambda-1)[lambda²+b lambda+1-ell lambda cos(q)]. (2)
+
+Consequently the full free spectrum at P=0 consists of 1 and
+exp(±i theta), 2atan(mu)<=theta<=pi. The vector
+chi0=delta_(r=0) A satisfies W_mu,g(0)chi0=z chi0, and z is
+strictly inside a free spectral gap.
+
+We verify simplicity, including the other coin channels. Let
+
+    G0=V0(z-F_b)^(-1)V0 restricted to (S,T,B),
+    I0=integral_0^(2pi) dq/(2pi D(q)),
+    D(q)=z²+bz+1-z ell cos(q),
+    s=sqrt[(cos(g)-d)/(cos(g)+1)].
+
+The hypotheses imply 0<s<1. Writing
+D(q)=z[2cos(g)+b-ell cos(q)] and substituting u=tan(q/2)
+in the real cosine integral gives
+
+    I0=1/[2z sqrt((cos(g)-d)(cos(g)+1))],
+    (z+1)² I0=1/s.                                      (3)
+
+The square root is positive before multiplication by z: explicitly
+the integral of 1/(c0-ell cos(q)) equals
+1/sqrt(c0²-ell²) for c0=2cos(g)+b>ell, since the substitution
+reduces it to the integral of 1/(1+u²). Define
+
+    x=[1+(z+1)(dz-1)I0]/(z ell),
+    y=[(z+1)(z-d)I0-1]/ell,
+    K=I3-(z-1)G0.
+
+Odd integrands separate B from (S,T). Inverting the displayed
+three-by-three matrix before integration gives
+
+    (z-1)(G0)_ST =
+      [[1-b(z+1)I0, i c x],
+       [i c y,     (z-d)x]],
+
+    det K_ST=b(1-s)/(z ell s),
+    K_BB=(z+1)(1-s)/(z ell).                            (4)
+
+These identities follow by multiplication of the displayed matrices,
+using c²=1-d² and (3); all denominators are nonzero. Both factors
+in (4) are nonzero. The A contact resolvent is 1/(z-1), and hence
+the complete contact secular matrix has a one-dimensional kernel
+spanned by A. A finite-rank perturbation of the free unitary has
+only isolated finite-multiplicity eigenvalues in this gap.
+Unitarity makes the isolated eigenvalue z algebraically simple.
+
+For completeness, the exact contact dispersion equation and its
+eigenvectors at general P are as follows. Define
+
+    G(P,lambda)=integral_0^(2pi)
+                 (lambda I4-F_mu(P,q))^(-1) dq/(2pi),
+    S(P,lambda)=I4-[lambda(z-1)/z]G(P,lambda).
+
+For lambda outside the free spectrum,
+
+    det S(P,lambda)=0                                   (5)
+
+is equivalent to being a contact eigenvalue. If a is a nonzero
+vector in its kernel, the eigenvector, before normalization, is
+
+    chi_hat(P,q)=[lambda(z-1)/z]
+                  (lambda I4-F_mu(P,q))^(-1) a.         (6)
+
+To see both implications, the contact eigenvalue equation is
+equivalent to
+(lambda-F_mu(P))chi=lambda(z-1)V0 chi/z.
+Taking V0 gives (5), and substituting back gives (6).
+Conversely the contact value of (6) is a by (5), so it satisfies
+the full eigenvalue equation. Equations (1), (5), (6) specify
+the branch exactly; no global polynomial formula for the contact
+dispersion is claimed.
+
+There is a real-analytic simple branch lambda(P)=exp[-i Omega(P)]
+for |P| sufficiently small, with Omega(0)=g. One explicit
+normalization is
+
+    Pi(P)=(1/(2pi i)) integral_C (w-W_mu,g(P))^(-1) dw,
+    chi_P=Pi(P)chi0/||Pi(P)chi0||,                       (7)
+
+where C is a sufficiently small positively oriented circle around
+z containing no other spectrum at P=0. A Neumann-series resolvent
+argument keeps C disjoint from the spectrum for small P. The
+projection has rank one by continuity, so (7) is well-defined and
+gives the stated branch. The resolvent matrix in (6) is rational
+in exp(iq) and has no pole on the unit circle. On a smaller closed
+P interval its poles stay uniformly outside a fixed annulus about
+that circle. Contour displacement of its Fourier coefficients
+therefore gives constants a_b,C_b>0 with
+
+    sum_(|r|>B) ||chi_P(r)||² <= C_b exp(-a_b B),          (8)
+
+uniformly on that interval. This is relative-coordinate binding;
+no center-coordinate localization under arbitrary time evolution
+is implied.
+
+The curvature has a closed radical value. Let
+Q=diag(1,0,0,-1) and let W_b be W_mu,g(0) on the orthogonal
+complement of the entire A channel. Then
+
+    W_mu,g(P)=exp(iP Q)W_mu,g(0),
+    Qchi0=delta0 S,             <chi0,Qchi0>=0,
+    h0=<delta0 S,(z-W_b)^(-1)delta0 S>.
+
+In a gauge with <chi0,chi'_0>=0, differentiating the eigenvalue
+equation once and twice gives
+
+    chi'_0=i z(z-W_b)^(-1)delta0 S,
+    lambda'(0)=0,
+    lambda''(0)=z-2z² h0,
+    Omega''(0)=i(1-2z h0).                              (9)
+
+For example, the second derivative is
+<chi0,-Q²W(0)chi0+2iQW(0)chi'_0>; replacing
+W_b(z-W_b)^(-1) by z(z-W_b)^(-1)-I gives (9).
+The contact resolvent identity, or the same equation used in
+(5), yields
+
+    z h0=[G0 K^(-1)]_SS=[(K^(-1))_SS-1]/(z-1).
+    (K^(-1))_SS=-d(z+1)/b
+                  +ell²z/[b(1-s)(z+1)].
+
+The two-by-two inverse in (4) gives the last identity. Inserting
+it and (3) simplifies to
+
+    1-2z h0=-(ell/b)s(z+1)/(z-1).
+    kappa_mu,g=Omega''(0)
+      =s cot(g/2)/mu²
+      =sqrt(mu²-tan²(g/2))/
+         [mu² sqrt(1+mu²) tan(g/2)] >0.                 (10)
+
+Here ell/b=1/mu² and (z+1)/(z-1)=i cot(g/2).
+Simultaneous reversal of r and both coin signs intertwines
+W(P) and W(-P); hence simplicity gives Omega(P)=Omega(-P).
+Thus Omega(P)=g+kappa_mu,g P²/2+O(P⁴).
+For the fixed mu=2, g=2pi/5 and phi=(1+sqrt(5))/2,
+
+    s²=(4phi-3)/5,        cot²(pi/5)=(4phi+3)/5,
+    kappa=Omega''(0)=sqrt(16phi+7)/20.                 (11)
+
+All roots in (10)--(11) are positive by the strict gap hypothesis.
+The compact state is exchange-symmetric. In the free sine-energy
+reading
+
+    H_mu(k)=[[-sin(k), -mu exp(ik)],
+             [-mu exp(-ik), sin(k)]],
+
+one has H_mu(k)²=(mu²+sin²(k))I and
+[H_mu(k) tensor I+I tensor H_mu(-k)]A=0.
+Thus at rest it belongs entirely to opposite free sine-energy
+sign sectors; it is not a pair of positive-energy massless
+one-copy states.
+
+We next prove the response for actual finite packets. The bounded
+one-tick center displacement is
+
+    D=W* R W-R=i W(P)* partial_P W(P)
+      =-M_mu* Q M_mu,              ||D||=1.            (12)
+
+The derivative identity holds on the position domain and the
+last bounded operator extends it to the whole Hilbert space.
+Contact and streaming commute with Q. Differentiating the simple
+eigenvalue gives <chi_P,Dchi_P>=Omega'(P). In contrast, a scalar
+kick of chi0 retains its coin/relative vector, so
+<chi0,Dchi0>=0 at the first tick, for every shifted momentum.
+
+Choose rho>0 small enough that (7)--(8) and a uniform spectral
+separation Delta>0 from the complementary spectrum hold for
+|P|<=2rho. Choose finite constants A_chi,A_Omega with
+
+    ||chi_p-chi_(p')||<=A_chi |p-p'|,
+    |Omega''(p)-kappa|<=A_Omega p²,                    (13)
+
+there, and an even smooth h with 0<=h<=1, h=1 on
+[-rho/2,rho/2] and h=0 outside (-rho,rho). These constants
+exist by analyticity and evenness; they are fixed independently
+of the packet size, kick and averaging time.
+
+For N>=1 set
+
+    b_N(R)=binom(2N,N+R) for |R|<=N, and 0 otherwise,
+    Z_N=binom(4N,2N),
+    psi_N(R,r)=b_N(R)delta_(r=0) A/sqrt(Z_N).
+
+This is the actual preparation, with finite support. Vandermonde's
+identity gives its norm one. In center momentum it is f_N(P)A,
+where
+
+    f_N(P)=4^N cos^(2N)(P/2)/sqrt(Z_N),
+    w_N(P)=|f_N(P)|²,              integral w_N dP/(2pi)=1.
+    integral sin²(P/2)w_N(P)dP/(2pi)=1/(4N+2),
+    m2_N=integral P²w_N(P)dP/(2pi)<=pi²/(4N+2).        (14)
+
+The sine moment follows by integrating cos^(4N) and
+cos^(4N+2) on a period, or by their elementary binomial
+coefficients; the final inequality uses |P|<=pi|sin(P/2)|
+on [-pi,pi].
+
+Only for comparison define the normalized band packet
+
+    t_N=||h f_N||,
+    phi_N(P)=t_N^(-1)h(P)f_N(P)chi_P.
+
+The estimates in (13)--(14) give
+
+    t_N²>=1-4m2_N/rho²,
+    epsilon_N=||psi_N-phi_N||<=2A sqrt(m2_N),
+    A=2/rho+A_chi.                                    (15)
+
+Indeed the omitted part h!=1 costs at most
+2sqrt(m2_N)/rho, replacing A by chi_P costs at most
+A_chi sqrt(m2_N), and normalizing costs at most the sum
+of these two errors. If 4m2_N/rho²<=1/2 then the second
+moment m2_phi of |t_N^(-1)hf_N|² is at most 2m2_N.
+The comparison state is not a new preparation or a postselection.
+Its distance from the actual state is preserved by every common
+unitary evolution. In particular (8) and the triangle inequality
+prove the uniform relative tail bound
+
+    ||1_(|r|>B) W^n psi_N||²
+       <=[sqrt(C_b)exp(-a_b B/2)+epsilon_N]²
+
+for every integer n, including arbitrarily long waiting times.
+
+Let V_eta=exp(i eta R), so the momentum shifts by eta. For positive
+integer T define the actual mean post-kick velocity
+
+    D_T=(1/T)sum_(n=0)^(T-1) W^(-n)D W^n,
+    v_T(psi,eta)=<V_eta psi,D_T V_eta psi>.
+
+Here ||D_T||<=1 and, on the position domain,
+D_T=(W^(-T) R W^T-R)/T.
+For |p|<=rho and |eta|<=rho, decompose
+chi_p=a chi_(p+eta)+e with e orthogonal to chi_(p+eta);
+(13) gives ||e||<=A_chi |eta|. On the complementary spectrum
+the finite geometric sum satisfies
+
+    ||(1/T)sum_(n=0)^(T-1)
+       [lambda(p+eta)^(-1)W_c(p+eta)]^n||
+          <=2/(T Delta).
+
+The two diagonal leakage terms in the current cost at most
+2||e||²; the two cross terms cost at most
+4||e||/(T Delta). Integrating over p therefore gives
+
+    |v_T(phi_N,eta)-integral w_phi(p)Omega'(p+eta)dp/(2pi)|
+       <=2A_chi² eta²+4A_chi |eta|/(T Delta).           (16)
+
+Both w_phi and Omega are even. The integral of Omega'(p)
+against w_phi is zero; integrate the second bound in (13)
+from p to p+eta. The p eta cross term vanishes by evenness,
+so the absolute error from kappa eta is at most
+A_Omega |eta|(m2_phi+eta²/3).
+Expectations of D_T in the two normalized preparations differ
+by at most 2epsilon_N. Combining with (16) gives
+
+    |v_T(psi_N,eta)/eta-kappa|
+       <=A_Omega(m2_phi+eta²/3)
+         +2A_chi²|eta|+4A_chi/(T Delta)
+         +2epsilon_N/|eta|.                            (17)
+
+This retains all coherent interband contributions and uses no
+pointwise dephasing assumption. The un-kicked actual mean is
+zero by simultaneous center/relative reflection and coin reversal.
+
+Take q=5^j, j>=1, and the exact rational phase
+
+    xi=(q+i)/(q-i)=(q²-1+2iq)/(q²+1),
+    eta=2atan(1/q),        N=q⁴,        T=q.
+
+Then exp(i eta)=xi, q^(-1)<=eta<=2q^(-1), and every phase
+xi^R on the finite support is in Q(i). For all sufficiently
+large q, (14)--(17) imply the explicit bound
+
+    |v_T(psi_N,eta)/eta-kappa|
+       <=[2A pi+4A_chi²+4A_chi/Delta]/q
+           +4A_Omega/(3q²)+A_Omega pi²/(2q⁴).           (18)
+
+In particular the actual mean displacement response tends to
+kappa. Every input and kick is finite at each j; the theorem
+concerns this stated limiting sequence.
+
+The kicked packet also stays internally bound to a controlled
+error. Replace chi_p by chi_(p+eta) in the kicked comparison
+packet; this costs at most A_chi|eta| and produces an exact
+band packet. Equations (8), (15) and unitarity then give
+
+    ||1_(|r|>B) W^n V_eta psi_N||²
+       <=[sqrt(C_b)exp(-a_b B/2)
+                         +epsilon_N+A_chi|eta|]²       (18a)
+
+for every integer n. Both errors tend to zero in the stated
+schedule, while the exponential relative localization scale is
+fixed independently of q.
+
+Even the use of principal angular momentum has a controlled
+error. Its actual change is
+
+    delta_p_N(eta)=eta-2pi integral_(pi-eta)^pi
+                                      w_N(p)dp/(2pi).
+
+For eta<=pi/2, the tail has sin²(p/2)>=1/2, so (14) gives
+
+    0<=1-delta_p_N(eta)/eta
+         <=8pi/[eta(4N+2)]<=2pi/q³.                    (19)
+
+The first inequality has harmless slack. Hence delta_p_N is
+positive for q>=5 and the same limit holds when eta is replaced
+by the actual principal-momentum change.
+
+Finally take two copies, with center coordinates R,Y and relative
+coordinates r,s, prepared in psi_N tensor psi_N, and use
+
+    W_pair=W tensor W,
+    H_pair=H tensor I+I tensor H,
+    H_S=H_pair+2alpha I,       0<=H_S<=4pi I,
+    V_eta=exp[i eta(R-Y)].
+
+Here H and alpha are the fixed reading and cut in
+CONTACT-W-SPECTRAL-READING. Use exactly the source construction
+of SELECTED-SPECTRAL-ENERGY-SOURCE with h=4pi, L=q:
+the battery space is L²([0,q+8pi]), its energy is multiplication
+by e, and its initial vector is
+
+    b_q(e)=sqrt(2/q)sin[pi(e-4pi)/q] for 4pi<=e<=4pi+q,
+           0 otherwise.
+
+Its capacity is q+8pi and mean energy q/2+4pi. In total-energy
+coordinates its unitary is V_eta on the complete system fibers
+4pi<=t<=q+8pi and the identity on the other fibers, exactly as
+defined and proved in that theorem. Thus it conserves
+H_pair+H_B and common translations of R and Y exactly.
+
+Let E_q be its reduced channel. The earlier theorem, with
+||V_eta*H_S V_eta-H_S||<=2C_H|eta| and spectral oscillation
+at most twice this norm, gives
+d_q=(1/2)||E_q-Ad_(V_eta)||_diamond=O(q^(-3)).
+For each of the two norm-one mean-current operators its
+expectation differs from the ideal-kick value by at most 2d_q.
+The target kick factorizes into opposite kicks, so (18) gives
+
+    v_(R,T)/eta -> kappa,
+    v_(Y,T)/eta -> -kappa,
+    (v_(R,T)-v_(Y,T))/eta -> 2kappa.                    (20)
+
+This holds for the actual reduced output of the conserving
+apparatus. For either copy, its probability of |r|>B (respectively
+|s|>B) after any number of free ticks is at most the right side
+of (18a) plus 2d_q: the tail projection is a norm-one bounded
+observable and trace distance contracts under free evolution.
+Thus the same internally bound packet estimate survives the
+actual apparatus. If displacement is measured starting before the
+apparatus acts, the additional center displacement is at most
+2pi C_H/q per copy by the position-domain estimate of
+SELECTED-SPECTRAL-ENERGY-SOURCE. After division by T eta it
+is O(q^(-1)) and vanishes, so (20) is unchanged.
+
+Every conditional unitary in the channel has the form
+exp(i tau H_pair)V_eta exp(-i tau H_pair); since H_pair is
+fiberwise in both momenta, each shifts their densities by
++eta,-eta exactly. Thus (19) and opposite mean-momentum changes
+hold for the actual apparatus as well. Conservation is of
+total circular quasimomentum; the local relative coordinate
+p=(P-Q)/2 is used only near rest, where it is conjugate to
+X=R-Y and the impulse is eta. In these specified units the
+single-copy inverse differential mobility and the reduced
+relative mass are respectively
+
+    m_response=1/kappa=20/sqrt(16phi+7),
+    mu_relative=1/(2kappa)=10/sqrt(16phi+7).
+
+The actual work is accounted by the source theorem as the
+change of the full selected H_pair, including off-band terms;
+it is not replaced by a band-energy difference. The protocol
+is one intervention followed by T free ticks. This theorem
+does not supply an intrinsic switch, a finite-dimensional source,
+a native-update derivation or an identification with a physical
+particle species.
+
+### HOMOGENEOUS-CAPTURE-CURRENT-RECORD [T]
+
+**Scope and connected statement.** The following specified one-pair,
+one-carrier, one-receiver model has a single local law, a normalized
+incoming scattering preparation, a complete physical-cut charge current,
+and a joint outgoing event of relative binding and coherent record write.
+For that preparation its joint asymptotic weight obeys
+
+$$
+p(Q_{\rm full})\ge p(Q_{\rm win})>2/10^{28}.
+$$
+
+The input carrier is a standing token; the selected output is a bound
+object pair and a right-moving pulse. The receiver can initially hold any
+state, including entanglement with a reference. Its old information moves
+coherently into the pulse label while the receiver acquires the label
+\(d_1\). The event accepts all old-memory output labels. A pre-existing
+\(d_1\) by itself is not a binding herald.
+
+This is an existence theorem for the declared occupation-space model and
+its Hilbert-space evolution. Its occupation coordinates, coherent
+amplitudes, contact law, synchronized schedule and spectral preparation
+are explicit construction data. The occupation intertwiner below is not
+an intertwiner from the original six-pentit checkpoint map \(U\), and
+does not derive these preparation or amplitude operations from that map.
+The model is also distinct from the funded receiver in
+COMMON-HISTORY-FUNDED-AREA-RECEIVER. Finite preparation, a selective
+finite-time joint detector, quantitative record retention and empirical
+occurrence are not consequences of the asymptotic weight.
+
+**Carrier, labels and ordered local law.** Use physical coordinates
+\(x_A=R+r\), \(x_B=R-r\), with \(R,r\in\mathbb Z\), so the object
+constituents have common parity. In the ordered coin basis
+\((++, +-, -+, --)\), let
+
+$$
+A=(e_1-e_4)/\sqrt2,\quad B=(e_2-e_3)/\sqrt2,\quad
+M_2=((I+2iX)/\sqrt5)\otimes((I+2iX)/\sqrt5),
+$$
+$$
+S(P,q)=\operatorname{diag}(e^{iP},e^{iq},e^{-iq},e^{-iP}),\quad
+\Gamma=I+(e^{-ig}-1)P_0,\quad g=2\pi/5,\quad W=\Gamma S M_2.
+$$
+
+Here \(P_0\) projects onto \(r=0\). Streaming changes \((R,r)\) by
+\((-1,0),(0,-1),(0,1),(1,0)\), respectively. Thus the physical
+constituent velocities are \((-1,-1),(-1,1),(1,-1),(1,1)\).
+The definitions and complete relative dispersion of this same \(W\)
+are those of CONTACT-W-SPECTRAL-READING and
+CONTACT-W-BOUND-PAIR-RESPONSE above.
+
+The carrier is either a token at \(y\), with label \(t_j\), or a pulse
+at \(x\), with two coin banks and label \(p_j\), where \(0\le j<26\).
+The receiver stands at \(z=100\) and has memory
+\(\mathcal D=\operatorname{span}\{d_0,\ldots,d_{25}\}\). The active
+space is
+
+$$
+\mathcal H_T=\ell^2(\mathbb Z_R\times\mathbb Z_r\times\mathbb Z_y)
+ \otimes\mathbb C^4\otimes\mathbb C^{26},\qquad
+\mathcal H_P=\ell^2(\mathbb Z_R\times\mathbb Z_r\times\mathbb Z_x)
+ \otimes\mathbb C^4\otimes\mathbb C^2\otimes\mathbb C^{26},
+$$
+$$
+\mathcal H_{\rm rec}=(\mathcal H_T\oplus\mathcal H_P)
+ \otimes|z=100\rangle\otimes\mathcal D\otimes\mathcal H_{\rm aux,ref}.
+$$
+
+For explicit occupation codes each site has coordinates
+\((h_1,\ldots,h_{38})\) and charge \(H_N=2\sum h_\alpha^2\).
+The four object code kets on the object subbank have vectors
+\((-1,0,0,-1),(0,-1,-1,0),(1,0,1,0),(0,1,0,1)\); each has charge
+four, with charge two at each constituent position. Enumerate signed
+two-occupied vectors in five coordinates by increasing pairs of indices
+and, for each pair, signs \((1,1),(1,-1),(-1,1),(-1,-1)\).
+If this list is \(v_0,v_1,\ldots\), set
+\(p_0=v_{25}\), \(p_j=v_{j-1}\) for \(1\le j\le25\).
+Embed a pulse code in \((h_7,\ldots,h_{11})\) or
+\((h_{12},\ldots,h_{16})\), with \(h_5=h_6=0\).
+For tokens enumerate vectors in \((h_5,\ldots,h_{16})\) with one
+occupied coordinate \(h_5\) and the other successively at
+\(h_6,\ldots,h_{16}\), in the same sign order, and apply the same
+label rotation. Thus \(t_1=e_5+e_6\), \(p_1=(1,1,0,0,0)\), and
+every token or pulse code has charge four. Tokens are disjoint from
+both pulse banks and contain at most one occupied coordinate in either
+bank, so the pulse coin and vacuum pulse edge leave them fixed.
+Set \(d_j=(-1)^j e_{1+\lfloor j/2\rfloor}\) on
+\((h_{25},\ldots,h_{37})\); every memory code has charge two.
+The coordinates \(h_{17},\ldots,h_{24},h_{38}\) are identity
+spectators. Their occupied charge is included once, separately from the
+active total \(4+4+2=10\).
+
+Write \(c=1/\sqrt5\), \(s=2/\sqrt5\). The pulse on-site and
+edge factors, in the Fourier convention \(|x\rangle\mapsto e^{-ikx}\),
+are
+
+$$
+Q=\begin{pmatrix}c&-s\\s&c\end{pmatrix},\qquad
+E(k)=\begin{pmatrix}c&-se^{ik}\\se^{-ik}&c\end{pmatrix},\qquad
+V(k)=E(k)Q.
+$$
+
+Thus \(\det V=1\), \(\cos\varepsilon(k)=(1-4\cos k)/5\), and
+\(0\le\varepsilon(k)\le a_p=2\arctan2<3\pi/4\).
+Let \(P_\pm(k)\) be its spectral projectors with eigenvalues
+\(e^{\mp i\varepsilon(k)}\). On \(-\pi<k<0\), the plus band has
+
+$$
+v(k)=\varepsilon'(k)=-4\sin k/(5\sin\varepsilon(k))>0,
+\qquad |u_{+,1}(k)|^2=(1-v(k))/2.
+$$
+
+Put \(\beta=4\pi/5\) and
+\(U_0=(e^{-i\beta}W\otimes I_{\rm tok})\oplus
+(W\otimes e^{-i\beta}V)\), with identity on labels.
+At each site \(s_0\in\mathbb Z\) and each label \(j\), define the
+orthonormal contact vectors
+
+$$
+\alpha_{s_0,j}=|R=s_0,r=0,iB;\ y=s_0,t_j\rangle,\qquad
+\gamma_{s_0,j}=|R=s_0,r=0,A;\ x=s_0,e_1,p_j\rangle.
+$$
+
+The contact \(C\) is the identity off their span and acts on every
+pair by \(\left(\begin{smallmatrix}3/5&-4/5\\4/5&3/5\end{smallmatrix}\right)\).
+The order is \(U=U_0C\), with the right factor first. All statements
+compare the same phase-zero slices of the declared autonomous schedule:
+one macrostep is two synchronized microticks. No asynchronous or
+arbitrary-occupation extension is inferred.
+
+Let \(\mathsf J\) exchange a carrier label with a memory label, and
+define the self-adjoint unitary half-line calibration
+
+$$
+\mathcal T=\mathcal T_1\oplus\mathcal T_2,\quad
+\mathcal T_1=1_{y<z}I+1_{y\ge z}\mathsf J_{T,\rm mem},\quad
+\mathcal T_2=1_{x<z}I+1_{x\ge z}\mathsf J_{p,\rm mem},\quad
+U_{\rm rec}=\mathcal T(U\otimes I)\mathcal T^*.
+$$
+
+At a contact \(y=x=R=s_0\), both arrangements lie on the same side
+of \(z\), and the identical contact matrix acts on all labels. Hence
+\(\lbrack \mathcal T,C\otimes I\rbrack =0\) at every site. Tokens do not hop, and
+on-site pulse coins preserve position. Conjugation changes only the
+pulse edge \((z-1,z)\), to
+
+$$
+D_{\rm rec}=\frac1{\sqrt5}
+ \begin{pmatrix}I&-2\mathsf J\\2\mathsf J&I\end{pmatrix},\qquad
+D_{\rm rec}^*D_{\rm rec}=I.
+$$
+
+On the complement of the coded memory space use the unchanged free
+edge. The law is local and conserves charge; the integer numerator of
+\(D_{\rm rec}\) has Gram matrix \(5I\), not \(I\).
+
+**Infinite-lattice channel scattering and its normalization.** Joint
+translation of object center and carrier gives conserved momentum
+\(K=P+k\pmod{2\pi}\). Fourier transforming the carrier position and
+using \(u=R-y\) or \(u=R-x\) gives measure \(dK/(2\pi)\).
+On each \(K\) fiber the token free operator is \(e^{-i\beta}W\),
+independent of \(K\); at object momentum \(P\), the pulse free
+operator is \(e^{-i\beta}W(P)\otimes V(K-P)\).
+Per label the contact differs from the identity on the two ports
+\(a_1=\delta_{u=r=0}iB\) and
+\(a_2=\delta_{u=r=0}A\otimes e_1\) only. Thus
+\(U(K)-U_0(K)\) is rank two per label, rank at most 52 altogether.
+The unitary trace-class scattering theorem gives complete fiber wave
+operators
+
+$$
+\Omega_\pm(K)=\operatorname{s-lim}_{n\to\pm\infty}
+ U(K)^{-n}U_0(K)^nP_{\rm ac}(U_0(K)).
+$$
+
+Their initial and final spaces are the fiber absolutely continuous
+spaces of \(U_0(K)\) and \(U(K)\). Define their direct integrals as
+\(\mathscr H_{{\rm ch},0}\), \(\mathscr H_{\rm ch}\), with
+projections \(P_{{\rm ch},0}\), \(P_{\rm ch}\). Measurability follows
+from the measurable finite-time operators, and their norms are at most
+one, so dominated convergence gives the direct-integral limits
+\(\Omega_\pm\), their intertwining, and the unitary scattering
+operator \(\mathcal S=\Omega_+^*\Omega_-\) on the channel space.
+These channel spaces are not identified with global absolutely
+continuous spaces of the decomposable operators.
+
+For the port injection \(J_p:\mathbb C^2\to\mathscr H(K)\), set
+
+$$
+K_C=\frac15\begin{pmatrix}-2&-4\\4&-2\end{pmatrix},\quad
+m=J_p^*(\zeta-U_0)^{-1}U_0J_p=\operatorname{diag}(m_1,m_2),
+\quad F_j=1+2m_j,\quad |\zeta|>1.
+$$
+
+Each \(F_j=\langle a_j,(\zeta+U_{0,j})(\zeta-U_{0,j})^{-1}a_j\rangle\)
+has positive real part and \(F_j(\infty)=1\); \(F_1\) is independent
+of \(K\). Resolvent factorization gives
+
+$$
+R-R_0=R_0U_0J_pT J_p^*R_0,\qquad
+T=K_C(I-mK_C)^{-1},\qquad
+\det(I-mK_C)=(4+F_1F_2)/5,
+$$
+$$
+T_{21}=-T_{12}=4/(4+F_1F_2).
+$$
+
+For boundary densities with respect to \(dE\),
+\(\operatorname{Re}F_j(E)=2\pi\rho_j(E)\) almost everywhere.
+The unitary stationary scattering formula therefore gives the
+transition kernel from the selected incoming contact direction to the
+bound-pair, right-moving pulse direction,
+
+$$
+\mathcal P(K,E)=
+ \frac{64\pi^2\rho_{1,\rm in}(E)\rho_{2,b,+}(K,E)}
+ {|4+F_1(E)F_2(K,E)|^2}.                                      \tag{H1}
+$$
+
+The normalization is explicit: the boundary matrix element is
+\(2\pi\sqrt{\rho_{2,b,+}}\,T_{21}\sqrt{\rho_{1,\rm in}}\), up to
+the convention-dependent unit phase. In the stationary formula with
+resolvent \((U_0-\zeta)^{-1}\), its compressed resolvent is \(-m\);
+\((I-K_Cm)^{-1}K_C=K_C(I-mK_C)^{-1}\). Reversing the incoming/outgoing
+wave-operator convention replaces the scattering operator by its
+adjoint and preserves the corresponding transition probability. This
+is the convention conversion for the unitary stationary scattering
+theorem of R. Tiedra de Aldecoa, *Stationary scattering theory for
+unitary operators with an application to quantum walks*,
+J. Funct. Anal. 279 (2020), 108704, Example 3.8 and Theorem 4.3
+([arXiv:1912.04960v2](https://arxiv.org/abs/1912.04960v2)). In
+particular neither a missing \(2\pi\) nor a restricted replacement
+for the full functions \(F_j\) is allowed in (H1).
+
+**A quantitative isolated branch.** Let \(z_g=e^{-ig}\) and
+\(\chi_0=\delta_0A\). The preceding
+CONTACT-W-BOUND-PAIR-RESPONSE supplies the full infinite-operator
+contact resolvent and the simple eigenvalue \(z_g\) of \(W(0)\).
+The following estimates make its neighborhood explicit. On the
+complement of the entire free \(A\) channel, write
+\(R_0=(z_g-F_b)^{-1}\), \(G_0=j^*R_0j\),
+\(K_0=I-(z_g-1)G_0\), where \(j\) inserts the remaining three
+coin directions at \(r=0\). The free spectral distance obeys
+\(\delta_f=(4\cos(\pi/5)-2\sin(\pi/5))/\sqrt5>68/75>9/10\),
+so \(\|R_0\|<10/9\). Unitarity gives
+
+$$
+R_0^*=z_gI-z_g^2R_0,\qquad K_0^*=z_gK_0,
+\qquad \widetilde K=e^{-ig/2}K_0=\widetilde K^*.
+$$
+
+Put \(c_0=(1+\sqrt5)/4\) and
+\(s_0'=\sqrt{(2\sqrt5-1)/5}\). Substituting the preceding
+three-channel resolvent formulas gives
+
+$$
+\widetilde K_{BB}=5c_0(1-s_0'),\quad
+(\widetilde K_{ST})_{11}=4/(5s_0'c_0),\quad
+\det\widetilde K_{ST}=4(1-s_0')/s_0',\quad
+\operatorname{tr}\widetilde K_{ST}=-3c_0+(1+3c_0^2)/(s_0'c_0).
+$$
+
+The rational brackets \(4/5<c_0<1\) and
+\(83/100<s_0'<5/6\) imply the first diagonal entries exceed
+\(1/2\), the determinant exceeds \(4/5\), and the trace is below
+\(829/415<2\). Indeed
+\(1/(sc)+3c(1/s-1)\) decreases on these two intervals, so its
+upper bound is its value at \((c,s)=(4/5,83/100)\).
+Consequently
+\(\det(\widetilde K_{ST}-I/2)>17/332>0\), and Sylvester's
+criterion gives \(\|K_0^{-1}\|<2\). Woodbury's identity then yields
+
+$$
+\|(z_g-W_b)^{-1}\|
+ <10/9+(6/5)(10/9)^2\,2=110/27,
+\quad\delta_0=27/110.
+$$
+
+The other \(A\)-channel eigenvalue is 1 at distance greater than one.
+Since \(W(P)=e^{iP\operatorname{diag}(1,0,0,-1)}W(0)\),
+\(\|W(P)-W(0)\|\le|P|\), \(\|W'(P)\|\le1\).
+The circle \(|w-z_g|=1/8\) has distance at least \(53/440\)
+from \(\sigma(W(0))\); its Neumann product on \(|P|\le1/12\)
+is \(110/159<1\). Its Riesz projection \(\Pi_b(P)\) therefore
+stays rank one. Normal spectral variation gives
+
+$$
+\operatorname{gap}(\Pi_b(P))\ge\delta_0-2|P|\ge13/165,
+\quad \|\Pi_b'(P)\|\le L=165/13,
+\quad |\Omega''(P)|\le2L,
+$$
+
+where \(W(P)\Pi_b(P)=e^{-i\Omega(P)}\Pi_b(P)\),
+\(\Omega(0)=g\), and \(\Omega'(0)=0\) by reflection symmetry.
+The derivative bound follows by differentiating the simple eigenvector
+in parallel gauge and applying the reduced resolvent. The second
+derivative bound follows by differentiating its expectation of the
+norm-one momentum generator. Thus
+\(|\Omega(P)-g|\le LP^2\), \(|\Omega'(P)|\le2L|P|\).
+All these are infinite-lattice estimates, not finite-box eigenvalues.
+
+**Exact incoming preparation and certified densities.** Fix
+
+$$
+p_{\rm in}=h=\delta_K=1/1000,\quad p_b=1/100,\quad
+I_E=\lbrack 8\pi/5-h,8\pi/5+h\rbrack ,\quad\ell_E=1/500,
+$$
+$$
+k_0=-\arccos((9-5\sqrt5)/16),\qquad
+I_K=\lbrack k_0-\delta_K,k_0+\delta_K\rbrack .
+$$
+
+For \(|P|\le p_{\rm in}\), \(\omega=E-\beta\), define
+
+$$
+D=\cos\omega-\cos P,\quad d=4\sin\omega/D,\quad
+x=\cos\omega-d\sin\omega,
+\quad X_0=\frac{\sin\omega+d(\cos\omega+x)}{\sqrt{1-x^2}},
+\quad\tau=\tan(\pi/5).
+$$
+
+Eliminating the stationary coin channels of \(S_PM_2\) gives the
+scalar moving-channel denominator \(\cos q-x\). On this rectangle
+\(D<0\), \(-1<x<1\), \(\partial_\omega x<0\), and \(X_0>0\).
+The outgoing root in the unit disk selects the boundary value
+\(F_{0,B}=X_0+id\). The contact phase gives the Möbius transform
+\(F_B=(F_{0,B}+i\tau)/(1+i\tau F_{0,B})\). Hence the actual
+contact density of \(W(P)\), with respect to \(d\omega\), is
+
+$$
+\rho_{B,W}(P,\omega)=
+ \frac{(1+\tau^2)X_0}
+ {2\pi\lbrack (1-\tau d)^2+\tau^2X_0^2\rbrack }>77/1000.                \tag{H2}
+$$
+
+The expression is finite and smooth on the rectangle, so this part
+of the spectral measure is absolutely continuous. The exact rational
+interval certificate specified below verifies all root, denominator,
+derivative and strict-margin conditions in this calculation, including
+\(\partial_\omega x=-\sin\omega\lbrack 1+8\cos\omega/D+
+4\sin^2\omega/D^2\rbrack <0\). Its incoming integral is
+
+$$
+\rho_{1,\rm in}(E)=\int_{-p_{\rm in}}^{p_{\rm in}}
+ \rho_{B,W}(P,E-\beta)\frac{dP}{2\pi}\ge a_{\rm in}>24/10^6.
+$$
+
+Let \(P_{\rm in}=1_{|P|\le p_{\rm in}}P_{\rm ac}(W(P))\)
+be the direct-integral relative-ac projector and
+\(a_0=\delta_{u=r=0}iB\). For \(H_1=H_W+\beta\), define
+
+$$
+\psi_{\rm in}=1_{I_E}(H_1)
+ \lbrack \ell_E\rho_{1,\rm in}(H_1)\rbrack ^{-1/2}P_{\rm in}a_0.
+$$
+
+Here \(H_W=i\operatorname{Log}_{3\pi/10}W\), with the cut already
+justified by CONTACT-W-SPECTRAL-READING. Functional calculus gives
+\(\|\psi_{\rm in}\|^2=\int_{I_E}dE/\ell_E=1\).
+Its relative-ac restriction is orthogonal to \(\Pi_b(P)\), so its
+free incoming bound weight is exactly zero. Place the token sharply at
+\(y=0\), with label \(t_1\). In the spectral representation,
+
+$$
+\Psi_{\rm loc}(K,E)=\ell_E^{-1/2}1_{I_E}(E)
+ \xi_{\rm in}(E)\otimes|t_1\rangle,\quad
+\xi_{\rm in}(E)=Z_{1,\rm in}(E)a_0/\sqrt{\rho_{1,\rm in}(E)}.
+$$
+
+Its fiber direction has unit norm. The input includes all
+\(K\in\lbrack -\pi,\pi)\), with measure \(dK/(2\pi)\); the small
+\(I_K\) is an output subevent, not a restriction of this preparation.
+For an arbitrary normalized memory/helper/reference state \(\sigma\),
+including mixed states and arbitrary memory-reference correlations,
+the free incoming state is
+\(\rho_{\rm in}=|\Psi_{\rm loc},z=100\rangle
+\langle\Psi_{\rm loc},z=100|\otimes\sigma\).
+The object/carrier marginal is this fixed pure state; correlations
+with a different object preparation are not included. The interacting
+preparation is \(\rho_{\rm phys}=\Omega_{{\rm rec},-}\rho_{\rm in}
+\Omega_{{\rm rec},-}^*\).
+
+For \((K,E)\in I_K\times I_E\), the outgoing energy equation is
+
+$$
+f_{K,E}(P)=\Omega(P)+\beta+\varepsilon(K-P)-E=0,
+\qquad |P|\le p_b.
+$$
+
+At \((K,E,P)=(k_0,8\pi/5,0)\) it vanishes, since
+\(\varepsilon(k_0)=g\). On \(|k-k_0|\le11/1000\), the same
+certificate supplies \(0<v_{\min}\le v(k)\le v_{\max}<1\) and
+
+$$
+v_{\min}-2Lp_b>0,\qquad
+v_{\min}(p_b-\delta_K)-Lp_b^2-h>0.
+$$
+
+The first makes \(f_{K,E}\) strictly decreasing; the second gives
+positive and negative values at \(-p_b\) and \(p_b\). There is a
+unique interior root \(P_*(K,E)\). The branch overlap is at least
+\(1-Lp_b\), the pulse bank weight is at least \((1-v_{\max})/2\),
+and the coarea Jacobian is at most \(v_{\max}+2Lp_b\). Therefore
+
+$$
+\rho_{2,b,+}(K,E)=
+ \frac{\langle b_0,\Pi_b(P_*)b_0\rangle
+ |u_{+,1}(K-P_*)|^2}{2\pi|\partial_Pf_{K,E}(P_*)|}
+ \ge b_{\rm hom}:=
+ \frac{(1-Lp_b)(1-v_{\max})/2}{2\pi(v_{\max}+2Lp_b)}>1/100,
+\quad b_0=\delta_0A.                                      \tag{H3}
+$$
+
+**Full-function denominator bound and positive joint weight.** For
+any \(0<\alpha<1\), positive real part gives
+\(\operatorname{Re}(F_j^\alpha)\ge
+|F_j|^\alpha\cos(\pi\alpha/2)\). The analytic branch equals one
+at infinity, so the mean-value property and Fatou's lemma imply
+
+$$
+\int_{-\pi}^{\pi}|F_j(K,E)|^\alpha dE
+ \le C_\alpha=2\pi\sec(\pi\alpha/2).
+$$
+
+Cauchy-Schwarz gives
+\(\int_{I_E}|F_1F_2|^{\alpha/2}dE\le C_\alpha\).
+Choose \(\alpha=9/10\) and
+
+$$
+M=\left\lbrack \frac{2\pi\sec(9\pi/20)}{(40/49)\ell_E}\right\rbrack ^{20/9}.
+$$
+
+Markov's inequality bounds the set \(|F_1F_2|>M\) by
+\((40/49)\ell_E\). Its complement thus has measure at least
+\((9/49)\ell_E\), and there \(|4+F_1F_2|\le4+M\).
+No channel is removed from \(F_1\) or \(F_2\), and no pointwise
+bound outside this good set is asserted. Integrating (H1), using
+(H2)--(H3), proves
+
+$$
+\int_{I_E}\mathcal P(K,E)\frac{dE}{\ell_E}
+ \ge B_{\rm hom}=64\pi^2a_{\rm in}b_{\rm hom}
+ \frac{9/49}{(4+M)^2}>8/10^{25}\quad(K\in I_K).             \tag{H4}
+$$
+
+Define, on the free outgoing pulse space and zero on tokens,
+
+$$
+Q_{\rm full}=1_{|P|\le1/100}
+ 1_{I_E}(\Omega(P)+\beta+\varepsilon(k))
+ \Pi_b(P)\otimes P_+(k)1_{\varepsilon'(k)>0}
+ \otimes I_{\rm pulse\ labels}\otimes|d_1\rangle\langle d_1|
+ \otimes I_{\rm aux,ref},\qquad
+Q_{\rm win}=1_{I_K}(K)Q_{\rm full}.                        \tag{H5}
+$$
+
+Let \(Q_{{\rm ch},\rm full}\) have the same object, momentum and
+pulse-band factors but select \(|p_1\rangle\langle p_1|\), before
+the receiver exchange; define its windowed version similarly. The
+receiver identities proved below give
+\(\mathcal T_+^*Q_{\rm full}\mathcal T_+
+=Q_{{\rm ch},\rm full}\otimes I_{\rm mem,aux,ref}\), and the same
+identity for the windowed event. Hence there is no memory-state
+penalty, and the physical lifts are
+
+$$
+P_{\rm out}^{\rm win/full}=\Omega_{{\rm rec},+}
+ Q_{\rm win/full}\Omega_{{\rm rec},+}^*,\qquad
+p(Q)=\operatorname{Tr}(\rho_{\rm phys}P_{\rm out})
+=\operatorname{Tr}(\rho_{\rm in}\mathcal S_{\rm rec}^*Q\mathcal S_{\rm rec}).
+$$
+
+Since \(\int_{I_K}dK/(2\pi)=\delta_K/\pi\), (H4) yields the
+announced bound
+\(p(Q_{\rm full})\ge p(Q_{\rm win})\ge
+(\delta_K/\pi)B_{\rm hom}>2/10^{28}\).
+Capture, current and record use this same outgoing projector and its
+same wave-operator lift; the windowed event is exactly the momentum
+restriction of the full event. The extra bound-branch factor in (H5)
+cannot be replaced by a pulse or by the memory value alone.
+
+**Exact certificate and its soundness.** The minimal reproduction is
+[C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N](../reproduce/C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N/README.md).
+It verifies exact matrix/Laurent identities and the strict enclosures
+used above, on complete declared rectangles. Its branch, packet,
+occupation, current, open-channel and finite-strip groups have
+24, 44, 28, 14, 16 and 18 checks, respectively. This finite audit does
+not replace the infinite-operator scattering argument.
+
+The scalar interval endpoints are exact rational numbers. Rounding
+to denominator \(10^{36}\) uses floor at the lower end and ceiling
+at the upper end, and asserts containment. Field operations use the
+four endpoint products and reject zero-containing denominators.
+Square-root endpoints \(l,u\ge0\) are certified by
+\(l^2\le a\le b\le u^2\). Alternating arctangent sums bracket
+\(\arctan(1/q)\) for \(q\ge2\); Machin's identity
+\(\pi/4=4\arctan(1/5)-\arctan(1/239)\) then encloses \(\pi\).
+Taylor sine/cosine sums carry their factorial remainder bounds. For
+an interval of radius \(r\le2\), angle addition with
+\(1-r^2/2\le\cos\delta\le1\), \(|\sin\delta|\le r\)
+encloses every point, not samples. Arccosine candidates in
+\(\lbrack 0,\pi\rbrack \) are checked by the reversed cosine inequalities.
+The \(20/9\) power is certified by positive endpoints satisfying
+\(l^9\le a^{20}\le b^{20}\le u^9\). Complex square roots use
+the positive real and imaginary components of the principal root
+in the upper half-plane. These properties inductively prove enclosure
+of the closed formulas and their derivatives. The reproduction
+checks all strict positivity margins, the outgoing root's straddling,
+the denominator threshold, and the rational bounds in (H2)--(H4),
+including wrong-root and sign controls. Its exact stdout is compared
+with its committed EXPECTED.txt on both required architectures.
+
+**Receiver asymptotics and preservation of old information.** Put
+\(U'_0=U_0\otimes I_{\rm mem,aux,ref}\). On tokens,
+\((U'_0)^{-n}\mathcal T(U'_0)^n=\mathcal T_1\). The token fiber
+operator and its channel projector are independent of total \(K\),
+so \(\mathcal T_1\) preserves that channel space although its
+half-line condition can mix \(K\) fibers. This channel projector
+is not the narrower relative-ac preparation projector.
+On pulses, define the two-band projectors
+\(\Pi_{v\gtrless0}(k)=\sum_{\sigma=\pm}P_\sigma(k)
+1_{\sigma\varepsilon'(k)\gtrless0}\). Fourier propagation of a
+packet on a band with velocity bounded away from zero carries it
+to the appropriate half-line. Smooth packets away from the finitely
+many zero-velocity points are dense, and the half-line projectors are
+bounded; the strong limits therefore extend to the whole pulse
+channel. Thus
+
+$$
+\mathcal T_+=\Pi_{v<0}\otimes I+\Pi_{v>0}\otimes\mathsf J,
+\qquad
+\mathcal T_-=\Pi_{v>0}\otimes I+\Pi_{v<0}\otimes\mathsf J
+$$
+
+on pulses, and both equal \(\mathcal T_1\) on tokens. They preserve
+the channel space and commute with \(U'_0\). Factoring the defining
+wave-operator limits proves
+
+$$
+\Omega_{{\rm rec},\pm}=\mathcal T(\Omega_\pm\otimes I)
+ \mathcal T_\pm^*,\qquad
+\mathcal S_{\rm rec}=\mathcal T_+(\mathcal S\otimes I)\mathcal T_-^*.
+$$
+
+The input has \(y=0<z\), so \(\mathcal T_-\) is the identity
+there. On a selected outgoing right-moving pulse, \(\mathcal T_+\)
+exchanges the labels exactly:
+
+$$
+|p_1\rangle\sum_j|d_j\rangle|\phi_j\rangle
+ \longmapsto\sum_j|p_j\rangle|d_1\rangle|\phi_j\rangle,
+\qquad\sum_j\|\phi_j\|^2=1.                              \tag{H6}
+$$
+
+This is an isometry on the entire old-memory/reference state. It
+proves the pullback of (H5), including mixed states by purification.
+For a normalized selected outgoing branch \(\Psi_+\), write
+\(\delta_n\to0\) for the free pulse's left-of-receiver tail,
+\(\widetilde\eta_n\to0\) for the norm difference between
+\(U_{\rm rec}^n\Omega_{{\rm rec},+}\Psi_+\) and
+\(\mathcal T(U'_0)^n\mathcal T_+^*\Psi_+\), and
+\(\eta_n\to0\) for its difference from \((U'_0)^n\Psi_+\).
+The calibrated surrogate has wrong-memory probability
+\(\delta_n^2(1-\|\phi_1\|^2)\le\delta_n^2\), whereas the latter
+free reference has none. The triangle inequality gives the physical
+bound
+
+$$
+\Pr(\text{wrong memory at }n\mid\Psi_+)
+ \le\min\{\eta_n^2,(\delta_n+\widetilde\eta_n)^2\}\longrightarrow0.
+$$
+
+No uniform finite waiting time or retention modulus follows from
+these strong limits.
+
+**Occupation intertwiner and complete physical-cut current.** Let
+\(\mathsf{Emb}\) map the declared basis to its occupation kets,
+\(D_2=\operatorname{diag}(1,i,i,-1)\), and
+\(M_{\rm nat}=Q\otimes Q=D_2^*M_2D_2\). The native occupation
+object gate order is \(F_{\rm nat}=S_{\rm nat}M_{\rm nat}\Gamma_{\rm nat}\),
+whereas the source order is \(W=\Gamma SM_2\). They are related by
+
+$$
+\mathcal I_0=\mathsf{Emb}\,\Gamma^{-1}D_2^*,\qquad
+(SM_{\rm nat}\Gamma)(\Gamma^{-1}D_2^*)
+ =(\Gamma^{-1}D_2^*)(\Gamma SM_2).
+$$
+
+Indeed \(M_{\rm nat}D_2^*=D_2^*M_2\), and the diagonal gauge
+commutes with streaming. At contact it sends \(iB\) to
+\((e_2-e_3)/\sqrt2\) and \(A\) to \((e_1+e_4)/\sqrt2\),
+with their common contact phase. Tensoring with the specified token,
+pulse and memory codes extends this to
+\(U_{\rm nat}\mathcal I=\mathcal I U_{\rm rec}\).
+Tensor further with the identity on arbitrary admitted occupied
+helpers and references. This retains their correlations, not just a
+chosen empty helper state.
+
+For \(\Theta_\ell(q)=1_{q>\ell}\), the full native right-half
+charge pulls back to
+
+$$
+\mathcal I_{\rm ext}^*H_{N,R,\ell}^{\rm full}\mathcal I_{\rm ext}
+ =N_{R,\ell}\otimes I_{\rm aux}+I\otimes Q_{R,\rm aux},\qquad
+N_{R,\ell}=2\Theta_\ell(x_A)+2\Theta_\ell(x_B)
+ +4\Theta_\ell(\text{carrier})+2\Theta_\ell(z).
+$$
+
+The diagonal gauge commutes with position. Helpers are stationary,
+so their charge cancels from the time difference. On the active
+sector \(N_L+N_R=10I\). Write the complete source step as
+\(U_{\rm rec}=e^{-i\beta}\Gamma S_{\rm obj}D_{\rm edge,rec}D_cC\),
+where \(D_c\) comprises the on-site object coin and the pulse coin
+on the pulse arrangement. Then at the beginning of the same
+synchronized macrostep,
+
+$$
+J_\ell=U_{\rm rec}^*N_{R,\ell}U_{\rm rec}-N_{R,\ell}
+ =N_{L,\ell}-U_{\rm rec}^*N_{L,\ell}U_{\rm rec}
+ =C^*D_c^*(j_{S,\ell}+j_{E,\ell})D_cC,                   \tag{H7}
+$$
+$$
+j_{S,\ell}=2\sum_{d=1}^4
+ \lbrack \Delta_\ell(x_A,v_{A,d})+\Delta_\ell(x_B,v_{B,d})\rbrack
+ |d\rangle\langle d|,
+\quad \Delta_\ell(q,1)=1_{q=\ell},\quad
+\Delta_\ell(q,-1)=-1_{q=\ell+1},
+$$
+$$
+j_{E,\ell}=\frac45
+ \begin{pmatrix}4I&2\mathsf S_\ell\\2\mathsf S_\ell&-4I\end{pmatrix},
+\quad \mathsf S_\ell=\begin{cases}\mathsf J,&\ell=z-1,\\I,&\ell\ne z-1.
+ \end{cases}
+$$
+
+The last matrix acts on pulse bank 1 at \(\ell\) and bank 2 at
+\(\ell+1\), and vanishes elsewhere. It includes the coherent
+cross term; it is not a difference of pulse populations alone.
+Its square is \((64/5)P_{\rm bond}\), so
+\(\|J_\ell\|\le4+8/\sqrt5\).
+To prove (H7), contact and on-site coins preserve charge at each
+physical site, and \(\Gamma\) is diagonal. Only object streaming
+and pulse edges transport charge, on commuting tensor factors.
+The receiver label swap leaves its charge two fixed while the pulse
+transports charge four. In particular \(\ell=99\) is the actual
+receiver cut, not a relative-coordinate cut. Left outflow and right
+inflow are the same operator, with both object constituents included.
+
+**Typed spectral energy and spatial limits.** Independently of
+\(H_N\), put \(H_E=\beta+i\operatorname{Log}_\pi V\) and
+
+$$
+H_0=(H_W+\beta)\otimes I_{\rm tok}
+ \ \oplus\ (H_W\otimes I+I\otimes H_E),\quad
+\sigma(H_0)\subset\lbrack \pi/2-a_p,5\pi/2+a_p\rbrack .
+$$
+
+The interval \(J_{\rm safe}=(5\pi/4,7\pi/4)\) contains \(I_E\)
+and no point in it has a \(2\pi\) translate in this enclosing
+spectrum, since \(a_p<3\pi/4\). On
+\(1_{J_{\rm safe}}(H_0)P_{{\rm ch},0}\), modular phase therefore
+determines this additive reference energy. Borel functional calculus
+and the wave/scattering intertwining prove its conservation on that
+window, also after receiver calibration. This does not produce a
+local current of spectral energy from the local charge current (H7).
+
+The one-carrier restriction is substantive. Let \(b_p=\pi-a_p\)
+and \(\alpha=3\pi/10\). Exterior plane-wave Weyl sequences of the
+relative walk give \(\lbrack -b_p,b_p\rbrack \cup\lbrack a_p,\pi+b_p\rbrack \subset\sigma(H_W)\).
+Two independent pulses add \(\lbrack 2\beta-2a_p,2\beta+2a_p\rbrack \), giving
+the inner spectral interval
+
+$$
+J_*=\lbrack 2\beta-2a_p-b_p,\ 2\beta+2a_p+\pi+b_p\rbrack ,
+\quad |J_*|=3\pi+2a_p>4\pi.
+$$
+
+The full two-pulse spectrum lies in
+\(\lbrack 2\beta-2a_p-\alpha,2\beta+2a_p+2\pi-\alpha\rbrack \).
+The two strips outside \(J_*\) have widths \(\alpha-b_p\) and
+\(a_p-\alpha\), both below \(2\pi\). A point in either strip
+has its inward \(2\pi\) translate in \(J_*\); a point in
+\(J_*\) has at least one such translate there as well. Thus this
+two-pulse spectrum has aliases at every energy. Neither arbitrary
+occupation nor many-carrier energy conservation at the stated
+unaliased scope follows from the one-carrier theorem.
+
+Relative binding also does not mean exact confinement in a finite
+strip. Here is the finite-strip argument. Write \(w=e^{iP}\),
+\(N=5\), \(\mu=2\), and use eigenvalue \(\lambda\in\mathbb T\).
+Eliminating the stationary channels away from \(r=0\) has denominator
+
+$$
+D=N\lambda^2-\lambda(w+w^{-1})+1-\mu^2,\quad
+p=(\lambda-w)(\lambda-w^{-1}),\quad
+q=\mu^2(1-\lambda^2),\quad p-q=D.
+$$
+
+The reduced moving matrix is
+\(D^{-1}\left(\begin{smallmatrix}p&q\\q&p\end{smallmatrix}\right)\).
+On the unit circle
+\(D/\lambda=2(\cos\theta-\cos P)+2i\mu^2\sin\theta\),
+so \(D=0\) only at \((\lambda,P)=(1,0),(-1,\pi)\).
+For all other \(P\), if \(p\ne0\), peeling the outermost occupied
+positive or negative site forces both moving channels, and then the
+stationary channels, to zero. A vector supported only at zero would
+force \(w=w^{-1}\), also excluded. If \(p=0\), then
+\(\lambda=w\) or \(w^{-1}\), \(q/D=-1\), and the exterior
+bond equations force support into \(\{-1,0,1\}\). The remaining
+center equation is \(z_gM_2\chi(0)=T_{\lambda,w}\chi(0)\), with
+
+$$
+T_{\lambda,w}=\begin{pmatrix}
+\lambda w^{-1}&0&0&0\\0&0&-\lambda^2&0\\
+0&-\lambda^2&0&0\\0&0&0&\lambda w
+\end{pmatrix}.
+$$
+
+For \(u=w^2\) or \(w^{-2}\), respectively, its determinant is
+
+$$
+\det(z_gM_2-T_\pm(u))
+ =\frac{(z_g-u)^2}{N}\lbrack z_g(Nz_g-1)-(N-z_g)u\rbrack .
+$$
+
+This identity and the elimination identities are checked over
+\(\mathbb Z\lbrack i\rbrack \) by the exact Laurent-polynomial certificate.
+Compact eigenvectors can therefore occur only for
+
+$$
+P\in\mathcal E=\{0,\pi\}\cup
+\{P:e^{2iP}\in\{z_g,u_*,\overline z_g,\overline u_*\}\},
+\quad u_*=z_g(Nz_g-1)/(N-z_g),\quad |\mathcal E|\le10.
+$$
+
+Outside this null set, a nonzero invariant subspace of a finite
+relative strip would be finite dimensional and contain such an
+eigenvector. Direct integration consequently gives
+\(\bigcap_{n\in\mathbb Z}W^{-n}\operatorname{Ran}1_{|r|\le B}
+=\{0\}\) for every finite \(B\). In particular, suppose a bounded
+operator \(C_{\rm loc}\) commutes with \(W\otimes V\) and
+\(\operatorname{Ran}(C_{\rm loc}-I)\subset
+\operatorname{Ran}1_{|r|\le B}\otimes\mathcal H_{\rm pulse}\).
+Commutation places this range in the same strip after every forward
+and backward iterate, hence in the zero intersection above tensored
+with \(\mathcal H_{\rm pulse}\). Therefore \(C_{\rm loc}=I\).
+
+Contact nevertheless decays for each fixed scattering state.
+On every \(K\) fiber, free ac evolution tends weakly to zero;
+the finite-rank contact converts that to norm decay. Dominated
+convergence and the wave-operator approximation give
+\(\|(C-I)U^n\phi\|\to0\) for every fixed
+\(\phi\in\mathscr H_{\rm ch}\). This is not uniform over the
+whole incoming spectral packet family. If \(D_{\rm in}f\) denotes
+the packet with energy amplitude \(f\in L^2(I_E)\), then
+\(U^n\Omega_-D_{\rm in}f=\Omega_-D_{\rm in}(e^{-inE}f)\), so
+
+$$
+\sup_{\|f\|=1}\|(C-I)U^n\Omega_-D_{\rm in}f\|
+ =\|(C-I)\Omega_-D_{\rm in}\|>0
+$$
+
+for every \(n\). If the final norm were zero, the whole family
+would evolve freely and have zero capture, contrary to (H4).
+
+**Remaining interpretation boundary.** The theorem supplies one
+connected asymptotic mechanism, with a strictly positive certified
+joint weight and the current and record on the same carrier. It does
+not supply a finite-resource preparation of the sharply selected
+incoming scattering state, a finite-time effect with controlled false
+positives for (H5), or a quantitative finite-interval or future-uniform
+retention bound. Those operations must use compatible preparations,
+physical times and joint effects before a stronger finite result can
+be asserted. The mathematical spectral weight is not a physical
+occurrence postulate; the physical apparatus obligation remains with
+QDD-INSTRUMENT-APPARATUS.
+
+The infinite carrier is retained. Full coherent input/output history,
+rather than pulse output alone, is the available causal reconstruction
+data: equal pulse histories can hide different physical-cut currents.
+No exact finite-dimensional time-independent linear realization on
+all histories is supplied by this theorem. The full-domain
+linear-memory exclusions do not exclude restricted preparations,
+finite horizons, approximation or other representations. Their
+separate reconstruction and no-go scope is recorded in the
+[public history/interface analysis, Section 6](../notes/C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N/PROOF_CURRENT_RECORD_INTERFACE.md);
+it is not an extra assumption of the quantitative packet bound.
+The [public analytical package](../notes/C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N/README.md)
+and the unchanged minimal reproduction expose the full source
+formulas and checks for audit. The argument above states the analytical
+core and its mathematical premises explicitly.
+
+### Specified finite apparatuses and complete resource accounts
+
+The specified homogeneous spatial rule admits a phase-sensitive source
+comparison at fixed complete spectral law. Finite preparation and readout
+are constructed in supplied apparatus models with explicit registers,
+controls, thermal boundary states and energy accounts. Separate results
+give finite coherent energy compensation, full-channel export of an
+occupied record and a finite local realization of two consumptive uses.
+These constructions establish conditional existence and quantitative
+bounds. They do not identify the different carriers or energy operators.
+
+A complete account includes the clock, fuel, helpers, discarded states
+and old memory, as well as every unsuccessful branch. Restoring the
+working machine is compatible with retaining a record because information
+and consumed resources remain in named output and waste carriers. Finite
+closed constructions have specified later returns; an isolated exported
+record has a different control contract.
+
+### ACTIVE-ISOSPECTRAL-RECORD [T]
+
+**Scope.** Conditional L1 under the construction premises stated below.
+
+#### Definitions and exact scope
+
+Fix the `HOMOGENEOUS-CAPTURE-CURRENT-RECORD` homogeneous unitary
+`U_rec`, its receiver at coordinate 100, the calibrated carrier/memory
+label exchange, and the active-contact definitions in [A, §0](../notes/C-FINITE-PHASE-OCCUPIED-RECORD-N/ACTIVE_EQUAL_SPECTRUM.md).
+These include contact angle `g=2pi/5`, scalar phase `beta=4pi/5`, contact
+rotation `[[3/5,-4/5],[4/5,3/5]]`, and the stated object and pulse steps.
+Keep their scalar phases also in controlled operations.
+
+The source seed is
+`chi_s=|R=97,r=0,iB; y=97,token,label=0>`, where
+`B=(e2-e3)/sqrt(2)`. For any normalized old-memory/reference vector `Xi`,
+put `chi=chi_s tensor Xi` and define
+
+```text
+D = U_rec^2-U_rec^(-2),
+Z = (39521+154 sqrt(5))/15625,
+psi_± = (I±D)chi/sqrt(Z).
+```
+
+The source preparation and equal-spectrum identity admit all 26 receiver
+labels and arbitrary passive references. The fresh-write conclusion
+below requires the old memory to lie in
+`K_mem=span(d1,...,d25)` and uses
+`P_W=I tensor |d0><d0|_mem tensor I_ref`.
+The exact finite-source identities and complete gate actions are those
+in [A, §§1–5](../notes/C-FINITE-PHASE-OCCUPIED-RECORD-N/ACTIVE_EQUAL_SPECTRUM.md) and [S, §§1–4](../notes/C-ORIGINAL-PORT-SOURCE-PREPARATION-N/SOURCE_CIRCUIT.md); they are the stated construction data
+and proofs for the stated construction premises.
+
+#### Statement
+
+For every such normalized input, both preparations have norm one,
+identical initial configuration probabilities, and exactly equal complete
+spectral measures of `U_rec`:
+
+```text
+dmu_psi+(z) = dmu_psi-(z)
+           = (3-z^4-z^(-4)) dmu_chi(z)/Z.
+```
+
+Consequently every fixed real Borel reading `f(U_rec)` has the same
+distribution in both states; all its existing moments agree. This
+includes a chosen bounded positive scalar logarithm but does not select
+that logarithm as the physical energy. Both states have an active contact
+already at their first forward step. For old memory in `K_mem`, their
+receiver is initially unwritten.
+After exactly three unchanged forward steps, for every input in `K_mem`
+and every reference correlation, the fresh-write probabilities satisfy
+
+```text
+Delta = ||P_W U_rec^3 psi_+||^2-||P_W U_rec^3 psi_-||^2
+      = 65536(48533-10985 sqrt(5))
+        /[5^9(39521+154 sqrt(5))] > 1/50.
+```
+
+The statements extend to mixed inputs by purification. Complete fixed
+preparation gates and a coherent two-setting selector act on the source
+and helpers without an oracle for the unknown memory state. The word
+`W_prep=-Aop R_in Aop* S_good Aop` in [S, §3](../notes/C-ORIGINAL-PORT-SOURCE-PREPARATION-N/SOURCE_CIRCUIT.md) prepares the plus source
+exactly and restores the helpers and old memory at its endpoint. The
+selector `|0><0| tensor I+|1><1| tensor (-F)` retains its relative phase
+on coherent setting inputs. This is a supplied-gate result; the six-pentit
+rule has not been shown to synthesize those gates.
+
+**Proof.** Skew-adjointness of `D` and
+`|1+d(z)|^2=|1-d(z)|^2` prove the spectral identity. The conserved exchange
+symmetry and the exact source return `12/25` show that `Dchi` vanishes
+on the two occupied seed ports, proving equal configuration populations.
+Finite propagation makes the three-step receiver difference the single
+cross term in [A, (A4)–(A5)](../notes/C-FINITE-PHASE-OCCUPIED-RECORD-N/ACTIVE_EQUAL_SPECTRUM.md). The complete contact-path decomposition
+gives (A8), while the four-step return gives (A8b); substitution proves
+(A10). The subspace identity `P Aop* Pi Aop P=P/4` proves the preparation
+word on the whole 26-dimensional memory input subspace.
+
+**Falsifiers and limit.** A missing controlled scalar phase, a missing
+contact history, a wrong normalization, or a memory-dependent source
+gate defeats the corresponding claim. Equal spectral law does not mean
+identical state or identical readout. This does not prove outcome
+occurrence, an incoming-unbound capture experiment, permanent retention,
+or the thermal preparation of the supplied gates.
+
+### THERMAL-ORIGINAL-PORT-APPARATUS [T]
+
+**Scope.** Conditional L1 under the construction premises stated below.
+
+#### Implementation premises and finite inventory
+
+Assume the complete energy-fiber gate lifts and routed finite occupation
+implementation of [L, §§1–3](../notes/C-ORIGINAL-PORT-SOURCE-PREPARATION-N/LOCAL_REALIZATION.md), the source word of [S](../notes/C-ORIGINAL-PORT-SOURCE-PREPARATION-N/SOURCE_CIRCUIT.md), and the
+explicit instantiation of [P, §§1–5](../notes/C-AUTONOMOUS-ORIGINAL-PORT-SOURCE-N/PROGRAM_RESOURCES.md). These are substantive supplied
+implementation premises. Their native origin is not inferred from
+`ACTIVE-ISOSPECTRAL-RECORD`. The fixed occupation intertwiner, including its gauge,
+is retained. Both completed programs return their payload to the original
+physical ports; future transport copies are restored without tracing them
+away. Reference systems need not have finite dimension.
+
+For every integer `k>=8` and fixed scales `epsilon,g>0`, use
+
+```text
+n=2208, M=2209, r=2(k+ceil(log2 M)+1),
+G_star=512 n^4 4^n,
+P1=M(2r^2-r)+G_star, P2=3G_star, P=P1+P2,
+S=7726+2Mr, G=17643 epsilon.
+```
+
+Program 1 resets the helpers and prepares the source, including the
+retained phase choice. Program 2 applies the three original forward steps.
+Each payload row has 1102 four-level occupation sites with energies
+`epsilon*(0,2,2,8)`, 4414 ladder sites with levels `0,...,26468`,
+2210 zero-gap qubits, and `2Mr` donor qubits of gap `G`.
+There are `P+1` payload rows. With outward route counts `r1,r2` and layout
+extent `Y0` fixed by [controller, §§1–4](../notes/C-AUTONOMOUS-ORIGINAL-PORT-SOURCE-N/STATIC_CONTROLLER.md), choose
+
+```text
+B>=max(r1+1,r2+1,8192,32(k+3),4Y0+4), K=12B.
+N_total=S(P+1)+K-r1-r2+3.
+```
+
+The last three sites are fuel and two flags; `K-r1-r2` is the physical
+cursor-site count, while `K` counts its nonvacuum levels. Shared qutrit
+colors are not independent qubits. The ladder dimension 26469 and its
+direct `0 <-> 17632` launch transition are counted local resources.
+
+All noninformation inputs are the stated independent Gibbs factors,
+including future rows, seed occupations, ladders and cursors. The old
+memory/reference and an optional coherent zero-gap setting are information
+inputs. The original `M` helpers initially have state `I/2`, not zero.
+Hot fuel and reset donors have `beta_h G=ln 2`. After fixing the complete
+inventory, set
+
+```text
+C_eff=3(1089+1102P)+2*4414(P+1)+Mr(1+2P)+K+2,
+beta_c epsilon=(k+1+ceil(log2 C_eff)) ln 2.
+```
+
+#### Statement
+
+For that fixed inventory there is one explicitly specified, positive,
+time-independent Hamiltonian `H=H0+H_prop` on the entire finite raw space,
+with `[H0,H_prop]=0`. Each displayed term has at most nine physical sites,
+Manhattan radius at most 1024, incidence at most 64, and norm at most
+`J=max(26468 epsilon,g)`, in the declared three-dimensional layout.
+These are termwise bounds, not a norm bound `||H||<=J`.
+
+`H0` includes every occupation, donor, ladder, fuel, flag and cursor
+energy. Launch conserves it by the exact identity `17643=8+17632+3`.
+The full raw-space terms, including multiple cursors and dirty helpers,
+are those of [controller, (S15)–(S21)](../notes/C-AUTONOMOUS-ORIGINAL-PORT-SOURCE-N/STATIC_CONTROLLER.md). All of `H0,H_prop,H` are conserved.
+The initial product commutes with `H0`, but generally not with `H`:
+the hot/cold population imbalance at launch is the explicit resource.
+Its full interaction energy is included, rather than discarded as a
+switching cost. Preparing this boundary state for an already interacting
+apparatus is itself a supplied initial-state contract.
+
+Let `D(rho,sigma)=||rho-sigma||_1/2`, `z=2^(-k-1)`,
+`T_h=pi hbar(K+1)/(3g)`, and
+`p(t)=sin^2(g t/[hbar(K+1)])`. Define the predetermined source window
+by `11/48<=p(t)<=13/48` on the first outward half-period. For every
+admitted setting/memory/reference input, the first physical flag has
+probability `>1/4` there, and the conditional source channel at the
+original ports differs from the ideal source isometry by `<6z`.
+For every `t in [T_h,2T_h]`, the separate final flag has probability
+`>1/4`, and its conditional source/receiver/setting/reference output
+differs from `Ad_(U_rec^3) o P_src` by `<6z`.
+At `k=40` the receiver contrast between the two separately supplied
+settings is `>1/100`, for old memory supported in `K_mem`.
+
+Both windows are cuts of the same unmeasured evolution. This statement
+does not assert the final bound after measuring the first flag. All
+dormant, unsuccessful-reset and cold-defect branches remain in the full
+state. The source-preparation channel admits all 26 memory labels; only
+recognition of a fresh write uses the 25-label restriction.
+
+The finite energy account includes exact initial means and variances.
+With the complete diagonal and hopping parts `H=M0-A` of [E, §5](../notes/C-AUTONOMOUS-ORIGINAL-PORT-SOURCE-N/ENERGY_ACCOUNT.md),
+
+```text
+<H>=<M0>, Var(H)=Var(M0)+Tr(rho_th A^2).
+```
+
+The full square keeps overlapping-edge cross terms. For any counted
+thermal bank with initial product `tau_D`, its unconditional output
+`sigma_D` obeys
+
+```text
+sum_(i in D) beta_i Delta<E_i>
+ = S(sigma_D)-sum_(i in D)S(tau_i)+D_rel(sigma_D||tau_D).
+```
+
+These are finite identities, not a report of enumerating the apparatus.
+The cold-ground comparison state returns exactly at `3T_h`; the actual
+thermal state returns within trace distance `<=z`. That return also
+undoes the source and new record. No retained-output renewal follows.
+
+**Proof.** Complete energy-fiber lifts and matched-spectrum whole-site
+SWAPs conserve `H0`. Two colored excursions restore arbitrary future-row
+states at both endpoints. Positive edge blocks and potentials establish
+full-space positivity. On the comparison history the generator is the
+spin-`K/2` tridiagonal matrix, hence has the binomial clock law. Cold
+defects cost `eta<=z`; the donor-inclusive helper reset costs `xi<z`.
+The two binomial tails and complete-instrument normalization yield
+[thermal channel, (T20)–(T26)](../notes/C-AUTONOMOUS-ORIGINAL-PORT-SOURCE-N/THERMAL_CHANNEL.md). Conservation and the finite Gibbs identity give
+the energy account; the same clock law proves the stated return. For the
+actual thermal return use the source's positive mixture
+`rho_th=(1-eta)rho_0+eta rho_bad`: the first component returns exactly,
+so the trace distance to the initial mixture is at most `eta<=z`.
+
+**Falsifiers and limit.** An uncounted donor, incorrect whole-site SWAP,
+incomplete positive edge, missing thermal color, or omitted conditioning
+denominator defeats the corresponding statement. The conserved energy
+is this apparatus's `H`, not `Q=E0 f(U_rec)`. Exact couplings, thermal
+banks and the declared geometry remain supplied. This is not a compact
+device, a derivation from six pentits, outcome selection or permanent
+storage. Improved accuracy increases inventory and time at fixed `g`.
+
+### COMPACT-ACTIVE-RECORD-APPARATUS [T]
+
+**Scope.** Conditional L1 under the construction premises stated below.
+
+Assume `ACTIVE-ISOSPECTRAL-RECORD`'s exact source and contrast identities, the complete
+source word, and its admitted-prefix period-15 agreement in [S, §7](../notes/C-ORIGINAL-PORT-SOURCE-PREPARATION-N/SOURCE_CIRCUIT.md).
+This agreement is not equality of infinite and finite spectral logarithms.
+Use the eleven data register dimensions
+`15,15,15,4,3,26,26,3,2,2,2`, respectively for
+`R,r,c,o,a,l,m,q,b,s,d`, of total dimension `657072000`.
+The pointer `d` starts at zero; old memory and its reference are arbitrary.
+Fresh-write contrast retains `K_mem`.
+
+#### Statement
+
+The eight complete factors in [M, §2](../notes/C-COMPACT-ENERGY-RECORD-N/COMPACT_MODEL.md) exactly implement the finite step:
+
+```text
+U_fin=P_beta Gamma S_R S_r E_rec Q_p M2 C.
+```
+
+Expanding all twelve controlled forward/inverse source calls gives
+`12*8+17+2+3*8+1=140` complete register gates. The last gate is
+`|d0><d0|_m tensor X_d+(I-|d0><d0|_m) tensor I_d`.
+The full word implements source preparation, coherent setting, three
+original steps and the pointer isometry, retaining both outcomes and
+all reference correlations. No controlled scalar phase is dropped.
+
+Pad to `K=560` edges and add one 561-level clock, initially at zero.
+For every fixed `g>0`, the history construction [M, (C5)](../notes/C-COMPACT-ENERGY-RECORD-N/COMPACT_MODEL.md) is positive
+on the full raw space. Put the twelve register sites at `0,...,11`.
+Each Hamiltonian term touches at most nine sites and has diameter at
+most 11, norm at most `g`; the clock has incidence 1121. These are
+register-site bounds in this declared placement, not nearest-neighbor
+occupation locality, twelve qubits or two-qubit gates.
+
+The total Hamiltonian spectrum is exactly
+`{g(2s+1)/561: s=0,...,560}`, with data multiplicity `657072000`.
+For the supplied zero clock and every data/reference input its full
+energy law has weights `binom(560,s)/2^560`, hence
+`<H>=g` and `Var(H)=560g^2/561^2`.
+
+For every `t in [T_h,2T_h]`, where `T_h=561pi hbar/(3g)`, the unfinished
+weight is `<epsilon_c=(3/16)^140<2^(-280)`. Conditional completion gives
+the exact full endpoint, including the pointer. Unconditioned reduced
+data are within trace distance `epsilon_c` of that endpoint. Since no
+earlier gate changes the zero pointer, its unconditioned two-setting
+contrast is `Pr(done)*Delta>1/100`, without clock postselection.
+The full unmeasured input density returns at `3T_h`, undoing the output.
+
+The strict contrast survives either sufficient error budget of [M, §6](../notes/C-COMPACT-ENERGY-RECORD-N/COMPACT_MODEL.md):
+initial joint trace-distance error `<=1/8000` and either complete unitary
+gate errors `<=1/1120000` per program gate with exact clock, or complete
+static generator error `<=3g/(64000*561)`. A final pointer-effect error
+`<=1/4000` is also allowed. These are sufficient mathematical tolerances,
+not achieved fabrication precision or per-term allowances in the second case.
+
+**Proof.** Receiver conjugation changes only the pulse edge factor,
+giving the eight-factor identity. The exact word count includes inverses,
+selector correction and pointer coupling. Prefix conjugation reduces the
+full history operator to `gI-(2g/561)S_x`, proving positivity, spectrum and
+the binomial law. The padded tail gives the uniform read window. Zero
+pointer weight before the final gate proves unconditioned contrast.
+Telescoping or Duhamel bounds control the two stated error budgets.
+
+**Falsifiers and limit.** A missing factor, extra required register,
+boundary crossing on an admitted prefix, or failure of full-space
+conjugation defeats the construction. Source, helpers, pointer and clock
+readiness are supplied here; `THERMAL-ORIGINAL-PORT-APPARATUS`'s thermal preparation and
+incidence-64 theorem do not transfer to this changed encoding. The new
+`H` is not an extension of `Q`, and `g` is not identified with `E0`.
+The final instrument, physical outcome and replenishment remain open.
+
+### FINITE-COHERENT-BATTERY-DRIFT [T]
+
+**Scope.** L1 for the bounded energy, complete spectral gates and supplied finite coherent battery below.
+
+Let Q be a bounded self-adjoint operator on a Hilbert space H, with
+`0 <= Q <= Delta I`, Delta>0. H need not be finite dimensional.
+Fix d>0, put `F=floor(Q/d)`, `Q_d=dF`, `m=ceil(Delta/d)`, and let
+`P_r=1_{r}(F)` for `0<=r<=m`, including any zero projections.
+For any integer N>=2m introduce a battery with levels `n=0,...,N`,
+`B=d sum_n n|n><n|`, and rounded total energy `K_d=Q_d+B`.
+
+For `m<=k<=N`, define `J_k psi=sum_r P_r psi tensor |k-r>` and
+`P_good=sum_{k=m}^N J_k J_k^*`. For every unitary U on H set
+
+```text
+Gamma(U)=sum_{k=m}^N J_k U J_k^*+(I-P_good).
+```
+
+Then Gamma(U) is unitary on the complete system/battery space,
+`[Gamma(U),K_d]=0`, and `Gamma(U)Gamma(V)=Gamma(UV)`.
+On every incomplete total-energy sector it is exactly the identity.
+No out-of-range battery shift or rejected sector is discarded.
+
+Put `L=N-2m+2` and prepare the normalized battery vector
+
+```text
+eta_n=sqrt(2/L) sin(pi(n-m+1)/L),   m<=n<=N-m,
+eta_n=0 otherwise.
+```
+
+For every normalized system/reference vector psi, and every unitary U,
+with identity action on the arbitrary passive reference,
+
+```text
+||Gamma(U)(psi tensor eta)-(U psi) tensor eta||
+  <= 2m sin(pi/(2L)) <= pi m/L.                       (R1.1)
+```
+
+The same upper bound, capped at one, holds in trace distance for every
+mixed system/reference input, retaining the battery and reference.
+For any finite word `U_s...U_1`, first use the representation identity;
+(R1.1) applies once to its complete product, with the same battery.
+No intermediate restoration or independent replacement of eta is assumed.
+
+Let `E=Q+B`. For every unitary Z commuting with K_d,
+
+```text
+-d I <= Z^* E Z-E <= d I.                             (R1.2)
+```
+
+In particular, if a specified autonomous Hamiltonian commutes with K_d,
+this bound holds at all times and between every two times, without a
+factor proportional to elapsed time or word length. It concerns the
+unconditioned state and does not transfer through successful-outcome
+conditioning without a further argument. It is not exact conservation of E.
+
+For any prescribed `0<epsilon<1`, choose
+`L=max(2,ceil(pi m/epsilon))` and `N=L+2m-2` before evolution.
+The battery has dimension `L+2m-1`, capacity dN and mean energy dN/2;
+(R1.1) is at most epsilon. This is finite battery size, not a claim that
+the original system has finite dimension or that the spectral gates are local.
+
+**Proof.** Complete total-charge sectors are orthogonal copies of H,
+which proves the full-space representation identities. Extend eta by
+zero on the integer line. Its one-step overlap is cos(pi/L), hence
+`||(T_1-I)eta||=2 sin(pi/(2L))`. Factor the compensating shift into
+m threshold-controlled one-step shifts. In their commutator expansion
+each term has norm at most this number because `||[Pi,U]||<=1` for an
+orthogonal projection Pi. The shift difference commutes through every
+other controlled shift, proving (R1.1), also with arbitrary references.
+Purification gives the mixed-state statement. Finally
+`E=K_d+D`, `0<=D=Q-Q_d<=dI`; both `Z^*DZ` and D belong to that interval,
+proving (R1.2). See [S1](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/FINITE_BATTERY.md), Sections 1-5, equations F1-F15.
+
+The pure coherent eta and the exact spectral couplings are supplied
+resources. Stationary additive-energy preparation cannot silently supply
+eta: [S1](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/FINITE_BATTERY.md), Section 7 proves the corresponding coherence obstructions.
+The finite-battery proof uses no TWIST-specific source theorem.
+
+### OCCUPIED-RECORD-EXPORT-REUSE [T]
+
+**Scope.** Conditional L1 for the supplied complete one-use channel, independent replacement hardware and occupied equal-spectrum output slots below.
+
+Fix a finite core `D=T tensor I`, with S qubits and fifteen specified
+information-input qubits I. Let Omega_T be its supplied hardware state,
+independent of the information and reference, and let U be its complete
+one-use unitary. In the frozen application [S2](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/REUSE_RESET.md), U is the propagator at
+the stated completion time of the core in [S3](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/THERMAL_RESOURCES.md). Its input code is the
+tensor product of the three fixed 26-label injections into five-qubit
+blocks for logical label, old memory and archive. "Admitted" means
+support in this `26^3`-dimensional code, with arbitrary correlations.
+The output B comprises
+seven specified physical sites, initially in T: five archive qubits,
+a pointer P and a completion latch L. Define the complete channel
+
+```text
+E(sigma_I)=Tr_(D\B)[U(Omega_T tensor sigma_I)U^*].
+```
+
+E includes dormant, rejected and defective components. It is not the
+normalized accepted branch. Physical input sites and physical output
+sites are distinct even when they carry the same logical data at
+different stages.
+
+For every integer N>=1, supply N full S-qubit cartridges F_j with
+identical corresponding spectra and fresh hardware Omega_T, and N
+seven-qubit equal-spectrum output slots O_j. Hardware in all N+1
+packages is independently supplied. The information inputs I_0,...,I_N
+may have any joint admitted valid-code density rho with a passive
+reference R; they need not be independent. Slots initially have arbitrary
+independent occupied states. They are destinations, not passive references.
+For each j, run U on D, SWAP B with O_j, then SWAP all of D with F_j,
+including after every rejected or dormant attempt.
+
+After the word, tracing only the spent cartridges and keeping the core,
+all outputs and R gives exactly
+
+```text
+rho_final = Omega_(T_D) tensor
+            (E^(tensor N) tensor id_(I_N,R))(rho),    (R2.1)
+```
+
+with I_N relabelled as the original physical I sites. Fresh hardware is
+independent of all retained systems, also after a positive-probability
+selection on the tape. The next information input can remain correlated
+with earlier outputs and R. Their displaced contents, old core states
+and all their correlations remain in the spent cartridges. The count is
+`(N+1)S+7N` stock qubits, including N+1 information inputs; a controller
+and any routing are additional resources. The final cartridge provides
+the final reset; omitting it changes the stated endpoint.
+
+**Proof.** A full SWAP transfers the joint B:R state to O:R without
+cloning. A subsequent full-core SWAP replaces only the independently
+prepared hardware factor and relabels the possibly correlated next input.
+Iterating this identity proves (R2.1), before and after any retained
+reference. It adds no error to the one-use channel. See [S2](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/REUSE_RESET.md), Sections
+1-4, U1-U12. A selected multi-use estimate must normalize its complete
+joint event, not multiply separately normalized marginal fidelities.
+
+**Storage and work contract.** With `E_O=d n_L` and accepted effect
+`Pi_O=n_L n_P`, exact maintained isolation preserves the accepted
+archive/reference density for arbitrarily long time, since E_O is dI
+on that accepted subspace. The entire output is retained up to its known
+free evolution. A driven realization uses equal-spectrum pair SWAP
+pulses `lambda sum_k(I-SWAP_k)` for duration `pi hbar/(2lambda)`.
+It retains their explicit free-energy factors, switching work and
+transport requirements. This does not assert permanence under the
+unchanged coupled writer. See [S2](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/REUSE_RESET.md), Section 6, U16-U22.
+
+`OCCUPIED-RECORD-EXPORT-REUSE` is an algebraic channel theorem for supplied U, Omega_T and slots.
+Interpreting E as the particular accepted source instrument additionally
+requires the frozen core premises listed below. Regenerating spent stock
+is a separate operation, not a consequence of restoration of T_D.
+
+### LOCAL-THERMAL-TWO-ATTEMPT [T]
+
+**Scope.** Conditional L1 for the fixed completed thermal core, source/filter and uniform channel premises below.
+
+Fix the exact S-qubit core H_D, its valid input code and its complete
+thermal channel E in [S3](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/THERMAL_RESOURCES.md) and [S4](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/TWO_USE_CHANNEL.md), Section 1. Its three hardware packages
+use the actual two temperatures chosen for the successor; a colder
+choice is not equated with the earlier numerical hardware state.
+Let `E_*` be the largest physical core onsite gap, g_D its fixed
+propagation scale and d its energy-bin width. Fix
+`J_*=E_*+g_D+d` and `g_out=J_*/4` before enlarging the construction.
+
+There is one finite, positive, time-independent Hamiltonian H_local on
+qubits at distinct points of the three-dimensional integer lattice,
+specified in [S5](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_CONTROLLER.md). Every displayed summand has support on at most nine
+sites, Manhattan radius at most 256, norm at most J_*, and each site
+belongs to at most 64 summands. Positivity and conservation hold on the
+full raw space, including invalid data and multiple-cursor sectors.
+No exact pure routing bank is supplied. The two temperatures apply to
+all specified hardware factors; unknown information is a separate input.
+
+This single H_local implements the complete endpoint word
+`R_2 X_2 V R_1 X_1 V`, where `V=exp(-i tau H_D/hbar)` at its frozen
+completion time, X_i exports the seven-site output and R_i replaces
+the whole core. It simulates these endpoints rather than retaining the
+old continuous H_D trajectory as an additional simultaneously running law.
+
+For every joint admitted input on I_0,I_1,I_2 and every passive R,
+define Xi by the right side of (R2.1) with N=2. The construction is
+fixed independently of that input. Let K_out be its finite outer path
+length and set `T_hold=pi hbar(K_out+1)/(3g_out)`. For every
+`t in [T_hold,2T_hold]`, condition on its physical final-completion
+latch F. The joint state of both fixed output blocks, hardware at the
+original D sites, next input and R satisfies
+
+```text
+D_tr(rho_actual|F=1(t), Xi) < 2^-96.                 (R3.1)
+```
+
+Completion probability is at least `p_out w(t)-eta`, where
+`p_out>=1/3`, `w(t)>=1-(3/4)^(K_out/2)` and eta is the explicitly
+counted outer cold-defect bound. After fixing the complete inventory,
+choose `beta_c d >= [120+ceil(log_2 C_new)] ln 2`, where C_new is the
+number of cold positive-gap sites in [S5](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_CONTROLLER.md), L18. Then `eta<2^-120`.
+No high unconditional success
+probability is inferred from an active-history tail estimate.
+
+For a one-use output acceptance `Pi_acc=n_L n_P`, define `E_id` as the
+complete ideal-ready source-output channel: the same prescribed source
+word and dormant branch, with the nominated active readies exact. Both
+`E` and `E_id` retain their complete rejected branches. Put
+`A(.)=Pi_acc E(.) Pi_acc`, `A_id(.)=Pi_acc E_id(.) Pi_acc` and
+`D_tr(rho,sigma)=||rho-sigma||_1/2`. The explicit frozen channel premises
+are, uniformly for every admitted valid input sigma and arbitrary passive
+reference,
+
+```text
+D_tr((E tensor id)(sigma),(E_id tensor id)(sigma))
+  <=epsilon_in<2^-103,
+Tr[(A tensor id)(sigma)]>=p_min,
+Tr[(A_id tensor id)(sigma)]>=p_min,
+p_min=1/60000.
+```
+
+For output acceptances `Q_i=n_(O_i,L)n_(O_i,P)`, put
+`J_id=(A_id tensor A_id tensor id_(I_2,R))(rho)` and `q_id=Tr J_id`.
+These uniform premises give `q_id>=p_min^2=(1/60000)^2`, including
+correlated inputs. For the actual event `F Q_1 Q_2` at every t
+in the same window,
+
+```text
+Pr(F=1,Q_1=1,Q_2=1) > 1/12000000000,
+D_tr(rho_actual|F Q_1 Q_2,
+     Omega_T tensor J_id/q_id) < 2^-67.              (R3.2)
+```
+
+The ideal-ready target is the prescribed sharp-fiber source-output
+instrument, not a separately prepared coherent spatial source or a
+product of the two normalized output marginals. One shared outer
+activation appears once. No one-use unwanted-band estimate is imported
+after the stronger two-output selection.
+
+The first output has a positive-width availability interval before
+the first reset, and every subsequent forward instruction preserves
+its fixed physical sites. Its completed-export weight in the active
+comparison history exceeds `1-2^-128` throughout
+`[T_hold/2,2T_hold]`. The clean outer history returns at `3T_hold`
+and reverses export and reset as well. This is a finite retention
+statement, not permanent storage or an intervention-invariant recurrence.
+
+With P instruction layers, the physical inventory is exactly
+`(3S+14)(P+1)+K_out+3` qubits; the forty-five information qubits are
+included. Two cartridges, both occupied outputs, all transport copies,
+clock sites, thermal donors and cold defects are counted. Write `Q` for
+the summed rounded onsite energy, including the outer controller, and
+`C_all` for the sum of the old core occupation budget over all three banks
+in all `P+1` layers, with `R_payload` their summed residuals, as specified
+in [S5, (L14)-(L17)](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_CONTROLLER.md).
+With `E_phys=Q+R_payload` and `U_t=exp(-it H_local/hbar)`, the construction obeys
+
+```text
+H_local=Q+H_hist >= 0,
+H_int=H_hist-R_payload,
+[H_local,Q]=[H_local,C_all]=0,
+0<=R_payload<=d C_all,
+-d C_all<=U_t^* E_phys U_t-E_phys<=d C_all.           (R3.3)
+```
+
+For its prepared input, `<C_all><1+2^-120`. This energy statement is
+unconditioned and retains every copied source/fuel residual. It is not
+an intertwining theorem for the original full spatial energy Q of a
+different model. Reset consumes stock; it renews neither the tape,
+cartridges, thermal banks nor the whole outer controller.
+
+**Proof.** [S6](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_COMPILATION.md), Sections 1-4 gives the full-raw product formula,
+including onsite phases. After fixing an irrelevant overall phase of each
+complete use, its approximation satisfies `||V_tilde_i-V||<=delta_i<2^-120` for
+`i=1,2`; telescoping bounds the two-use word error by
+`delta_1+delta_2<2^-119`. Exact matched-spectrum SWAPs give `OCCUPIED-RECORD-EXPORT-REUSE`'s channel
+identity. [S5](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_CONTROLLER.md), Sections 1-8 proves the distinct-site routing, separate
+transfer/program edges, full-space positivity, incidence bounds and
+thermal inventory; the working core and both cartridges return to their
+original sites. [S4](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/TWO_USE_CHANNEL.md), Sections 5-8 uses the exact binomial history,
+the complete accepted-plus-rejected instrument inequality and its
+joint success denominator to prove (R3.1)-(R3.2). [S5](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_CONTROLLER.md), Sections 6-10
+supplies (R3.3), the full energy moments and finite capacities.
+
+For the joint success bound, condition first on the first accepted
+instrument. The second input still has valid-code support, with the
+first record and all retained systems included in its reference. Applying
+the same uniform success premise to that conditional input proves
+`q_id>=p_min^2` without an independent-success assumption. Two complete
+channel comparisons and the outer input comparison give
+
+```text
+e=eta+delta_1+delta_2+2epsilon_in<2^-101.
+```
+
+The clean ideal comparison for the single event `F Q_1 Q_2` has weight
+`p_out w(t)q_id`. The accepted-plus-rejected instrument inequality and
+normalization therefore give
+
+```text
+p_both,actual(t)>=p_out w(t)q_id-e,
+D_tr(rho_both,actual(t),Omega_T tensor J_id/q_id)
+  <=e/[p_out w(t)q_id].
+```
+
+Since `p_out>=1/3`, `w(t)>99/100` and `q_id>=p_min^2`,
+`p_out w(t)q_id>11/120000000000>2^-34`. Hence the normalized error
+is `<2^-67`, while `e<1/120000000000` gives the probability
+`>1/12000000000` in (R3.2). The shared outer activation occurs once.
+
+**Complete construction sources.** The following source files fix the complete gates, raw spaces, input codes, thermal inventory and proofs used above.
+
+- [S1: FINITE_BATTERY.md](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/FINITE_BATTERY.md), Sections 1-7.
+- [S2: REUSE_RESET.md](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/REUSE_RESET.md), Sections 1-7.
+- [S3: THERMAL_RESOURCES.md](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/THERMAL_RESOURCES.md) and [THERMAL_CLOCK.md](../notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/THERMAL_CLOCK.md), the specified raw core, input-code, thermal and retained-output contracts.
+- [S4: TWO_USE_CHANNEL.md](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/TWO_USE_CHANNEL.md), Sections 1-9, C1-C25.
+- [S5: LOCAL_CONTROLLER.md](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_CONTROLLER.md), Sections 1-10, particularly L14-L17.
+- [S6: LOCAL_COMPILATION.md](../notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_COMPILATION.md), Sections 1-4.
+
+**Explicit conditional premises of `LOCAL-THERMAL-TWO-ATTEMPT`.** The following frozen source/filter, history and thermal-resource contracts are assumptions of this particular core instantiation. The theorem proves the stated implication under these contracts, including the uniform one-use accepted-channel premise used in (R3.2); it does not establish the predecessor contracts themselves.
+
+| Dependency | Exact frozen input | Role |
+| --- | --- | --- |
+| #1746 | [01acc42b](https://github.com/mathorn1973/twist-j/tree/01acc42b78f75095587765e9a5b91ee70dc28f37) | Complete forward source/filter contract. |
+| #1761 | [32c17259](https://github.com/mathorn1973/twist-j/blob/32c17259c4baf40bb6d08b521adc642956b57e94/notes/C-THERMAL-REGISTER-PREPARATION-N/HAMILTONIAN.md), Sections 3-5 | Local history template; its adaptations are proved in the supplied finite-record thermal construction. |
+| #1764 | [6670ac27](https://github.com/mathorn1973/twist-j/tree/6670ac274888927be3429a463966da41ca8d2e8b) | Thermal work/clock predecessor. |
+| #1766 | [d978a455](https://github.com/mathorn1973/twist-j/tree/d978a455ef01506a9b8eb68c296e6ca89703710a) | Common-temperature endpoint and its supplied resource contract. |
+
+These theorems do not supply original-rule synthesis, material calibration,
+an autonomous detector of individual events, replenished unlimited use,
+or permanent closed finite memory.
+
+### DIRAC-CONTACT-COMPLETE-ACCOUNT [T]
+
+**Scope.** L1 on the explicitly supplied signed sine-energy model and sharp-source completion class below.
+
+#### Declared model
+
+Let $L$ be a positive multiple of four, $\mu>0$, $g\in\mathbb R$,
+and $k=2\pi j/L$. With Pauli matrices $X,Y,Z$, set
+
+$$
+r=\sqrt{1+\mu^2},\quad U_\mu(k)=e^{ikZ}(I+i\mu X)/r,
+\quad H(k)=\frac{r(U_\mu(k)^*-U_\mu(k))}{2i}
+=-\mu\cos k\,X+\sin k\,(\mu Y-Z).
+$$
+
+The carrier is the full tensor product of TWO distinguishable walks,
+each on $\ell^2(\mathbb Z/L\mathbb Z)\otimes\mathbb C^2$. Define
+
+$$
+H_0=H\otimes I+I\otimes H,\quad
+P=\sum_x|x,x\rangle\langle x,x|\otimes I_4,\quad
+K_g=e^{-igP},\quad V_g=K_g(U_\mu\otimes U_\mu).
+$$
+
+The normalized input is $a=|0,-x\rangle\otimes|\pi,+x\rangle$,
+where the coin labels are $X$-eigenstates. Write
+
+$$
+s=\sin^2(g/2),\quad b=e^{-ig}-1,\quad \phi_g=V_ga.
+$$
+
+There is no positive-band selection, outcome rejection or identical-particle
+restriction. $H_0$ is the specified signed sine-energy reading, not a
+uniquely selected physical Hamiltonian. At $L=4,\mu=2$, let $S$ denote
+the FULL invariant total-momentum-$\pi$ sector, of dimension 16, and let
+$\Pi_E$ be its complete $H_0$ spectral projectors.
+
+#### Complete energy law and sharp five-level completion
+For the model above the actual full-period output satisfies
+
+$$
+\langle H_0\rangle_{\phi_g}=2\mu(1-4s/L),\quad
+\Delta\langle H_0\rangle=-8\mu s/L,
+$$
+$$
+\langle H_0^2\rangle_{\phi_g}=4\mu^2+4(1-\mu^2)s/L,\quad
+\operatorname{Var}_{\phi_g}(H_0)
+=4(1+7\mu^2)s/L-64\mu^2s^2/L^2.
+$$
+
+At $L=4,\mu=2$ the complete output law, for every real $g$, is
+
+| Unshifted energy $E$ | Multiplicity in $S$ | $w_E=\Vert \Pi_E\phi_g\Vert ^2$ |
+| --- | ---: | ---: |
+| $4$ | 2 | $1-3s/4$ |
+| $-4$ | 2 | $s/4$ |
+| $2\sqrt5$ | 2 | $s/8$ |
+| $-2\sqrt5$ | 2 | $s/8$ |
+| $0$ | 8 | $s/4$ |
+
+Thus its mean and variance are $4(1-s)$ and $29s-16s^2$.
+At $g=2\pi/5$, $s=(5-\sqrt5)/8$, these become
+$(3+\sqrt5)/2$ and $(85-9\sqrt5)/8$, respectively.
+
+Set $H_S=H_0|_S+2\sqrt5 I_S$. There is an exactly unitary completion
+on the entire 80-dimensional carrier $S\otimes\mathbb C^5$, with
+nonnegative additive account $A_{\rm tot}=H_S\otimes I+I\otimes H_B$,
+that preserves this whole output law. An explicit construction is
+
+$$
+H_B|b_E\rangle=(2\sqrt5-E)|b_E\rangle,\quad
+T\psi=\sum_E\Pi_E\psi\otimes|b_E\rangle,\quad Q=TT^*,
+$$
+$$
+W_g=TV_g|_S T^*+(I-Q),\quad [W_g,A_{\rm tot}]=0,\quad
+W_g(a\otimes|b_4\rangle)=T\phi_g.
+$$
+
+The battery levels are $0,2\sqrt5-4,2\sqrt5,2\sqrt5+4,4\sqrt5$,
+with initial energy $2\sqrt5-4$. Its mean gain at $g=2\pi/5$ is
+$(5-\sqrt5)/2$. Tracing out the battery gives exactly
+
+$$
+\rho_{S,\mathrm{out}}=\sum_E\Pi_E|\phi_g\rangle\langle\phi_g|\Pi_E.
+$$
+
+This retains coherence within each energy block, but not between different
+energies in the reduced system. For $s>0$ it is not the original pure output.
+
+For $s>0$, both the five distinct battery levels and the initial-energy
+lower bound $2\sqrt5-4$ are minimal in this exact class: initial system
+energy 4, initially sharp battery energy, nonnegative battery spectrum,
+exact additive energy conservation, all five prescribed output weights,
+and no additional energy store. The minimum does not cover arbitrary
+non-sharp sources or a changed target distribution.
+
+**Proof.** $H$ contains only single-site shifts, so each summand of
+$H_0$ takes a coincident pair outside the coincidence subspace:
+$PH_0P=0$. Also $H_0a=2\mu a$, $(U_\mu\otimes U_\mu)a=-a$,
+and $\langle a,Pa\rangle=1/L$. Expanding $K_ga=a+bPa$, with
+$|b|^2=4s$ and $b+\bar b=-4s$, gives, for every spectral function $F$,
+
+$$
+\langle F(H_0)\rangle_{\phi_g}
+=F(2\mu)+4s\{\langle Pa,F(H_0)Pa\rangle-F(2\mu)/L\}.
+$$
+
+Writing $Pa=L^{-1}\sum_k|k,\pi-k\rangle\otimes|-x,+x\rangle$,
+put $v=|-x,+x\rangle$ and $A=\mu Y-Z$. Since
+$(-X_1+X_2)v=2v$ and $\langle v,(A_1+A_2)^2v\rangle=2(1+\mu^2)$,
+the squared norm $\Vert H_0(k,\pi-k)v\Vert^2$ is
+$4\mu^2\cos^2k+2(1+\mu^2)\sin^2k$. The discrete sine-square and
+cosine-square averages are both $1/2$, so Fourier orthogonality gives
+$\langle Pa,H_0^2Pa\rangle=(1+3\mu^2)/L$, proving the moments.
+At $L=4,\mu=2$, the original and reversed momentum pairs carry the
+given coin at energies 4 and -4. Each remaining pair divides its weight
+in proportions $1/4,1/2,1/4$ among $2\sqrt5,0,-2\sqrt5$.
+Their coefficients are $b/4$, while the original coefficient is
+$1+b/4$. This proves the table; the common minus in $\phi_g=-K_ga$
+does not affect probabilities.
+
+For the completion, $T^*T=I_S$ and $A_{\rm tot}T=4\sqrt5T$.
+The image of $T$ is exactly that full energy shell. $W_g$ is unitary
+there and the identity on its orthogonal complement, proving unitarity
+and conservation on the complete carrier. Orthogonality of the battery
+labels proves the reduced-state formula. Finally, if its initial energy
+is $b_0$, each occupied output energy $E$ requires battery energy
+$4+b_0-E$. For $s>0$ all five are distinct and nonnegativity at
+$E=2\sqrt5$ forces $b_0\ge2\sqrt5-4$. The construction attains both
+bounds. Evidence: [source proof](../notes/C-DIRAC-CONTACT-WORK-ACCOUNT-N/PROOF.md), sections 1-4, equations (1)-(22).
+
+### DIRAC-CONTACT-SOURCE-COHERENCE [T]
+
+**Scope.** L1 for the fixed contact target, initially independent complete source and strong additive conservation below.
+Retain $L=4,\mu=2$ and $s>0$. Let $B$ now denote any COMPLETE
+source, including its controller, clocks, references and energy-bearing
+auxiliaries. Assume the input is the product
+$|a\rangle\langle a|\otimes\rho_B$, the source is stationary under
+$e^{-itH_B}$, and a unitary $W$ commutes with
+$e^{-it(H_S\otimes I+I\otimes H_B)}$ for all real $t$.
+This group formulation also covers unbounded source Hamiltonians.
+
+Then the reduced system output $\rho$ is stationary under $H_S$,
+so it cannot equal $|\phi_g\rangle\langle\phi_g|$. Its squared fidelity
+and half trace distance obey
+
+$$
+\langle\phi_g,\rho\phi_g\rangle\le1-3s/4,\qquad
+\tfrac12\Vert \rho-|\phi_g\rangle\langle\phi_g|\Vert _1\ge3s/4.
+$$
+
+The fidelity ceiling is attained in the unrestricted stationary-output
+class by $|a\rangle\langle a|$. If the exact weights $w_E$ are also
+required, the sharp ceiling is instead
+
+$$
+\langle\phi_g,\rho\phi_g\rangle\le\sum_Ew_E^2
+=1-3s/2+23s^2/32,
+$$
+
+attained by the reduced state in `DIRAC-CONTACT-COMPLETE-ACCOUNT`. No sharpness is asserted
+for the trace-distance lower bound.
+
+Dropping stationarity but retaining initial independence and exact additive
+conservation, any source producing the exact pure target and having finite
+second energy moments must satisfy
+
+$$
+\operatorname{Var}(H_{B,\mathrm{in}})
+=29s-16s^2+\operatorname{Var}(H_{B,\mathrm{out}})\ge29s-16s^2.
+$$
+
+At $g=2\pi/5$, the two fidelity ceilings are
+$(17+3\sqrt5)/32$ and $(409+77\sqrt5)/1024$; the required variance
+is at least $(85-9\sqrt5)/8$. Variance is necessary, not sufficient:
+a stationary mixed source may have arbitrarily large variance.
+
+**Proof.** The initial joint state is invariant under total time translation;
+conservation preserves this invariance, and partial trace makes $\rho$
+stationary. The pure target has five nonzero distinct-energy components.
+Writing $\phi_E=\Pi_E\phi_g$ and $\rho_E=\Pi_E\rho\Pi_E$, positivity gives
+$\sum_E\langle\phi_E,\rho_E\phi_E\rangle
+\le\sum_Ew_E\operatorname{Tr}\rho_E\le\max_Ew_E$.
+Here $\Pi_4\phi_g=-(1+b/4)a$, proving sharpness by the unchanged input.
+Fixing $\operatorname{Tr}\rho_E=w_E$ gives the second ceiling; testing
+the pure-target projector gives the distance bound. For the variance
+statement, a pure final system marginal forces a product final joint
+state. Energy conservation and additivity of variance in both product
+states give the displayed identity, because the initial system energy is
+sharp. Evidence: [source proof](../notes/C-DIRAC-CONTACT-WORK-ACCOUNT-N/PROOF.md), section 5, equations (23)-(28).
+
+#### Energy-generator boundary
+
+The conserved account of `DIRAC-CONTACT-COMPLETE-ACCOUNT` is NOT its contact generator:
+$e^{-itA_{\rm tot}}T\psi=e^{-it4\sqrt5}T\psi$. It only gives a common
+phase on the active shell, whereas $W_g$ produces a nontrivial output
+for $s>0$. An interaction/control generator and its preparation need
+a further account. This does not prove impossibility of such a generator.
+Evidence: [source proof](../notes/C-DIRAC-CONTACT-WORK-ACCOUNT-N/PROOF.md), section 6.
+
+No spatially local battery compilation, native-U derivation, phase/sine
+energy selection, particle identity, physical mass, SI calibration,
+occurrence law or physical preparation follows from these theorems.
+
+<!-- END FINITE-APPARATUS-CONSOLIDATION -->
+
+### METRO-ENC4-TRANSLATED-BOX [T]
+
+The source is a finite deterministic commuting digit-word tuple of
+section 15 with q >= 2, a >= 2, r >= 1, nonempty allowed starts,
+and a complete rational nonnegative readout W5. The convention is
+one of the four common ENC4 conventions, used in all axes. Positive
+integers have exactly their canonical base-q words, most or least
+significant digit first, and zero has the empty word in E0 or the
+single zero digit in Z0. Distinct coordinate digit maps commute.
+The domain is N^a, including zero, with its ordered input coordinates
+and a separate ordered output basis. Allowed starts mean exactly A0; no
+closure of A0 is silently added to this uniformity requirement.
+
+For R=product_i {t_i,...,t_i+N_i-1}, t_i>=0 and N_i>=1,
+and allowed start s put
+M_R(s) = (1/|R|) sum_(n in R) W5(state(s,n)). The tagged aggregate
+observable is A_R(s) = Normalize(M_R(s)), where Normalize(0)=ZERO and
+Normalize(y)=PROBABILITY(y/sum(y)) for nonzero y>=0. Its distance is the maximum
+coordinate difference within the probability tag, zero between two
+ZERO tags, and 1 between unlike tags. The terminal probability is
+rational. The direct decision asks for a common limit over every
+translation and allowed start as the minimum box side tends to
+infinity, with an effective uniform modulus. RAW is the separate
+arithmetic convergence question for M_R, with the same uniformity.
+Positive scaling by |R| has no effect on A_R.
+
+**Theorem.** A finite exact decision is available for both questions.
+There is a finite set G of rational aligned-box limit vectors,
+specified below. RAW accepts exactly when G is a singleton. Tagged
+convergence accepts with ZERO if the entire stream is zero. For every
+other stream it accepts exactly when zero is absent from G and the
+vectors of G have one common normalized direction. Otherwise the
+decision is INADMISSIBLE. The joint proof relation below is terminating,
+sound, complete and decision-coherent, and each admitted reduction
+preserves the decision and terminal value.
+
+**Aligned limits.** Let P_i(s,t)=#{u:delta_(i,u)(s)=t}/q be the uniform digit-count
+transition matrix, acting on rational column functions. Its graph is finite. For each
+closed irreducible class take the gcd of its positive return lengths.
+Let h_i be the least common multiple of these periods. The recurrent
+classes of P_i^h_i are aperiodic. On each such class a fixed power
+is strictly positive: finite return lengths with gcd one generate
+all sufficiently large lengths, and fixed connecting paths give
+positivity at every pair of vertices. A uniform positive lower bound
+for that power contracts the differences of probability rows. The
+closed classes thus converge to their positive stationary rows. From
+each transient vertex some path enters a closed class, so a uniform
+finite-step positive entrance bound makes the transient tail decay
+geometrically. Truncating the entry time and passing to the limit
+shows that E_i = lim_m P_i^(h_i m) exists. It projects onto the
+kernel of I-P_i^h_i along its image, since the limit fixes that kernel,
+annihilates that image, and power boundedness excludes a Jordan chain
+at 1. Rational elimination constructs E_i. Each E_i is stochastic.
+The limit of P_i^k at residue b modulo h_i is P_i^b E_i.
+
+Take the positive aligned integer interval c q^k <= n < (c+1)q^k, with c >= 1.
+Its variable digit block of length k keeps all zeros, and its fixed
+word is enc_q(c). Write X for the pullback by that word. Its
+average operator is X P_i^k for MSD and P_i^k X for LSD. Multiply
+these operators in coordinate order on W5 and evaluate at an allowed
+start. This product sums every digit choice on the Cartesian box
+with uniform weights. Replace each variable factor by its residue
+limit. The resulting values, over all allowed starts, positive
+canonical fixed-word maps and residue vectors, form G. Positive
+canonical word maps are finite transformation closures, starting
+with a nonzero digit and adding digits on the right for MSD or
+on the left for LSD. The complete stream is identically zero iff
+all products of these maps enlarged by the correct zero map give
+zero at every allowed start. This covers all coordinate faces.
+
+**Zero-limit lemma.** If a member of G is zero, some aligned box
+family at an allowed start has identically zero weight at every
+length in its stated residue class. For each axis, a finite word
+b_i sends the whole carrier into the union of closed classes.
+To construct it, append a path sending one current transient image
+into a closed class. Closed images remain closed and the number
+of transient images strictly decreases. Appending further digits
+preserves this property and adjusts the length to any prescribed
+residue modulo h_i.
+
+Choose positive fixed words v_i and residues kappa_i realizing a
+zero limit. In LSD prepend b_i to v_i, with |b_i| divisible by
+h_i, leaving the variable residue unchanged. In MSD append b_i
+to v_i, with |b_i| congruent to kappa_i, and set the new variable
+residue to zero. Both modified fixed words remain canonical positive
+words. If a modified box has a point of positive weight, reinterpret
+b_i as part of the variable word of the original box. The variable
+segment now has the original residue and ends in a closed class.
+In MSD that segment is b_i followed by the selected variable word;
+in LSD it is the selected variable word followed by b_i. Insert
+arbitrarily many period-multiple random letters after that segment,
+before the fixed suffix in LSD, and require a return to the same endpoint. The
+probability of this return is bounded below for all sufficiently
+large multiples, by the positive stationary diagonal entry of
+the recurrent subclass of P_i^h_i. Fixed paths have positive
+probability. The returns preserve each coordinate entry and exit
+state, so the product event has positive probability bounded away
+from zero while all side lengths grow. Nonnegative weights then
+contradict the original zero limit. Hence every modified box is
+zero. This applies even when the original zero-limit residue has
+strictly positive mass at every finite length.
+
+**Translated-box bound.** For each axis find a positive multiple
+K_i of h_i with theta_i = ||P_i^K_i-E_i||_infinity < 1, where the
+norm is the maximum absolute row sum. The search terminates by
+convergence. Since P_i and E_i commute and P_i^h_i E_i=E_i,
+(P_i^K_i-E_i)^m=P_i^(K_i m)-E_i for m>=1. Stochastic contractivity
+bounds the factor error at exponent k>=K_i by
+theta_i^floor(k/K_i). All word and residue factors are stochastic.
+With W=max_(s,j) W5(s)_j, telescoping gives aligned box error at
+most D(k)=W sum_i theta_i^floor(k/K_i) whenever all exponents are
+at least k>=max K_i.
+
+Decompose the positive part of each interval into maximal aligned
+q-adic intervals. At a given level a maximal interval has a parent
+crossing one of the two endpoints. Each parent contributes at most
+q-1 wholly contained children. The point zero has relative weight
+at most 1/N_i. Thus the total fraction of a product box with an axis
+at zero or below level k is at most a(1+2 q^k)/M for min N_i>=M.
+Replace each good product box by its aligned limit and each bad
+product box by any member of G. The resulting convex combination
+is within D(k)+W a(1+2 q^k)/M of M_R(s). Given rational eta>0,
+choose k with D(k)<=eta/2 and M>=max(1,ceil(2 W a(1+2 q^k)/eta)).
+This is an effective uniform bound over starts and translations.
+
+Every aligned limit is realized by a subsequence with all sides
+growing. Distinct raw limits preclude RAW convergence. If zero is
+in G and the stream is nonzero, the zero-limit lemma gives
+arbitrarily large ZERO boxes, while boxes enlarged around a
+positive point stay PROBABILITY. If zero is absent, differing
+directions preclude tagged convergence by continuity at positive
+mass. If all directions coincide at p, each convex combination is
+mu' p with mu'>=mu=min_(g in G) sum(g)>0. Raw error eta yields
+normalized error at most (r+1)eta/(mu-r eta) if r eta<mu.
+Choose eta=min(mu/(2r),epsilon mu/(2(r+1))) for tagged tolerance
+epsilon. Use eta=epsilon for an accepted RAW claim and M=1 for
+an identically zero stream. This proves the decision and modulus.
+
+**Joint certificate.** A verifier recomputes the digit action and
+all cross-coordinate commutators, transitions, finite boundary
+maps, full-stream zero test, residue vectors and limit set. It
+checks each E_i is stochastic, idempotent, commutes with P_i and
+satisfies P_i^h_i E_i=E_i, and checks K_i is a positive multiple
+of h_i with the exact stated contraction. Those checks imply the
+unique residue limits by the power identity above, without trusting
+a claimed spectral computation. The finite data give terminal
+values, bound parameters, and a pair of aligned witnesses for a
+raw or direction split. A tag split supplies one positive point
+and a positive-prefix zero family. For each axis, evaluate the
+fixed map at the correct end of the digit segment and compute the
+union of all support sets for lengths kappa_i+h_i m, including
+the transient preperiod and the repeated support cycle. Proceed
+in coordinate order and verify that the final support has zero
+weight. This independently checks the exact zero family, with
+no dependence on the search used to construct it.
+
+The rational digit-invariant submodule V is the span closure of
+the output columns under every digit pullback. Iterate rational
+elimination until the dimension is unchanged. The allowed-start
+observable kernel consists of vectors in V vanishing on the set
+reachable by digit words from the allowed starts. That set is
+digit-closed, so the kernel is invariant. Choose a rational
+complement and record the induced digit actions and outputs in
+the quotient. Compute each coordinate average there, factor its
+characteristic polynomial over Q and use Bezout idempotents for
+coprime primary factors. Multiply commuting coordinate projectors
+to obtain joint sectors. For each irreducible factor f of degree d on a sector, let n_k be
+the nullity of f(P_i)^k there, with n_0=0. Then
+(n_k-n_(k-1))/d is the number of blocks of size at least k per root;
+subtracting adjacent such numbers gives the exact Jordan block counts. The peripheral factors divide
+x^h_i-1 and are semisimple by bounded powers, inherited from the
+stochastic carrier. These data are obtained by finite exact rational
+linear algebra and polynomial factorization over Q. For a finite
+algorithm for factorization, first clear denominators and take the
+primitive integer polynomial. For each possible degree d, choose
+d+1 integer inputs with nonzero polynomial values, enumerate their
+finite signed divisors, interpolate candidate factors, and retain
+only primitive integral exact divisors. Recurse on found proper
+factors. The degree decreases and exhaustive interpolation certifies
+irreducibility when no proper factor exists. A verifier recomputes
+these data in a fixed rational basis and checks the record. It
+also computes an arbitrary requested modulus from the checked
+bound parameters. No computation of a direct limit is an oracle
+in this relation. The construction produces a valid record for
+every tuple. The decision and exact terminal are unique because
+all valid records certify the same direct convergence criterion.
+
+**Reductions.** Relabeling conjugates the digit maps and transports
+starts by the bijection. Reachable restriction retains every
+intermediate state of a digit word from an allowed start. The
+congruence-checked Nerode quotient commutes with every word
+action and retains the output at the image of each start.
+Coordinate permutation carries starts as declared, permutes
+coordinate actions and boxes together, and preserves cardinality
+and the minimum side. Common same-carrier blocking under Pre_blk
+and initialized MSD blocking preserve the full stream at each
+integer index by METRO-COMMON-BLOCKING. These arrows use identity
+output transport in the fixed ordered output basis. The set of
+transported allowed-start streams is the same even when the
+quotient identifies duplicate streams. Every box mean and its
+tag are identical under transport, including zero, so the
+decision and terminal value agree along every admitted arrow
+and finite zig-zag. No completeness classification of all
+stream-equivalent tuples is used here.
+
+**Falsifier.** An admitted exact counterexample to the aligned limits,
+zero-family lemma, decision/certificate equivalence, uniform modulus or
+transport under an admitted reduction falsifies the corresponding clause.
+Finite audits test implementations; they are not the all-input proof.
+
+### METRO-ENC4-NORMALIZATION [D]
+
+Adopt the preceding tagged aggregate L5-to-L6 contract for ENC4.
+For each box Normalize returns an element of Y_r. For each source
+tuple the admission algorithm returns ADMISSIBLE(L), with L in Y_r,
+or INADMISSIBLE. ZERO is the value
+of Normalize on a zero vector. At positive mass Normalize divides
+by the sum once, after forming the box mean. The RAW condition
+is a mathematical diagnostic and is not an additional admission
+requirement. The separate arithmetic question can accept a zero
+raw limit even when the tagged decision rejects, or reject
+oscillating masses with one common tagged direction. The adopted
+contract is a dimensionless normalization of a selected mathematical
+stream. It imposes no physical unit or occurrence law.
+
+
+**Falsifier.** An exact disagreement with the specified ZERO/probability
+tag, normalized box mean or accepted terminal value under this adopted
+formula. Normalizing individual points before averaging is a different
+operation and is not this dictionary.
+
+### Remaining dimensional metrology obligation
+
+Let C_dim denote the full dimensional class typed above, without imposing
+an ENC4 convention, and let C_ENC4 be precisely its common ENC4 subdomain.
+The disjoint partition is
+
+    C_dim = C_ENC4 disjoint-union (C_dim minus C_ENC4).
+
+METRO-ENC4-TRANSLATED-BOX [T] decides the first part, and
+METRO-ENC4-NORMALIZATION [D] explicitly adopts its tagged aggregate.
+METRO-ADMISSIBILITY-DIM [O] and GATE-L5-L6-METRO-NORMALIZATION remain
+open on C_dim minus C_ENC4 only. Their residual decision requires the
+same complete type, certificate fields, soundness, completeness,
+coherence, admitted-reduction transport and effective uniform modulus
+on that entire remaining class. An exact admitted counterexample
+fires the corresponding negative clause there; an incomplete encoding
+contract or proof remains STOP. No fixed padding convention is silently
+identified with ENC4.
+
+R1 remains U_RF minus the full C_dim, including its adopted C_ENC4 part.
+R6 remains cross-layer normalization outside that same full C_dim.
+R2 through R5, R7 and R8 retain their exact original ownership and
+conditions. All eight residual children remain required by
+METRO-ADMISSIBILITY [O]. The five-arrow reduction relation and its
+sixth forbidden unconditional same-carrier rule retain their exact
+scopes. Invariance of the new decision along admitted arrows and
+finite zig-zags does not classify all stream-equivalent tuples or
+close METRO-REDUCTION-CALCULUS [O].
 
 ## 16. p = 5 and the wall
 
@@ -18644,12 +36711,38 @@ architectures through the public activation gate.
 
 ## 18. The frontier
 
-The live obligations and hypotheses of the program. Each identifier is
-a registry row with status O or H; the registry carries for every row
-a concrete falsifier or a decision condition: what closes it
-positively and what closes it negatively. The COIN-MINIMAL-READ [D]
-paragraph below is status-separation context for its live O owner, not a
-frontier row.
+The registry is the sole owner of each current status, full scope and decision
+condition. [FRONTIER.md](FRONTIER.md) displays every live H/O row, generated
+from [REGISTRY.tsv](REGISTRY.tsv). Its program labels are scheduling metadata,
+not scientific dependencies. [GATES.tsv](GATES.tsv) declares actual gate owners,
+kinds and endpoints; absence of a gate row does not create or discharge a lift.
+
+The complete contract of each owner below is its unchanged registry row.
+Positive closure must satisfy that full contract. Negative closure must meet
+its exact falsifier; failure of a narrow route leaves a broader owner open
+where its contract requires STOP. Mathematical existence in a specified model
+does not wait for global physical class completeness, and it does not discharge
+that separate obligation. No count of closed obligations is a release target.
+
+The following identifiers retain their normative home in this section. This
+index is not a second status or readiness ledger; scopes, decision conditions,
+evidence and required gates are read from the linked normative tables.
+
+| Owner | Scope identifier |
+| --- | --- |
+| METRO-EDGE-SCALE [O] | Canonical commutator-ladder selector and the single-anchor SI clause. |
+| QUANT-SUBSTRATE [O] | Larmor and Schwinger physical-realization gates; exact arithmetic target is separate. |
+| QNM-LEAVER-MU [O] | Quasinormal mu after the registered external-measurement inference rule. |
+| DRESS-CROSSCOUNT [O] | Integer crossing count per observable. |
+| NS-TILT [H] | Registered scalar tilt n_s-1=-5 alpha with its live empirical falsifier. |
+| DE-CONFORMAL-WEIGHT [O] | Target-independent homogeneous dark-energy density-character dictionary. |
+| ALPHA-S-RUNNING [O] | Running from the registered 3/4 seed at a named scale and window. |
+| SCHEME-DICTIONARY [O] | Total exact-seed-to-measured-coupling dictionary at a frozen scheme and scale. |
+| GENERATIONS-L3 [O] | Generation count at the L3 boundary, with its named L2-to-L3 gate. |
+| NEUTRON-DELTA-EM [O] | Interior compression channel of the neutron electromagnetic delta. |
+| SQRT-PHI-TIME-GRAVITY [O] | Typed two-branch clock/gravity bridge; SI selection remains separate. |
+
+The evaluation obligation has its full mathematical statement here:
 
 ### TRIVIAL-RAPIDITY-EVALUATION-BRIDGE [O]
 
@@ -18679,504 +36772,6 @@ non-circular transfer mechanism and its domain, approximation or kernel,
 uniform norm, and reconstruction errors are frozen. Failure of one candidate
 or of all fixed-mode estimates is STOP, not negative closure. No Hecke,
 automorphic, Haar, probability, physical, or L1--L6 lift is asserted.
-
-- LAMBDA-COCYCLE-ANGLES [H]. The compact lambda-adic boundary route remains
-  open only in cocycle-vector form: an exact realization would require a
-  vector `v in L^2(O_lambda,Haar)` with
-  `||sum_(k=0)^(n-1) U_J^k v||^2 = lambda_n` for every `n >= 1`. Such a
-  vector exists exactly when the Riemann hypothesis holds and every Cayley
-  angle `2 arctan(1/(2 gamma))` lies in `2 pi (1/4) Z[1/5]`, equivalently
-  when every nontrivial zero is `rho = 1/(1 - xi)` with `xi != 1` and
-  `xi^(4 . 5^a) = 1` for some integer `a >= 0`. The hypothesis is fired by a
-  disproof of the Riemann hypothesis or by one exact arithmetic exclusion of a
-  nontrivial zero from that form. With
-  `t_n = lambda_(n+1) + lambda_(n-1) - 2 lambda_n`, `M = 2 lambda_1`, and
-  `n_A = 4 . 5^A`, failure of the tail limit `t_(n_A) -> M` localizes to one
-  such off-grid ordinate. The pointwise inequalities
-  `0 <= M - t_n <= 2 M` are necessary only: an exact finite violation
-  contradicts membership, while
-  satisfaction at finitely many indices does not decide the row. No general
-  finite-profile nonfalsifiability or realization theorem is claimed. The tail
-  localization and the all-real tail/grid equivalence are supplied respectively
-  by LAMBDA-COCYCLE-BRANCH-COLLAPSE [T] and
-  LAMBDA-COCYCLE-GRID-EQUIVALENCE [T] in section 16.
-
-COIN-MINIMAL-READ [D] is the adopted L1 dictionary premise that selects
-`beta_1` from the complete integer-admissible pair by the two distinct
-minimum-cost criteria proved in COIN-SELECTION-CONDITIONAL [T].
-MAXIMAL-REACH remains the named unadopted alternative and selects `beta_3`.
-The dictionary does not say that the decoder architecture forces this
-choice.
-
-MINIMAL-READ-DERIVATION [O] is the corresponding open L5-to-L1 decision. It
-requires a complete typed decoder class, cover-to-output map,
-accumulator/equality rule, redundancy theorem, dependency graph, and layer
-typing. A complete derivation uniquely forcing `w=1` and `beta_1` closes it
-positively; a complete nonempty class supporting both coins, or uniquely
-forcing `beta_3`, closes it negatively. Missing structure or failure of only
-one proposed route is STOP.
-
-The v36 ledger change is signed term by term:
-
-```text
-claims:    220 + 1 Kappa falsification row = 221,
-T:         118, D: 41, C: 24, H: 3, all unchanged,
-O:         24 - 1 falsified compound route = 23,
-F:         10 + 1 Kappa row + 1 compound route = 12,
-live H/O:  27 - 1 = 26.
-```
-
-Public Canon v36 declares PHOTON-KAPPA-LEMMA [F] at L4 and changes
-PHOTON-WINDOW-PROOF from O to F. The public two-architecture
-`P-PHOTON-KAPPA-LEMMA-1` certificate exhibits one admitted connected
-current with `L=3240` and one ternary filling of support 7993 satisfying
-`2^7993<=7^3240`. Only `F_occ<=7993` is used. The exact integer exclusion
-lemma therefore rules out every admissible rational Kappa coefficient from
-the frozen universal occupancy proposition. The `F` label classifies that
-failed positive proposition; the exclusion lemma itself is true.
-
-The parent was a conjunction. Falsification of its necessary Kappa conjunct
-falsifies the frozen compound route regardless of the separate roughening
-question. Issue #201 and electric-face roughening remain open, undecided, and
-unregistered; no successor is created automatically. KAPPA-SHAPES [C] and
-MONOPOLE-COST [C] remain unchanged. No filling equality or optimality, pump
-family, asymptotic family, broader carrier, Froehlich-Spencer import,
-massless or Coulomb phase, continuum limit, propagator, physical photon,
-cross-layer lift, or physical measure is claimed.
-
-The explanatory README of the older `reproduce/photon-electron` bundle is
-updated to point to the later public Kappa probe while preserving that
-reproduction's own exact scope and unchanged verifier. Its 14 existing
-evidence consumers are re-pinned to the recomputed bundle hash with explicit
-evidence-change history events. The public Kappa probe supplies the new and
-parent evidence rows. Mandatory architecture CI replays every public probe
-and minimal reproduction because this fold changes `canon/`.
-
-The v35 ledger change is signed term by term:
-
-```text
-claims:    220 unchanged,
-T:         118, C: 24, O: 24, F: 10, all unchanged,
-D:         40 + 1 dictionary retype = 41,
-H:         4 - 1 retyped dictionary = 3,
-live H/O:  28 - 1 = 27.
-```
-
-Public Canon v35 reclassifies COIN-MINIMAL-READ from H to D at byte-identical
-scope and byte-identical falsifier. The registered sentence already adopts
-`beta_1` by the MINIMAL-READ dictionary on the complete proved pair and does
-not assert that the decoder architecture forces that choice. The public
-evidence bundle remains `probes/P-BOOST-COHERENCE-1`; no probe file, probe verifier,
-or evidence row changes, and no new formal scientific execution or evidence is
-introduced. The status-separation audit moves with the fold, and mandatory
-architecture CI replay creates no evidence record.
-
-MINIMAL-READ-DERIVATION [O] remains the separate live L5-to-L1 decision and
-stays O, ROOT, STOP, and owner of GATE-L5-L1-MINIMAL-READ. MAXIMAL-REACH
-remains named and unadopted. No derivation, closure, theorem, selector,
-dependency edge, action-layer lift, decoder completion, or physical claim is
-added.
-
-The v34 ledger change is signed term by term:
-
-```text
-claims:    219 + 1 theorem = 220,
-T:         117 + 1 abelian CM discriminant-minimum theorem = 118,
-D:         40, C: 24, H: 4, O: 24, F: 10, all unchanged,
-live H/O:  28 unchanged.
-```
-
-Public Canon v34 registers
-ABELIAN-CM-UNIQUE-EVEN-BIT-DISCRIMINANT-MINIMUM [T] at L1 on the immutable
-`probes/P-ABELIAN-CM-UNIQUE-EVEN-BIT-DISCRIMINANT-MINIMUM-1` bundle. The
-theorem status is earned by the complete owner-accepted proof; the accepted
-proof and byte-identical x86_64 and aarch64 transcripts audit its seven exact
-gates, with the full execution-integrity record retained in the evidence
-bundle. The fold adds only the unique absolute-discriminant
-minimum in the frozen abelian Galois CM unique-even-bit class and the concise
-Core synthesis of the two independent field-characterisation results, neither
-of which derives or justifies the primitive axiom. It adds no claim
-that the class, total ramification, or discriminant minimization is physically
-selected, no physical-field uniqueness, TWO-PLACE-PHYSICS promotion, decoder,
-measure, or L2-L6 lift, and no live H or O row moves.
-
-The v33 ledger change is signed term by term:
-
-```text
-claims:    218 + 1 theorem = 219,
-T:         116 + 1 quartic cyclotomic total-ramification theorem = 117,
-D:         40, C: 24, H: 4, O: 24, F: 10, all unchanged,
-live H/O:  28 unchanged.
-```
-
-Public Canon v33 registers
-QUARTIC-CYCLOTOMIC-TOTAL-RAMIFICATION-CENSUS [T] at L1 on the immutable
-`probes/P-QUARTIC-CYCLOTOMIC-TOTAL-RAMIFICATION-CENSUS-1` bundle. The
-theorem status is earned by the complete independently accepted proof; the
-byte-identical x86_64 and aarch64 transcript and the independently frozen
-blind breaker audit its exact certificates. The fold adds only the complete
-`phi(n)=4` index and field quotient, discriminants, ramification profiles,
-total-prime locus, residue-unit groups, and inherited `J` compatibility. It
-adds no degree-four or broader CM selection, physical-field uniqueness,
-TWO-PLACE-PHYSICS promotion, decoder, measure, or L2-L6 lift, and no live H
-or O row moves.
-
-The v32 ledger change is signed term by term:
-
-```text
-claims:    217 + 1 theorem = 218,
-T:         115 + 1 central-lift phase theorem = 116,
-D:         40, C: 24, H: 4, O: 24, F: 10, all unchanged,
-live H/O:  28 unchanged.
-```
-
-Public Canon v32 registers CENTRAL-LIFT-PHASE [T] at L4 on the immutable
-`probes/P-CENTRAL-LIFT-PHASE-1` bundle. The theorem status is earned by the
-independently accepted proof in its preregistration; the byte-identical
-x86_64 and aarch64 transcript audits the exact E1-E3 certificates. The fold
-adds only the projective fifth, normalized Herm/Sym scalar separation,
-square-root-free J action, central `zeta_5^2` Sym factor, exact unit-phase
-image `mu_5`, and the `mu_10 \ mu_5` obstruction. It adds no Herm2 cone,
-rigidity, common carrier, decoder data, U(1), measure, or physical tick, and
-no live H or O row moves.
-
-The v31 ledger change is signed term by term:
-
-```text
-claims:    216 + 1 theorem = 217,
-T:         114 + 1 marked-CM semilinear-pair theorem = 115,
-D:         40, C: 24, H: 4, O: 24, F: 10, all unchanged,
-live H/O:  28 unchanged.
-```
-
-Public Canon v31 registers COLOR-CM-2I-SEMILINEAR-PAIR [T] at L4 on the
-immutable `probes/P-CM-2I-QCARRIER-1` bundle. The theorem status is earned by
-the independently accepted proof in its preregistration; the byte-identical
-x86_64 and aarch64 verifier transcript audits its exact certificates. The
-result is relative to the displayed marked representative and creates no
-marked-lift selector, decoder `QCarrier`, U(1) dictionary, or measure lift. No
-live H or O row moves, and both adjacent STOP obligations remain unchanged.
-
-The v30 ledger change is signed term by term:
-
-```text
-claims:    216 unchanged,
-statuses:  0 T-LOCK, 114 T, 40 D, 24 C, 4 H, 24 O, 10 F, all unchanged,
-live H/O:  28 unchanged,
-evidence:  216 unchanged.
-```
-
-Public Canon v30 registers no claim and retires none. It republishes the v29
-ledger unchanged so that a tagged tree passes its own activation readback and
-the release can carry assets. The v29 gap is recorded in
-`notes/canon/V29-RELEASE-ERRATUM.md` and is not repaired by this version.
-
-The v29 ledger change is signed term by term:
-
-```text
-claims:    215 + 1 computation = 216,
-C:         23 + 1 renormalization-return computation = 24,
-T:         114, D: 40, H: 4, O: 24, F: 10, all unchanged,
-live H/O:  28 unchanged.
-```
-
-Public Canon v29 registers ENTROPY-RG-RETURN [C] at L5 on the immutable
-`probes/P-ENTROPY-RG-RETURN-1` bundle, whose local aarch64 leg and required
-GitHub x86_64 leg produced the same 13-gate PASS transcript byte for byte. The
-row is closed at birth inside the declared range and no live H or O row moves.
-No continuum limit, scaling limit, critical exponent, monotone scale function,
-measure or all-scale law is registered with it.
-
-The v28 ledger change is signed term by term:
-
-```text
-claims:    214 + 1 theorem = 215,
-T:         113 + 1 read-redundancy theorem = 114,
-D:         40, C: 23, H: 4, O: 24, F: 10, all unchanged,
-live H/O:  28 unchanged.
-```
-
-Public Canon v28 registers READ-REDUNDANCY-PRIME-SUPPORT [T] at L5 on the
-immutable `probes/P-READ-REDUNDANCY-1` bundle, whose local aarch64 leg and
-required GitHub x86_64 leg produced the same 16-gate PASS transcript byte for
-byte. The universal classification rests on the short symbolic proof that the
-verifier audits; the three exhaustion legs corroborate it inside their frozen
-boxes and establish nothing beyond them.
-
-Public Canon v28 also amends the scope and falsifier of
-TM-SYM2-PHYSICAL-MEASURE, which was O at that release. The row previously required a future bridge to
-preserve mu_i = 1/6 and M_TM = (1/3)P1 + (2/15)P5 and to derive the typed
-factorization 1/6 = (1/2)(1/3); those are the values such a bridge would be
-trying to establish, so requiring them in advance stated the answer before the
-question. The amendment moves them to the result side and adds the explicit
-CIRCULAR rejection, following CANON13-SCOPE-DE-CONFORMAL-WEIGHT. The fired N2
-boundary, the complete 48-selector class in four free orbits of 12, the
-retained reading orientation, the prohibition on enlarging gauge, and the
-three exact classifications are all preserved without change, and the row
-stays O and STOP. No status or count moves except the history.
-
-The v27 ledger change is signed term by term:
-
-```text
-claims:    210 + 2 theorems + 1 hypothesis + 1 obligation = 214,
-T:         111 + 2 exact boost/coin theorems = 113,
-H:         3 + 1 adopted coin premise = 4,
-O:         23 + 1 derivation owner = 24,
-live H/O:  26 + 2 = 28.
-```
-
-Public Canon v27 registers DRIFT-IS-THE-READ [T] at L5 and
-COIN-SELECTION-CONDITIONAL [T] at the exact L1/L5 comparison boundary. The
-first row packages the fixed `beta_1` reflection, division-free spectral
-skeleton, nonclosing gap, exact drift and range, and all-`N` uniform bound.
-Its read interpretation is conditional on P1 and P2; neither premise is
-derived or physically anchored. The second row proves the complete pair
-`{beta_1,beta_3}`, endpoint-qualified cover and multiplicity statements,
-exact uniform constants and squared gaps, and the S1/S2/S3 rankings.
-
-The same immutable `probes/P-BOOST-COHERENCE-1` bundle is the sole evidence
-for both theorem rows and for the current D/O split. Its one formal
-aarch64 execution and required GitHub x86_64 reproduction produced the same
-8-group, 477-check PASS transcript byte for byte. No probe file is amended
-and no `P-BOOST-COHERENCE-1` probe verifier or formal execution is rerun by
-this fold.
-
-COIN-MINIMAL-READ [D] adopts `beta_1` by MINIMAL-READ and records
-MAXIMAL-REACH as the unadopted selector of `beta_3`.
-MINIMAL-READ-DERIVATION [O] separately owns the OPEN_SELECTION gate and
-remains STOP on incomplete decoder, class, map, accumulator, redundancy,
-graph, and layer data. No premise-to-theorem promotion, P1/P2 anchoring,
-decoherence, Born, L6, SI, measurement, collapse, environment, or unique
-physics is added. The absent incubation identifiers
-`O-COIN-CANONICAL` and `O-DECOHERENCE-CLAUSE` receive no public retirement
-or history event. TM-SYM2-PHYSICAL-MEASURE and every other v26 row remain
-unchanged.
-
-The v26 ledger change is signed term by term:
-
-```text
-claims:    208 + 1 L1 theorem + 1 L5 computation = 210,
-T:         110 + 1 C8 bilinear-shadow theorem = 111,
-C:         22 + 1 reduction-arrow computation = 23,
-O:         23 unchanged,
-live H/O:  26 unchanged.
-```
-
-Public Canon v26 registers C8-BILINEAR-SHADOW [T] at its exact L1 boundary.
-The proof identifies the two nonzero axes of `<tau>`, the exact order-eight
-elements and Frobenius conjugation, proves the all-`n` branch swap and the
-branch-invariant record, and shows its strict mod-8 refinement of the norm
-channel. The existing public probe supplies byte-identical aarch64 and
-GitHub x86_64 audit output. No probe file is amended, and no branch selector,
-physical gauge equivalence, checkpoint, clock, gravity, SI, force,
-uniqueness, or L2-L6 statement is introduced.
-
-Public Canon v26 also registers METRO-REDUCTION-ARROWS [C] at its exact L5
-boundary. The computation freezes the preconditions and transports of the
-four admitted arrows and their pointwise `tau_R = identity` L5-stream
-invariance, closing obligations A and C only. Its public prospective-pinned
-bundle passed all 17 gates and the exact two-state and three-state exhaustion.
-The local and GitHub records are both x86_64 and byte-identical, so this earns
-reproduction but not a two-architecture theorem gate and remains C.
-METRO-REDUCTION-CALCULUS remains O and STOP on obligation B, common `q^k`
-blocking with decision and terminal-value transport in obligation D, and
-`approx_red` completeness in obligation E. No L6, cross-layer, physical,
-or SI claim is added.
-
-The v25 ledger change is signed term by term:
-
-```text
-claims:    208 unchanged,
-T:         109 + 1 KERNEL-Z6 theorem = 110,
-O:         24 - 1 closed owner = 23,
-live H/O:  27 - 1 = 26.
-```
-
-Public Canon v25 promotes KERNEL-Z6-SYNCHRONIZATION from O to T at its
-unchanged L1 boundary. The self-contained proof establishes the fixed-time
-5-to-1 and 2-to-1 sheet laws, non-eventual-periodicity of every checkpoint
-trace and trajectory, and the impossibility of any finite autonomous
-realization. The existing public probe audits the exact finite premises,
-complete induction cases, and two implementations; its aarch64 and x86_64
-outputs are byte-identical. No new run, physical interpretation, decoder
-completion, or L2-L6 lift is introduced.
-
-The v24 ledger change is signed term by term:
-
-```text
-claims:    206 + 2 L1 theorems = 208,
-T:         107 + 2 = 109,
-live H/O:  27 unchanged,
-decoder factor-canonicity definition: +0 claims, +0 dependencies, +0 gates.
-```
-
-The Gyron-owned transaction registers GYRON-DISCREPANCY-LOG [T] and
-TM-PAIR-SUBSTITUTION-FIXED-POINT [T], and corrects GYRON-DENSITY [T] without
-changing its status or the separate dictionary consumers of its value. The
-public proof bundle passed its sole native aarch64 execution and the first
-GitHub x86_64 replay byte identically. The corrected density row is re-pinned
-to that public probe.
-
-The decoder-owned transaction extends only
-`DEF-DECODER-COMPLETION-CONTRACT` with the optional factor-canonicity audit
-overlay. It creates no decoder-universality row, scientific claim, evidence,
-dependency, gate, probe, result, or status change. No Gyron-to-decoder
-dependency is added.
-
-Both transactions retain their firewalls. The forward pair-substitution
-operator is not coarse-graining or a decoder factor, and the decoder schema
-does not inherit existence, canonicity, maximality, nontriviality, physical
-meaning, or cross-layer closure from a commuting square.
-
-The v23 ledger change is signed term by term:
-
-```text
-live H/O: 26 + 1 KERNEL-Z6 owner = 27,
-claims:    205 + 1 = 206,
-O:         23 + 1 = 24.
-```
-
-Public Canon v23 registered KERNEL-Z6-SYNCHRONIZATION as one L1
-owner-definition row at status O. It froze the four candidate synchronization
-clauses and their exclusions but supplies no proof, computation, probe,
-gate, run, physical reading, or L2-L6 lift. No existing claim changes
-status; no candidate clause is promoted.
-
-The v22 ledger change is signed term by term:
-
-```text
-live H/O: 25 - 1 retired KC3 - 1 consumed METRO row
-              + 3 typed METRO rows = 26,
-claims:    203 - 1 KC3 - 1 old METRO + 3 split rows
-              + 1 entropy cursor theorem = 205,
-T:        106 + 1 = 107,      H: 4 - 1 = 3,
-O:        21 - 1 + 3 = 23.
-```
-
-The metrology and STOP-surface subfold changes no scientific status. The
-only new scientific status in v22 is ENTROPY-CYLINDER-NOGO-CURSOR [T],
-earned by its pinned two-architecture public probe.
-
-```
-MEASUREMENT AND METROLOGY
-  METRO-REDUCTION-CALCULUS   typed protocol objects, reduction preconditions,
-                             w transport, and generated equivalence; STOP
-  METRO-ADMISSIBILITY-DIM    commuting digit-word N^a child with exact raw
-                             L5 stream, tagged L6 normalization, direct
-                             translated-box decision, and joint certificate;
-                             owns the L5-to-L6 gate and remains STOP
-  METRO-ADMISSIBILITY        exhaustive R1 through R8 residual: U_RF minus
-                             C_dim, including rank-one, noncommuting, and
-                             other out-of-child finite rational protocols;
-                             non-finite-state, unbounded adaptive,
-                             non-reducible stochastic, irrational,
-                             out-of-child cross-layer, physical-unit, and
-                             mixed-class protocols; STOP
-  METRO-EDGE-SCALE           the canonical selector on the commutator
-                             phi ladder; the SI clause (the second and
-                             the meter over the single m_e bridge)
-  DRESS-CROSSCOUNT           the integer crossing count per observable;
-                             witness 72 alpha^4, labeled
-  QDD-INSTRUMENT-NONSELECTION
-                             the L4 rational fibre, diagonal-orbit and
-                             dilation classification; fixed effects, weights
-                             and C = 0 leave infinitely many physical
-                             post-state classes, and dilation existence does
-                             not select an instrument
-  QDD-J-AFFINE-APPARATUS-NONSELECTION
-                             four target-independent affine members, four
-                             sign classes; self-adjoint involutivity leaves two
-  QDD-J-CENTRALIZER-NONSELECTION
-                             complete C_4 centralizer, rational circle and
-                             infinite sign-class nonselection boundary
-  QDD-J-TERMINALITY-SELECTION
-                             conditional ray terminality gives +/-Q and strict
-                             representative idempotence gives +Q
-  QDD-FRESH-RECORD-EXTENSION
-                             reversible append-only three-symbol record
-                             extension for the full two-sided-support class
-  QDD-PROJECTIVE-IDEMPOTENCE-NONIMPLICATION
-                             fresh no-feedback records and repeatability do
-                             not imply projective idempotence; witness R-C
-  QDD-RECORD-SUFFICIENCY-TERMINALITY
-                             four-way equivalence only under the full frozen
-                             two-sided support equations
-  QDD-RECORD-COMPLETE-LUEDER-SELECTION
-                             strict microscopic S_4 law naturality
-                             conditionally leaves one Lueder sign class
-  QDD-LAW-NATURALITY-VS-GAUGE-BOUNDARY
-                             weak S_4 quotient covariance leaves 24 sign
-                             classes; collapse to one requires a new gauge
-                             equality
-  QDD-INSTRUMENT-APPARATUS   sole owner of the transferred physical debt;
-                             algebraic projector targets are not physical
-                             effect identifiers; ETH-QDD-1/2 now select
-                             a complete effective event and record model,
-                             while target-independent physical realization,
-                             terminal justification and complete apparatus
-                             classification remain with this owner and its
-                             two children below
-  QDD-TERMINAL-EVENT-SEMANTICS
-                             the independently justified physical meaning of
-                             a completed terminal event; no saturation law is
-                             adopted from the conditional COMM-SAT theorem
-  QDD-INSTRUMENT-CLASS-COMPLETENESS
-                             the complete physical preselection class and
-                             equality, including memory, ready phase,
-                             transitions and phase-indexed branch families
-THE WALL
-  QUANT-SUBSTRATE            the Larmor gate and the Schwinger physical-realization
-                             gate; the target scalar is exact arithmetic and its
-                             production as the first-order coefficient remains open
-  COLOR-MEASURE-SELECTION    the typed canonical normalized L4-to-L6
-                             lift; target carrier, equivalence, observables,
-                             action, normalization, and constraints are STOP
-GRAVITATIONAL WAVE
-  QNM-LEAVER-MU              the quasinormal mu decision
-COSMOLOGY
-  NS-TILT                    n_s - 1 = -5 alpha; falsifier live, CMB-S4
-  DE-CONFORMAL-WEIGHT        the typed homogeneous dictionary, if any,
-                             selecting the dark-energy density character;
-                             FRW continuity alone is nonunique and no
-                             trace-Gram dictionary is authorized
-COLOR
-  ALPHA-S-RUNNING            the running above the 3/4 seed
-  SCHEME-DICTIONARY          exact seeds to measured couplings; source-seed
-                             domain, named scheme, scale and threshold,
-                             total map, source manifests, and dependency
-                             graph are STOP
-  GENERATIONS-L3             the generation structure at the L3 frontier
-PLENUM AND KERNEL
-
-  SQRT-PHI-TIME-GRAVITY      the typed clock and gravity bridge remains
-                             after the exact L1 digit lift
-RAPIDITY EVALUATION
-  TRIVIAL-RAPIDITY-EVALUATION-BRIDGE
-                             derive controlled summatory cancellation at
-                             augmentation from the full integral rapidity
-                             shell by a non-circular uniform diagonal or
-                             non-diagonal transfer; STOP
-ENTROPY BOUNDARY
-  ENTROPY-LAYER-BRIDGE       F: the complete registered Route A is empty
-  ENTROPY-MEASURABLE-OBSTRUCTION
-                             T: no measurable equivariant reader from
-                             the frozen independent product source
-  ENTROPY-CYLINDER-NOGO-CURSOR
-                             exact finite-cylinder no-go at every cursor
-                             for L = 4..32, with structural zero-residue
-                             transport to every lambda-depth; T boundary
-
-MATTER
-  NEUTRON-DELTA-EM           the interior compression channel
-  PROTON-RESIDUAL-IS-QCD     typed exact QCD residual only; carrier,
-                             normalization, equality, and inference are STOP
-OBSERVER
-  MINIMAL-READ-DERIVATION    decide whether a complete typed decoder forces
-                             the beta_1 minimum read; L5-to-L1 gate is STOP
-EMPIRICAL HORIZON
-  MOLLER (sin^2 theta_W); future shadow measurements after a public
-  inference rule; CMB-S4 (the tilt)
-```
 
 ## 19. Verification and the registry
 

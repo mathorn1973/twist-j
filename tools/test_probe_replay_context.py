@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 from contextlib import redirect_stdout
+import csv
 import hashlib
 from io import StringIO
 import json
 from pathlib import Path
+import re
 import subprocess
 import tempfile
 import unittest
@@ -38,6 +40,11 @@ def blob_spec(data: bytes) -> dict:
 
 class ReplayContextTests(unittest.TestCase):
     def setUp(self) -> None:
+        for allowance, paths in ((context.ADMITTED_CONTEXT_PATHS, frozenset(INPUTS)),
+                                 (context.ADMITTED_BUNDLE_PATHS, frozenset())):
+            patcher = patch.dict(allowance, {NAME: paths})
+            patcher.start()
+            self.addCleanup(patcher.stop)
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
@@ -47,6 +54,7 @@ class ReplayContextTests(unittest.TestCase):
         self.probe = self.root / "probes" / NAME
         self.probe.mkdir(parents=True)
         self.write(f"probes/{NAME}/verify.py", SCRIPT)
+        self.script = SCRIPT
         self.write(f"probes/{NAME}/PREREG.md", b"frozen fixture context\n")
         for path, data in INPUTS.items():
             self.write(path, data)
@@ -97,8 +105,131 @@ class ReplayContextTests(unittest.TestCase):
 
     def context_failure(self, contains: str) -> None:
         with self.assertRaisesRegex(context.ReplayContextError, contains):
-            with context.execution_root(self.root, NAME, self.pin, SCRIPT):
+            with context.execution_root(self.root, NAME, self.pin, self.script):
                 self.fail("invalid context reached execution")
+
+    def make_bundle_fixture(self) -> dict[str, bytes]:
+        """A tiny nested wrapper with source hashes, not a scientific program."""
+        prefix = f"probes/{NAME}/"
+        self.script = (
+            "from pathlib import Path\nimport hashlib,json,subprocess,sys\n"
+            "here=Path(__file__).resolve().parent\n"
+            "for name,digest in json.loads((here/'INPUTS.json').read_bytes()).items():\n"
+            " assert hashlib.sha256((here/name).read_bytes()).hexdigest()==digest\n"
+            "assert (here/'PREREG.md').is_file()\n"
+            "result=subprocess.run([sys.executable,str(here/'companion.py')],capture_output=True)\n"
+            "assert result.returncode==0 and not result.stderr\n"
+            "sys.stdout.buffer.write(result.stdout)\n"
+        ).encode()
+        companion = (
+            "from pathlib import Path\nimport hashlib,json,sys\n"
+            "from fixture_helper import payload\n"
+            "here=Path(__file__).resolve().parent\nroot=here.parents[1]\n"
+            "for path,digest in json.loads((here/'SOURCE.json').read_bytes()).items():\n"
+            " assert hashlib.sha256((root/path).read_bytes()).hexdigest()==digest\n"
+            f"paths={list(INPUTS)!r}\n"
+            "sys.stdout.buffer.write(payload(root,paths))\n"
+        ).encode()
+        helper = b"def payload(root,paths):\n return b'|'.join((root/p).read_bytes() for p in paths)+b'\\n'\n"
+        source = json.dumps({p: hashlib.sha256(b).hexdigest() for p, b in INPUTS.items()}).encode()
+        local = {"verify.py": self.script, "PREREG.md": b"frozen fixture context\n",
+                 "companion.py": companion, "fixture_helper.py": helper, "SOURCE.json": source}
+        local["INPUTS.json"] = json.dumps(
+            {p: hashlib.sha256(b).hexdigest() for p, b in local.items()}
+        ).encode()
+        for name, data in local.items():
+            self.write(prefix + name, data)
+        self.write(prefix + "ambient.py", b"raise RuntimeError('not admitted')\n")
+        old_pin = self.pin
+        self.pin = self.entry["pin_commit"] = self.commit("nested wrapper pin")
+        self.entry["verifier"] = blob_spec(self.script)
+        self.entry["bundle_files"] = {
+            prefix + name: blob_spec(local[name])
+            for name in ("companion.py", "fixture_helper.py", "SOURCE.json", "INPUTS.json")
+        }
+        context.ADMITTED_BUNDLE_PATHS[NAME] = frozenset(self.entry["bundle_files"])
+        self.save_manifest()
+        run_path = self.probe / "RUN.md"
+        run = run_path.read_bytes().replace(old_pin.encode(), self.pin.encode())
+        run = run.replace(blob_spec(SCRIPT)["sha256"].encode(),
+                          blob_spec(self.script)["sha256"].encode())
+        run_path.write_bytes(run)
+        return {prefix + name: data for name, data in local.items()}
+
+    def test_nested_wrapper_replays_exact_sources_and_unchanged_bundle(self) -> None:
+        local = self.make_bundle_fixture()
+        for path in INPUTS:
+            self.write(path, b"later current authority")
+        self.commit("later authority")
+        output = self.replay()
+        self.assertIn(f"VERIFY PASS {NAME}", output)
+        with redirect_stdout(StringIO()):
+            with context.execution_root(self.root, NAME, self.pin, self.script) as isolated:
+                files = {p.relative_to(isolated).as_posix(): p.read_bytes()
+                         for p in isolated.rglob("*") if p.is_file()}
+                self.assertEqual(files, {**INPUTS, **local})
+        self.assertFalse(isolated.exists())
+        for path in INPUTS:
+            self.assertEqual((self.root / path).read_bytes(), b"later current authority")
+
+    def test_every_current_bundle_file_must_equal_its_pin(self) -> None:
+        local = self.make_bundle_fixture()
+        for path in self.entry["bundle_files"]:
+            with self.subTest(path=path):
+                self.write(path, local[path] + b"changed")
+                self.context_failure("current bundle differs")
+                self.write(path, local[path])
+
+    def test_missing_current_bundle_file_is_rejected(self) -> None:
+        self.make_bundle_fixture()
+        (self.probe / "companion.py").unlink()
+        self.context_failure("regular current file")
+
+    def test_missing_registered_bundle_file_is_rejected(self) -> None:
+        self.make_bundle_fixture()
+        del self.entry["bundle_files"][f"probes/{NAME}/companion.py"]
+        self.save_manifest()
+        self.context_failure("exactly the permitted bundle paths")
+
+    def test_missing_registered_context_file_is_rejected(self) -> None:
+        del self.entry["context_files"]["STATUS.md"]
+        self.save_manifest()
+        self.context_failure("exactly the permitted context paths")
+
+    def test_unlisted_bundle_path_is_rejected(self) -> None:
+        self.make_bundle_fixture()
+        for path in ("../companion.py", "tools/injected.py", "canon/CANON.md",
+                     f"probes/{NAME}/../companion.py", f"probes/{NAME}/RUN.md"):
+            with self.subTest(path=path):
+                self.entry["bundle_files"][path] = blob_spec(b"payload")
+                self.save_manifest()
+                self.context_failure("exactly the permitted bundle paths")
+                del self.entry["bundle_files"][path]
+
+    def test_bundle_blob_hash_and_size_are_binding(self) -> None:
+        self.make_bundle_fixture()
+        spec = self.entry["bundle_files"][f"probes/{NAME}/companion.py"]
+        original = dict(spec)
+        for field, value, error in (("sha256", "0" * 64, "SHA-256 differs"),
+                                    ("bytes", spec["bytes"] + 1, "Git byte count differs"),
+                                    ("git_blob", "0" * 40, "registered regular Git blob")):
+            with self.subTest(field=field):
+                spec.update(original)
+                spec[field] = value
+                self.save_manifest()
+                self.context_failure(error)
+
+    def test_duplicate_bundle_key_is_rejected(self) -> None:
+        self.make_bundle_fixture()
+        data = json.dumps(self.manifest).replace('"bundle_files": {',
+                                               '"bundle_files": {"x": {}, "x": {}, ')
+        self.write(context.MANIFEST, data.encode())
+        self.context_failure("repeats x")
+
+    def test_unknown_probe_cannot_reuse_another_path_allowance(self) -> None:
+        self.manifest["probes"] = {"P-UNREVIEWED": self.entry}
+        self.save_manifest()
+        self.context_failure("no reviewed replay path allowance")
 
     def test_current_canon_changes_replay_frozen_bytes_without_modifying_checkout(self) -> None:
         for path in INPUTS:
@@ -195,7 +326,8 @@ class ReplayContextTests(unittest.TestCase):
         self.context_failure("registered regular Git blob")
 
     def test_unlisted_paths_commands_and_traversal_are_rejected(self) -> None:
-        for bad_path in ("../STATUS.md", "/STATUS.md", "C:/STATUS.md", "tools/injected.py",
+        drive_path = "C:" + "/STATUS.md"
+        for bad_path in ("../STATUS.md", "/STATUS.md", drive_path, "tools/injected.py",
                          "canon/../STATUS.md", "canon\\CANON.md"):
             with self.subTest(path=bad_path):
                 self.entry["context_files"][bad_path] = blob_spec(b"payload")
@@ -238,6 +370,176 @@ class ReplayContextTests(unittest.TestCase):
              patch.object(check_verifier, "PROBES", self.root / "probes"), \
              redirect_stdout(StringIO()):
             self.assertEqual(set(check_verifier.changed_probes(base)), {self.probe, other})
+
+
+class ReviewedRegistrationTests(unittest.TestCase):
+    """Read only custody metadata; never import or execute a scientific file."""
+
+    def test_early_source_registration_covers_both_complete_manifests(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        name = "P-U-EARLY-SOURCE-FIBRE-CONTACT-1"
+        prefix = f"probes/{name}/"
+        entry = context.registrations(root)[name]
+        source = json.loads((root / prefix / "SOURCE.json").read_bytes())
+        self.assertEqual(set(entry["context_files"]), set(source["files"]))
+        for path, spec in entry["context_files"].items():
+            self.assertEqual({key: spec[key] for key in ("sha256", "bytes")},
+                             source["files"][path])
+        listed = dict(line.split("  ", 1)[::-1] for line in
+                      (root / prefix / "INPUTS.sha256").read_text().splitlines())
+        local = {**entry["bundle_files"], prefix + "verify.py": entry["verifier"],
+                 prefix + "PREREG.md": entry["prereg"]}
+        self.assertEqual(set(local), {prefix + p for p in listed} | {prefix + "INPUTS.sha256"})
+        for path, spec in local.items():
+            context.verify_bytes((root / path).read_bytes(), spec, path)
+            if path != prefix + "INPUTS.sha256":
+                self.assertEqual(spec["sha256"], listed[path.removeprefix(prefix)])
+
+    def test_readout_regression_registration_covers_exact_frozen_inputs(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        name = "P-TWO-USE-READOUT-FAILURE-REGRESSION-2"
+        prefix = f"probes/{name}/"
+        entry = context.registrations(root)[name]
+        with (root / prefix / "SOURCES.tsv").open(encoding="utf-8", newline="") as handle:
+            sources = list(csv.DictReader(handle, delimiter="\t"))
+        self.assertEqual(len(sources), 19)
+        self.assertEqual(set(entry["context_files"]), {row["path"] for row in sources})
+        self.assertEqual({row["commit"] for row in sources},
+                         {"b79143fb00839b870686f6cea34e174959060df1"})
+        for row in sources:
+            spec = entry["context_files"][row["path"]]
+            self.assertEqual((spec["sha256"], spec["bytes"]),
+                             (row["sha256"], int(row["bytes"])))
+            context.pinned_blob(root, entry["pin_commit"], row["path"], spec)
+        listed = dict(line.split("  ", 1)[::-1] for line in
+                      (root / prefix / "CODE_SHA256SUMS").read_text().splitlines())
+        local = {**entry["bundle_files"], prefix + "verify.py": entry["verifier"],
+                 prefix + "PREREG.md": entry["prereg"]}
+        self.assertEqual(len(local), 5)
+        self.assertEqual(set(local), {prefix + path for path in listed}
+                         | {prefix + "CODE_SHA256SUMS"})
+        for path, spec in local.items():
+            context.verify_bytes((root / path).read_bytes(), spec, path)
+            context.pinned_blob(root, entry["pin_commit"], path, spec)
+            if path != prefix + "CODE_SHA256SUMS":
+                self.assertEqual(spec["sha256"], listed[path.removeprefix(prefix)])
+
+    def test_v103_registrations_match_frozen_source_and_bundle_custody(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        names = {
+            "P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1",
+            "P-INTEGER-MAURER-CARTAN-LAPSE-CLOSURE-3",
+            "P-INTEGER-PRIMITIVE-SOURCE-METRIC-1",
+            "P-INTEGER-AUTONOMOUS-JOINT-ENERGY-1",
+            "P-INTEGER-LOCAL-NOETHER-OBSTRUCTION-1",
+            "P-INTEGER-LOCAL-AUXILIARY-NOETHER-1",
+            "P-INTEGER-SCALAR-LAPSE-RIGIDITY-1",
+            "P-INTEGER-FIXED-DURATION-BOUNDARY-1",
+            "P-RELATIONAL-MASS-METRIC-RESPONSE-1",
+            "P-RELATIONAL-MASS-JOINT-ACTION-1",
+            "P-RELATIONAL-MASS-STABLE-BINDING-1",
+        }
+        registrations = context.registrations(root)
+        source_row = re.compile(
+            r"^\|\s*`?(canon/[^`| ]+)`?\s*\|\s*`?(\d+)`?\s*\|"
+            r"\s*`?([0-9a-f]{64})`?\s*\|\s*$", re.MULTILINE
+        )
+        for name in sorted(names):
+            with self.subTest(probe=name):
+                prefix = f"probes/{name}/"
+                entry = registrations[name]
+                pin = check_verifier.read_run(root / prefix / "RUN.md").fields["pin_commit"]
+                self.assertEqual(entry["pin_commit"], pin)
+                context.git_bytes(root, "merge-base", "--is-ancestor", pin, "HEAD")
+                frozen = (root / prefix / "FROZEN.sha256").read_bytes()
+                self.assertEqual(frozen, context.git_bytes(
+                    root, "show", f"{pin}:{prefix}FROZEN.sha256"))
+                self.assertEqual(len(frozen.decode().splitlines()), 5)
+                listed = dict(line.split("  ", 1)[::-1] for line in
+                              frozen.decode().splitlines())
+                self.assertEqual(set(listed), {
+                    "PREREG.md", "PROOF.md", "SOURCE.md", "verify.py", "breaker.py",
+                })
+                # Bind the source table itself to the independent frozen bundle,
+                # rather than deriving both sides from the new replay registry.
+                for filename, digest in listed.items():
+                    relative = prefix + filename
+                    current = (root / relative).read_bytes()
+                    self.assertEqual(hashlib.sha256(current).hexdigest(), digest)
+                    self.assertEqual(current, context.git_bytes(root, "show", f"{pin}:{relative}"))
+                # This later probe declares the same authority table in its
+                # frozen preregistration, rather than in SOURCE.md.
+                source_filename = (
+                    "PREREG.md" if name == "P-INTEGER-MAURER-CARTAN-LAPSE-CLOSURE-3"
+                    else "SOURCE.md"
+                )
+                source = (root / prefix / source_filename).read_text()
+                source_rows = source_row.findall(source)
+                self.assertEqual(len(source_rows), 5)
+                declared = {path: (int(count), digest) for path, count, digest in source_rows}
+                self.assertEqual(set(declared), set(entry["context_files"]))
+                for path, spec in entry["context_files"].items():
+                    self.assertEqual((spec["bytes"], spec["sha256"]), declared[path])
+                    context.pinned_blob(root, pin, path, spec)
+                local = {prefix + "verify.py": entry["verifier"],
+                         prefix + "PREREG.md": entry["prereg"], **entry["bundle_files"]}
+                self.assertEqual(set(local), {prefix + p for p in
+                                             ("verify.py", "PREREG.md", "breaker.py")})
+                for path, spec in local.items():
+                    self.assertEqual(spec["sha256"], listed[path.removeprefix(prefix)])
+                    context.verify_bytes((root / path).read_bytes(), spec, path)
+                    context.pinned_blob(root, pin, path, spec)
+
+    def test_every_registration_materializes_only_its_pinned_custody_files(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        for name, entry in context.registrations(root).items():
+            with self.subTest(probe=name):
+                prefix = f"probes/{name}/"
+                pin = check_verifier.read_run(root / prefix / "RUN.md").fields["pin_commit"]
+                verifier = (root / prefix / "verify.py").read_bytes()
+                paths = {prefix + "verify.py", *entry["context_files"]}
+                if "bundle_files" in entry:
+                    paths.update(entry["bundle_files"])
+                    paths.add(prefix + "PREREG.md")
+                expected = {path: context.git_bytes(root, "show", f"{pin}:{path}")
+                            for path in paths}
+                with redirect_stdout(StringIO()):
+                    with context.execution_root(root, name, pin, verifier) as isolated:
+                        actual = {p.relative_to(isolated).as_posix(): p.read_bytes()
+                                  for p in isolated.rglob("*") if p.is_file()}
+                        self.assertEqual(actual, expected)
+                self.assertFalse(isolated.exists())
+
+    def test_control_changes_select_all_registered_probes(self) -> None:
+        root = Path(__file__).resolve().parents[1]
+        expected = [root / "probes" / name for name in sorted(context.registrations(root))]
+        self.assertEqual({path.name for path in expected}, {
+            "P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1",
+            "P-FRW-INHOM-K1-BACKREACTION-3",
+            "P-INTEGER-MAURER-CARTAN-LAPSE-CLOSURE-3",
+            "P-INTEGER-PRIMITIVE-SOURCE-METRIC-1",
+            "P-INTEGER-AUTONOMOUS-JOINT-ENERGY-1",
+            "P-U-EARLY-SOURCE-FIBRE-CONTACT-1",
+            "P-TWO-USE-READOUT-FAILURE-REGRESSION-2",
+            "P-INTEGER-LOCAL-NOETHER-OBSTRUCTION-1",
+            "P-INTEGER-LOCAL-AUXILIARY-NOETHER-1",
+            "P-INTEGER-SCALAR-LAPSE-RIGIDITY-1",
+            "P-INTEGER-FIXED-DURATION-BOUNDARY-1",
+            "P-RELATIONAL-MASS-METRIC-RESPONSE-1",
+            "P-RELATIONAL-MASS-JOINT-ACTION-1",
+            "P-RELATIONAL-MASS-STABLE-BINDING-1",
+        })
+        for path in context.REPLAY_CONTROL_PATHS:
+            with self.subTest(path=path):
+                result = subprocess.CompletedProcess([], 0, path + "\n", "")
+                with patch.object(check_verifier, "ROOT", root), \
+                     patch.object(check_verifier, "PROBES", root / "probes"), \
+                     patch.object(check_verifier.subprocess, "run", return_value=result):
+                    self.assertEqual(
+                        check_verifier.changed_probes("0" * 40),
+                        sorted(p for p in (root / "probes").iterdir() if p.is_dir())
+                        if path == "tools/check_verifier.py" else expected,
+                    )
 
 
 if __name__ == "__main__":
