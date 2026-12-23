@@ -4,7 +4,7 @@ NON-CANONICAL / L1 analytical candidate with a completed exact audit.
 Each known odd input in the declared six-slot preparation cannot reach
 the target. Therefore one common word loading all five inputs is also
 impossible in that contract. This is a new result; sealed PR #1896 remains
-its correctly scoped historical bounded non-finding.
+its correctly scoped historical bounded non-finding. Nothing here depends on that PR.
 
 ## Analytical mechanism
 
@@ -61,7 +61,7 @@ the exact elementary words, full distance histograms and sorted-state
 hashes. Each word was replayed in both representations and reversed with
 four forward contacts per inverse. Only k=0 restores the helpers exactly.
 
-All exposed review comparisons matched. Their numbers were never used as
+No falsifier frozen in PREREG.md fired. All exposed review comparisons matched. Their numbers were never used as
 stopping counts. No reviewer script was executed or imported. The supplied
 even-input million-state census, enlarged-helper counts, 17/20-contact
 paths and second-charge sufficiency/minimality were not verified by this
@@ -77,7 +77,11 @@ files are unchanged; only EXPECTED.txt, RUN.md and RESULT.md were appended.
 No prior probe, Canon file, policy, workflow, registry, tag or release changed.
 
 To escape this proven obstruction, a new construction must leave the
-one-R/all-other-N contract. A second charged cell is one proposed route,
-not the only resource change excluded from the theorem's premises. A
-common seven-slot loader remains open. Physical charge, calibrated action,
+one-R/all-other-N contract or use operations other than C and slot permutations. A second charged cell is one proposed route,
+not the only resource change excluded from the theorem's premises. This
+probe does not decide a common seven-slot loader whose added slot starts
+outside N. The later probe P-POLE-HEIGHT-FIVE-INPUT-REPLAY-1 gives a
+six-slot common loader in which the helper 1+j-2j^3 replaces the blank; it has
+Q=15, which is outside N. With the blank kept as an idle extra slot, the same
+word is such a seven-slot loader. Physical charge, calibrated action,
 electron identification and alpha are not consequences of this L1 result.
