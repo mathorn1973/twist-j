@@ -1,0 +1,14 @@
+G01 exact Z5 Fourier spectra, strict Jensen chord, signed square-root spectrum
+G02 exact square-root support, all 961 nonempty sumset pairs, uniform TV separation
+G03 path: rho=0 full=1 rank=1
+G03 square: rho=1 full=5 rank=3
+G03 theta: rho=2 full=25 rank=7
+G03 bowtie: rho=2 full=25 rank=9
+G03 tetrahedron: rho=3 full=125 rank=15
+G03 five-strands: rho=4 full=625 rank=53
+G05 L=3 isolated charge-five boxes=1
+G04 L=4 rho=129 independent cycles=48
+G05 L=4 isolated charge-five boxes=2
+G04 L=6 rho=433 independent cycles=144
+G05 L=6 isolated charge-five boxes=12
+G06 all one-site boundary fibers glued and seam subdivisions inverted; independent two-site block choices
