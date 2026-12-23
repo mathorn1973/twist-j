@@ -7,11 +7,13 @@ DECISION: RAMIFIED-TREE-TRANSPORT-BOUNDARY
 LOCAL AUDIT: PASS, exit 0, empty stderr
 PUBLIC PIN: 8666200ef2b8680885c113e40a19061681e04193
 OWNER: issue 1296
+STATUS: NON-CANONICAL; candidate-T for the five proved claims
 LAYER: L1 only
 AUTHORITY BASIS: Public Canon v94
 ```
 
-Five theorem-grade proofs passed the separate mathematical review. The
+Five theorem-grade proofs passed a separate same-session mathematical review,
+which is not external peer review (see REVIEW.md). The
 preregistered finite audit passed every check. No falsifier fired and no
 accepted byte or threshold changed after the pin. The result is a candidate
 for canonical adoption, not a change of current authority. Required public
@@ -52,7 +54,7 @@ demonstrate why restricted counter coverage cannot itself prove algebraic
 inaccessibility of the remaining addresses.
 
 The cut audit checks every first-level subtree for +1 and residue 1 for J,
-then the inside boundary bands for R=1,...,min(3,K). At K=6 and q=Q=5:
+then the inside boundary band of the residue-0 subtree for R=1,...,min(3,K). At K=6 and q=Q=5:
 
 | Radius R | Inside boundary capacity in cells | Capacity lower bound on steps |
 | --- | --- | --- |
@@ -69,8 +71,10 @@ provide a linear-time routing algorithm for all independent payloads.
 Within the stated ring, any failed ideal/tree/count/affine identity would
 falsify its corresponding claim. Within the literal-address transport class,
 an exact implementation beating the radius or cut-transcript bound would
-falsify that theorem. None occurred in the frozen audit; the universal
-arguments were separately reviewed before the public pin.
+falsify that theorem. No finite check failed in the frozen audit. The
+audit does not simulate or enumerate local transport rules, so both transport
+bounds rest on PROOF.md. The universal arguments were reviewed before the
+public pin.
 
 The following are outside those quantifiers:
 
