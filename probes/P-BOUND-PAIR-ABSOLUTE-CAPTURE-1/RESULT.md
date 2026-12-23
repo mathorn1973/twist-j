@@ -1,12 +1,14 @@
-# Absolute capture: first bounded certificate
+# Absolute capture: first bounded certificate (conditional on #1813)
 
-Status: CERTIFIED
+Status: CERTIFIED (the preregistered disposition, not a claim status)
 
 Author: A. M. Thorn <thorn@twistj.com>.
 SPDX-License-Identifier: Apache-2.0.
 
 **NON-CANONICAL / L1. Conditional on the fixed model and the analytical
-premises identified in SOURCES.md.**
+premises identified in [SOURCES.md](../../notes/C-BOUND-PAIR-ABSOLUTE-CAPTURE-N/SOURCES.md).** These premises include the
+NON-CANONICAL density and finite-width statements (CP-9, CP-24) of #1813,
+which was an unmerged pull request at the pin.
 
 Reservation: [#1814](https://github.com/mathorn1973/twist-j/issues/1814).
 Prospective pin: `173ca05aab8fac006a5e4d54d640f8a9eff35d18`.
@@ -66,6 +68,8 @@ outer subdivision or exceptional-set excision.
 
 ## Execution and evidence
 
+No frozen failure condition fired: the run did not end INCONCLUSIVE and
+no enclosure consistency check failed.
 The first process exited zero with empty stderr and no timeout. Exact
 stdout is in `EXPECTED.txt`; `RUN.md` preserves its 1387 bytes, 16 lines,
 SHA-256, environment, execution order and all six pinned input hashes.
@@ -99,5 +103,5 @@ The probability is for the specific normalized input and the complete
 asymptotic joint event frozen in PREREG.md. It is not a general collision
 rate, an arbitrary preparation, a finite-time detector efficiency or a
 particle assignment. It supplies no physical unit conversion or native
-port-preparation/reset mechanism. Canon v106, the registry, frontier,
-gates, workflow and predecessor probe remain unchanged.
+port-preparation/reset mechanism. The pin used Canon v106. This package
+changes no Canon, registry, frontier, gate, workflow or predecessor probe.
