@@ -23,31 +23,569 @@ class ArchitectureMapReportTests(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.report = architecture.audit(ROOT)
 
+    def test_v106_exact_declared_dependency_extension(self) -> None:
+        # These are declared mathematical premises. A path in this graph
+        # does not supply preparation, a physical reading or an apparatus.
+        normative = architecture.read_tsv(
+            ROOT / "canon/NORMATIVE.tsv", architecture.NORMATIVE_FIELDS
+        )
+        dependencies = architecture.read_tsv(
+            ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+        )
+        requires = architecture.dependency_graph(
+            (row["item_id"] for row in normative), dependencies, "REQUIRES"
+        )
+        expected = {
+            "ACTIVE-ISOSPECTRAL-RECORD": {
+                "HOMOGENEOUS-CAPTURE-CURRENT-RECORD",
+            },
+            "COHERENT-W-LOCAL-NATIVE-NETWORK": {
+                "DEF-COHERENT-INTEGER-W",
+                "U-NATIVE-CHART-AND-QDD-READBACK",
+            },
+            "COHERENT-W-LOCALIZED-RING-CLOSURE": {
+                "DEF-COHERENT-INTEGER-W",
+                "GOLDEN-CLIFFORD-COIN-IDENTITY",
+            },
+            "COHERENT-W-NATIVE-FROBENIUS-PROPAGATION": {
+                "COHERENT-W-LOCAL-NATIVE-NETWORK",
+                "DEF-COHERENT-INTEGER-W",
+            },
+            "COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR": {
+                "COHERENT-W-LOCAL-NATIVE-NETWORK",
+                "COHERENT-W-LOCALIZED-RING-CLOSURE",
+                "DEF-COHERENT-INTEGER-W",
+                "GOLDEN-CLIFFORD-COIN-IDENTITY",
+            },
+            "COHERENT-W-SPATIAL-CLIFFORD-PROPAGATION": {
+                "DEF-COHERENT-INTEGER-W",
+                "GOLDEN-CLIFFORD-COIN-IDENTITY",
+            },
+            "COMPACT-ACTIVE-RECORD-APPARATUS": {
+                "ACTIVE-ISOSPECTRAL-RECORD",
+            },
+            "DEF-COHERENT-INTEGER-W": set(),
+            "DIRAC-CONTACT-COMPLETE-ACCOUNT": set(),
+            "DIRAC-CONTACT-SOURCE-COHERENCE": {
+                "DIRAC-CONTACT-COMPLETE-ACCOUNT",
+            },
+            "FINITE-COHERENT-BATTERY-DRIFT": set(),
+            "GOLDEN-CLIFFORD-COIN-IDENTITY": {
+                "DEF-COHERENT-INTEGER-W",
+            },
+            "INTEGER-W-SPECTRAL-ENERGY-PULLBACK": {
+                "COHERENT-W-LOCALIZED-RING-CLOSURE",
+                "COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR",
+                "CONTACT-W-SPECTRAL-READING",
+                "DEF-COHERENT-INTEGER-W",
+            },
+            "LOCAL-THERMAL-TWO-ATTEMPT": {
+                "OCCUPIED-RECORD-EXPORT-REUSE",
+            },
+            "OCCUPIED-RECORD-EXPORT-REUSE": set(),
+            "THERMAL-ORIGINAL-PORT-APPARATUS": {
+                "ACTIVE-ISOSPECTRAL-RECORD",
+            },
+            "U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS": {
+                "DEF-ARCHITECTURE",
+                "DEF-KERNEL-GENERATORS",
+                "TT-NATIVE-FOUR-WORD-LAW",
+            },
+        }
+        for item, parents in expected.items():
+            self.assertEqual(requires[item], parents)
+        self.assertEqual(
+            set(expected) & set(self.report.direct_architecture_requires),
+            {
+                "U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS",
+            },
+        )
+        self.assertEqual(
+            set(expected) & set(self.report.transitive_architecture_dependents),
+            {
+                "COHERENT-W-LOCAL-NATIVE-NETWORK",
+                "COHERENT-W-NATIVE-FROBENIUS-PROPAGATION",
+                "COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR",
+                "INTEGER-W-SPECTRAL-ENERGY-PULLBACK",
+                "U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS",
+            },
+        )
+        self.assertEqual(
+            set(expected) & set(self.report.dependency_terminals),
+            {
+                "DEF-COHERENT-INTEGER-W",
+                "DIRAC-CONTACT-COMPLETE-ACCOUNT",
+                "FINITE-COHERENT-BATTERY-DRIFT",
+                "OCCUPIED-RECORD-EXPORT-REUSE",
+            },
+        )
+
+    def test_v110_contact_scope_and_finite_apparatus_closure(self) -> None:
+        normative_rows = architecture.read_tsv(
+            ROOT / "canon/NORMATIVE.tsv", architecture.NORMATIVE_FIELDS
+        )
+        dependency_rows = architecture.read_tsv(
+            ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+        )
+        registry = {
+            row["claim_id"]: row
+            for row in architecture.read_tsv(
+                ROOT / "canon/REGISTRY.tsv", architecture.REGISTRY_FIELDS
+            )
+        }
+        evidence = {
+            row["claim_id"]: row
+            for row in architecture.read_tsv(
+                ROOT / "canon/EVIDENCE.tsv", architecture.EVIDENCE_FIELDS
+            )
+        }
+        normative = {row["item_id"]: row for row in normative_rows}
+        requires = architecture.dependency_graph(
+            normative, dependency_rows, "REQUIRES"
+        )
+        bounded_by = architecture.dependency_graph(
+            normative, dependency_rows, "BOUNDED_BY"
+        )
+        contact = "RELATIVE-CONTACT-INTEGRAL-LAW"
+        minimum = "RELATIVE-CONTACT-FOUR-SLOT-MINIMUM"
+        renewal = "RELATIVE-CONTACT-RETAINED-BANK-CAPACITY"
+        fixed_word = "RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY"
+        owner = "RELATIVE-CONTACT-COMMON-APPARATUS-OPEN"
+        denominator = "RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION"
+        leading = "RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION"
+        optical = "RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX"
+        compiler = "RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER"
+        apparatus = "RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS"
+        obstruction = "RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION"
+        expected = {
+            contact: {"J-UNIT"},
+            minimum: {contact},
+            renewal: {contact, minimum},
+            fixed_word: {contact},
+            owner: {contact},
+            "RELATIVE-CONTACT-RHYTHM-CLASSIFICATION": {contact},
+            "RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS": {"RELATIVE-CONTACT-RHYTHM-CLASSIFICATION"},
+            "RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE": {"RELATIVE-CONTACT-RHYTHM-CLASSIFICATION"},
+            "RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY": {contact},
+            'RELATIVE-CONTACT-POSITIONAL-BANK-COPY': {'RELATIVE-CONTACT-INTEGRAL-LAW'},
+            'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION': {'RELATIVE-CONTACT-INTEGRAL-LAW'},
+            'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE': {'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY'},
+            compiler: {contact, "J-UNIT"},
+            apparatus: {contact, compiler, "RELATIVE-CONTACT-FINITE-WORKBANK-REUSE"},
+            obstruction: {contact},
+            "RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP": {contact},
+            "RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP": {contact},
+            denominator: set(),
+            leading: {contact},
+            optical: {contact},
+            "RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT": {leading},
+        }
+        # These supplied contact premises do not derive a native-U operation.
+        # The optional Gram/archive notes have no new public claim rows.
+        self.assertEqual(
+            {item for item in normative if item.startswith("RELATIVE-CONTACT-")},
+            set(expected),
+        )
+        for item, parents in expected.items():
+            self.assertEqual(requires[item], parents)
+            self.assertEqual(normative[item]["layer"], "L1")
+            self.assertNotIn(item, self.report.direct_architecture_requires)
+            self.assertNotIn(item, self.report.transitive_architecture_dependents)
+            self.assertEqual(item in self.report.dependency_terminals, item == denominator)
+            self.assertEqual(
+                registry[item]["status"], "T"
+            )
+            self.assertEqual(
+                normative[item]["status"], registry[item]["status"]
+            )
+        self.assertEqual(bounded_by[owner], {minimum, renewal, fixed_word})
+        self.assertEqual(bounded_by[compiler], {obstruction, fixed_word})
+        self.assertEqual(bounded_by[apparatus], {renewal, fixed_word})
+        self.assertEqual(bounded_by[obstruction], set())
+        for claim in (compiler, apparatus, obstruction):
+            self.assertEqual(normative[claim]["item_type"], "THEOREM")
+            self.assertEqual(normative[claim]["gate_ids"], "")
+            self.assertEqual(evidence[claim]["evidence_id"], "EV-" + claim)
+            self.assertEqual(evidence[claim]["location"], "inline")
+            self.assertEqual(
+                evidence[claim]["hash_mode"], "registry-scope-sha256-v1"
+            )
+        self.assertEqual(normative[owner]["item_type"], "THEOREM")
+        self.assertEqual(normative[owner]["gate_ids"], "")
+        # This finite same-carrier witness closes only its exact L1 owner.
+        # The physical apparatus and native memory-contact owners stay open.
+        for unchanged_owner in (
+            "QDD-INSTRUMENT-APPARATUS",
+            "QUADRATIC-MEMORY-NATIVE-CONTACT",
+        ):
+            self.assertEqual(registry[unchanged_owner]["status"], "O")
+        expected_evidence = {
+            contact: ("INLINE_CANON", "none"),
+            minimum: ("PUBLIC_PROBE", "two-architecture"),
+            renewal: ("INLINE_CANON", "none"),
+            fixed_word: ("INLINE_CANON", "none"),
+            owner: ("PUBLIC_PROBE", "two-architecture"),
+            "RELATIVE-CONTACT-RHYTHM-CLASSIFICATION": ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS": ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE": ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY": ("INLINE_CANON", "none"),
+            'RELATIVE-CONTACT-POSITIONAL-BANK-COPY': ("INLINE_CANON", "none"),
+            'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION': ("INLINE_CANON", "none"),
+            'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE': ("INLINE_CANON", "none"),
+            compiler: ("INLINE_CANON", "none"),
+            apparatus: ("INLINE_CANON", "none"),
+            obstruction: ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP": ("INLINE_CANON", "none"),
+            "RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP": ("INLINE_CANON", "none"),
+            denominator: ("INLINE_CANON", "none"),
+            leading: ("INLINE_CANON", "none"),
+            optical: ("PUBLIC_PROBE", "two-architecture"),
+            "RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT": ("INLINE_CANON", "none"),
+        }
+        for item, (kind, architecture_requirement) in expected_evidence.items():
+            self.assertEqual(evidence[item]["evidence_kind"], kind)
+            self.assertEqual(
+                evidence[item]["architecture_requirement"], architecture_requirement
+            )
+            # REGISTRY evidence is one path or exactly inline, never a
+            # semicolon-separated list of paths.
+            self.assertEqual(
+                registry[item]["evidence"],
+                "probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/RESULT.md"
+                if item == minimum else
+                "probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/RESULT.md"
+                if item == owner else
+                "probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md"
+                if item == optical else "inline",
+            )
+
+
+    def test_v109_exact_declared_claims_and_evidence(self) -> None:
+        # Exact ledger boundaries: the graph is not a physical implementation.
+        normative_rows = architecture.read_tsv(
+            ROOT / "canon/NORMATIVE.tsv", architecture.NORMATIVE_FIELDS
+        )
+        dependency_rows = architecture.read_tsv(
+            ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+        )
+        registry = {row["claim_id"]: row for row in architecture.read_tsv(
+            ROOT / "canon/REGISTRY.tsv", architecture.REGISTRY_FIELDS
+        )}
+        evidence = {row["claim_id"]: row for row in architecture.read_tsv(
+            ROOT / "canon/EVIDENCE.tsv", architecture.EVIDENCE_FIELDS
+        )}
+        normative = {row["item_id"]: row for row in normative_rows}
+        requires = architecture.dependency_graph(normative, dependency_rows, "REQUIRES")
+        bounded_by = architecture.dependency_graph(normative, dependency_rows, "BOUNDED_BY")
+        expected = (
+        {'RELATIVE-CONTACT-POSITIONAL-BANK-COPY': {'status': 'T',
+                                                   'item_type': 'THEOREM',
+                                                   'requires': ('RELATIVE-CONTACT-INTEGRAL-LAW',),
+                                                   'bounded_by': (),
+                                                   'evidence_kind': 'INLINE_CANON',
+                                                   'location': 'inline',
+                                                   'hash_mode': 'registry-scope-sha256-v1',
+                                                   'sha256': '1c4b6d0b712cdcac1876ab8d05b7508ffab73ff9738747be0f5348ada8f815fb',
+                                                   'architecture_requirement': 'none'},
+         'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION': {'status': 'T',
+                                                          'item_type': 'THEOREM',
+                                                          'requires': ('RELATIVE-CONTACT-INTEGRAL-LAW',),
+                                                          'bounded_by': (),
+                                                          'evidence_kind': 'INLINE_CANON',
+                                                          'location': 'inline',
+                                                          'hash_mode': 'registry-scope-sha256-v1',
+                                                          'sha256': '1b9ffabfa4f016bbbc820a421e0240593a6a1e8cdb0b8a16e68e965efe1faf4c',
+                                                          'architecture_requirement': 'none'},
+         'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE': {'status': 'T',
+                                                    'item_type': 'THEOREM',
+                                                    'requires': ('RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+                                                                 'RELATIVE-CONTACT-INTEGRAL-LAW',
+                                                                 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY'),
+                                                    'bounded_by': ('RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY',
+                                                                   'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY'),
+                                                    'evidence_kind': 'INLINE_CANON',
+                                                    'location': 'inline',
+                                                    'hash_mode': 'registry-scope-sha256-v1',
+                                                    'sha256': 'ef7f84cf9d59cbd9fccbf87de306b06be21194809c702a85e2e5d9c609c94d99',
+                                                    'architecture_requirement': 'none'},
+         'U-FIRST-TICK-AFFINE-TRACE-TRANSFER': {'status': 'T',
+                                                'item_type': 'THEOREM',
+                                                'requires': ('DEF-AUTONOMOUS-STATE',),
+                                                'bounded_by': (),
+                                                'evidence_kind': 'INLINE_CANON',
+                                                'location': 'inline',
+                                                'hash_mode': 'registry-scope-sha256-v1',
+                                                'sha256': 'bc1581785aba917af1ce3ca93aaec9960134f86663ce89cff08cdd2988a8892d',
+                                                'architecture_requirement': 'none'},
+         'J-MARKED-CARRY-MIRROR': {'status': 'T',
+                                   'item_type': 'THEOREM',
+                                   'requires': ('J-UNIT', 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER'),
+                                   'bounded_by': (),
+                                   'evidence_kind': 'INLINE_CANON',
+                                   'location': 'inline',
+                                   'hash_mode': 'registry-scope-sha256-v1',
+                                   'sha256': 'ea9d98706f941718a28af38c50060847d4d3694edee18f35f3ec1725e2312207',
+                                   'architecture_requirement': 'none'},
+         'J-FIXED-INPUT-CARRY-PRECISION': {'status': 'T',
+                                           'item_type': 'THEOREM',
+                                           'requires': ('J-UNIT',),
+                                           'bounded_by': (),
+                                           'evidence_kind': 'INLINE_CANON',
+                                           'location': 'inline',
+                                           'hash_mode': 'registry-scope-sha256-v1',
+                                           'sha256': '4fb162778ca28c8228c32bc7943c9babd06f209ad6a20c5767cc8ed72be16228',
+                                           'architecture_requirement': 'none'},
+         'U-CARRY-MIRROR-FINITE-CIRCUIT': {'status': 'C',
+                                           'item_type': 'COMPUTATION',
+                                           'requires': ('J-MARKED-CARRY-MIRROR',
+                                                        'U-FIRST-TICK-AFFINE-TRACE-TRANSFER'),
+                                           'bounded_by': (),
+                                           'evidence_kind': 'PUBLIC_PROBE',
+                                           'location': 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/RESULT.md',
+                                           'hash_mode': 'bundle-manifest-sha256-v1',
+                                           'sha256': '843e4a03c8765d732c09588f869bd70e6e2a9108c1576229055d7a4ddc326040',
+                                           'architecture_requirement': 'two-architecture'}}
+        )
+        expected_edges = (
+        [('J-FIXED-INPUT-CARRY-PRECISION', 'J-UNIT', 'REQUIRES'),
+         ('J-MARKED-CARRY-MIRROR', 'J-UNIT', 'REQUIRES'),
+         ('J-MARKED-CARRY-MIRROR', 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER', 'REQUIRES'),
+         ('RELATIVE-CONTACT-FINITE-WORKBANK-REUSE', 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN', 'REQUIRES'),
+         ('RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+          'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY',
+          'BOUNDED_BY'),
+         ('RELATIVE-CONTACT-FINITE-WORKBANK-REUSE', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'REQUIRES'),
+         ('RELATIVE-CONTACT-FINITE-WORKBANK-REUSE', 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY', 'REQUIRES'),
+         ('RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+          'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY',
+          'BOUNDED_BY'),
+         ('RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'REQUIRES'),
+         ('RELATIVE-CONTACT-POSITIONAL-BANK-COPY', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'REQUIRES'),
+         ('U-CARRY-MIRROR-FINITE-CIRCUIT', 'J-MARKED-CARRY-MIRROR', 'REQUIRES'),
+         ('U-CARRY-MIRROR-FINITE-CIRCUIT', 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER', 'REQUIRES'),
+         ('U-FIRST-TICK-AFFINE-TRACE-TRANSFER', 'DEF-AUTONOMOUS-STATE', 'REQUIRES')]
+        )
+        self.assertEqual(sorted((row["item_id"], row["depends_on"], row["relation"])
+                                for row in dependency_rows if row["item_id"] in expected),
+                         expected_edges)
+        for claim, contract in expected.items():
+            self.assertEqual(registry[claim]["status"], contract["status"])
+            self.assertEqual(normative[claim]["status"], contract["status"])
+            self.assertEqual(normative[claim]["item_type"], contract["item_type"])
+            self.assertEqual(normative[claim]["layer"], "L1")
+            self.assertEqual(normative[claim]["gate_ids"], "")
+            self.assertEqual(requires[claim], set(contract["requires"]))
+            self.assertEqual(bounded_by[claim], set(contract["bounded_by"]))
+            self.assertEqual(registry[claim]["evidence"], contract["location"])
+            self.assertEqual(evidence[claim]["evidence_id"], "EV-" + claim)
+            for field in ("evidence_kind", "location", "hash_mode", "sha256", "architecture_requirement"):
+                self.assertEqual(evidence[claim][field], contract[field])
+        memberships = (
+        {'dependency_terminals': (),
+         'direct_architecture_requires': (),
+         'transitive_architecture_dependents': ()}
+        )
+        for field, exact in memberships.items():
+            self.assertEqual(set(expected) & set(getattr(self.report, field)), set(exact))
+        for owner in ("QUADRATIC-MEMORY-NATIVE-CONTACT", "QDD-INSTRUMENT-APPARATUS"):
+            self.assertEqual(registry[owner]["status"], "O")
+
+    def test_v119_scopes_and_declared_dependencies(self) -> None:
+        normative = {
+            row["item_id"]: row
+            for row in architecture.read_tsv(
+                ROOT / "canon/NORMATIVE.tsv", architecture.NORMATIVE_FIELDS
+            )
+        }
+        registry = {
+            row["claim_id"]: row
+            for row in architecture.read_tsv(
+                ROOT / "canon/REGISTRY.tsv", architecture.REGISTRY_FIELDS
+            )
+        }
+        evidence = {
+            row["claim_id"]: row
+            for row in architecture.read_tsv(
+                ROOT / "canon/EVIDENCE.tsv", architecture.EVIDENCE_FIELDS
+            )
+        }
+        dependencies = architecture.read_tsv(
+            ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+        )
+        requires = architecture.dependency_graph(normative, dependencies, "REQUIRES")
+        horizon = "U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON"
+        phase_read = "H3-SIGNED-CURRENT-PHASE-READ"
+        controls = "H3-SIGNED-CURRENT-PHASE-CONTROLS"
+        expected = {
+            "RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX": (
+                {"RELATIVE-CONTACT-INTEGRAL-LAW"},
+                ("input-independent auxiliaries", "15/16", "prescribed matched Q=45 pair"),
+                "PUBLIC_PROBE",
+            ),
+            horizon: (
+                {
+                    "DEF-ARCHITECTURE",
+                    "DEF-KERNEL-GENERATORS",
+                    "U-NATIVE-CHART-AND-QDD-READBACK",
+                },
+                ("known common counter n>=3", "fixed passive linear reader", "42176"),
+                "PUBLIC_PROBE",
+            ),
+            "J-INERT-NORM-ORDER": (
+                {"J-UNIT", "J-RESIDUE-PERIOD", "J-BINARY-NORM-INDEX"},
+                ("prime p congruent to 2 or 3 modulo 5", "order 5*pi(p)", "exactly at p=2,3"),
+                "PUBLIC_PROBE",
+            ),
+            phase_read: (
+                {"H3-FUNDED-LONGWAVE-SECTOR"},
+                ("fifteen supplied preparations", "first post-B", "at most six distinct outputs"),
+                "INLINE_CANON",
+            ),
+            controls: (
+                {phase_read},
+                ("three controls per baseline through two ticks", "240 poststage cuts", "60 fields"),
+                "REPRODUCTION",
+            ),
+        }
+        for claim, (premises, scope_markers, evidence_kind) in expected.items():
+            with self.subTest(claim=claim):
+                status = "C" if claim == controls else "T"
+                self.assertEqual(normative[claim]["layer"], "L1")
+                self.assertEqual(normative[claim]["status"], status)
+                self.assertEqual(normative[claim]["gate_ids"], "")
+                self.assertEqual(registry[claim]["status"], status)
+                for marker in scope_markers:
+                    self.assertIn(marker, registry[claim]["scope"])
+                self.assertEqual(requires[claim], premises)
+                self.assertEqual(evidence[claim]["evidence_kind"], evidence_kind)
+                self.assertEqual(
+                    evidence[claim]["architecture_requirement"],
+                    "none" if evidence_kind == "INLINE_CANON" else "two-architecture",
+                )
+                self.assertNotIn(claim, self.report.dependency_terminals)
+        self.assertIn(horizon, self.report.direct_architecture_requires)
+        self.assertIn(horizon, self.report.transitive_architecture_dependents)
+        for owner in ("QDD-INSTRUMENT-APPARATUS", "QUADRATIC-MEMORY-NATIVE-CONTACT"):
+            self.assertEqual(registry[owner]["status"], "O")
+
+    def test_v120_current_and_vacuum_boundaries(self) -> None:
+        def keyed(name, fields, key="claim_id"):
+            return {
+                row[key]: row for row in architecture.read_tsv(ROOT / "canon" / name, fields)
+            }
+
+        normative = keyed("NORMATIVE.tsv", architecture.NORMATIVE_FIELDS, "item_id")
+        registry = keyed("REGISTRY.tsv", architecture.REGISTRY_FIELDS)
+        evidence = keyed("EVIDENCE.tsv", architecture.EVIDENCE_FIELDS)
+        requires = architecture.dependency_graph(
+            normative, architecture.read_tsv(
+                ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+            ), "REQUIRES",
+        )
+        law = "H3-FUNDED-LONGWAVE-SECTOR"
+        loop = "H3-REFERENCE-CIRCULATION"
+        spectra = "PHOTON-FOUR-SITE-VACUUM-SPECTRA"
+        expected = {
+            "H3-C-CONTACT-CURRENT-QUANTIZATION": (
+                {law}, "P-H3-NATIVE-CLOSED-FLOW-1", ("5Z", "Refused"),
+            ),
+            loop: ({law}, "P-H3-REFERENCE-CIRCULATION-2", ("14,12,12", "-5,+5")),
+            "H3-RECIPROCAL-AXIS-PHASE-CONTROL": (
+                {law, loop}, "P-H3-RELATIONAL-SUPPORT-1", ("4W", "three-tick", "No later"),
+            ),
+            spectra: (
+                {"PHOTON-WINDOW-COORDINATES", "DEF-ACTION-LAYERS"},
+                "P-PHOTON-FOUR-SITE-VACUUM-SPECTRA-1",
+                ("4 by 1 by 1", "contact at zero", "19 for pi/2", "23 for pi"),
+            ),
+        }
+        for claim, (premises, probe, markers) in expected.items():
+            with self.subTest(claim=claim):
+                layer, status = ("L4", "C") if claim == spectra else ("L1", "T")
+                self.assertEqual(normative[claim]["layer"], layer)
+                self.assertEqual(normative[claim]["status"], status)
+                self.assertEqual(normative[claim]["gate_ids"], "")
+                self.assertEqual(registry[claim]["status"], status)
+                self.assertEqual(requires[claim], premises)
+                for marker in markers:
+                    self.assertIn(marker, registry[claim]["scope"])
+                self.assertEqual(registry[claim]["evidence"], f"probes/{probe}/RESULT.md")
+                self.assertEqual(evidence[claim]["evidence_kind"], "PUBLIC_PROBE")
+                self.assertEqual(evidence[claim]["architecture_requirement"], "two-architecture")
+                self.assertNotIn(claim, self.report.dependency_terminals)
+        for owner in ("PHOTON-MASSLESS-PHASE", "QDD-INSTRUMENT-APPARATUS"):
+            self.assertEqual(registry[owner]["status"], "O")
+
+    def test_v121_one_seed_and_observation_boundaries(self) -> None:
+        def keyed(name, fields, key="claim_id"):
+            return {
+                row[key]: row for row in architecture.read_tsv(ROOT / "canon" / name, fields)
+            }
+
+        normative = keyed("NORMATIVE.tsv", architecture.NORMATIVE_FIELDS, "item_id")
+        registry = keyed("REGISTRY.tsv", architecture.REGISTRY_FIELDS)
+        evidence = keyed("EVIDENCE.tsv", architecture.EVIDENCE_FIELDS)
+        requires = architecture.dependency_graph(
+            normative, architecture.read_tsv(
+                ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+            ), "REQUIRES",
+        )
+        expected = {
+            "H3-ONE-SEED-MEETING": ("C", ("signed odd", "|u|=|v|", "tick 1 ", "tick 11")),
+            "H3-ONE-SEED-TRANSVERSE": (
+                "C", ("nonzero sum", "917 through 925", "3113", "Through tick 3131"),
+            ),
+            "H3-ONE-SEED-METRIC-AMBIGUITY": (
+                "T", ("after every C and B", "one fixed site bijection", "unused adjacencies"),
+            ),
+            "H3-BALANCED-PAIR-PROJECTION": (
+                "T", ("general H3 states", "fixed address", "Q=120", "Both sums remain zero"),
+            ),
+        }
+        source = "probes/P-H3-ONE-SEED-MEETING-1/RESULT.md"
+        self.assertEqual(
+            {claim for claim, row in registry.items() if row["evidence"] == source},
+            set(expected),
+        )
+        for claim, (status, markers) in expected.items():
+            with self.subTest(claim=claim):
+                self.assertEqual(normative[claim]["layer"], "L1")
+                self.assertEqual(normative[claim]["status"], status)
+                self.assertEqual(normative[claim]["gate_ids"], "")
+                self.assertEqual(registry[claim]["status"], status)
+                self.assertEqual(requires[claim], {"H3-FUNDED-LONGWAVE-SECTOR"})
+                self.assertEqual(evidence[claim]["evidence_kind"], "PUBLIC_PROBE")
+                self.assertEqual(evidence[claim]["architecture_requirement"], "two-architecture")
+                for marker in markers:
+                    self.assertIn(marker, registry[claim]["scope"])
+                self.assertNotIn(claim, self.report.dependency_terminals)
+                self.assertNotIn(claim, self.report.transitive_architecture_dependents)
+
     def test_current_counts_match_the_public_summary(self) -> None:
         # audit(ROOT) reads this checkout, not the historical v10 map note.
-        # v100 adds three conditional T claims on accepted public probes.
-        self.assertEqual(self.report.claims, 510)
+        # v121 adds two L1 computations and two L1 theorems.
+        self.assertEqual(self.report.claims, 658)
         self.assertEqual(
             self.report.status_counts,
-            {"C": 39, "D": 59, "F": 19, "H": 2, "O": 24, "T": 367},
+            {"C": 55, "D": 62, "F": 19, "H": 2, "O": 23, "T": 497},
         )
         self.assertEqual(
             self.report.evidence_counts,
             {
-                "none": 94,
+                "none": 209,
                 "one-architecture": 9,
                 "recorded-audit": 31,
-                "two-architecture": 376,
+                "two-architecture": 409,
             },
         )
         self.assertFalse(self.report.count_mismatches)
 
     def test_architecture_is_a_hub_not_the_only_non_algebraic_root(self) -> None:
-        self.assertEqual(len(self.report.direct_architecture_requires), 200)
+        self.assertEqual(len(self.report.direct_architecture_requires), 204)
         self.assertEqual(
-            len(self.report.transitive_architecture_dependents), 357
+            len(self.report.transitive_architecture_dependents), 394
         )
-        self.assertEqual(len(self.report.dependency_terminals), 70)
+        self.assertEqual(len(self.report.dependency_terminals), 95)
         # v95 adds ten inline theorems (architecture_requirement=none).
         # Their declared premise edges add four terminals and no path to
         # DEF-ARCHITECTURE; this is a graph fact, not physical independence.
@@ -81,6 +619,29 @@ class ArchitectureMapReportTests(unittest.TestCase):
         requires = architecture.dependency_graph(
             (row["item_id"] for row in normative), dependencies, "REQUIRES"
         )
+        # The v101 raw-input readers and checkpoint obstruction depend on
+        # the unchanged native architecture; none admits a physical reader.
+        v101_edges = {
+            "U-NATIVE-RAW-RESIDUE-READOUT": {
+                "DEF-AUTONOMOUS-STATE", "U-NATIVE-APPARATUS-HISTORY-FACTOR",
+            },
+            "U-NATIVE-RECEIVER-ONLY-RESIDUE-NOGO": {
+                "DEF-AUTONOMOUS-STATE", "U-NATIVE-APPARATUS-HISTORY-FACTOR",
+                "U-NATIVE-INVARIANT-AND-NOWRITE",
+            },
+            "U-NATIVE-RAW-RESIDUE-PRESENCE-BOUNDARY": {
+                "U-NATIVE-APPARATUS-HISTORY-FACTOR",
+                "U-NATIVE-RAW-RESIDUE-READOUT",
+            },
+            "U-J-POWER-CHECKPOINT-NOGO": {
+                "DEF-AUTONOMOUS-STATE", "CARRY-J-CHECKPOINT", "J-UNIT",
+            },
+        }
+        for item, expected in v101_edges.items():
+            self.assertEqual(requires[item], expected)
+            self.assertIn(item, self.report.transitive_architecture_dependents)
+            self.assertNotIn(item, self.report.direct_architecture_requires)
+            self.assertNotIn(item, self.report.dependency_terminals)
         # The v100 conditional architecture and its three theorems reach
         # existing native definitions. These exact graph edges do not
         # independently admit the added interfaces or close the open owner.
