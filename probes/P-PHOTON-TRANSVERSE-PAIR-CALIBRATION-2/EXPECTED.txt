@@ -1,0 +1,6 @@
+G1 full current and ternary capacities passed across signed affine frames: 228
+G2 exact dual values, exterior faces and complementary slackness passed
+G3 coincident equal obstruction and single-face damage controls passed
+G4 independent combined current and calibration checks passed: 3
+equal/opposite minima: adjacent 82/36; straight two 46/40; diagonal two 50/38; further 42/42
+finite capacitated-real l1 and ternary minima agree on every feasible prescribed pair
