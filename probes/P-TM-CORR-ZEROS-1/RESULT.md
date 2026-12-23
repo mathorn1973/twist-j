@@ -12,7 +12,7 @@ The self-contained proof in `PREREG.md` proves the four frozen theorem
 clauses and the universal parity lemma. After the immutable public pin and
 byte-for-byte readback, the accepted verifier returned exit code zero,
 empty stderr, `SCIENTIFIC DECISION PROOF-SURVIVES`, and `SUMMARY 7/7 PASS`.
-Its exact stdout is `EXPECTED.txt`.
+Its exact stdout is `EXPECTED.txt`. None of the frozen falsifiers F1--F5 fired.
 
 Pull request #696 policy workflow run `33316650855` replayed the pinned
 verifier on GitHub-hosted x86_64 and aarch64. Both jobs reproduced
