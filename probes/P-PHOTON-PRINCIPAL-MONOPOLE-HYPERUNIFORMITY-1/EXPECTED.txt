@@ -1,0 +1,4 @@
+Exact primary mixed momenta: 390625 and 78125 periodic clock fields, crossed lags and powers 213575 502713
+Primary integer vortices: 3125 clock orbits, five regions, exact squared boundary flux 622187
+Periodic alternating-line inequalities, including both spectral endpoints 4064
+Full 3x4x5x3 primary-link fixture: four integer-current orientations, exact closure 78 92 80 86
