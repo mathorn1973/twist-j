@@ -79,8 +79,10 @@ arbitrary old-memory/reference input. Its amplitude error ledger is
 \]
 
 The construction supplies finite degrees for epsilon_S and epsilon_D.
-The fixed-state quantitative scattering-time estimate is still open.
-In particular the note's example with each source/readout error at
+This probe does not supply the fixed-state quantitative scattering-time
+estimate. A later proposal in `notes/C-BOUND-PAIR-FINITE-TIME-N/` awaits
+mathematical acceptance.
+The example in `FINITE_PROTOCOL.md` with each source/readout error at
 most `10^-6` remains conditional on a total time error at most `10^-6`.
 Only under that additional certificate does it imply
 
@@ -89,6 +91,8 @@ p_{\rm finite}\ge3.249\,10^{-9},\qquad
 |p_{\rm finite}-P_0|<4.29\,10^{-10}<L/4.
 \]
 
+They also use the interval `L <= P0 <= U` of #1815, which was an unmerged
+pull request at the pin; `L` is its lower endpoint.
 Those conditional bounds are analytical statements in the note, not
 additional machine-certified gates or a supplied finite time. The
 conservative finite-degree sizes are existence bounds, not practical
@@ -112,6 +116,6 @@ their outcomes are not anticipated in this first-run record.
 
 A passing finite audit and cross-architecture replay do not provide
 external independent acceptance, a finite-time experiment, native
-preparation, physical units or a particle assignment. Public Canon
-remains v106. This result changes no Canon, predecessor probe, release
+preparation, physical units or a particle assignment. The pin
+used Public Canon v106. This result changes no Canon, predecessor probe, release
 or adopted physical claim.
