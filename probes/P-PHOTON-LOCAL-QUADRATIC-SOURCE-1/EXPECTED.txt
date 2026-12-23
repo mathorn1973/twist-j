@@ -1,0 +1,5 @@
+Three periodic geometries; four private side-face markers and rectangular orientation averaging verified.
+Elementary cube: 3125 direct curvatures per setting; X=1/33 and Y=0.
+A full six-dimensional coupled positive tensor obeys the four-power inequality with a rigorous tail.
+Unique minimal scalar offset law on {0,+1,-1}; 1/6 < exp(-a*) < 1/5.
+Two native increments: X >= 1/1025 per face, X >= 4/51 isotropically; observable gap > 0.00000528 there.

@@ -1,0 +1,11 @@
+G1 PASS 19171 disjoint planar/basal masks and all equality types
+G2 PASS notch q=2 optimum=22 slab_minimizers=4
+G2 PASS notch q=3 optimum=39 slab_minimizers=3
+G2 PASS domino-hole q=2 optimum=38 slab_minimizers=2
+G2 PASS domino-hole q=3 optimum=68 slab_minimizers=2
+G2 PASS cyclic-hole q=2 optimum=48 slab_minimizers=4
+G2 PASS cyclic-hole q=3 optimum=84 slab_minimizers=3
+G2 PASS diagonal q=2 optimum=12 slab_minimizers=4
+G2 PASS diagonal q=3 optimum=22 slab_minimizers=1
+G3 PASS native 4D signed boundaries, equal-cost notch fillings, mixed-hole optimum=361
+Finite controls audit the general proof for prescribed planar currents.
