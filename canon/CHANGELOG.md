@@ -1,11 +1,54 @@
 # Canon changelog (public series)
 
-## Public Canon v119
+## Public Canon v122
+
+No live row moved. All 658 claim statuses and all 28 gates are unchanged.
+Section 7 records the signed proton mass-ratio discrepancy against CODATA
+2022 as a measured witness outside the open QCD residual. Sections 5, 7
+and 13 and the cosmology register now point directly to the failed
+constant dark-energy reading. The dependency explanations reflect that
+result. The mathematical forms and the open density question stand.
 
 <!-- BEGIN GENERATED CURRENT COUNTS -->
-Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 O, 19 F; 25 live H/O.
+Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 46.
 <!-- END GENERATED CURRENT COUNTS -->
+
+## Public Canon v121
+
+Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+
+Two L1 computations and two L1 theorems concern the native H3 rule.
+For the specified signed odd inputs at one site, a free-rail
+certificate decides the first active meeting. Two 3131-tick histories
+distinguish a cleared balance, a later temporary record and the first
+transverse transfer. The matched family stays within five edges of the
+source. Two tori with different graph diameters give the same entire
+active record under one fixed bijection when unused edges are omitted.
+On general states a balanced sum with the stated extra data fails to
+determine the next addressed reading. All live obligations and gates
+are unchanged.
+
+## Public Canon v120
+
+Registry snapshot: 654 claims; 0 T-LOCK, 495 T, 62 D, 53 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+
+Add three L1 theorems for the supplied H3 law. Each ordered C contact
+transfers a multiple of five in the scalar account. On a prepared 4 by 2
+torus a change of relative phase reverses the full-period current at
+equal launch accounts. For the specified 4 by 4 baseline launches each
+full-period cut total is four times the integrated gain on one bond.
+Two matched three-tick changes show influence between the axes. Either
+modified launch is considered only for those three ticks.
+The L4 computation gives two magnetic vacuum spectra on 4 by 1 by 1
+with positive contact weights. The live obligations and gates are unchanged.
+
+## Public Canon v119
+
+Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
 
 Add four L1 theorems and one finite computation. A fixed passive linear
 reader reaches its final equality partition on a synchronized U sheet
