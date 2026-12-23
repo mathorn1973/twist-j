@@ -1,0 +1,11 @@
+# Auxiliary unprojected thermal trace: concentration on the physical Gauss sector
+
+**Status: non-canonical; no Canon status is claimed.** No registered falsifier fired. The carrier has three periodic spatial lengths, each at least two, V spatial sites in total, and an integer time N≥1. The full thermal state, which omits the Gauss projection, is an auxiliary ensemble; its trace is not the original partition function. The volume bounds rest on the written proof; the verifier checks only finite cases, the main ones named below.
+
+The auxiliary thermal state of the conditional native transfer, taken on the full space of spatial links without Gauss projection, places asymptotically all its weight in the physical Gauss sector if its Euclidean time length N grows faster than log V. If N grows more slowly than log V while V tends to infinity, the probability of global neutrality vanishes. These are bounds with different positive constants. They leave open the regime where N is proportional to log V with a constant between the two bounds.
+
+The local and global conclusions can differ on a single sequence. Every fixed finite set is asymptotically neutral as soon as N tends to infinity. The trace norm difference between the full and projected states is exactly twice the probability of any violation anywhere. The original gauge-integrated theory already includes the physical projector. This joint-limit theorem measures the cost of omitting it from an auxiliary transfer trace.
+
+On the periodic 2³ spatial cube at N=1, direct integration over site gauge transformations and an independent ternary electric-flow sum give the same global neutral probability, 140845497/2199023255552. A single site is neutral with probability 237/1024. On the separate 2×1×1 axial control at N=3, which lies outside the lengths-at-least-two theorem, the global probability is 33/50. All 210 six-offset profiles for each temporal character and the four spatial coloring and matching controls passed.
+
+The analytic result follows from the conditional temporal-link modulus, a disjoint matching of signed dipoles, and the orthogonal sector decomposition in the preregistration. Both independent Linux architectures reproduced the expected 448 bytes exactly. No Canon or registry changes are proposed.
