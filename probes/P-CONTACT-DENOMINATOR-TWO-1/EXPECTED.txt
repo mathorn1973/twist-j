@@ -1,0 +1,15 @@
+section 1 trace form: Tr(z zbar) = 5 sum a^2 - (sum a)^2 on 6561 elements
+section 2 short elements: residue 2 traces [6, 16], minimal 10; residue 0 minimal trace 10, minimal 20; residue 2 trace 16: 25 elements, exact norm 4: 5
+section 3-4 N=2: columns per slot 5, matrices 5, expected 5, all block rotations True
+section 3-4 N=3: columns per slot 9, matrices 13, expected 13, all block rotations True
+section 3-4 N=4: columns per slot 13, matrices 73, expected 73, all block rotations True
+section 3-4 N=5: columns per slot 17, matrices 281, expected 281, all block rotations True
+section 3-4 N=6: columns per slot 21, matrices 1741, expected 1741, all block rotations True
+section 3-4 N=7: columns per slot 25, matrices 8485, expected 8485, all block rotations True
+section 5 N=2: matchings 2, inclusion tests 10, inclusion equals support-in-matching True, stabiliser orders 5^|M| True, transporters between different matchings 0
+section 5 N=3: matchings 4, inclusion tests 52, inclusion equals support-in-matching True, stabiliser orders 5^|M| True, transporters between different matchings 0
+section 5 N=4: matchings 10, inclusion tests 730, inclusion equals support-in-matching True, stabiliser orders 5^|M| True, transporters between different matchings 0
+section 5 N=5: matchings 26, inclusion tests 7306, inclusion equals support-in-matching True, stabiliser orders 5^|M| True, transporters between different matchings 0
+section 5 N=6: matchings 76, inclusion tests 132316, inclusion equals support-in-matching True, stabiliser orders 5^|M| True, transporters between different matchings 0
+section 6 controls: phase on one slot fails only the sum; transposition fails only the congruence; neither is listed
+completed sections=6 fired=0 NON-CANONICAL L1
