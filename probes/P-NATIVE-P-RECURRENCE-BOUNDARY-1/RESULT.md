@@ -14,7 +14,7 @@ and the independently implemented finite attacks. No A-E falsifier fired.
 
 | Question | Actual disposition |
 |---|---|
-| Full P under a finite product of literal original U cells, one common clock, fixed k, fixed disjoint raw ports, source-local paired preparation at every admitted start and complete all-time simulation | NO_REALIZATION_IN_FROZEN_CLASS, by the universal argument in PROOF.md sections 2-3 |
+| Full P under a finite product of literal original U cells, one common clock, a clock-preserving encoding, fixed k, fixed disjoint raw ports, source-local paired preparation at every admitted start and complete all-time simulation | NO_REALIZATION_IN_FROZEN_CLASS, by the universal argument in PROOF.md sections 2-3 |
 | Entire fixed q-translation correction class | Exactly seven schemes, five singleton and two maximal two-sheet schemes |
 | Selected corrected law on X0 union X4 | Complete reversible two-sheet dynamics and explicit five-microtick realization |
 | Source-local acquisition into the common occupied receiver | Exact +1/-1 read for both block bits, with the full inverse |
@@ -42,7 +42,10 @@ architectures passed the unchanged author-plus-breaker audit.
 
 The complete reference F_P is a permutation. Repeated simulation thus
 forces every sufficiently late encoded state to have an original native
-past of at least nine ticks, even for nonlinear time-dependent encodings.
+past of at least nine ticks, even for nonlinear time-dependent encodings
+of the clock-preserving form Enc(n,y)=(n,e_n(y)). PROOF.md section 3 states
+this form; PREREG.md does not write it out. Encodings that shift the
+native clock depending on y are not classified here.
 Inherited synchronization puts each cell on its clock-selected sheet.
 
 There the actual raw difference propagator is
