@@ -29,7 +29,7 @@ that an exact gravitational gauge symmetry has been established.
 
 | Finite audit | Observed count or result |
 | --- | ---: |
-| Actual normative authority files | 5 hashes and byte sizes match |
+| Normative authority files (Public Canon v103, at the pin) | 5 hashes and byte sizes match |
 | Complete off-shell configurations | 6 |
 | Independent global coordinates per configuration | 133 |
 | Global analytic/dual/coordinate derivative comparisons | 798 |

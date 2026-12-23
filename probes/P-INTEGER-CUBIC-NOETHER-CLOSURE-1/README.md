@@ -39,7 +39,9 @@ all-order gauge symmetry or nonlinear Einstein dynamics was obtained.
 | RESULT.md | Observed results and their exact interpretation |
 | REVIEW.md | Pre-pin analytical/static cross-review and independence disclosures |
 
-From the repository root with Python 3.12 and the standard library:
+From the repository root of a checkout at the pin
+`d978a878dd6044d7ba297d8402195a522e6fc8f8` (the verifier checks the Public
+Canon v103 files), with Python 3.12 and the standard library:
 
 ```sh
 LC_ALL=C LANG=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 TZ=UTC \
