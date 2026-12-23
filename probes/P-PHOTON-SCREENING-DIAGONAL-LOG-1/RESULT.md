@@ -1,6 +1,6 @@
 # Quantitative correlations under a strict screening margin
 
-Status: proposed conditional theorem, non-canonical. The original carrier is the hypercubic translation-averaged paired free-box state in [#715 §3](https://github.com/mathorn1973/twist-j/blob/25a055708bdc3342d6ccd387dbb29b7a02bdfdea/notes/canon/PHOTON-DEFECT-SCREENING-CRITERION.md). Its actual infrared margin remains open.
+Status: proposed conditional theorem, non-canonical. The score and source are at L4; the states, correlations and pressure are at L6, all in the selected Z5 plaquette model. No lift between the layers is claimed. The original carrier is the hypercubic translation-averaged paired free-box state in [#715 §3](https://github.com/mathorn1973/twist-j/blob/25a055708bdc3342d6ccd387dbb29b7a02bdfdea/notes/canon/PHOTON-DEFECT-SCREENING-CRITERION.md). Its actual infrared margin remains open.
 
 If either strict GAP alternative in §7 holds with margin γ and K=7+2⌈log₂(6144/γ)⌉, at every plaquette orientation e the absolute primary correlation sum inside the radius-N lattice cube satisfies
 
