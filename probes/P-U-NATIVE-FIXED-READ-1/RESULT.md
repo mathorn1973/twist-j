@@ -65,9 +65,9 @@ own independent input \(y\).
 | Q | \((2y,3,3y+4,3)\) | \((X,M)=(u,y)\mapsto(u,2y+4u)\) |
 
 The receiver result \(M\) is invariant under every later selected generator,
-so it is readable at every time \(n\ge3\). The source reading \(X\) is retained
-across the complete three-tick operation only; it is not asserted to stay
-fixed afterward. This is one cell partitioned into two plus four coordinates,
+so it is readable at every time \(n\ge3\). The source reading \(X\) equals
+\(u\) at times 0, 1 and 3 and \(-u\) at the internal time 2; it is not asserted
+to stay fixed afterward. This is one cell partitioned into two plus four coordinates,
 not three independently evolving original cells.
 
 There is also a persistent SUM with the same local reader:
