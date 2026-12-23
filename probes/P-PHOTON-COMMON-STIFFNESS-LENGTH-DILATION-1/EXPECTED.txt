@@ -1,0 +1,5 @@
+All common normalized laws obey the 1.42 bound; rational middle intervals and analytic tails pass.
+The 01 transfer keeps 25 holonomies and agrees with independent primal currents at n=2.
+R2(5)/R1(20) is in (1.5222,1.5223); R2(8)/R1(32) is in (2.02055,2.02056).
+R2(n)/R1(4n) exceeds two for every n>=8; the 8/32 log discrepancy exceeds 0.01022.
+Native positive spectral radii separate r2 from r1^4 and hence separate the two extensive tensions.

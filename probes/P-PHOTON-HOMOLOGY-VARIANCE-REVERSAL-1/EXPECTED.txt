@@ -1,0 +1,4 @@
+All native closed fields and neutral-subensemble count polynomials matched at L=1,2,3.
+Born variance contrast positive through L=10; negative for L=11..64 by exact independent counts.
+Uniform tail from L=16 passed the certified exponential comparison.
+Sharp two-endpoint slope control passed exact extremizing tent profiles.
