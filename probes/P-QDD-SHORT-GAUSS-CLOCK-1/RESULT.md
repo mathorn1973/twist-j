@@ -1,6 +1,6 @@
-# Signed rotation, clock transfer and Gauss orientation
+# Signed rotation, clock transfer and Gauss orientation in a specified L1 control model
 
-**Status: C.** Exact finite computation on the five-point register and initialized 13-position clock defined in [the preregistration](PREREG.md). The conditional Hamiltonian identities and their assumptions are given in [the proof](PROOF.md).
+**Status: C, non-canonical, L1.** Exact finite computation in a specified ideal control model, on the five-point register and initialized 13-position clock defined in [the preregistration](PREREG.md). The conditional Hamiltonian identities and their assumptions are given in [the proof](PROOF.md).
 
 | Frozen prediction | Computed result |
 | --- | --- |
@@ -11,4 +11,4 @@
 | Altered first link | Setting 1 still delivered its clock to 12, with data \(e_2\) from input \(e_0\). The intended data were \((4e_0+3e_1)/5\). |
 | Orientation of the primitive | The real sum and difference analyzers gave \(2/25\) and \(2/5\) for both pulses. The fixed complex analyzer gave \((6+2\sqrt5)/25\) for \(U\) and \((6-2\sqrt5)/25\) for \(U^\dagger\). |
 
-No registered falsifier fired. The [run record](RUN.md) and [captured output](EXPECTED.txt) document the deterministic reproduction. The 13 clock positions describe a transient transfer at \(T=\pi/(2\lambda)\). Its largest link has frequency \(\lambda\sqrt{42}\). The clock has a separate Hamiltonian with supplied joint gate operators. The calculation assumes a shared five-level site and an independently oriented phase reference. Physical measurements: 0. The result concerns the stated model. The origin of these controls in native dynamics and the broader QDD instrument remain open.
+No registered falsifier fired. The [run record](RUN.md) and [captured output](EXPECTED.txt) document the deterministic reproduction. The verifier takes the gate propagators, their durations and the clock spectrum as given. It checks the total pulse time and that the largest squared link weight is 42. The derivation from the Hamiltonians and the resulting bound on the transfer time are in PROOF.md only. The 13 clock positions describe a transient transfer at \(T=\pi/(2\lambda)\). Its largest link has frequency \(\lambda\sqrt{42}\). The clock has a separate Hamiltonian with supplied joint gate operators. The calculation assumes a shared five-level site and an independently oriented phase reference. Physical measurements: 0. The result concerns the stated model. The origin of these controls in native dynamics and the broader QDD instrument remain open.
