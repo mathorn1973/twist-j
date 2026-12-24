@@ -3,7 +3,8 @@
 NON-CANONICAL / L1. Analytical candidate-T and exact finite audits.
 The prospective run completed with all fixed assertions passing.
 A common odd-input word is verified; a common five-input word was not found
-within the separately frozen returning-loop search. This is not a no-go.
+within the separately frozen returning-loop search. This is not a no-go:
+a later probe verified such a word (see section 4).
 
 ## 1. One word loads both signs
 
@@ -108,5 +109,8 @@ search ended inconclusively at its layer limit.
 
 No predecessor, Canon status, merge or release changed. This is a declared
 integral contact model with prepared stocks and a supplied program. The
-native-machine bridge, common five-input construction, physical energy
-identification, action normalization and electromagnetic alpha stay open.
+native-machine bridge, physical energy identification, action normalization
+and electromagnetic alpha stay open. The common five-input construction was
+open at this run. The later probe P-POLE-HEIGHT-FIVE-INPUT-REPLAY-1 verifies
+a 322-contact word for this same preparation; it begins with the 38-contact
+word above. The non-finding here was therefore a limit of this search.
