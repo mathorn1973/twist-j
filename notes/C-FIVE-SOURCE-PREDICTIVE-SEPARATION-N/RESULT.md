@@ -89,7 +89,8 @@ In accordance with the assignment contract, each of the shared interface fields 
 1. carrier:
    Composite L1 product Omega x X x Q x C_ctrl for D_NC, where
    Omega = N_0 x F_5^6, X = (Q^D x Q^D) x (Q^4)^2 x (Q^4)^2 x (Z/2Z)
-   with |D| = 869, signed work ledger w in Q, and fixed 5-stage schedule
+   with |D| = 705 (corrected from 869, see probes/P-D3-TWO-CUT-GEOMETRY-RECONCILIATION-1;
+   no theorem here uses this number), signed work ledger w in Q, and fixed 5-stage schedule
    (extended in bounded-store H_B context by fixed capacity B in Q_(>=0),
    variable stock b in [0,B] cap Q, and direction sigma in {-1,+1});
    model parameter carrier A_lin = Q^(4x4) x Q^(4x4) x Q^(4x4)_sym (dim_Q = 42)

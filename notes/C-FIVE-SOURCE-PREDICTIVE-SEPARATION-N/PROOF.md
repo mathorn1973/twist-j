@@ -120,7 +120,7 @@ $$
 
 where:
 
-1. **Identifiable subspace $\mathcal{I}_{\mathrm{lin}}(\Pi_2)$ ($\dim_{\mathbb{Q}} = 8 + 8 + 3 = 19$):** Consists of $(A_0^{(01)}, A_1^{(01)}, G_{00})$, uniquely reconstructed from the four points $\{z^{(1)}, z^{(2)}, z^{(4)}\} \subset Z_5$ by
+1. **Identifiable subspace $\mathcal{I}_{\mathrm{lin}}(\Pi_2)$ ($\dim_{\mathbb{Q}} = 8 + 8 + 3 = 19$):** Consists of $(A_0^{(01)}, A_1^{(01)}, G_{00})$, uniquely reconstructed from the three points $\{z^{(1)}, z^{(2)}, z^{(4)}\} \subset Z_5$ by
    $$
    A_t e_0 = 2 b_{t,m}(z^{(1)}), \qquad A_t e_1 = b_{t,m}(z^{(4)}) \qquad (t = 0, 1), \tag{A9}
    $$

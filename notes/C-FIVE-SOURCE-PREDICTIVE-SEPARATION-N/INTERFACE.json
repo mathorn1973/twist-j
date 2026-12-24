@@ -14,7 +14,7 @@
   "physical_status": "NOT_READY",
   "interface": {
     "1_carrier": {
-      "device_carrier": "Omega x X x Q x C_ctrl, where Omega = N_0 x F_5^6, X = (Q^D x Q^D) x (Q^4)^2 x (Q^4)^2 x (Z/2Z) with |D| = 869, signed work ledger w in Q, stage in {0,1,2,3,4}",
+      "device_carrier": "Omega x X x Q x C_ctrl, where Omega = N_0 x F_5^6, X = (Q^D x Q^D) x (Q^4)^2 x (Q^4)^2 x (Z/2Z) with |D| = 705, signed work ledger w in Q, stage in {0,1,2,3,4}",
       "bounded_store_H_B_carrier_extension": "Fixed capacity B in Q_(>=0), variable stock b in [0,B] cap Q, signed work ledger w in Q, direction sigma in {-1,+1}",
       "model_hierarchy": "A_lin subset A_aff subset A_nl",
       "model_parameter_carrier_A_lin": "Q^(4x4) x Q^(4x4) x Q^(4x4)_sym (dim_Q = 42)",
