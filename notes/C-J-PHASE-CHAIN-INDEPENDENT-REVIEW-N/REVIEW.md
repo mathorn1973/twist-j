@@ -225,7 +225,7 @@ Relative to the unchanged two-use port baseline (`P-TWO-USE-TYPED-READOUT-CLOSUR
 | Classical work capacity $B$ | $B = 4/5$ (max work $8252597/41990400 \approx 0.1965$) | $B = 2$ (a priori bound $8/5$, max work $8252597/10497600 \approx 0.7861$) | $B = 5$ (a priori bound $23/5$, max work $11978371/5248800 \approx 2.2821$) | Covers only the two classical wave/tape kicks; prefix energy **UNSUPPLIED** |
 
 - **Frontier and Canon boundary verification:**
-  Neither `#1579` nor `#1581` modifies `canon/*`, `STATUS.md`, `POLICY.md`, or any workflow. Both explicitly state that `O-J-PHASE-ACQUISITION`, `O-QDD-INSTRUMENT-APPARATUS` (`#1398`/`#1399`), and `O-QUADRATIC-MEMORY-NATIVE-CONTACT` (`#1498`/`#1502`) remain **OPEN**, and neither claims autonomous native acquisition, physical photon/frequency identification, late second-message arrival, or apparatus reset/renewal.
+  Neither `#1579` nor `#1581` modifies `canon/*`, `STATUS.md`, `POLICY.md`, or any workflow. Both explicitly state that `QDD-INSTRUMENT-APPARATUS` (`#1398`/`#1399`) and `QUADRATIC-MEMORY-NATIVE-CONTACT` (`#1498`/`#1502`) remain **OPEN**, and neither claims autonomous native acquisition, physical photon/frequency identification, late second-message arrival, or apparatus reset/renewal.
 
 ### Question 6 — Outside-family alias (`#1581`)
 
@@ -253,7 +253,7 @@ Relative to the unchanged two-use port baseline (`P-TWO-USE-TYPED-READOUT-CLOSUR
 | `#1581` | $18{,}750$ occupied contact/CSUM/uncompute cases ($3{,}750$ ready) & $50$ two-source 182-leaf prefixes ($300$ block boundaries) | `check_contact_inventories()` (`18,750` / `3,750`) & `check_all_50_prefixes()` (`50` prefixes, `300` boundaries) | **RETAINED at the stated scope** | Full restoration of sources, $3$ shared refs, and $1$ shared bit $\eta$ |
 | `#1581` | Exact finite $R_0$ inversion, cold energies $(3/20,2/5,17/20,2/5,23/20)$, $25$ relays at $B=5$ ($200$ boundaries), max work $11978371/5248800 \le 23/5$, $d=\text{None}$ recovery | `IndependentWaveApparatus` & `check_all_relays()` (`200` boundaries, `25` distinct records, `5` first records, `max_work_1581 = "11978371/5248800"`) | **RETAINED at the stated scope** | Finite code checks retained; full determinant belongs to the inspected source proof, and frozen response/inverse/proof gaps remain (ERRATA E1, E3, E4) |
 | `#1581` | $25$ $W$-deleted controls collapsing to $M=2$ ($(j^4,j^4)$) & outside-family zero-piston alias $P=(0,0,0,0) \mapsto M=2$ | `check_all_50_prefixes()` & `check_all_relays()` (`w_deleted_controls = 25`, zero-piston alias verified) | **RETAINED at the stated scope** | Explicitly documents that $k=0$ is present identity and $(0,0,0,0)$ aliases $k=4$ |
-| `#1577`, `#1579`, `#1581` | Native/physical admission of $W_b$, $\mathcal U_i$, `CSUM`, reference/bit preparation, prefix energy, autonomous control, late arrival, renewal | Audited across all three `PREREG.md`, `PROOF.md`, `RESULT.md`, `README.md` | **OPEN (`O`)** | Properly left open under `O-J-PHASE-ACQUISITION`, `#1398/#1399`, `#1498/#1502` |
+| `#1577`, `#1579`, `#1581` | Native/physical admission of $W_b$, $\mathcal U_i$, `CSUM`, reference/bit preparation, prefix energy, autonomous control, late arrival, renewal | Audited across all three `PREREG.md`, `PROOF.md`, `RESULT.md`, `README.md` | **OPEN (`O`)** | Properly left open under `#1398/#1399`, `#1498/#1502` |
 
 
 The retained rows are evidence descriptions, not newly assigned public statuses
