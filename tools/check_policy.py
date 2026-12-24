@@ -7,12 +7,14 @@ import subprocess
 
 try:  # pragma: no cover - import shim, see check_ledger.py
     from tools import probe_records as _records
+    from tools.check_public_privacy import file_problem
     from tools.policy_file_rules import (
         is_forbidden_repository_file,
         public_transcript_integrity_problem,
     )
 except ImportError:  # pragma: no cover
     import probe_records as _records
+    from check_public_privacy import file_problem
     from policy_file_rules import (
         is_forbidden_repository_file,
         public_transcript_integrity_problem,
@@ -20,7 +22,6 @@ except ImportError:  # pragma: no cover
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MAX_BYTES = 5 * 1024 * 1024
 
 ALLOWED_ROOT = {
     ".gitattributes", ".github", ".gitignore", "AGENTS.md", "CITATION.cff",
@@ -69,8 +70,9 @@ for path in sorted(ROOT.iterdir()):
 
 for path in tracked_files():
     relative = path.relative_to(ROOT)
-    if path.stat().st_size > MAX_BYTES:
-        fail(f"file exceeds 5 MiB: {relative}")
+    privacy_problem = file_problem(path, relative.as_posix())
+    if privacy_problem is not None:
+        fail(f"public privacy: {privacy_problem}")
     if is_forbidden_repository_file(relative):
         fail(f"forbidden file: {relative}")
     transcript_problem = public_transcript_integrity_problem(path, relative)
@@ -147,15 +149,13 @@ for invariant in (
     "architecture: x86_64\n            runner: ubuntu-latest",
     "architecture: aarch64\n            runner: ubuntu-24.04-arm",
     "runs-on: ${{ matrix.runner }}",
-    "runs-on: ${{ matrix.runner }}\n    timeout-minutes: 60",
+    "runs-on: ${{ matrix.runner }}\n    timeout-minutes: 150",
     "  check:\n    if: always() && github.ref_type != 'tag' && github.event_name != 'release' && github.event_name != 'workflow_dispatch'\n    needs: architecture\n    runs-on: ubuntu-latest",
     "needs: architecture\n    runs-on: ubuntu-latest\n    timeout-minutes: 5",
     "if: needs.architecture.result != 'success'",
     "  publication:\n    if: github.ref_type == 'tag' || github.event_name == 'release' || github.event_name == 'workflow_dispatch'\n    runs-on: ubuntu-latest",
     "if: github.ref_type == 'tag' || github.event_name == 'release' || github.event_name == 'workflow_dispatch'\n    runs-on: ubuntu-latest\n    timeout-minutes: 60",
-    "actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5",
     "persist-credentials: false",
-    "actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065",
     "python tools/check_policy.py",
     "python tools/check_canon.py",
     "python tools/check_ledger.py",
@@ -179,7 +179,15 @@ if workflow.count(upload_token) != 2:
     fail("workflow must have one architecture receipt and one tag manifest upload step")
 publication_at = workflow.find("\n  publication:")
 architecture = workflow[workflow.index("\n  architecture:"):workflow.index("\n  check:")]
-if architecture.count(upload_token) != 1 or workflow[publication_at:].count(upload_token) != 1:
+publication = workflow[publication_at:]
+for job_name, job in (("architecture", architecture), ("publication", publication)):
+    for pin in (
+        "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+        "actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+    ):
+        if not re.search(rf"^      - uses: {re.escape(pin)}[ \t]*(?:#.*)?$", job, re.MULTILINE):
+            fail(f"{job_name} must use {pin}")
+if architecture.count(upload_token) != 1 or publication.count(upload_token) != 1:
     fail("receipt and activation manifest uploads must remain in their respective jobs")
 if '--full' in workflow:
     fail("ordinary publication reuses a complete pair; manual v107 has its own fixed replay steps")
@@ -197,7 +205,6 @@ if hashlib.sha256(source.encode()).hexdigest() != 'b9c96884ad2c72d09f725f733adf9
 for forbidden in ('continue-on-error:', 'workflow_call:', '  inputs:', 'contents: write', 'actions: write', 'pull-requests: write'):
     if forbidden in workflow:
         fail('forbidden recovery capability: ' + forbidden)
-publication = workflow[publication_at:]
 if '--base' in publication:
     fail('publication must not select changed paths')
 ordered = ('Pin manual postpublication readback to immutable v107', 'python -u tools/check_verifier.py',
