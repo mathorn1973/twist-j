@@ -5,6 +5,10 @@ Reservation [#1311](https://github.com/mathorn1973/twist-j/issues/1311).
 Draft [PR #1312](https://github.com/mathorn1973/twist-j/pull/1312).
 Authority remains v95. Date2026-10-01.
 
+Status today (Public Canon v122): the result of this note is the Canon row
+FIELD-CHAIN-FIRST-WORK [T], in the Canon since v96. The words candidate, open
+draft and v95 in this directory describe the state of 2026-10-01.
+
 ## Provenance and immutable source pin
 
 The public replay source pin is

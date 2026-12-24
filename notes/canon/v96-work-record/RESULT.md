@@ -6,6 +6,14 @@ All new work is under notes; the scientific pins, law, thresholds, Canon and
 workflows are unchanged. It continues the #1315/#1317 owners on a separate
 integration branch based on #1318, without reserving duplicate scientific IDs.
 
+Status today (Public Canon v122): the fold proposed here was done in v96. The
+three claims are the Canon rows FIELD-CONSERVATIVE-CHAIN-LAW,
+FIELD-CHAIN-FIRST-WORK and FIELD-LOCAL-WORK-RECORD, all [T] at L1. Statements
+in this file and in the notes/v96-* directories that v95 is active, that no T
+is assigned, or that the fold is still to come describe 2026-10-01. The
+reserve, controller, custody and cartridge parts are not in the Canon and
+remain unqualified engineering prototypes.
+
 ## Delivered result
 
 The mathematical fold is reduced to three proposed conditional L1 claims:

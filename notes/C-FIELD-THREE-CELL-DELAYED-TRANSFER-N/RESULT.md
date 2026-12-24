@@ -4,6 +4,13 @@ PUBLIC / NON-CANONICAL / L1. Status: candidate-T by the conditional proof.
 No Canon authority, promotion, merge or release. Candidate dependencies
 #1304, #1306 and #1308 remain separately unmerged NON-CANONICAL inputs.
 
+Status today (Public Canon v122): the four-layer chain law is the Canon row
+FIELD-CONSERVATIVE-CHAIN-LAW [T] and first work for every N>=2 is the row
+FIELD-CHAIN-FIRST-WORK [T], both since v96. This note is the older record.
+Its verify.py checks the exact v95 Canon file bytes first and therefore stops
+with an AssertionError on any later main. For that reason the reproduction
+directory is not stored under reproduce/; it is in PR #1310.
+
 ## Result and exact scope
 
 The explicit four-layer map on 95 integer coordinates transfers the two

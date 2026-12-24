@@ -3,6 +3,11 @@
 PUBLIC / NON-CANONICAL / candidate-T / L1. Public Canon v95 remains authority.
 Reservation #1315; draft PR #1316. No merge or promotion.
 
+Status today (Public Canon v122): the result of this note is the Canon row
+FIELD-LOCAL-WORK-RECORD [T], in the Canon since v96. The words candidate and
+v95 in this directory describe the state of 2026-10-01. No physical device
+has been built or measured.
+
 The declared machine now contains the complete chain
 
 ```text
