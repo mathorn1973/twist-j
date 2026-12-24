@@ -190,6 +190,11 @@ known.
 
 ## 4. Existing open roots and the missing pole gate
 
+Reader note (Public Canon v122): the statuses below are those of v91. Today
+`PHOTON-CONE-CONVERGENCE` is `D` and its gate is closed at `D`;
+`PHOTON-MASSLESS-PHASE` is still `O`. None of the rows proposed in this file
+is in the v122 registry.
+
 The v91 ledgers contain only these photon root gates:
 
 | Current owner | Current gate | Disposition from the finite proof |
