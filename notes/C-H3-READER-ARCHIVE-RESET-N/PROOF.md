@@ -80,8 +80,8 @@ No such universal statement for other preparations follows.
 Through 4096 the static variant has 18 combined even
 source+store resets, including 14 current two-class
 archive records and four complete field returns at
-928,1856,2784,3712. The rotating variant first restores
-the six-slot worker store at 115 (an odd cut); none of
+928,1856,2784,3712. After the write at tick6 the rotating variant
+first restores the six-slot worker store at 115 (an odd cut); none of
 its even cuts through4096 simultaneously restores source
 and store. These are bounded negative results for that
 variant, not an all-time period claim.
