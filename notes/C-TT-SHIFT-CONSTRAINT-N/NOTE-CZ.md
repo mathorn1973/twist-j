@@ -23,7 +23,7 @@ delta n = -(xi_0(n + 1/2) - xi_0(n - 1/2)).
 ```
 
 Časové umístění není konvence dodaná potom: s `K` a `N` na polovičních
-řezech a `n` na celých je to jediné rozložení, při kterém se variace
+řezech a `n` na celých je to jedno z rozložení (ne jediné, funguje i centrovaná časová diference se všemi poli na celých řezech), při kterém se variace
 `K K - K^2` přesně zruší s variací `n R_1`. To odpovídá na tvou otázku po
 časovém umístění, v lineárním řádu.
 
@@ -44,7 +44,7 @@ FA nestřílí.
 **Vazby a jejich propagace.** `EL_n = (1/lambda) L tau - rho`
 (Hamiltonova), `EL_N1 = (1/lambda) D K_13 + J_1`, `EL_N2` obdobně,
 `EL_N3 = -(1/lambda) D Delta tau + J_3` (hybnostní; podélná bez shiftu,
-jako ve spojitém `d_3 tau_dot = -lambda J_3`). Noetherovy identity:
+jako ve spojitém `d_3 tau_dot = lambda J_3`). Noetherovy identity:
 
 ```text
 xi_0: (E - 1) EL_n = D EL_N3
@@ -92,7 +92,7 @@ Pro `D = x(S - S^-1) + y(S^2 - S^-2)` je `-D^2 = 2(x^2 + y^2) - (x^2 +
 `x^2 + 2xy = 65/324`, `y^2 - 2xy = 29/324`, tedy `t = y/x` kořen `65 t^2 -
 188 t - 29 = 0` s diskriminantem `42884 = 4 . 71 . 151`, což není čtverec.
 Žádná racionální antisymetrická první diference na `Z/5` se neumocní na
-veřejný stencil; potřebné `D` žije v `Q(sqrt(10721))`, `10721 = 71 . 151 =
+veřejný stencil; poměr `y/x` leží v `Q(sqrt(10721))` a samotná `x`, `y` potřebují ještě jednu odmocninu (stupeň 4 nad `Q`), `10721 = 71 . 151 =
 53605/5`, tytéž prvočísla jako ve jmenovatelích polí z #909. Racionální
 centrovaná diference dává jiný laplacián `L_c` (`1/2` na diagonále,
 `-1/4` na posunech `+-2`).
@@ -102,12 +102,16 @@ metrický a TT sektor a přijmout algebraické `D` v sektoru shiftu a
 kalibrace, kde nikdy nevstupuje do fyzikálního odečtu; (beta) přijmout
 racionální `D` a jeho `L_D` pro celou vázanou soustavu, což posune
 propagační operátor TT sektoru mimo registrovaný stencil. Identity výše
-platí v obou.
+platí v obou. Vidlice je úplná jen pro antisymetrický cirkulant `D` na
+stejném nosiči. Mimo tuto třídu má veřejný stencil racionální rozklad:
+pro `(B_k f)_r = f_(r+k) - f_r` je
+`L = (29/324) B_1^T B_1 + (65/324) B_2^T B_2`. To ještě není konstrukce
+se shiftem.
 
 ## Co tu není
 
 Druhý řád: TT samozdrojování (`sigma` z #909) potřebuje kubickou mřížkovou
-akci s mřížkovou křivostí. Lineární struktura mu ale předem určuje časové
+akci s mřížkovou křivostí. Zde zvolené časové rozložení mu ale naznačuje časové
 umístění: `K` žije na polovičních řezech, takže Hamiltonova vazba druhého
 řádu na řezu `n` ponese členy typu `K(n - 1/2) K(n + 1/2)`, ne
 stejnořezové `(Delta h)^2` transkripcí (i)/(ii). Ty zůstávají nerozhodnuté.
@@ -133,5 +137,5 @@ Uzavřených O/H: 0.   Posunů statusu: 0.
 Přijímací objekt jsi definoval jako úplnou kompatibilní konstrukci
 počátečních dat a propagace vazeb, nebo přesný protipříklad. Tohle je ta
 konstrukce v lineárním řádu na nenulových módech, a přesný záznam
-překážky na módu nula. Druhý řád a FRW pozadí jsou další dva kroky, oba
-s předem známým časovým umístěním.
+překážky na módu nula. Druhý řád a FRW pozadí jsou další dva kroky;
+zde zvolené časové umístění je pro ně jen návrh, není vynucené.

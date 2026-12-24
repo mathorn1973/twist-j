@@ -13,6 +13,7 @@ PREREGISTRATION:        PREREG.md, frozen before execution,
 BASIS:                  Public Canon v81, main 4fe37d3539ce4513d51e71e90f78e3ae0a607ad1 (after #908)
 PREDECESSORS:           C-K1-DYNAMIC-METRIC-N (owner F for r_T), C-TT-LAPSE-CONSTRAINT-N (#909)
 OWNER ROWS (unchanged): TT-VECTOR-STATE-NORMALIZATION [O], FRW-INHOM [O], TT-SOURCE [O]
+                        (status in v81; all three are [D] in Public Canon v122)
 CANON / REGISTRY CHANGE: NONE
 PROMOTION:              NONE
 ```
@@ -56,8 +57,9 @@ delta n    = -( xi_0(n + 1/2) - xi_0(n - 1/2) ).
 ```
 
 The time placement is not a convention chosen afterwards: with `K` and `N` on
-half-integer slices and `n` on integer slices this is the unique staggering
-under which the variation of `K_ij K_ij - K^2` cancels against the variation of
+half-integer slices and `n` on integer slices this is a staggering (not the
+only one: all fields on integer slices with a centered time difference also
+work) under which the variation of `K_ij K_ij - K^2` cancels against the variation of
 `n R_1` exactly (section 2). This answers the time-placement question of the
 #909 review at linear order.
 
@@ -114,12 +116,12 @@ evolution     EL_h11 = (1/lambda) [ -(1/2) nabla D N_3 + (1/4)(Delta^2 + L) h_22
 ```
 
 `Delta^2 = E^-1 - 2 + E` (centered second difference), `nabla = 1 - E^-1`;
-the verifier prints the same expressions with the factor `1/(2 lambda)`
-stripped. The diagonal kinetic terms cancel in `EL_h11`, the DeWitt
+the verifier prints the same expressions with the factor `1/lambda`
+stripped (its printed label `1/(2 lambda)` is a slip). The diagonal kinetic terms cancel in `EL_h11`, the DeWitt
 structure; the lapse enters linearly and its equation is the Hamiltonian
 constraint; the three shift equations are the momentum constraints; the
 longitudinal momentum constraint contains no shift, as in the continuum
-(`d_3 tau_dot = -lambda J_3`).
+(`d_3 tau_dot = lambda J_3` in the sign convention used here).
 
 ## 4. Noether identities are the discrete Bianchi identities: constraint propagation [candidate-T]
 
@@ -161,7 +163,8 @@ exactly, on the lattice. Consequences for the fixed K1:
 - The K1 intensities themselves admit a conserved completion: `J_3 =
   D^-1 (rho_0 - rho_1)` exists and is mean-zero (`sum iota` is constant), and
   `S_33` follows from the momentum law; for word `0010` and `D_c`,
-  `J_3 = (1/10, -2/5, 1/10, 1/10, 1/10)`. The transverse stress
+  `J_3 = (1/10, -2/5, 1/10, 1/10, 1/10)`. For all words this is the written
+  argument given here; `verify.py` computes only this one case. The transverse stress
   `S_11, S_22, S_12`, the part that sources `h_+` and `h_x`, does not appear
   in any planar law and is unconstrained. FE does not fire: what must change
   is the longitudinal stress and the momentum density of the covector model,
@@ -197,7 +200,10 @@ construction must reproduce.
 
 ## 7. The operator `D` and the public stencil [candidate-T, exact fact]
 
-Everything above holds for any antisymmetric circulant `D` with `L = -D^2`.
+The identities above hold for any antisymmetric circulant `D` with `L = -D^2`.
+The statements of sections 5 and 6 that use `D^-1` or rank 4 also need `D` to be
+invertible on nonzero modes. This is true for `D_c` and for every `D` with
+`-D^2 = L_public`.
 Whether the public planar stencil `L` is such an `L` is decided exactly: for
 `D = x (S - S^-1) + y (S^2 - S^-2)`,
 
@@ -208,8 +214,9 @@ Whether the public planar stencil `L` is such an `L` is decided exactly: for
 so `-D^2 = L_public` requires `x^2 + 2xy = 65/324`, `y^2 - 2xy = 29/324`,
 i.e. `t = y/x` a root of `65 t^2 - 188 t - 29 = 0`, discriminant
 `42884 = 4 . 71 . 151`, not a square. No rational antisymmetric first
-difference on `Z/5` squares to the public stencil; the required `D` lives in
-`Q(sqrt(10721))`, `10721 = 71 . 151 = 53605/5`, the primes already in the
+difference on `Z/5` squares to the public stencil; the ratio `y/x` lives in
+`Q(sqrt(10721))` and `x`, `y` themselves need one more square root (degree 4
+over `Q`), `10721 = 71 . 151 = 53605/5`, the primes already in the
 denominators of the #909 arrays. The rational centered difference gives a
 different Laplacian, `L_c = -D_c^2` with entries `1/2` at `0` and `-1/4` at
 shifts `+-2`.
@@ -219,13 +226,17 @@ metric and TT sectors and accept an algebraic `D` in the shift and gauge
 sector, where it never enters a physical readout; or (beta) adopt a rational
 `D` and its `L_D` for the whole constrained system, which changes the
 propagation operator of the TT sector away from the registered stencil.
-The identities of sections 2 to 6 are the same in both.
+The identities of sections 2 to 6 are the same in both. The fork is complete
+only for an antisymmetric circulant `D` on the same carrier. Outside this class
+the public stencil does have a rational factorization: with
+`(B_k f)_r = f_(r+k) - f_r`, `L = (29/324) B_1^T B_1 + (65/324) B_2^T B_2`.
+This is not yet a construction with a shift.
 
 ## 8. What this candidate does not deliver
 
 - Second order. The TT self-source of the decoder reading (the `sigma` of
   #909) needs the cubic lattice action with a lattice curvature. The linear
-  structure fixes its time placement in advance: `K` lives on half slices,
+  structure with the staggering chosen here suggests a time placement: `K` lives on half slices,
   so the second-order Hamiltonian constraint at slice `n` will carry
   `K(n - 1/2) K(n + 1/2)`-type terms, not the same-slice `(Delta h)^2` of the
   transcriptions (i)/(ii). Those transcriptions remain undecided here.
