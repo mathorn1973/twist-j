@@ -6,6 +6,13 @@ Status: reviewed NON-CANONICAL PASS, including actual public two-architecture
 replay in [draft PR #1308](https://github.com/mathorn1973/twist-j/pull/1308).
 No Canon status is assigned.
 
+Note on storage: the basis of this text is Canon v95. Since v96 the Canon rows
+FIELD-CONSERVATIVE-CHAIN-LAW and FIELD-CHAIN-FIRST-WORK treat chains of N>=2 such
+cells with a different step order. The step order used here and its period-five
+result were not taken into Canon and remain a candidate. On a later main
+verify.py in this directory stops at its v95 source hash check; use the bridge
+in reproduce/FIELD-TWO-CELL-ENERGY-TRANSFER-N/.
+
 ## Constructed transfer and the matched control
 
 One complete 63-coordinate integer law joins two disjoint L5 cells through

@@ -1,5 +1,12 @@
 # Exact two-cell neutral energy-transfer audit
 
+Note for later Canon versions: the primary pins six source files at Canon v95.
+On a later main this source check cannot pass, so the bridge now skips that
+one check; every mathematical check still runs. On current main run
+`python3 reproduce/FIELD-TWO-CELL-ENERGY-TRANSFER-N/verify.py` and compare the
+output with EXPECTED.txt. The bridge hash in RUN.md and RUNNER.txt belongs to
+the original bridge.
+
 PUBLIC / NON-CANONICAL, L1. Reservation #1307; no Canon status is assigned.
 The law, self-contained proof, preregistration and two independent exact
 implementations are in `notes/C-FIELD-TWO-CELL-ENERGY-TRANSFER-N/`.
