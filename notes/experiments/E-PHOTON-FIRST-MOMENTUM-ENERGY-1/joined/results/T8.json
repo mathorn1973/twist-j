@@ -1,0 +1,125 @@
+{
+  "gate": "PASS",
+  "time": 8,
+  "failed": [],
+  "max_rhat": {
+    "native0": 1.0293142559953505,
+    "native1": 1.028403831950063
+  },
+  "tail_spread": [
+    1.2288426220375008,
+    1.6548730216588912
+  ],
+  "tail": [
+    [
+      3.3895151987259095e-05,
+      5.380216914106266e-05
+    ],
+    [
+      4.426435724539e-05,
+      4.7791729081521966e-05
+    ],
+    [
+      4.07213454030471e-05,
+      3.4785424088532954e-05
+    ],
+    [
+      4.9263077790139584e-05,
+      8.753925476611371e-05
+    ]
+  ],
+  "paths": [
+    [
+      {
+        "any": 12,
+        "anchored": 10,
+        "joined": 9,
+        "joined_labels": 8,
+        "physical_high": 1,
+        "physical_up": 1,
+        "physical_down": 1
+      },
+      {
+        "any": 14,
+        "anchored": 10,
+        "joined": 10,
+        "joined_labels": 9,
+        "physical_high": 0,
+        "physical_up": 0,
+        "physical_down": 0
+      }
+    ],
+    [
+      {
+        "any": 11,
+        "anchored": 9,
+        "joined": 9,
+        "joined_labels": 9,
+        "physical_high": 0,
+        "physical_up": 0,
+        "physical_down": 0
+      },
+      {
+        "any": 9,
+        "anchored": 8,
+        "joined": 8,
+        "joined_labels": 8,
+        "physical_high": 0,
+        "physical_up": 0,
+        "physical_down": 0
+      }
+    ],
+    [
+      {
+        "any": 10,
+        "anchored": 8,
+        "joined": 8,
+        "joined_labels": 8,
+        "physical_high": 0,
+        "physical_up": 0,
+        "physical_down": 0
+      },
+      {
+        "any": 18,
+        "anchored": 16,
+        "joined": 16,
+        "joined_labels": 14,
+        "physical_high": 0,
+        "physical_up": 0,
+        "physical_down": 0
+      }
+    ],
+    [
+      {
+        "any": 13,
+        "anchored": 10,
+        "joined": 10,
+        "joined_labels": 10,
+        "physical_high": 0,
+        "physical_up": 0,
+        "physical_down": 0
+      },
+      {
+        "any": 8,
+        "anchored": 5,
+        "joined": 5,
+        "joined_labels": 4,
+        "physical_high": 0,
+        "physical_up": 0,
+        "physical_down": 0
+      }
+    ]
+  ],
+  "diagnostic_thermal_direct": [
+    0.7653129327661666,
+    0.8143965608668237,
+    0.271203217524451,
+    0.397674706732069
+  ],
+  "diagnostic_thermal_stratified": [
+    0.7632647893421074,
+    0.7913196330299896,
+    0.2916739567734552,
+    0.41377431442663404
+  ]
+}

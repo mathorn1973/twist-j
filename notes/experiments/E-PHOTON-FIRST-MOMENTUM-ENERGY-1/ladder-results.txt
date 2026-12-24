@@ -1,0 +1,6 @@
+L T status max_Rhat min_plane_moves min_swap roundtrips_per_start changed_trips_per_start coherent_changes_per_start E_central E_adverse frac_v1.5 frac_v2 failed
+4 32 STOP_MIXING 1.269246 214 0.014526 2,1,0,0 1,1,0,0 1921,1904,1995,1958 1.31924214 1.36334244 0.09118994 0.13331844 wind13,flux03,flux13,flux23,global03,global13,global23,roundtrips,swap-acceptance,coherent-mobility
+L T status max_Rhat min_plane_moves min_swap roundtrips_per_start changed_trips_per_start coherent_changes_per_start E_central E_adverse frac_v1.5 frac_v2 failed
+6 12 STOP_MIXING 1.047837 469 0.056519 0,1,1,1 0,0,0,1 82,30,0,130 0.98441278 1.04503619 0.16390374 0.25081583 roundtrips,coherent-mobility
+L T status max_Rhat min_plane_moves min_swap roundtrips_per_start changed_trips_per_start coherent_changes_per_start E_central E_adverse frac_v1.5 frac_v2 failed
+8 16 STOP_MIXING 1.285181 877 0.033203 0,0,0,0 0,0,0,0 308,178,108,386 0.74782768 0.77574966 0.21112594 0.30589413 poly0,global_norm2,wind03,flux03,global03,global23,roundtrips,swap-acceptance,coherent-mobility

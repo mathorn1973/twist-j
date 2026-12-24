@@ -1,0 +1,32 @@
+{
+  "status": "NON-CANONICAL informal exact replays; not a formal public probe gate",
+  "date": "2026-12-10",
+  "runs": [
+    {
+      "source_commit": "6a154bfe15eb0524e88350e8506ca84d6ca83ab4",
+      "command": "python3 -B verify_all.py",
+      "system": "Linux",
+      "architecture": "aarch64",
+      "python": "3.11.2",
+      "returncode": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 499,
+      "stdout_sha256": "818e17a875db9fd77e7ffc87c0480fb4cbaf166aa136404be9376e144e5a90bf",
+      "worktree_clean": true
+    },
+    {
+      "source_commit": "a70faa0f3940f29d8cf4b1cc3388fc69efa5d352",
+      "command": "python3 -B verify_continuation.py",
+      "system": "Linux",
+      "architecture": "aarch64",
+      "python": "3.11.2",
+      "returncode": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 641,
+      "stdout_sha256": "9e15ebc388169d65360d1bbd20179c84c0bdf70bffea3a42e8a808b3af722af2",
+      "manifest_sha256": "5168c655b5e6086ab14f708acb45978da3b855cb6b073da6c376d7c9156d9720",
+      "elapsed_ms": 20038,
+      "worktree_clean": true
+    }
+  ]
+}

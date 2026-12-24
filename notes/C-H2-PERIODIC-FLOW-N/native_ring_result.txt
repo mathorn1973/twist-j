@@ -1,0 +1,120 @@
+{
+  "carrier": "2x4 H3; 32 O-words plus matching bit; one four-site CLK column",
+  "class": "zero column sum; all four CLK words congruent modulo 2; material zero",
+  "complete_Q16_shell_cases_including_both_matching_bits": 600,
+  "complete_Q16_shell_current_counts": {
+    "-25": 40,
+    "0": 520,
+    "25": 40
+  },
+  "minimum_Q_with_nonzero_integrated_scalar_current_in_class": 16,
+  "minimum_phase_shell_cases_including_both_matching_bits": 200,
+  "minimum_phase_shell_current_counts": {
+    "-25": 40,
+    "0": 120,
+    "25": 40
+  },
+  "native_bridge_to_Maxwell_all_six_fluxes": "not supplied; one ring current span has rational dimension at most two",
+  "phase_table_a_1_b_rho_k_initial_matching_0": [
+    {
+      "H": [
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Q": 16,
+      "least_complete_period": 10,
+      "per_bond_H": [
+        10,
+        0,
+        -5,
+        -5,
+        0
+      ],
+      "per_bond_Q": 25
+    },
+    {
+      "H": [
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Q": 16,
+      "least_complete_period": 10,
+      "per_bond_H": [
+        5,
+        0,
+        10,
+        10,
+        0
+      ],
+      "per_bond_Q": 0
+    },
+    {
+      "H": [
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Q": 16,
+      "least_complete_period": 10,
+      "per_bond_H": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "per_bond_Q": 0
+    },
+    {
+      "H": [
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Q": 16,
+      "least_complete_period": 10,
+      "per_bond_H": [
+        -5,
+        0,
+        -10,
+        -10,
+        0
+      ],
+      "per_bond_Q": 0
+    },
+    {
+      "H": [
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "Q": 16,
+      "least_complete_period": 10,
+      "per_bond_H": [
+        -10,
+        0,
+        5,
+        5,
+        0
+      ],
+      "per_bond_Q": -25
+    }
+  ],
+  "resource_formula": "Q=4*(q(B)+q(a)+q(b))",
+  "status": "NON-CANONICAL; exploratory exact native calculation",
+  "two_by_two_material_zero_examples_audited": 49,
+  "two_tick_map": "(B,a,b)->(rho^2*B,rho*a,rho*b)"
+}
+EXACT NATIVE RING AUDIT PASS
