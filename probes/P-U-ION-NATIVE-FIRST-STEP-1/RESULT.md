@@ -3,7 +3,8 @@
 **Status: PASS of the preregistered exact audit; NON-CANONICAL,
 conditional ideal-model construction.** Public Canon v97 and the physical
 HOLD remain unchanged. This is a local first-step result, not an earned
-public Canon status or an experimental realization.
+public Canon status or an experimental realization. Canon v97 was the
+declared public Canon when this probe was pinned and run.
 
 ## Concrete result
 
