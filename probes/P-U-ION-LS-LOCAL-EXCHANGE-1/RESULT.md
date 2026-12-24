@@ -12,6 +12,11 @@ post-pin scientific correction was made.
 
 ## 1. What is constructed
 
+The labels below use the fixed unequal dictionary of #1363
+(`notes/C-U-ION-OFFSET-GLOBAL-AUDIT-N`), in which the second receiver port
+stores q as physical label q+4 mod 5. The second input family |s,4> is the
+actual one only in this dictionary.
+
 For the two actual input families, there are two fixed finite common-control
 words W_1 and W_4. In the frozen interaction frame, with residual scalar
 phases factored as specified in MODEL.md, they satisfy
@@ -80,6 +85,10 @@ inverse phases, all twenty-five fixed-profile polynomial identities,
 stationary local-phase cancellation, carrier unitarity, D-D compilation,
 all 200 complete pair-block columns and all ten actual coherent target
 columns. It checked the primitive counts and angle bounds exactly.
+In these columns each twenty-loop echo enters as its derived diagonal gate G:
+phase 1 on equal labels and -i on unequal labels. The value -i follows in
+PROOF.md from the chosen ideal light-shift intensity; it is not a device
+calibration.
 
 The independent implementation used separate exact arithmetic and a
 different affine compiler to check the same diagonal phase derivation,
