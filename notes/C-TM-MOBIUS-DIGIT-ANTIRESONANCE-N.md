@@ -696,7 +696,7 @@ The constant mode is
 
 up to the chosen endpoint convention.
 
-RH asks, equivalently at the power-bound level,
+RH is equivalent to the bound \(M(x)=O_\varepsilon(x^{1/2+\varepsilon})\) for all \(x\) and every \(\varepsilon>0\). At the dyadic points used here it therefore implies
 
 \[
 |\widehat\mu_k(\varnothing)|
