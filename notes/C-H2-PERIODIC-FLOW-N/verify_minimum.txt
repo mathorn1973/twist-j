@@ -1,0 +1,271 @@
+{
+  "arbitrary_energy_minimum_active_original_coordinates_for_nonzero_flux": 15,
+  "constrained_shell_counts_by_squared_norm": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 420
+  },
+  "four_coordinate_companion": [
+    [
+      0,
+      0,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      1,
+      -1
+    ]
+  ],
+  "four_coordinate_energy_gram": [
+    [
+      8,
+      -2,
+      -2,
+      -2
+    ],
+    [
+      -2,
+      8,
+      -2,
+      -2
+    ],
+    [
+      -2,
+      -2,
+      8,
+      -2
+    ],
+    [
+      -2,
+      -2,
+      -2,
+      8
+    ]
+  ],
+  "invariant_lattice_binary_weight_enumerator": {
+    "0": 1,
+    "4": 20,
+    "6": 160,
+    "8": 150,
+    "10": 160,
+    "12": 20,
+    "16": 1
+  },
+  "minimum_distinct_fluxes_including_zero": 13,
+  "minimum_energy": 4,
+  "minimum_flux_basis_convention": "F_i: electric row i zero; flattened 2F lexicographically positive",
+  "minimum_flux_basis_rank": 6,
+  "minimum_nonzero_flux_orbits": 24,
+  "minimum_nonzero_flux_states": 120,
+  "minimum_orbits": 84,
+  "minimum_states": 420,
+  "status": "NON-CANONICAL; exploratory exact calculation, no native/physical claim",
+  "two_zero_coordinate_kernel_classes": 45,
+  "two_zero_coordinate_pairs_checked": 120,
+  "unconstrained_shell_statistics": {
+    "4": {
+      "(False, False)": 150,
+      "(True, False)": 10
+    },
+    "6": {
+      "(False, False)": 1500,
+      "(False, True)": 3600,
+      "(True, False)": 20
+    }
+  },
+  "user_flux_coefficients_in_minimum_flux_basis": [
+    0,
+    0,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "witness_flux_times_two": [
+    [
+      3,
+      -4,
+      -3,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      -4,
+      4,
+      0,
+      -3,
+      0,
+      0
+    ],
+    [
+      -3,
+      4,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      -4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      -3,
+      0,
+      -4,
+      0,
+      3,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      -3,
+      0,
+      4,
+      -4
+    ]
+  ],
+  "witness_orbit": [
+    [
+      -1,
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      -1,
+      -1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      -1,
+      1,
+      0,
+      0,
+      -1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      -1,
+      -1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      -1,
+      -1,
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      -1,
+      1,
+      0,
+      -1,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      -1,
+      1
+    ]
+  ]
+}
+EXACT MINIMUM AUDIT PASS

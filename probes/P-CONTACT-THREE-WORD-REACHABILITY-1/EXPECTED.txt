@@ -1,0 +1,4 @@
+Four native translation templates in four embeddings; index five and exact dyadic descent.
+Complete labelled two-plus/two-minus orbit: 45 states; odd-difference refusals.
+105 literal pairs (6,2), one blank, 663 accepted contacts: retained outputs 20 and 12.
+Three shifted energy accounts; one supplied zero requires at least 61 pairs for the two outputs.

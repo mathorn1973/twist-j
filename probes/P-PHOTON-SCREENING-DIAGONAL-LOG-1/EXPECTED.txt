@@ -1,0 +1,4 @@
+anchored 4D symbol: 255 momenta, both signed traces and six mean diagonals exact
+period-eleven convolution: 14641 complete Fourier checks and three rescaled pairings exact
+explicit infinity-norm shell sizes, both dyadic tails and the logarithmic coefficient: PASS
+native free cube: 3125 fields, opposite-face source slope 1/33 and strictly positive curvature
