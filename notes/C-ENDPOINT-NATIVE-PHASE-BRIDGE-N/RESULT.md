@@ -87,7 +87,7 @@ POLICY PASS was checked locally; CI results belong to the PR check records.
 
 ## Disposition
 
-The source draft #1413 remains unchanged and unmerged. No Canon, Registry,
+The source draft #1413 was unchanged and unmerged when this was written. No Canon, Registry,
 Frontier, GATES, tools, workflows or formal probes change. The full compact
 photon phase, deconfinement and physical-energy admission remain open.
 The next positive bridge needs independent phase-bearing preparation and
