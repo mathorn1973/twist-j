@@ -4,7 +4,7 @@
 
 ## Disposition
 
-**[candidate-T]** The written proof in \`PROOF.md\` gives four exact finite-volume results for the fixed photon weight:
+**[candidate-T]** The written proof in `PROOF.md` gives four exact finite-volume results for the fixed photon weight:
 
 1. the continuous seam derivative at the two relevant fifth-root twists is exactly a one-plaquette discrete finite difference;
 2. every discrete-source partition sum is a binary-pair Gram square;
