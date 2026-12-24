@@ -1,0 +1,5 @@
+Gamma_1(100), weight 3, index 7200: two integer coefficient tests vanish through degree 1800.
+The fixed-configuration pair gives the exact nonzero rational sextic 125/2048.
+Native signed incidence: five fluxes and six face orientations pass on sides 3,7,9,11.
+Full two-label tapes of lengths 3 and 9 have two fixed configurations and exact orbit cancellation.
+Two physical compact-carrier ratios and their sextic match the residues on sides 3,7,9,11,13,27.
