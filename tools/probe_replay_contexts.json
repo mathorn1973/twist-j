@@ -163,6 +163,53 @@
         }
       }
     },
+    "P-INTEGER-RECIPROCAL-SOURCE-ACTION-1": {
+      "pin_commit": "a369fbf85feb79a2a10716b8bd7efd9ff8da5814",
+      "verifier": {
+        "git_blob": "f48596738eb93e130a8bf7de2dc8914218c7cd29",
+        "sha256": "2af1a3074b5d934075d33c9dd946bec51b5c982bd04bdc491a6370dfcb41c426",
+        "bytes": 32577
+      },
+      "prereg": {
+        "git_blob": "e3ed720883cc3b9474a60b1503cc6dc1e3e4f1c5",
+        "sha256": "591130cef486d8832d98643c32551f971eaacb0a3c05a57e293d6b7f600d21f0",
+        "bytes": 21428
+      },
+      "context_files": {
+        "canon/CANON.md": {
+          "git_blob": "eb17f2a31cd100fcfb1f201e19a0461aa19b30b7",
+          "sha256": "d87657aeccc568dd668718fb9cbea6136643e5db32dd4e289a4de328e64f824b",
+          "bytes": 1052518
+        },
+        "canon/CORE.md": {
+          "git_blob": "a9dd840aa7d7df132181e5d84bb8908fd0a12df9",
+          "sha256": "9d5617a163bc7a4e1964d41861ff7f2f44009117c61debe08a4e1547c88be728",
+          "bytes": 30714
+        },
+        "canon/FRONTIER.md": {
+          "git_blob": "acc208da19cf123cd50f538ee1f967530daadbc4",
+          "sha256": "8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0",
+          "bytes": 27382
+        },
+        "canon/REGISTRY.tsv": {
+          "git_blob": "e679b71dee5fa70ce70d4dfa99840a7a1b5c2599",
+          "sha256": "5cd008147435bf1facfe93b2e05d9d7e41554d73f647ad09659aac002195890d",
+          "bytes": 532811
+        },
+        "canon/CHANGELOG.md": {
+          "git_blob": "4de1b3b8b75d3d7c1bfc3e5138ce7015f3e83e03",
+          "sha256": "79f6bd8f30b1f845ae918b7374049f4bf8e0a2270e89b4c5223469a93855f078",
+          "bytes": 207770
+        }
+      },
+      "bundle_files": {
+        "probes/P-INTEGER-RECIPROCAL-SOURCE-ACTION-1/breaker.py": {
+          "git_blob": "84abf8038e2cb23d9bada840a9f95cb44d9a6865",
+          "sha256": "8486ed7ee12349433f1e5d252d4dc3ec6a75d762a5a0ace6753856ae9ecf394c",
+          "bytes": 40327
+        }
+      }
+    },
     "P-TWO-USE-READOUT-FAILURE-REGRESSION-2": {
       "pin_commit": "0803c167d5e903a216b3cd96d9f7c6fcf4e62345",
       "verifier": {
@@ -337,6 +384,53 @@
         }
       }
     },
+    "P-INTEGER-JOINT-VARIATION-1": {
+      "pin_commit": "fe5456f1aac8adcc3fdb0222df81f7e2fc773977",
+      "verifier": {
+        "git_blob": "4ba09f46a4ba36089988f0b7025493787a163441",
+        "sha256": "bf0c7a1df9315534236602356f142d9f762e348ff36fe5560d57964d22d0ee70",
+        "bytes": 22620
+      },
+      "prereg": {
+        "git_blob": "465a340eb21d5fea93ca1c2c71ee57e4cd848871",
+        "sha256": "83430002a51a71790eed29b3fb51dcdaf8aa89761f74f616711b284e052344f3",
+        "bytes": 16856
+      },
+      "context_files": {
+        "canon/CANON.md": {
+          "git_blob": "eb17f2a31cd100fcfb1f201e19a0461aa19b30b7",
+          "sha256": "d87657aeccc568dd668718fb9cbea6136643e5db32dd4e289a4de328e64f824b",
+          "bytes": 1052518
+        },
+        "canon/CORE.md": {
+          "git_blob": "a9dd840aa7d7df132181e5d84bb8908fd0a12df9",
+          "sha256": "9d5617a163bc7a4e1964d41861ff7f2f44009117c61debe08a4e1547c88be728",
+          "bytes": 30714
+        },
+        "canon/FRONTIER.md": {
+          "git_blob": "acc208da19cf123cd50f538ee1f967530daadbc4",
+          "sha256": "8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0",
+          "bytes": 27382
+        },
+        "canon/REGISTRY.tsv": {
+          "git_blob": "e679b71dee5fa70ce70d4dfa99840a7a1b5c2599",
+          "sha256": "5cd008147435bf1facfe93b2e05d9d7e41554d73f647ad09659aac002195890d",
+          "bytes": 532811
+        },
+        "canon/CHANGELOG.md": {
+          "git_blob": "4de1b3b8b75d3d7c1bfc3e5138ce7015f3e83e03",
+          "sha256": "79f6bd8f30b1f845ae918b7374049f4bf8e0a2270e89b4c5223469a93855f078",
+          "bytes": 207770
+        }
+      },
+      "bundle_files": {
+        "probes/P-INTEGER-JOINT-VARIATION-1/breaker.py": {
+          "git_blob": "7348958b5b7ad4683a5e061678e6e60fed214b54",
+          "sha256": "197deeed1042108d287ebd6f5bad6f22a0e29793653e0169987043ba2b3dd601",
+          "bytes": 33921
+        }
+      }
+    },
     "P-INTEGER-LOCAL-AUXILIARY-NOETHER-1": {
       "pin_commit": "45648ac0d495a55a6c76e90dfd0fe56e042bf224",
       "verifier": {
@@ -428,6 +522,53 @@
           "git_blob": "a2b82282f5d3e4674e4aa3cbcd8f43453ed90d12",
           "sha256": "00581c4ba48cdd0442e336ef4759ffe42f29a3bfd14b248a040522e3d5c807d6",
           "bytes": 31726
+        }
+      }
+    },
+    "P-INTEGER-POSITIVE-KINETIC-JOINT-1": {
+      "pin_commit": "bd7e1dada3a4869ecfae76c0aea03c0a88c9983f",
+      "verifier": {
+        "git_blob": "14afb4613d45f9422d790964d83ce5adbc23844b",
+        "sha256": "7fdea52ae7f106f45104bb7d7a7e9f7d13f36c8a1f9e14cc028ed5f634fbfd3b",
+        "bytes": 27218
+      },
+      "prereg": {
+        "git_blob": "f32a1398ef772f83bd83ecccf57c3dc68ef60daa",
+        "sha256": "343340814f65850c2a745746039c9db599c4f325c0afb4aed7611e2800d532a6",
+        "bytes": 16977
+      },
+      "context_files": {
+        "canon/CANON.md": {
+          "git_blob": "eb17f2a31cd100fcfb1f201e19a0461aa19b30b7",
+          "sha256": "d87657aeccc568dd668718fb9cbea6136643e5db32dd4e289a4de328e64f824b",
+          "bytes": 1052518
+        },
+        "canon/CORE.md": {
+          "git_blob": "a9dd840aa7d7df132181e5d84bb8908fd0a12df9",
+          "sha256": "9d5617a163bc7a4e1964d41861ff7f2f44009117c61debe08a4e1547c88be728",
+          "bytes": 30714
+        },
+        "canon/FRONTIER.md": {
+          "git_blob": "acc208da19cf123cd50f538ee1f967530daadbc4",
+          "sha256": "8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0",
+          "bytes": 27382
+        },
+        "canon/REGISTRY.tsv": {
+          "git_blob": "e679b71dee5fa70ce70d4dfa99840a7a1b5c2599",
+          "sha256": "5cd008147435bf1facfe93b2e05d9d7e41554d73f647ad09659aac002195890d",
+          "bytes": 532811
+        },
+        "canon/CHANGELOG.md": {
+          "git_blob": "4de1b3b8b75d3d7c1bfc3e5138ce7015f3e83e03",
+          "sha256": "79f6bd8f30b1f845ae918b7374049f4bf8e0a2270e89b4c5223469a93855f078",
+          "bytes": 207770
+        }
+      },
+      "bundle_files": {
+        "probes/P-INTEGER-POSITIVE-KINETIC-JOINT-1/breaker.py": {
+          "git_blob": "ed842522057dcb572db6b0c0846a36e1103d95e7",
+          "sha256": "071bd62a5ef52a03f413ff6069fc0e3f468615dfde73ca09d4cdd9add2009ec9",
+          "bytes": 39476
         }
       }
     },
@@ -851,6 +992,53 @@
           "git_blob": "7fd786c7bb7912b6f95c699467b4fc22876e3542",
           "sha256": "4d5aae167226b92dfefb68e67f2386fd3372e34f80f97331a95be886c5f1cb61",
           "bytes": 62601
+        }
+      }
+    },
+    "P-INTEGER-CUBIC-NOETHER-CLOSURE-1": {
+      "pin_commit": "d978a878dd6044d7ba297d8402195a522e6fc8f8",
+      "verifier": {
+        "git_blob": "36dce92451a5faca4211603457eb48dff7379987",
+        "sha256": "8d923cae191c3677c06c08aa18c1becc182c222e449002872425ff7991c4212f",
+        "bytes": 24983
+      },
+      "prereg": {
+        "git_blob": "69fe8743b2c55f981fe3d3f608e553687f97755b",
+        "sha256": "601e11e228261c9ee2d4614039dcf44b31664d61586d43ddbdde6dc5bf5b17bb",
+        "bytes": 20804
+      },
+      "context_files": {
+        "canon/CANON.md": {
+          "git_blob": "eb17f2a31cd100fcfb1f201e19a0461aa19b30b7",
+          "sha256": "d87657aeccc568dd668718fb9cbea6136643e5db32dd4e289a4de328e64f824b",
+          "bytes": 1052518
+        },
+        "canon/CORE.md": {
+          "git_blob": "a9dd840aa7d7df132181e5d84bb8908fd0a12df9",
+          "sha256": "9d5617a163bc7a4e1964d41861ff7f2f44009117c61debe08a4e1547c88be728",
+          "bytes": 30714
+        },
+        "canon/FRONTIER.md": {
+          "git_blob": "acc208da19cf123cd50f538ee1f967530daadbc4",
+          "sha256": "8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0",
+          "bytes": 27382
+        },
+        "canon/REGISTRY.tsv": {
+          "git_blob": "e679b71dee5fa70ce70d4dfa99840a7a1b5c2599",
+          "sha256": "5cd008147435bf1facfe93b2e05d9d7e41554d73f647ad09659aac002195890d",
+          "bytes": 532811
+        },
+        "canon/CHANGELOG.md": {
+          "git_blob": "4de1b3b8b75d3d7c1bfc3e5138ce7015f3e83e03",
+          "sha256": "79f6bd8f30b1f845ae918b7374049f4bf8e0a2270e89b4c5223469a93855f078",
+          "bytes": 207770
+        }
+      },
+      "bundle_files": {
+        "probes/P-INTEGER-CUBIC-NOETHER-CLOSURE-1/breaker.py": {
+          "git_blob": "89e2adaa766512bab63fd6baf71721f817fc60cf",
+          "sha256": "9958cb1d47d6afd7bbad7869bf72416ae404d4311c2797ec26ff36318bc776ed",
+          "bytes": 36610
         }
       }
     }
