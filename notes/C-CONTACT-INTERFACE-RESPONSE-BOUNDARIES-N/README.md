@@ -23,7 +23,7 @@ that coefficient in its explicit interface class.
 
 | Statement | Exact scope and consequence |
 |---|---|
-| Fixed projector-load bound | For a prescribed unit input, fixed unitary mixing, matched unloaded readout and loads (Id+x P_k)^(-1), a linear coefficient -1 forces Re[x^2] at least 1. This excludes 3/5 in that class. |
+| Fixed projector-load bound | For a prescribed unit input, fixed unitary mixing, matched unloaded readout and loads (Id+x P_k)^(-1), a linear coefficient -1 forces Re[x^2] at least 1. This excludes 3/5 in that class. All loads here carry the same x with weight 1. With separately chosen weights c_k, loads (Id+c_k x P_k)^(-1) can reach 3/5: five passes with P_k v=v and c_k=1/5 give (1+x/5)^(-5). |
 | Projection versus constrained inversion | Passive reading, projection after each solved load and a constraint imposed during the solution give different responses. Finite positive stiffness leaves a strictly positive Schur correction in the coupled direction. |
 | Four-contact current transfer | An explicit prepared staircase transfers delta*(-1,-1,-1,-1,4). Four pair contacts are necessary and sufficient on those five slots for nonzero delta. Preparation and restoration are separate obligations. |
 | Returned-auxiliary decoupling | On a fixed branch, exact restoration implies block decoupling when permitted free-input differences span the entire free space. A fixed or correlated bank can defeat that premise. |
@@ -63,8 +63,8 @@ remain conditional smooth constructions with declared added structures.
 The native paired-phase work boundary in
 [#1915](https://github.com/mathorn1973/twist-j/pull/1915) concerns its own
 arithmetic reading. Their original restrictions remain in force. All five
-are public draft results, not newly accepted Canon statements through this
-note.
+were public drafts when this note was written and are now probes on `main`.
+This note does not make them Canon statements.
 
 The new short proofs belong in this analytical note now. A numerical scan
 cannot replace their hypotheses or upgrade their scope. Independent

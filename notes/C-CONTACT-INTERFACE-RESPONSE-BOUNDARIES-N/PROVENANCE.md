@@ -6,7 +6,7 @@
 Reservation: [#1918][claim]. Readback date: 2026-11-05.
 
 This package records conditional hand proofs and source boundaries prompted
-by Marek's supplied discussion. The proposed constructions and conclusions
+by a discussion supplied by the owner. The proposed constructions and conclusions
 were already exposed during that discussion. This is not a blind discovery
 or a preregistered computational result, and it makes no originality claim.
 Its mathematical premises are stated in the accompanying notes.

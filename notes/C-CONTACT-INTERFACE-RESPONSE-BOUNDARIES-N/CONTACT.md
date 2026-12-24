@@ -307,6 +307,10 @@ h_i=|sigma_i(F)|^2-1. Inputs S=1 and S=u=1-j give
 The two u weights are (5-sqrt(5))/2 and (5+sqrt(5))/2, which differ.
 The equations force h_1=h_2=0. A family consisting only of rational
 multiples of one S supplies only one equation and is not sufficient.
+This remark concerns the account Q alone. The contacts are unitary over K, so
+the sum of z_i*bar(z_i) is conserved too, and it gives F*bar(F)=1 already for
+one nonzero S. That does not make F a fifth root of one: F=(1+3*rho)/(3+rho)
+has F*bar(F)=1 and is not a fifth root of one.
 
 If some explicit outgoing coordinates are permitted to change while all
 other auxiliaries return, their total account change must instead be
