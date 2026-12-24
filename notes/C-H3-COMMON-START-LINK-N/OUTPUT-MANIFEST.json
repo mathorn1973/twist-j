@@ -1,0 +1,57 @@
+{
+  "license": "Apache-2.0",
+  "schema": "h3-common-start-stdout-custody-v1",
+  "source_commit": "04665d8fff34c6d6ce8b61c5cbfc2ee8e6539538",
+  "source_repository": "https://github.com/mathorn1973/twist-j",
+  "status": "NON-CANONICAL; NO AUTHORITY",
+  "streams": [
+    {
+      "assembly": "Concatenate parts in the listed order, inserting no bytes.",
+      "bytes": 6633654,
+      "encoding": "ASCII; original LF bytes retained",
+      "lines": 247,
+      "logical_name": "EXPECTED.txt",
+      "parts": [
+        {
+          "byte_offset": 0,
+          "bytes": 4156194,
+          "first_line": 1,
+          "last_line": 186,
+          "path": "EXPECTED.part-0001.txt",
+          "sha256": "830f09a504e53f1d269771527da9a1aa0cc7478166be8b0d96959c796b3ac230"
+        },
+        {
+          "byte_offset": 4156194,
+          "bytes": 2477460,
+          "first_line": 187,
+          "last_line": 247,
+          "path": "EXPECTED.part-0002.txt",
+          "sha256": "abe22d84a5eb5eb708b271dc13e2f5c34c83fac67387cbe087fdcaf217a74456"
+        }
+      ],
+      "sha256": "ca5d289e41ac5db352daa43c551144439a0b0fe3faef0ad0c7922a4f24115904",
+      "source_program": "notes/C-H3-COMMON-START-LINK-N/verify.py",
+      "source_sha256": "9716e697462b5f1c4a9c8677d95be32c422904f5d9618b3fe944912d73f15a2d"
+    },
+    {
+      "assembly": "Single exact file.",
+      "bytes": 4252016,
+      "encoding": "ASCII; original LF bytes retained",
+      "lines": 167,
+      "logical_name": "BREAK.txt",
+      "parts": [
+        {
+          "byte_offset": 0,
+          "bytes": 4252016,
+          "first_line": 1,
+          "last_line": 167,
+          "path": "BREAK.txt",
+          "sha256": "b6f88c98985e538c21730382af03df7e4227a84460a66203380966eed8d1c922"
+        }
+      ],
+      "sha256": "b6f88c98985e538c21730382af03df7e4227a84460a66203380966eed8d1c922",
+      "source_program": "notes/C-H3-COMMON-START-LINK-N/break.py",
+      "source_sha256": "41f5086593aea9e46a24705dc1d2d4541a6589503d5879c5842b636bb47aaf7e"
+    }
+  ]
+}

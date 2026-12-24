@@ -1,0 +1,39 @@
+{
+  "endpoint_rows": 2048,
+  "node_rows_per_stage": 64,
+  "stages": 9,
+  "last_epoch": 8188,
+  "exchange_counts": [
+    2425,
+    2683,
+    2945,
+    3122,
+    3285,
+    3360,
+    3506,
+    3515
+  ],
+  "primary": {
+    "endpoint.tsv": {
+      "sha256": "b5eb8f90b6590bd4f3bdd15160adbf24953c931848c652c29d7f57b2165bf563",
+      "bytes": 250407
+    },
+    "nodes.tsv": {
+      "sha256": "921e87d1a070242b07d78904d3d1e79d85a5553442456177d0985e311d50c2c4",
+      "bytes": 48512
+    }
+  },
+  "public": {
+    "start-1-endpoint.tsv.gz": {
+      "sha256": "a82471dbf1fb00f96d67d5215f99f0981cc2128baef96a39404f14d07e18e12b",
+      "bytes": 14141
+    },
+    "start-1-gate-stats.tsv.gz": {
+      "sha256": "635c844c3765da95fe4da2e5d072513caa11d540b79b175645bd01fd13a6dfe0",
+      "bytes": 6780
+    }
+  },
+  "ensemble": "full",
+  "target": "control",
+  "start": 1
+}
