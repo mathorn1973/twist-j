@@ -51,8 +51,13 @@ the witness, not a separately generated second breadth-first search.
 
 The reported27 agrees with this new result. None of the other four inputs
 passes the first-four or helper-return target when given this unchanged
-word. A common five-input word remains open; input-specific success does
-not settle it. The first contact45 is the constructive identity
+word. This probe does not settle whether a common five-input word exists;
+input-specific success does not decide it. The later probe
+P-POLE-HEIGHT-FIVE-INPUT-REPLAY-1 verifies a different, 322-contact word
+that loads all five inputs from this same X preparation.
+
+The next remark is again about the 27-contact word
+found here. The first contact45 is the constructive identity
 C(u,X)=(2(1-j^3),0), with the reference and its consumed state fully present.
 
 ### A direct transition certificate for the27-word
