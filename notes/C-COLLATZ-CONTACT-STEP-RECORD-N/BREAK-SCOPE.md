@@ -2,7 +2,7 @@
 
 Status: NON-CANONICAL / L1. No authority or Canon promotion.
 
-Breaker owner: independent child session `/root/synthesis_breaker`.
+Breaker owner: independent child session `synthesis_breaker`.
 The parent author did not open this implementation before its freeze. The
 breaker read the frozen contract only and did not read or import `verify.py`,
 author stdout, or author boundary states.

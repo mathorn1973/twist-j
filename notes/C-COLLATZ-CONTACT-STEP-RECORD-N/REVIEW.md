@@ -4,7 +4,7 @@ Status: NON-CANONICAL / L1. Candidate-T symbolic review and candidate-C finite
 runtime evidence only. No Canon promotion, native-U realization, or physical
 apparatus closure.
 
-Reviewer: child session `/root/synthesis_breaker`.
+Reviewer: child session `synthesis_breaker`.
 
 ## Verdict
 
@@ -35,7 +35,8 @@ was opened. Only syntax compilation occurred before the freeze.
 - Frozen breaker SHA-256:
   `5fe58620266b6c49a83cbbc6f3ce8fc374e277bff74de66da6819c502710bf32`.
 - Frozen scope SHA-256:
-  `d3ab5f7bd1df35c9f96a61b2f76b58aae3a3d7fef59973f77b46133a5602fe03`.
+  `d3ab5f7bd1df35c9f96a61b2f76b58aae3a3d7fef59973f77b46133a5602fe03`
+  (frozen version; one local path was removed from the stored file later).
 
 Only after its source and scope had public byte-identical readback did the
 breaker execute. Its complete own execution finished before the author
