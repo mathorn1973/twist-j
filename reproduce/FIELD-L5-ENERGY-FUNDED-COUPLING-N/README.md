@@ -1,5 +1,12 @@
 # Exact local L5 coupling audit
 
+Note for later Canon versions: the primary pins six source files at Canon v95.
+On a later main this source check cannot pass, so the bridge now skips that
+one check; every mathematical check still runs. On current main run
+`python3 reproduce/FIELD-L5-ENERGY-FUNDED-COUPLING-N/verify.py` and compare the
+output with EXPECTED.txt. The bridge hash in RUN.md and RUNNER.txt belongs to
+the original bridge.
+
 PUBLIC / NON-CANONICAL, L1. Candidate C-FIELD-L5-ENERGY-FUNDED-COUPLING-N,
 claimed in issue #1305. No Canon status is assigned by this reproduction.
 

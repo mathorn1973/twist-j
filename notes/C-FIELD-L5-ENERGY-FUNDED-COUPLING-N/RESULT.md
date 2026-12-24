@@ -6,6 +6,12 @@ Reservation: issue #1305; [draft PR #1306](https://github.com/mathorn1973/twist-
 Status: reviewed NON-CANONICAL PASS, including the public two-architecture
 gate. No assertion was repaired after pinning. No Canon status is assigned.
 
+Note on storage: the basis of this text is Canon v95. Since v96 the local gate G
+is part of the Canon row FIELD-CONSERVATIVE-CHAIN-LAW. The period-ten result for
+the isolated cell was not taken into Canon and remains a candidate here. On a
+later main verify.py in this directory stops at its v95 source hash check; use
+the bridge in reproduce/FIELD-L5-ENERGY-FUNDED-COUPLING-N/.
+
 ## Constructed law
 
 The candidate supplies one total reversible gate on a complete, ordered
