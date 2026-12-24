@@ -89,3 +89,7 @@ The next unexecuted question is whether a new fixed full0 radiation drain can
 prevent the receiver's inverse contact at111 while preserving the original
 work and all earlier contact gates. It requires a new scoped preregistration.
 It does not extend, repair or reopen the current160-label experiment.
+
+Update at storage: this question was later executed in
+`notes/C-H3-COMMON-START-DRAIN-N/`. There the inverse contact is delayed from
+111 to 119, and LOCAL32 and SUM32 still fail.
