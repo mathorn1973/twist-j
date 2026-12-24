@@ -106,7 +106,7 @@ This follows by applying the concatenation to the direct sum of the indicated pr
 
 ## Exponential concentration on one noncommutative algebra
 
-**Candidate-D under the refined universal counting hypotheses for the one-prime replacement tests of round 8 and the full realization.** Fix one of the two level primes. Let $p_\alpha$ be each of its generic corner central projectors, $a_\alpha$ its round 8 column weight, and let the full finite group $Y=\widehat C$ act by the actual determinant multipliers. Put $H_\alpha=\{\chi\in Y:\chi\alpha=\alpha\}$, which includes all characters invisible on the opened finite corner. For $\theta\in\widehat H_\alpha$ let
+**Candidate-D under the refined universal counting hypotheses for the one-prime replacement tests of round 8 and the full realization.** Fix one of the two level primes. Let $p_\alpha$ be each of its generic corner central projectors, $a_\alpha$ its round 8 column weight, and let the full finite group $Y=\widehat C$ act by the actual determinant multipliers. Put $H_\alpha=\{\chi\in Y: \chi\alpha=\alpha\}$, which includes all characters invisible on the opened finite corner. For $\theta\in\widehat H_\alpha$ let
 $$
 Q_{\alpha,\theta}=p_\alpha e^H_\theta,\quad
 e^H_\theta=|H_\alpha|^{-1}\sum_{\chi\in H_\alpha}\overline{\theta(\chi)}M_\chi .

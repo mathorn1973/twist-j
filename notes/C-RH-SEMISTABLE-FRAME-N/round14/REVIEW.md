@@ -1,4 +1,4 @@
-# Round 14. Independent mathematical review
+# Round 14. Internal mathematical review (same session, not independent)
 
 **NON-CANONICAL. No authority or Canon status change.** The deductions below are **candidate-D**. The arithmetic application retains the genuine unitary-group realization, full row cut and fixed transport of rounds 11–13. The actual mixed-subspace defect bound remains **O**. This review uses paper arguments and source inspection.
 
