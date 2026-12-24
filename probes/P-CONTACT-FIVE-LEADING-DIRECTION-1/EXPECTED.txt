@@ -1,0 +1,6 @@
+Exact leading residue, direction and transfer agree on 28848 alternating words.
+A half block kills an incoming direction while its global top residue survives.
+Cyclic words by bad-transfer count 0, 1, >=2: [1241, 60, 107].
+The A,D commutator is the identity and has four cyclic bad transfers.
+Context control: blocks ((1, 2, 2), (0, 1, 1), (1, 2, 2), (0, 2, 2), (1, 1, 0), (0, 1, 1), (1, 1, 1), (0, 2, 2), (1, 4, 4), (0, 3, 3), (1, 1, 1), (0, 3, 3), (1, 1, 1), (0, 3, 3), (1, 4, 4), (0, 3, 3), (1, 0, 4), (0, 3, 3), (1, 1, 1), (0, 1, 0), (1, 2, 2), (0, 1, 1)); isolated interval [4,16]; isolated loss 1; contextual loss 2.
+PASS five-slot leading-direction and cyclic obstruction audit
