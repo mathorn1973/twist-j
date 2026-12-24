@@ -36,7 +36,27 @@ Per `POLICY.md` Section 3, because the formal gate completed and emitted an
 exact scientific stdout (`FALSIFIER=INITIAL_DATA`, `RESULT=FAIL`), this
 probe is closed by its `FAIL` result with `EXPECTED.txt` and `RUN.md`
 preserved. The identifier `P-INTEGER-RECIPROCAL-SOURCE-ACTION-1` is
-consumed and must not be reused, renamed, or resumed. The corrected
-specification and verifiers are retargeted under the fresh identifier
+consumed and must not be reused, renamed, or resumed. The specification
+and verifiers, with this table corrected, are retargeted under the fresh identifier
 `P-INTEGER-RECIPROCAL-SOURCE-ACTION-2` on branch
-`probe/P-INTEGER-RECIPROCAL-SOURCE-ACTION-2`.
+`probe/P-INTEGER-RECIPROCAL-SOURCE-ACTION-2` (pull request #1644, not merged
+when this record was written; this record does not rest on it).
+
+## Conclusion
+
+This FAIL certifies none of the claims B1-B5. The run stopped in the
+coupling-selection audit, so the history, action, witness and period
+audits and `breaker.py` were not run.
+
+The frozen `PROOF.md` must not be cited as a proof of B1-B5 either. It does
+not contain the wrong table, but it has these other errors:
+
+- Section 3.2, the no-go for unattenuated feedback (B3.4), is not proved.
+- Section 3.1 sums the source recursion incorrectly. The displayed chain of
+  equalities does not give the source equation stated after it, although
+  that equation is correct.
+- Section 3.3 prints `36*sqrt(5)` in the spectrum of `L`; the correct term
+  is `18*sqrt(5)`.
+- Section 4.1 gives `N(D)=6`; the correct value is 4.
+- Section 5.3 and `PREREG.md` B5 give the source residual the wrong sign
+  away from solutions.
