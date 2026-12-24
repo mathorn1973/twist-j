@@ -7,6 +7,12 @@ Author of record: A. M. Thorn. Reservation:
 This is the analytical successor to draft
 [#1713](https://github.com/mathorn1973/twist-j/pull/1713), at the exact inputs
 listed in [SOURCES.md](SOURCES.md).
+The pulse and receiver model comes from a draft in the private repository
+`mathorn1973/twistj-handoff`; the links to it in SOURCES.md and
+PROOF_LABELS.md do not open for a public reader. The equations that are used
+are written out in [PROOF_CURRENT.md](PROOF_CURRENT.md), sections 1 and 3 to
+5. "Actual" pulse or receiver below means this chosen auxiliary model, not
+the native U.
 
 **Both frozen exact programs passed their first executions.** The complete
 11-file package was published and read back byte for byte at accepted pin
