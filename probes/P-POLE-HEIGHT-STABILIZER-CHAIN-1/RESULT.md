@@ -3,6 +3,9 @@
 Status: NON-CANONICAL / L1. Exact finite audit passed on the first author
 x86_64 run. Construction outcome: INCONCLUSIVE_MINUS_TRANSPORT.
 No common-five word, impossibility or minimum is established.
+No frozen verification falsifier fired. The later merged probe
+P-POLE-HEIGHT-FIVE-INPUT-REPLAY-1 replays a 322-contact common-five word
+for this same contract. This probe's miss concerns only its own construction.
 
 ## Exact progress
 
@@ -58,8 +61,10 @@ so ignored_over_budget=0. The required u+B is absent. This certifies the
 stated two-sign, unrestricted-helper-endpoint exclusion in six slots.
 No additional runtime test beyond the frozen audit is claimed.
 
-All seven stocks are distinct and outside the predecessor's124classes,
-giving131certified exclusions among the171neutral stocks with Q<=20.
+All seven stocks are distinct and outside the predecessor's 124 classes.
+Those 124 exclusions are proved in P-POLE-HEIGHT-COMMON-ODD-1 (#1902) and
+are not re-proved here. Together they give 131 exclusions among the 171
+neutral stocks with Q<=20.
 The remaining40are not classified by this new audit. The external nine
 first-four successes and31remaining failures are not a newly reproduced
 full census or catalytic-restoration certificate.
