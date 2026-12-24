@@ -23,6 +23,15 @@ The original source PRs #1583/#1585 remain noncanonical and are not adopted
 as independently reviewed premises. R1/R2 keep their separate reviews.
 No scientific executable or numerical run is part of this submission.
 
+Status today (Public Canon v122): everything above describes v103. The
+probes of #1583 and #1585 are now on `main`, and the reviews R1 and R2 have
+been written. Canon now has the rows `RAMIFIED-AREA-WEYL-COVARIANCE` (`T`)
+and `COMMON-HISTORY-FUNDED-AREA-RECEIVER` (`T`). The second row is a fully
+specified but declared common apparatus. It is not derived from the original
+native U, and it supplies no dynamical bridge for `T_A=diag(J,phi)`. The
+question of this note about the original native system therefore stays
+`STOP_UNTYPED`.
+
 The useful boundary is concrete: a residue label is not a state embedding;
 a paid reset may still destroy information; refused moves have no Weyl
 displacement; central phase return is weaker than record/energy reset; and
