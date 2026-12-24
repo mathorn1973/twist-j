@@ -3,6 +3,7 @@
 Status: PASS
 Scope: NON-CANONICAL, NEW_DECLARED L1
 Fired falsifiers: none (`0` of `22` registered falsifiers fired)
+Errata: see `ERRATA.md`. The frozen `SOURCE.md` prints a wrong SHA-256 for `canon/REGISTRY.tsv` and a wrong pin and head for #1652; the correct values are given there.
 
 ## 1. Executive Summary
 
@@ -27,7 +28,7 @@ This probe resolves the three explicit second-order obligations exposed by `P-IN
 3. **Order-$\epsilon^2$ Extended Commutator Cancellation and Order-$\epsilon^3, \epsilon^4$ Residual:**
    For the multiplier-dependent vector fields $\hat\delta_\psi = \delta_0^{(\psi)} + \epsilon \delta_1^{(\psi)} + \epsilon^2 \delta_2^{(\psi)}$ on the full $133$-coordinate state space at $T = 5$, the multiplier variation $\delta_0^{(\psi)} \Psi_n[M] = \psi_n$ produces the order-$\epsilon^2$ cross-commutator
    $$(\delta_0^{(\psi)} \delta_2^{(\eta)} - \delta_0^{(\eta)} \delta_2^{(\psi)}) x = (G_\psi G_\eta - G_\eta G_\psi) x = -[\delta_1^{(\psi)}, \delta_1^{(\eta)}] x,$$
-   so the bare order-$\epsilon^2$ commutator $(-1/4, 1/4, 0, 0, 0)$ of `#1654` is cancelled identically (`EXTENDED_COMMUTATOR_CANCELLATION=-1/4,1/4,0,0,0;1/4,-1/4,0,0,0;0,0,0,0,0`) across all $1140$ ordered parameter pairs ($6$ fixtures $\times$ $\binom{20}{2}$ pairs):
+   so the bare order-$\epsilon^2$ commutator $(-1/4, 1/4, 0, 0, 0)$ of `#1654` is cancelled identically (`EXTENDED_COMMUTATOR_CANCELLATION=-1/4,1/4,0,0,0;1/4,-1/4,0,0,0;0,0,0,0,0`) across all $1140$ unordered parameter pairs ($6$ fixtures $\times$ $\binom{20}{2}$ pairs):
    $$\boxed{[\hat\delta_\psi, \hat\delta_\eta]_{\le 2} = 0.}$$
    The exact full state-space Lie bracket reduces purely to the third- and fourth-order physical-field residuals:
    $$[\hat\delta_\psi, \hat\delta_\eta] x = \epsilon^3 C_3(\psi, \eta; x, M) + \epsilon^4 C_4(\psi, \eta; x, M),$$
@@ -35,7 +36,7 @@ This probe resolves the three explicit second-order obligations exposed by `P-IN
 4. **Exact Truncation Remainders $W_3, W_4$ and Quartic Stencil Witness:**
    Along the joint deformation $\hat\delta_\psi z = \delta_0^{(\psi)} M + \epsilon \delta_1^{(\psi)} x + \epsilon^2 \delta_2^{(\psi)} x$, orders $\epsilon^0, \epsilon^1, \epsilon^2$ vanish identically off-shell, leaving
    $$\hat\delta_\psi S_{\le 2}(\epsilon) = \epsilon^3 W_3(\psi; x, M) + \epsilon^4 W_4(\psi; x, M), \qquad W_3 = \delta_1^{(\psi)} S_2 + \delta_2^{(\psi)} S_{\mathrm{int}}, \quad W_4 = \delta_2^{(\psi)} S_2.$$
-   On the witness state ($\alpha_3 = 1$), $W_3 = -1/8 + 1/4 = 1/8$, $W_4 = -115/1296$, and $\hat\delta_\psi S_{\le 2}(1) = 47/1296$ (`THIRD_FOURTH_REMAINDERS=1/8,-115/1296,47/1296`). Because $S_2[x, M]$ is quadratic in $M$ and quadratic in $x$, the directional polynomial $p(\eta) = S_{\le 2}(z + \eta \hat\delta_\psi z; 1)$ is quartic in $\eta$; the four-point stencil gives the exact derivative $p'(0) = 47/1296$, whereas the two-point central difference $(p(1) - p(-1))/2 = 157/1296$ differs by the exact cubic coefficient $c_3 = 1/32$ (`QUARTIC_CENTRAL_DEFECT=1/32`).
+   On the witness state ($\alpha_3 = 1$), $W_3 = -1/8 + 1/4 = 1/8$, $W_4 = -115/1296$, and $\hat\delta_\psi S_{\le 2}(1) = 47/1296$ (`THIRD_FOURTH_REMAINDERS=1/8,-115/1296,47/1296`). Because $S_2[x, M]$ is quadratic in $M$ and quadratic in $x$, the directional polynomial $p(\eta) = S_{\le 2}(z + \eta \hat\delta_\psi z; 1)$ is quartic in $\eta$; the four-point stencil gives the exact derivative $p'(0) = 47/1296$, whereas the two-point central difference $(p(1) - p(-1))/2 = 175/2592$ differs by the exact cubic coefficient $c_3 = 1/32$ (`QUARTIC_CENTRAL_DEFECT=1/32`).
 5. **Exact Common-Denominator Integer Lifts:**
    - At integer scale $16 m D^3 Q_\psi$, the integer second-order Noether identity $\widehat\Delta_0^{(\psi)} + \widehat\Delta_1^{(\psi)} + \widehat\Delta_2^{(\psi)} = 0$ holds across all $126$ checks (`INTEGER_SECOND_ORDER_NOETHER=126`).
    - At common denominator $D'' = 80 D^2 Q_\psi$ ($288\,000$ for $Q_\psi = 1$ and $2\,016\,000$ for $Q_\psi = 7$ at $D = 60$), the second-order displaced state $z' = z + \delta_0^{(\psi)} M + \epsilon \delta_1^{(\psi)} x + \epsilon^2 \delta_2^{(\psi)} x$ is represented by exact integer numerators and preserves $\tau_b', \lambda_b' \in \mathbf{1}^\perp$ and $p_n' \in \ker B^\mathsf{T}$ across all $504$ checks (`INTEGER_SECOND_ORDER_TANGENT_CHECKS=504`).
@@ -78,5 +79,5 @@ RESULT=PASS
 - **What is established:** Exact off-shell second-order Noether invariance $\delta_0^{(\psi)} S_2 + \delta_1^{(\psi)} S_{\mathrm{int}} + \delta_2^{(\psi)} S_0 = 0$, exact pure-gauge quadratic Taylor completion $S_{\le 2}(\epsilon)|_{M=\Gamma(\psi)} = A_{\mathrm{aut}}(x - \epsilon G_\psi x)$, exact order-$\epsilon^2$ extended commutator cancellation $[\hat\delta_\psi, \hat\delta_\eta]_{\le 2} = 0$, and exact common-denominator integer lifts.
 - **What remains open:**
   1. The second-order truncated action $S_{\le 2}(\epsilon)$ leaves the explicit third- and fourth-order variation remainders $W_3 = \delta_1^{(\psi)} S_2 + \delta_2^{(\psi)} S_{\mathrm{int}}$ and $W_4 = \delta_2^{(\psi)} S_2$ (`1/8` and `-115/1296` on the witness state).
-  2. The second-order truncated generators $\hat\delta_\psi$ commute through $O(\epsilon^2)$ because $\delta_0^{(\psi)} \Psi_n[M] = \psi_n$ cancels the bare $[G_\psi, G_\eta]$ bracket, but leave the explicit third- and fourth-order Lie bracket residual $\epsilon^3 C_3 + \epsilon^4 C_4$ (`(-1/8, 1/8, 0, 0, 0)` at slice `1` on the witness state) because the central-difference operator $G_\psi$ does not satisfy a first-order Leibniz product rule across two time steps.
+  2. The second-order truncated generators $\hat\delta_\psi$ commute through $O(\epsilon^2)$ because $\delta_0^{(\psi)} \Psi_n[M] = \psi_n$ cancels the bare $[G_\psi, G_\eta]$ bracket, but leave the explicit third- and fourth-order Lie bracket residual $\epsilon^3 C_3 + \epsilon^4 C_4$ (`(-1/8, 1/8, 0, 0, 0)` at slice `1` on the witness state).
   3. The multiplier dressing $\Psi_n[M] = \sum_{b=1}^n \mu_b$ is temporally nonlocal (a prefix sum over bonds $1 \le b \le n$) on the finite horizon $\{0, \dots, T\}$. Replacing prefix-sum dressing by a local auxiliary-field or canonical phase-space formulation, and closing or trivializing the $O(\epsilon^3)$ action and commutator residuals, are the concrete next mathematical obligations.

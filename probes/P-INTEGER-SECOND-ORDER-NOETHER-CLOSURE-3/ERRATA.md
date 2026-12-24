@@ -10,7 +10,14 @@ This file is additive. The six prospective files frozen at pin
 unchanged. Nothing here changes the scientific pin, the verifier, the
 completed PASS, a status or a scope. Where this file and an earlier
 statement disagree, this file supersedes that statement for downstream use;
-the earlier text is not rewritten.
+the frozen text is not rewritten. The unsealed `RESULT.md` has been
+corrected in place: the two readings in sections 1 and 2 below, and one
+removed clause. That clause said that the order-`epsilon^3` commutator
+residual remains because `G_psi` does not satisfy a Leibniz product rule.
+This cause is false: with `G_f = f d/dt`, which satisfies the rule exactly,
+the formula for `C_3` gives `-3 x''` for `Psi = psi = 1`, `eta = t`. The
+residual and its formula are unchanged. This removal was made later and is
+not part of the review named below.
 
 Basis: the independent analytical, custody and code review
 [#1658 comment 6278532920](https://github.com/mathorn1973/twist-j/pull/1658#issuecomment-6278532920)
@@ -21,8 +28,9 @@ corrections as explicit errata. Each value below was re-derived on
 
 ## 1. Two-point central quotient (`RESULT.md`, PR description)
 
-`RESULT.md` states that the two-point central difference of the quartic
-witness polynomial is `157/1296`. The correct value is **175/2592**.
+`RESULT.md` at commit `96b100322f5301293cefb382ac47b4ed5c484ad3` stated that
+the two-point central difference of the quartic witness polynomial is
+`157/1296`. The correct value is **175/2592**.
 
 For the specified witness,
 

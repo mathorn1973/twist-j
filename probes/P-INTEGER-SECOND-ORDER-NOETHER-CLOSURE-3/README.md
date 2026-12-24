@@ -16,6 +16,8 @@ Exact finite-horizon ($T = 5$, $133$ independent coordinates) verification of th
 
 ## Reproduction
 
+Run this on a checkout of the pin, which carries the Public Canon v103 files. With a later Canon the direct command prints `FALSIFIER=AUTHORITY` and `RESULT=FAIL`; the repository check replays the probe with the v103 files registered in `tools/probe_replay_contexts.json`. Corrections made after the run are in `ERRATA.md`.
+
 ```bash
 python3 probes/P-INTEGER-SECOND-ORDER-NOETHER-CLOSURE-3/verify.py
 ```

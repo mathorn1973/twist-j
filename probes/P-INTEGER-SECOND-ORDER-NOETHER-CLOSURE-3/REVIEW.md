@@ -3,8 +3,8 @@
 ## 1. Prospective Custody and Predecessor Audit
 
 1. **Predecessors Properly Closed:**
-   - `P-INTEGER-SECOND-ORDER-NOETHER-CLOSURE-1` (pin `4572a78b05994485248db6b480c329b12b335365`, [Draft PR #1656](https://github.com/mathorn1973/twist-j/pull/1656)) exited nonzero (`0` stdout bytes) on `KeyError: 'T'` in `sint_grad_x` and was closed as `Status: ABANDONED` per `POLICY.md` Section 3.
-   - `P-INTEGER-SECOND-ORDER-NOETHER-CLOSURE-2` (pin `f0520db827dac1b2ec9242a9c82083fd9151aeb4`, [Draft PR #1657](https://github.com/mathorn1973/twist-j/pull/1657)) exited zero with `FALSIFIER=BREAKER_BYTES\nRESULT=FAIL\n` because `breaker.py` inserted `"pure_gauge_s2_completion"` into the 10-element negative-control set `controls` at line 866 (making `len(controls) == 11` at line 936), and was closed by its result (`Status: FAIL`) per `POLICY.md` Section 3.
+   - `P-INTEGER-SECOND-ORDER-NOETHER-CLOSURE-1` (pin `4572a78b05994485248db6b480c329b12b335365`, [PR #1656](https://github.com/mathorn1973/twist-j/pull/1656)) exited nonzero (`0` stdout bytes) on `KeyError: 'T'` in `sint_grad_x` and was closed as `Status: ABANDONED` per `POLICY.md` Section 3.
+   - `P-INTEGER-SECOND-ORDER-NOETHER-CLOSURE-2` (pin `f0520db827dac1b2ec9242a9c82083fd9151aeb4`, [PR #1657](https://github.com/mathorn1973/twist-j/pull/1657)) exited zero with `FALSIFIER=BREAKER_BYTES\nRESULT=FAIL\n` because `breaker.py` inserted `"pure_gauge_s2_completion"` into the 10-element negative-control set `controls` at line 866 (making `len(controls) == 11` at line 936), and was closed by its result (`Status: FAIL`) per `POLICY.md` Section 3.
 2. **Prospective Six-File Pin:**
    - `PREREG.md`, `PROOF.md`, `SOURCE.md`, `verify.py`, `breaker.py`, and `FROZEN.sha256` were committed at [`56437c4ef2c2e3a5aee679bb87b693395213f644`](https://github.com/mathorn1973/twist-j/commit/56437c4ef2c2e3a5aee679bb87b693395213f644), pushed, read back byte-for-byte via the GitHub API, and recorded on [Issue #1655](https://github.com/mathorn1973/twist-j/issues/1655#issuecomment-6276903848) before any execution or import of `verify.py` or `breaker.py`.
    - All six frozen files remain byte-identical to their pin commit.
