@@ -1,0 +1,40 @@
+{
+  "status": "NON-CANONICAL",
+  "public_main": "aec3b579fe6ec3c77d44a555bc2f773017ded43f",
+  "original_sources": "SOURCES.json",
+  "sources": [
+    {
+      "pr": 2352,
+      "head": "1317209e2fa3a8165513d9910f866e9348dc09e6",
+      "path": "probes/P-H3-REFERENCE-CIRCULATION-2/PROOF-REFERENCE.md",
+      "url": "https://github.com/mathorn1973/twist-j/blob/1317209e2fa3a8165513d9910f866e9348dc09e6/probes/P-H3-REFERENCE-CIRCULATION-2/PROOF-REFERENCE.md",
+      "sha256": "fec4a4f3fcccdf4cb58071524384c5ed5429050e3dbc4a7c210d614a8cb3bb2c",
+      "git_blob": "3b018a55e6bd0d1cce576ef2feee0ea54500daa8",
+      "scope": "Přečtený důkaz dvoutikové antiperiody, fází a nativních proudů; základní mechanismus není nový."
+    },
+    {
+      "pr": 2354,
+      "head": "57924e836ed59a9539c5d1dbaf9cfb13bfa34382",
+      "path": "probes/P-H3-RELATIONAL-SUPPORT-1/PROOF-TWO-AXIS.md",
+      "url": "https://github.com/mathorn1973/twist-j/blob/57924e836ed59a9539c5d1dbaf9cfb13bfa34382/probes/P-H3-RELATIONAL-SUPPORT-1/PROOF-TWO-AXIS.md",
+      "sha256": "69bee13399fc26976f88318cd0326ed08444762c65da71bedaa31b3c1aa17d23",
+      "git_blob": "75a29f66b49fd8be27cb5a0261a1de65338cbf70",
+      "scope": "Přečtený důkaz obousměrného vlivu přes B a jeho doložených period; tento cizí program zde nebyl celý zopakován."
+    },
+    {
+      "pr": 2364,
+      "head": "f0c81632bda48a40c921c9702d57bca8fb51dbb7",
+      "path": "probes/P-H3-ACQUIRED-CONTROL-PHASE-1/PROOF-NATIVE.md",
+      "url": "https://github.com/mathorn1973/twist-j/blob/f0c81632bda48a40c921c9702d57bca8fb51dbb7/probes/P-H3-ACQUIRED-CONTROL-PHASE-1/PROOF-NATIVE.md",
+      "sha256": "dd81b3ab2988a313438d7f2b9adf8877a0ad348dc0404204085bd21d642e1f74",
+      "git_blob": "3b9e71c85598f99f3f299c90bc726b4dc527f4ec",
+      "scope": "Přečtený důkaz získaného řízení fází, časových účtů a nulových integrovaných proudů; tento cizí program zde nebyl celý zopakován."
+    },
+    {
+      "pr": 2366,
+      "head": "39cad26fa56e1064387db56b2d17652b55c851df",
+      "url": "https://github.com/mathorn1973/twist-j/pull/2366",
+      "scope": "Pouze přečtený popis rozsahu PR a metadata, bez opakování programu. Oddělené autonomní řízení není použito jako náhrada místního energetického mostu."
+    }
+  ]
+}
