@@ -1,5 +1,604 @@
 # Canon changelog (public series)
 
+## Public Canon v122
+
+No live row moved. All 658 claim statuses and all 28 gates are unchanged.
+Section 7 records the signed proton mass-ratio discrepancy against CODATA
+2022 as a measured witness outside the open QCD residual. Sections 5, 7
+and 13 and the cosmology register now point directly to the failed
+constant dark-energy reading. The dependency explanations reflect that
+result. The mathematical forms and the open density question stand.
+
+<!-- BEGIN GENERATED CURRENT COUNTS -->
+Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+<!-- END GENERATED CURRENT COUNTS -->
+
+## Public Canon v121
+
+Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+
+Two L1 computations and two L1 theorems concern the native H3 rule.
+For the specified signed odd inputs at one site, a free-rail
+certificate decides the first active meeting. Two 3131-tick histories
+distinguish a cleared balance, a later temporary record and the first
+transverse transfer. The matched family stays within five edges of the
+source. Two tori with different graph diameters give the same entire
+active record under one fixed bijection when unused edges are omitted.
+On general states a balanced sum with the stated extra data fails to
+determine the next addressed reading. All live obligations and gates
+are unchanged.
+
+## Public Canon v120
+
+Registry snapshot: 654 claims; 0 T-LOCK, 495 T, 62 D, 53 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+
+Add three L1 theorems for the supplied H3 law. Each ordered C contact
+transfers a multiple of five in the scalar account. On a prepared 4 by 2
+torus a change of relative phase reverses the full-period current at
+equal launch accounts. For the specified 4 by 4 baseline launches each
+full-period cut total is four times the integrated gain on one bond.
+Two matched three-tick changes show influence between the axes. Either
+modified launch is considered only for those three ticks.
+The L4 computation gives two magnetic vacuum spectra on 4 by 1 by 1
+with positive contact weights. The live obligations and gates are unchanged.
+
+## Public Canon v119
+
+Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 46.
+
+Add four L1 theorems and one finite computation. A fixed passive linear
+reader reaches its final equality partition on a synchronized U sheet
+within two transitions. At an inert prime the reduced unit J generates
+the whole absolute norm-one kernel exactly for primes 2 and 3. The
+five-slot contact has conditional coherent-state channel minimax error
+15/16 on unbounded integral preparations, with a separate exact optimum
+for the calibrated pair. In the fixed H3 receiver, one marked word reads
+fifteen intake/phase pairs. The next one-edge read has sharp capacity
+six. The registered computation covers the baselines, controls and
+two-tick reversals of sixty prepared fields.
+
+## Public Canon v118
+
+Registry snapshot: 645 claims; 0 T-LOCK, 488 T, 62 D, 51 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 45.
+
+Add five L1 theorems and one bounded H3 computation. Four-slot linear
+contacts have an exact dyadic depth and the stated free-product
+presentation. Total guarded contacts on finite paths have only the
+fifth-power and disjoint-commutation relations. The denominator-two
+classification counts phased matchings and determines the stabilizers
+and transporters of their congruence lattices. The five-slot
+leading-residue criterion obstructs cyclic identities with at most one
+bad transfer. An isolated bad transfer loses exactly one denominator
+level, while the displayed contextual word loses two. For odd chains of at least three slots, the spectrum splits over the dyadic field exactly at 3, 5, 15 and 17 slots.
+The fixed p=7 receiver reads 30 prepared fields, passes 500 funded
+substitutions and has the specified beta=8 collision.
+
+## Public Canon v117
+
+Registry snapshot: 639 claims; 0 T-LOCK, 483 T, 62 D, 50 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 45.
+
+Add one finite L1 computation and four L1 theorems. The frozen H3
+station recovers three silent fresh positive intact packets at the
+row-0 port. Exact pair interventions localize the five logical levels
+of the isometric QDD preparation at one cut when the pair graph is
+connected. The quadratic theorems give a source reflection obstruction,
+an affine-alternative count with an abstract continuation, and a
+native-word count on full ready slices. The two counts carry exact
+reproduction bundles. The 25 live owners retain their registered scopes.
+
+## Public Canon v116
+
+Registry snapshot: 634 claims; 0 T-LOCK, 479 T, 62 D, 49 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 43.
+
+Add two finite H3 computations at L1 on the unchanged rank-43 trajectory.
+The first census records individual transfers to cell 3 and disjoint
+site-2 readiness among deliveries from B1 and B2. The continuation
+extends the scan to tick 1073741824. New B1 reads give zero compatible
+pairs against the fixed, historical or full successful B2 pools. Q9
+remains open.
+
+## Public Canon v115
+
+Registry snapshot: 632 claims; 0 T-LOCK, 479 T, 62 D, 47 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 43.
+
+Add two finite H3 computations at L1. The first census records one
+matched two-transfer pair with a locally repeated B2 source and a
+native B1 comparator. It also records that the original functional
+renewals at writer 28 give no downstream material transfers within the
+registered windows. The extended rank-43 search finds a matched
+two-transfer pair with two locally repeated B2 sources beyond the
+earlier horizon. Q9 remains open.
+
+## Public Canon v114
+
+Registry snapshot: 630 claims; 0 T-LOCK, 479 T, 62 D, 45 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 43.
+
+Add one finite-volume equilibrium theorem and two finite H3 computations.
+The variance bound applies to the all-sector measure on the stated labeled
+periodic lattice. The H3 results record an autonomously restored second
+write in three prepared launches and a word-dependent branch at matched
+receiver readiness. All earlier scopes, statuses and open obligations
+retain their previous meanings. The physical coupling selection stays open.
+
+## Public Canon v113
+
+Registry snapshot: 627 claims; 0 T-LOCK, 478 T, 62 D, 43 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 43.
+
+Adopt the weighted scalar incidence support dictionary at L4. Close
+PHOTON-CONE-CONVERGENCE at D for its complete selected incidence class and
+literal character-preserving map. The six-component spatial sign bundle
+and temporal sign line give exact global agreement with the registered
+L5 characteristic. The separate massless-phase obligation and the prior
+tangent and ordinary separated-carrier theorems retain their scopes.
+
+## Public Canon v112
+
+Registry snapshot: 626 claims; 0 T-LOCK, 478 T, 60 D, 43 C, 2 H, 24 O, 19 F; 26 live H/O.
+Reproduction witnesses: 43.
+
+Consolidate complete-state transport, observation quotients and fixed-reference
+reading in one contract. Add the exactly funded native longwave theorem and a
+finite referenced-record reproduction, with full accounts and explicit unlock.
+Adopt the all-input common ENC4 decision and the separate aggregate-normalization
+dictionary; retain the outside-ENC4 residual and all other live obligations.
+
+Replace repeated core exposition with a short typed orientation. Replace the
+historical manual frontier by current ownership references while retaining its
+unique rapidity obligation verbatim. No previous claim is retired or changes
+status. All 26 live H/O obligations and ten root queue positions remain.
+
+## Public Canon v111
+
+Registry snapshot: 621 claims; 0 T-LOCK, 475 T, 59 D, 42 C, 2 H, 24 O, 19 F; 26 live H/O.
+Reproduction witnesses: 41.
+
+Add seven exact L1 theorems and two C statements. The reciprocal four-slot
+contact has a complete balance guard and full-account involution, a sharp
+common payer within its specified forward family, an obstruction to its
+implementation by the old conservative contact alphabet with restored
+auxiliaries, and an explicit finite-stock ladder. A unitary counterexample
+shows why identity refusal needs its own invariant-domain check. The funded
+remote-hold construction includes complete encoder, return, guard and account
+proofs and charges its clock; its regional record recurs for the same input.
+
+For the separate plenum law, the generic aligned escape implication is T.
+The complete three-history and 34-row certificate is C. Its prepared permanent
+site 560 consequence remains C with explicit computed premises and analytical
+extension to starts 2^18 h+1 and every boundary after the stated cut. The
+novelty is transfer of a persistent pointer distinction into a distant fine
+value. Input equality covers S,H,Q only; the reduced colour word and outgoing
+sign distinguish complete fields. Receiver/site selection was result-exposed.
+
+All 612 previous claim scopes and statuses and all 26 live H/O obligations and
+gates are unchanged. The complete public plenum reproduction and two neutral
+architecture records are admitted before this fold. No full-U realization,
+active later read, apparatus formation/reuse, physical calibration or
+occurrence law is inferred. No old threshold or expected output changes.
+
+## Public Canon v110
+
+Registry snapshot: 612 claims; 0 T-LOCK, 468 T, 59 D, 40 C, 2 H, 24 O, 19 F; 26 live H/O.
+Reproduction witnesses: 40.
+
+Add three exact L1 theorems. One fixed 95-contact compiler translates the
+five prepared integer heights into the five clock phases, restores every
+non-clock coordinate and accounts for seven common stock values with
+positive trace account 80. Its complete literal inverse restores the input.
+A finite apparatus composes that compiler with the restored work core for
+every prescribed horizon k. One supplied program processes all 10^k
+prepared source/height tuples on 39+25k slots; 2k fresh archives retain and
+decode the ordered history. Its total account is 177+78k+10 sum_i t_i^2,
+with 27345k contacts and 5(k-1) supplied whole-slot swaps. The complete
+inverse removes the records and restores every initial coordinate.
+
+The third theorem proves the matching all-integer boundary. A finite
+contact/SWAP word on an affine integer input family has finitely many
+dyadic affine branches. A bounded output is constant on each branch and
+cannot give a nonconstant five-periodic phase on every integer height.
+This is an exact obstruction in the stated class, independent of bounded
+search outcomes; it does not obstruct the admitted five-height compiler.
+
+All 609 previous claims retain their exact scopes and statuses. The 26 live
+H/O owners, gates and frontier remain unchanged. The new results are proved
+in the Canon. The reproduction inventory is 40: relative to v109's 38,
+it also includes the pre-existing post-v109 non-canonical forward-only
+capture-filter audit and the supplementary s3-height-phase witness. The
+former is counted as an inventory entry only; its claim status is unchanged.
+Source messages, prepared heights, common stock, scheduling and growing
+archives remain explicit premises.
+No input synthesis, arbitrary post-start loading, retained-archive
+regeneration, unlimited finite-carrier history, autonomous scheduling,
+contact-only swap compilation, native-U identification or physical
+interpretation is promoted.
+
+## Public Canon v109
+
+Registry snapshot: 609 claims; 0 T-LOCK, 465 T, 59 D, 40 C, 2 H, 24 O, 19 F; 26 live H/O.
+Reproduction witnesses: 38.
+
+Add three L1 workbank theorems: the explicit 60-contact positional-bank
+copier, the four-place literal-copy obstruction, and complete restoration
+of the same work core for every prescribed finite number of inputs.
+The program uses two fresh permanent archives per input; it restores source,
+clock, controls and working banks while retaining every earlier input and
+record. The archive reader recovers all 10^k histories. Constant account is
+68+74k on 26+25k slots; the exhaustive three-input instance uses 101 slots,
+account 290 and six archives. Finite-k induction supplies the general proof.
+
+Add three separate native/carry theorems: the actual first-tick affine
+transfer with its current-trace obstruction, exact marked integral carry
+pairing with the occupied four-register involution, and the next carry
+coefficient distinguishing two specified multipliers. Add the 62-register,
+500-input primitive realization as a finite C result. Its inverse multiplier
+is the literal reversed forward word; its native updates are not globally
+inverted. Character relations share the fact chi(2)=-1; agreement of signed
+readers is a declared convention. The extra carry coefficient is not an
+output of the two-digit circuit.
+
+All 602 prior claims retain their exact scopes and statuses. No gate or
+live H/O owner closes. The contact and native carriers keep separate laws
+and interfaces. Autonomous next-input choice, regeneration of retained
+archives, unlimited finite-carrier operation and physical interpretation
+remain outside these results. The reproduction inventory remains 38, and
+the structural audit preserves all 208 preceding guards and their exact
+historical inputs. The two scientific probe sources remain unchanged.
+
+## Public Canon v108
+
+Registry snapshot: 602 claims; 0 T-LOCK, 459 T, 59 D, 39 C, 2 H, 24 O, 19 F; 26 live H/O.
+Reproduction witnesses: 38.
+
+Close the existing common-apparatus owner O -> T with one complete finite L1
+construction on 56 slots. One fixed contact/permutation program processes
+all 100 ordered pairs from the ten-input prepared family through the same
+read core. Four current archive banks distinguish both inputs; the first
+records keep their original addresses throughout reload and the second
+experiment. All changing sources, controls and memory remain in the account.
+The auxiliary preparation is 128 and the complete trace account 156. This
+is funded reuse for two experiments, with supplied prepared inputs and five
+whole-slot transpositions. Exact reversal removes the records.
+
+Adopt four independently reviewed general arithmetic theorems: complete
+three-slot rhythm classification, sharp relative-account bounds, an unresolved
+fivefold phase with explicit indistinguishable restricted readings, and a
+sufficient injectivity bound for coefficient readings. The proofs are inline;
+finite shell censuses and numerical minimum-modulus searches are not promoted.
+
+The stable common-apparatus identifier is retained after its positive decision.
+The other 597 prior claims and all other live owners retain their statuses and
+scopes. No layer gate is added or closed. QDD-INSTRUMENT-APPARATUS and
+QUADRATIC-MEMORY-NATIVE-CONTACT remain open. The reproduction inventory stays
+38; the status-separation audit reconstructs every earlier snapshot exactly.
+Source probes, accepted reviews and their evidence bytes are unchanged.
+
+## Public Canon v107
+
+Registry snapshot: 598 claims; 0 T-LOCK, 454 T, 59 D, 39 C, 2 H, 25 O, 19 F; 27 live H/O.
+Reproduction witnesses: 38.
+
+Adopt four reviewed conditional L1 theorems about the supplied integral
+relative contact: its total conservative law, sharp known-input preparation
+minima with exactly four auxiliary slots, retained-output bank and capacity
+bounds, and the fixed-program residue-distance restriction. The signed
+minimum is 12 and the positive minimum is 27 on the complete 26-slot carrier.
+Both are initial trace accounts; conservation does not preserve a ready bank.
+
+The minimum theorem uses a proved finite domain and complete two-architecture
+public-probe exclusion of every cheaper positive endpoint pair. Both exact
+witnesses include the complete final auxiliary and inverse. The contact has
+an inline universal proof and the supplementary relative-contact reproduction.
+No historical shortest-word inventory or larger-bank positive minimum is
+adopted. The Gram and finite-window archive proposals remain non-canonical.
+
+Add the explicit L1 common varied-input apparatus obligation with compatible
+carrier, preparation, response, record and funded renewal requirements.
+It cannot be closed by placing separate constructions side by side or by
+requiring a target already excluded by the accepted residue invariants.
+All 593 prior claims, their statuses and scopes, and all 26 prior live H/O
+owners and decision conditions remain unchanged. No native implementation,
+physical energy identification, occurrence law or layer transfer is added.
+
+## Public Canon v106
+
+Registry snapshot: 593 claims; 0 T-LOCK, 450 T, 59 D, 39 C, 2 H, 24 O, 19 F; 26 live H/O.
+Reproduction witnesses: 37.
+
+Adopt sixteen exact analytical L1 theorems. Seven describe the specified
+coherent integer walk, its localized coefficient carrier, spatial propagation,
+native residue factor and normalized spectral-energy pullback. Eight give
+phase-sensitive equal-spectrum sources, distinct finite apparatuses,
+coherent energy compensation, occupied-record export and counted reuse,
+and the complete signed energy and source-coherence account of a fixed
+two-walk contact. One classifies unchanged native whole-sheet return
+windows, including exact dyadic counts and the distinct densities 1/4
+for a separately supplied X1 sheet and 1/3 for the actually occupied sheet.
+
+The apparatus results retain every supplied gate, preparation, complete
+channel and uniform success premise. The local two-attempt implication
+does not independently establish its conditional predecessor contracts.
+The different carriers, spectral energies, resource accounts and time
+generators are not silently identified. Native window counts are not
+independent contact counts or physical outcome probabilities. The raw,
+localized-amplitude and characteristic-five carriers remain distinct.
+
+All 577 prior claims, all 26 live H/O owners and their decision conditions
+retain their scopes and statuses. The registry has 593 claims, including
+450 T. All sixteen additions have analytical inline evidence. Their exact
+accepted source bundles are retained, and the historical status audit
+preserves all previous predicates. The minimal reproduction inventory
+remains 37. Unaccepted extensions and the conditional original-energy
+local-error-floor nomination remain outside this release.
+
+## Public Canon v105
+
+Registry snapshot: 577 claims; 0 T-LOCK, 434 T, 59 D, 39 C, 2 H, 24 O, 19 F; 26 live H/O.
+Reproduction witnesses: 37.
+
+Connect capture, complete physical-cut charge current and coherent receiver
+recording in one specified homogeneous L1 model. The single new theorem fixes
+the carrier, law, phase-zero time slices, incoming packet and typed joint
+output, and proves p_full >= p_window > 2/10^28 with an exact rational interval
+certificate. Arbitrary encoded old memory, including reference correlations,
+is transferred coherently to the outgoing carrier without a probability
+penalty. Native occupancy charge and one-carrier safe-window spectral energy
+retain separate definitions.
+
+The result is asymptotic. Finite physical preparation, a selective joint
+detector, quantitative retention and empirical occurrence remain open under
+the existing apparatus obligations. A separate conditional one-shot coin
+preparation is non-canonical and is not a premise or implementation of the
+repeated gates in this construction. No new physical layer lift, source
+selection, many-carrier model or global uniqueness assertion is added.
+
+All 576 prior claims and all 26 live H/O owners retain their scopes and
+statuses. The registry has 577 claims, including 434 T; the minimal
+reproduction inventory is 37. The exact accepted source verifier,
+preregistration and output remain unchanged. The new evidence row requires
+two architectures and includes neutral runs of the pinned source.
+
+## Public Canon v104
+
+Adopt 46 exact theorems for specified sources,
+readings and models. These cover the projective seam, positive referenced
+reading, preparation memory and funded coherent integer pair source;
+reversible occupied records and primitive
+integer metric reading; reciprocal action, funding, scalar lapse and its
+explicit fourth-degree closure, forced affine energy shell and exact
+five-site local continuity/constraint identity;
+bound relational objects, declared moving dynamics and closed recoil;
+a fixed spectral energy reading, an exactly energy-conserving source and
+a finite-packet bound-pair response; autonomous source-to-work-to-record
+transport and its sharp six-digit bounded representation; exact account
+classification, full endpoint/contact graph and sharp price laws, area/Weyl
+covariance and a sharp funded shell minimum; all-five-phase retained records
+and exact five-point Fourier support/sampling;
+the CM polarization and Hecke constructions; and the declared one-cell and two-cell contact algebra.
+
+The existential scope includes the declared carrier and operations as
+premises. Global decoder uniqueness, necessity from J alone and derivation
+from the original U are not conditions of these theorems. The models retain
+their individual types, preparations, energy accounts and observation laws.
+The full arguments, including explicit classical analytic dependencies,
+are in CANON.md. One theorem combines its proved all-word implication with
+a pinned finite-rank certificate and two-architecture public-probe evidence.
+The other new theorems have complete inline proofs; their computations are
+supporting audits.
+
+All 530 prior claims and all 26 live H/O owners retain their exact
+scopes and statuses. The registry contains 576 claims;
+the minimal reproduction inventory remains 36. Source errors excluded by
+the release review are preserved as historical artifacts. Frozen verifiers
+retain their original inputs through exact reviewed context registrations.
+
+## Public Canon v103
+
+Adopt seven conditional L1 theorems with complete exact proofs. The native
+zero predicate matches the fixed integer field-shell residue condition after
+the declared piston swap. The complete unit shell maps bijectively to twenty
+of the twenty-five shell residues; the five fixed residues have no unit
+preimage. The native zero orbit's boundary-three residue coset has a unique
+minimum-energy integer representative, while its boundary-four residue has no
+unit preimage, excluding an all-n>=3 unit assignment under that fixed comparison.
+
+The original and alternative two-message families and the occupied/absent
+one-shot families receive their exact gate classifications. Prefix and ready
+tail remain distinct, and gate membership is not readiness. A complete
+receiver induction proves source noninterference only for the stated common
+q,r histories and source-independent protocol. Absence-prefix differences
+and the alternative family's preloaded controls remain explicit exceptions.
+The five-cell shear comparison includes full finite-order, positivity and
+infinite-order Jordan certificates, with whole-edge/face orientation rules.
+
+All 523 prior claims, the 26 live H/O owners, existing gates and frontier
+program dispositions retain their exact scopes and statuses. Registry grows
+to 530 claims: 0 T-LOCK, 387 T, 59 D, 39 C, 2 H, 24 O and 19 F.
+The unit count and protected-sign permanence retain their existing scope;
+no higher-shell minimum, native source production, physical energy funding,
+complete source-to-receiver interface, unique physical cell choice or L2-L6
+lift is added. The message-sensitive source-access requirements remain
+descriptive under the existing physical apparatus owners.
+
+The admitted source and review records remain visible with their stated
+limits. Incorrect source equations and unsupported optional extensions are
+excluded from the public claims; the exact Canon arguments use the fixed
+matrices, complete unit fibers and corrected piecewise preparation formulas.
+The minimal reproduction inventory remains 36. Release accounting preserves
+the exact prior inputs and all earlier structural guards.
+
+## Public Canon v102
+
+Consolidate nine conditional L1 theorems with self-contained reviewed
+proofs. The raw-residue context boundary distinguishes finite autonomous
+observers from an explicit supplied-bit update. A separate product-lift
+obstruction and retained-contact archive theorem make the reversibility
+and memory premises explicit. Complete rational signed-port dynamics and
+the funded retained-direction contact preserve all occupied coordinates
+and their declared energy accounts.
+
+The four native reader theorems distinguish common raw reset, a nonlinear
+global chart, the fixed 550-point family's sharp affine-dimension and
+quadratic-degree bounds, and an alternative 150-point preparation with an
+affine observation and nonlinear decoder. The latter two use semantic
+blank values whose raw coordinates already contain the second message.
+All messages are jointly prepared initially. The displayed global nonlinear
+function has reduced degree nine; this is a different question from the
+minimum observation degree on the required prepared support.
+
+All 514 prior claims, all 26 H/O owners, gates and frontier program
+dispositions retain their exact scopes and statuses. There is no new
+physical admission, later independent loading, source erasure, native
+detector implementation, cold renewal or L2-L6 lift. Registry grows to
+523 claims: 0 T-LOCK, 380 T, 59 D, 39 C, 2 H, 24 O and 19 F, with 26 live H/O.
+
+The source integration retains completed numerical accounts and failed or
+abandoned attempts at their actual evidentiary scopes. The historical
+nonlinear audit capture remains a documented hold outside these direct
+proofs. Numerical precision, discrepancy and conditional restoration are
+not equated with physical success. No new production campaign is run.
+The minimal reproduction inventory remains 36. The structural release
+audit reconstructs exact v101 inputs before all prior historical guards;
+one expressly frozen runtime context is registered for unchanged historical
+probe replay. No scientific input, threshold or first output is rewritten.
+
+## Public Canon v101
+
+Accept four L1 theorems with self-contained reviewed proofs. The unchanged
+native U transfers the sum of arbitrary four-piston inputs modulo five
+through a common receiver prepared at (0,1), without a source-side
+precomputed answer. The explicit current-receiver and counter reader is
+correct at every n>=3. A context with at most twenty values suffices for
+its evaluation; neither minimality nor a native update mechanism follows,
+and the initial readiness distinction remains separate.
+
+For every common receiver preparation, the actual recurrent native support
+forces any eventually constant current-receiver-only function of the
+original sum to be constant across the full input family. This is the need
+for additional distinguishing information, not proof that the whole integer
+counter is necessary. The complete-history factor also precludes five
+present residue values plus an absence label in the same port: one must
+reserve a whole observable class, not one piston input. At ready (0,1), at
+most four present values remain after doing so. No persistent absence or
+new write mechanism is supplied.
+
+The universal checkpoint collision and an exact cyclotomic unit certificate
+exclude nonzero checkpoint-only readings evolving by J modulo 5^m, for every
+m>=1, when the recurrence is required at every step from origin zero. This
+is a new consequence of the inherited collision, not a restatement of its
+older Thue-Morse phase-factor claim, and not a delayed-only recurrence ban.
+
+All 510 prior claims and all 26 H/O owners retain their exact scopes,
+statuses and decision conditions. No physical reader, autonomous compact
+clock, preparation law, source erasure, measurement, reset, occupied-record
+continuation or L2-L6 bridge is added. Registry grows to 514 claims:
+0 T-LOCK, 371 T, 59 D, 39 C, 2 H, 24 O and 19 F, with 26 live H/O.
+
+One minimal exact proof audit extends the reproduction inventory from 35
+to 36. Its formulas and earlier exploratory checks were already exposed;
+this is neither a new formal probe nor retrospective preregistration. The
+infinite-time and all-modulus statements rest on the written proofs. The
+release-accounting extension reconstructs the exact v100 inputs and
+retains every historical guard without changing scientific thresholds.
+
+## Public Canon v100
+
+Accept three conditional L1 theorems with separately reviewed written
+proofs and completed bounded public audits. CONTACT-RECORD retains
+the original complete contact and reader contract, both initial bits,
+the exact standalone-reference minimum and all negative boundaries.
+ALGEBRAIC-RESIDUAL-REALIZATION realizes the specified algebraic Pi_alg
+through the finite fixed CW-ALG-1 construction, with a complete syntax-defined
+q lift and inverse. Pi_alg is explicitly distinct from the earlier
+lexicographic witness; the enormous native word was not expanded or run.
+
+RESIDUAL-STEP-RECORD composes A_y T_alg A_x on the same complete
+carrier with one preparation r_x=r_y=eta=0, arbitrary pistons and unknown q.
+It proves the exact residual step, the two one-shot in-machine records,
+the complete inverse and exact one-pass image. Omega_alg supports occupied
+continuation but is not asserted to be the exact repeated V reachability
+set. The first raw record returns at the T_alg boundary; its square is
+protected through every subsequent A_y prefix, without a claim of protection
+inside T_alg or fresh recording on repetition.
+
+All 507 prior claims and all 26 H/O owners retain their statuses, scopes
+and decision conditions. In particular QUADRATIC-MEMORY-NATIVE-CONTACT
+remains O. The W gates, reader couplings, preparation and fixed reading are
+declared premises; no physical detector, completion flag, archive, energy
+cost, occurrence law or cross-layer gate is supplied. The three existing
+probe packages remain frozen and distinct. This release is their common
+Canonical fold, not a new probe or a reinterpretation of a bounded audit.
+
+Registry grows to 510 claims: 0 T-LOCK, 367 T, 59 D, 39 C, 2 H, 24 O and
+19 F, with 26 live H/O. The reproduction-directory inventory remains 35;
+the three new evidence rows point to the already accepted public probe
+bundles. The theorem status rests on the written proofs; their bounded
+two-architecture audits do not execute the full compiled word.
+
+## Public Canon v99
+
+Accept eight L1 theorems with self-contained independently reviewed proofs:
+the complete 21-parameter quadratic polynomial covariant family; exact
+finite-horizon and unlimited initialized-memory lifts; the full-domain
+quadratic obstruction; the fixed-L5 capacity classification; affine and
+literal-selector native obstructions; the complete scalar Hermitian norm
+image; its ramified obstruction; and the exact pure-J two-trace image.
+The matrices, marked basis, full prepared domain, fibre formulas, orbit
+types and sharp reachable-state counts are explicit. Rank three requires
+six memory states for both discriminants; ranks four through six require
+two in the class of arbitrary permutations. The displayed target remains
+declared data, not a derived native or characteristic-zero Hodge law.
+
+Add QUADRATIC-MEMORY-NATIVE-CONTACT as one L1 open obligation, with an
+OPEN_DECISION gate and STOP until the independently admitted reading and
+actual binary-register interface are supplied. Closure needs every actual
+occupied-memory transition. The abstract construction, fixed affine-word
+no-go and literal-selector triple collisions do not settle all nonlinear
+native contacts. All 498 prior claims, scopes and 25 H/O owners remain
+unchanged; no prior physical gate is closed or weakened.
+
+Registry grows to 507 claims: 0 T-LOCK, 364 T, 59 D, 39 C, 2 H, 24 O and
+19 F, with 26 live H/O. Three minimal exact proof audits extend the replay
+inventory from 32 to 35. Their exploratory origin is not retrospectively
+preregistered or treated as a formal probe. The theorem status rests on
+the written proofs. Release accounting reconstructs the exact v98 inputs
+and retains every historical guard; scientific thresholds stay unchanged.
+
+
+## Public Canon v98
+
+Accept six conditional L1 theorems with self-contained inline proofs:
+faithful direct-memory factorization, the connected light-shift response
+identity, a fixed-profile affine obstruction, finite response-fibre
+classification, full-simplex mean sufficiency, and scored-observable transport
+on a declared coherent code domain. The complete checkpoint domain, Hodge
+matrix, response table and both contrasting profile examples are explicit.
+Generic compatibility concerns unrestricted algebraic profiles and finite
+assignments; it selects no physical profile or decoder.
+
+The measurement contract distinguishes nonlinear scores of joint outcomes
+from functions of six averages. It adopts the quantum measurement law and
+requires the actual instrument, retained record and postmeasurement state
+for a measured continuation. Streaming arithmetic supplies no statistical
+law. The physical apparatus, occupied-memory ion continuation, calibrated
+profile, meaning of four outputs and physical-time identification remain
+unprovided at this scope. All prior statuses, scopes and all 25 H/O decision
+conditions remain unchanged; no cross-layer gate is added or closed.
+
+Registry grows from 492 to 498: 0 T-LOCK, 356 T, 59 D, 39 C, 2 H, 23 O and
+19 F. The new evidence is analytical proof, not a new scientific execution.
+The release-accounting audit reconstructs the exact v97 inputs and retains
+all its checks. Existing scientific verifiers and their thresholds remain
+unchanged.
+
 ## Public Canon v97
 
 Accept five narrowly conditional L1 theorems with self-contained inline
@@ -351,10 +950,7 @@ numerical r_T is obtained. No complete microscopic emitter dynamics,
 physical occurrence, nonlinear source/FRW completion, detector or SI scale
 is promoted. Every other registered claim is unchanged.
 
-<!-- BEGIN GENERATED CURRENT COUNTS -->
-Registry snapshot: 492 claims; 0 T-LOCK, 350 T, 59 D, 39 C, 2 H, 23 O, 19 F; 25 live H/O.
-Reproduction witnesses: 32.
-<!-- END GENERATED CURRENT COUNTS -->
+
 
 ## Public Canon v83
 
