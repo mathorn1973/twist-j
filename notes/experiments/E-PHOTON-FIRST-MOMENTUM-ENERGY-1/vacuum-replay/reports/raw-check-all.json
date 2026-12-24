@@ -1,0 +1,31 @@
+{
+  "raw_sha256": {
+    "a": "8405a0e24a3e68d4107123c62f2d2e6581124988ac044ca249b1026eb94fca07",
+    "b": "0ea1c4b5b94383848ea8cfc5bd0febe81d6438bbc3cb277cf94d5224fc873435",
+    "c": "9b7bdc9efb5f387e56b2b717993c54cefc8c758158eb0bebcca990f1e33f108c",
+    "d": "99b2a15c150ee0caa7c79133e3e01e481cad70cfba82c51fe348e6a3335fb0af"
+  },
+  "streams": 16,
+  "stages": 1040,
+  "bridges": 1024,
+  "native_measurements": 4259840,
+  "checked_plane_counts": 1344,
+  "checked_plane_traces": 258048,
+  "physical_transitions": 4712392,
+  "transition_totals": {
+    "a": 1770921,
+    "b": 882444,
+    "c": 1469370,
+    "d": 589657
+  },
+  "minimum_transitions": 2593,
+  "min_bar": 0.2486685154342761,
+  "min_hub": 0.4011210648270974,
+  "max_hub": 0.8712192239842784,
+  "log_purity": -0.07501515062155584,
+  "blocked_se": 0.06087680616086669,
+  "purity": 0.9277294305445678,
+  "stress_lower": 0.7728691122600955,
+  "abs_difference_original_log": 7.885197911283726e-10,
+  "abs_difference_original_se": 7.989928163532056e-13
+}

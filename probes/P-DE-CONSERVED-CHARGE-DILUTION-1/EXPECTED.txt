@@ -1,0 +1,4 @@
+G1 PASS 362 charge-ray secants, 62 affine equalities, 300 strict inequalities
+G2 PASS 20 two-charge directional tests; positive Hessians and subluminal background derivatives
+G3 PASS 7 power exponents; exact doubling bounds and three potential controls
+The proof classifies constant exponents on each convex charge ray. An independent native source remains required.
