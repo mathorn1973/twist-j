@@ -3,6 +3,9 @@
 Status: NON-CANONICAL / L1. Exact finite audits passed on the first author
 x86_64 run. Construction outcome: INCONCLUSIVE_COMPLETED_DECLARED_SEARCH.
 No common-five word, full-stabilizer impossibility or minimum is established.
+No frozen verification falsifier fired. The later merged probe
+P-POLE-HEIGHT-FIVE-INPUT-REPLAY-1 replays a 322-contact common-five word
+for this same contract. This probe's miss concerns only its own construction.
 
 ## Complete zero orbit and full generator family
 
@@ -58,7 +61,9 @@ It does not exclude meetings involving unrestricted longer products.
 
 The direct target scan retained 192218 directed collision programs.
 These are structural words; their count is not a count of distinct group
-elements. The direct pass used 20936505 logical elementary contacts.
+elements. The cumulative count at the end of the direct pass was 20936505
+logical elementary contacts. This includes 809405 contacts for the
+zero-orbit construction and the zero-bridge applications.
 
 Both minus fallback sides then completed 32768 steps with restart depth
 eight. Their accumulated image maps contained 705 source states and
@@ -87,6 +92,9 @@ any successor requires a new prospective identifier.
 Source pin: `82bb5e56f1559a9db12260745c0eb4c9ea445d89`.
 Verifier SHA-256:
 `30767524ea1e0b942d2351c320deef7ddc2a649ec66081ed2bc80207456daf68`.
+BANK.json and W38 come from P-POLE-HEIGHT-COMMON-ODD-1 (#1902); the
+predecessor search is P-POLE-HEIGHT-STABILIZER-CHAIN-1 (#1904). This run
+re-audits the bank and W38 itself.
 All seven source files remain unchanged. The first clean pinned run
 exited zero with empty stderr. Exact stdout has 3108 bytes and eight LF
 lines, with SHA-256
