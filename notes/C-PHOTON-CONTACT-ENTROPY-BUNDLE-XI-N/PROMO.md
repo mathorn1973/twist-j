@@ -7,7 +7,8 @@ Basis: Public Canon v92.
 ## Candidate statement
 
 For the declared arbitrary-even-planar product-bundle class of unit simple
-current cycles, the full-measure source estimate together with the signed-cycle
+current cycles, restricted to base paths with no two parallel edges at distance
+one (see the correction in `README.md`), the full-measure source estimate together with the signed-cycle
 lemma gives an explicit volume-uniform bound on the contribution to `Xi_L`.
 
 The proof permits extra nearest-neighbor chord contacts in the cross-section.
@@ -39,8 +40,8 @@ Written derivation: candidate-T pending separate review.
 
 ## Next target
 
-Do not continue classifying fixed-width bundles one by one. The remaining
-simple-cycle problem is structural:
+Do not continue classifying fixed-width bundles one by one. Apart from product
+bundles with other base paths, the remaining simple-cycle problem is structural:
 
 `
 simple cycles not representable as one-path x one-planar-cross-section bundles.
