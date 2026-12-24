@@ -5,7 +5,9 @@ STATUS   NON-CANONICAL. Výpočetní poznámka: konečná obdoba Bauerovy řady
          pro 2/pi na hrotech X(5) a její atribuční test přes úrovně N.
          Nezakládá claim, nemění registr, frontier, status ani žádnou bránu.
          Není to sonda a není pinovaná. L1 aritmetika a teorie reprezentací,
-         žádný dekodér, míra ani fyzikální lift.
+         žádný dekodér, míra ani fyzikální lift. Značky [T], [H], [O]
+         a [F] u vlastních výsledků této poznámky jsou jen návrhy
+         (candidate), ne statusy kánonu.
 BASIS    Public Canon v85 (tag canon-v85, main 7243f81). Znění řádků
          J-GALOIS-CIRCULAR-ODD-CHARACTER, COLOR-INTEGRAL-LIFT,
          COLOR-KLEIN-REDUCTION a J-HARMONIC-SEAM čteno z canon/REGISTRY.tsv
@@ -52,7 +54,7 @@ $$
 \sum_{l\ge 0}(2l+1)\,P_l(0)^3=\frac{2}{\pi}
 $$
 
-P_l(0) je hodnota zonální funkce spinu l v bodě otočeném o čtvrt obrátky. Operátor „posuň bod na sféře o 90° náhodným směrem“ působí na spinu l skalárem P_l(0) s násobností 2l+1, takže součet je stopa jeho třetí mocniny. Pravděpodobnostně: po dvou krocích leží bod rovnoměrně na hlavní kružnici přes start, jeho výška má arkussinovou hustotu 1/(π√(1−x²)), a třetí krok se vrátí jen z rovníku. Rovnoměrná sféra má hustotu výšky 1/2, takže 2/π je relativní hustota toho, že se tři čtvrtotáčky zavřou do oktantu. [T, klasické]
+P_l(0) je hodnota zonální funkce spinu l v bodě otočeném o čtvrt obrátky. Operátor „posuň bod na sféře o 90° náhodným směrem“ působí na spinu l skalárem P_l(0) s násobností 2l+1, takže součet je stopa jeho třetí mocniny ve smyslu součtu podle rostoucího l (řada konverguje jen podmíněně, třetí mocnina není operátor stopové třídy). Pravděpodobnostně: po dvou krocích leží bod rovnoměrně na hlavní kružnici přes start, jeho výška má arkussinovou hustotu 1/(π√(1−x²)), a třetí krok se vrátí jen z rovníku. Rovnoměrná sféra má hustotu výšky 1/2, takže 2/π je relativní hustota toho, že se tři čtvrtotáčky zavřou do oktantu. [T, klasické]
 
 ## 2. Proč ne kruhový sektor
 
