@@ -1,0 +1,16 @@
+native_source_sha256=74c767060cd4c908d48cc52cb078f8ac7e42987fd8d3290b63895db26cd980fd
+native heads=15625 reachable_at_3=3125 sheet_bit_state_steps=12500 admissible_driver_triples=6
+witness n=6 z=4 synchronized=1 first_distinction=2 read_a=(0, 2, 2)/(0, 2, 3)
+witness n=8 z=1 synchronized=1 first_distinction=2 read_a=(0, 2, 2)/(0, 2, 3)
+witness n=5 z=4 synchronized=0 first_distinction=3 read_a=(0, 2, 0, 0)/(0, 2, 0, 4)
+witness n=7 z=1 synchronized=0 first_distinction=3 read_a=(0, 2, 0, 0)/(0, 2, 0, 4)
+k=0 population=1 stable_at_start=1 fully_separating=0 types=0/0/1
+k=1 population=781 stable_at_start=37 fully_separating=0 types=0/1/6,1/0/31,1/1/744
+k=2 population=20306 stable_at_start=218 fully_separating=0 types=0/2/1,1/1/186,1/2/744,2/0/31,2/1/4464,2/2/14880
+k=3 population=20306 stable_at_start=218 fully_separating=14880 types=1/2/31,2/1/186,2/2/4464,3/0/1,3/1/744,3/2/14880
+k=4 population=781 stable_at_start=37 fully_separating=744 types=2/2/31,3/1/6,3/2/744
+k=5 population=1 stable_at_start=1 fully_separating=1 types=3/2/1
+row_spaces=42176 stable=512 improve=41664 full=15625 distinct_limits=512 census_sha256=2349e053b62d498950c1a5f2c823465fb2b81476312bdad0a284500125d6a8db
+literal n=6 z=4 checkpoints=3125 coordinate_readers=64 complete_coordinate_triples=8
+literal n=8 z=1 checkpoints=3125 coordinate_readers=64 complete_coordinate_triples=8
+PASS NON-CANONICAL L1
