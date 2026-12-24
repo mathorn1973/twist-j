@@ -7,7 +7,7 @@
 **Reviewer session:** `Antigravity-R2-20261017-8f0b47e9`
 **Author:** A. M. Thorn `<thorn@twistj.com>`
 **SPDX-License-Identifier:** Apache-2.0
-**Overall Verdict:** **`CONFIRMED_IN_SCOPE`** (conditional L1 candidate-T / candidate-C within declared primitives and scope boundaries; `0` scientific counterexamples).
+**Overall Verdict:** **`CONFIRMED_IN_SCOPE`** (conditional L1 candidate-T / candidate-C within declared primitives and scope boundaries; `0` scientific counterexamples). Read this together with "Errors in the frozen files" in `RESULT.md`.
 
 ---
 

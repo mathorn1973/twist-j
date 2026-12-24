@@ -12,9 +12,23 @@
 
 ## 1. Final Review Verdict
 
-- **Scientific classification:** **`CONFIRMED_IN_SCOPE`** at L1 (conditional theorem-grade proof `T` and exact two-architecture computational verification `C` within the explicitly declared integer comparison automaton and chosen five-state monomial Weyl representation).
+- **Scientific classification:** **`CONFIRMED_IN_SCOPE`** at L1 (candidate `T`: written conditional proofs; candidate `C`: one recorded x86_64 run of `break.py`; both only for the explicitly declared integer comparison automaton and chosen five-state monomial Weyl representation). These are not Canon statuses.
 - **Fired falsifiers / counterexamples to target claims:** `0`.
 - **Independence and exposure:** Method-blind (both proof-method-blind and implementation-blind before `PINNED_R2` and first execution of `break.py`), not result-blind.
+
+### Errors in the frozen files
+
+The frozen files are kept unchanged. These parts of them are wrong and must not be used:
+
+- `PROOF.md` §4 says that $W_N$ is not a scalar phase on every open integer path. This is false. $W_N$ is scalar exactly when $q_N \equiv q_0$ and $p_N \equiv p_0 \pmod 5$. Five accepted $Q_+$ steps from $(0,0,1,-1,25,+1,\eta,0)$ give an open path with $W = X^5 = I$.
+- `PREREG.md`, Attack 4, prints the basepoint term $-p_0(q_N-q_0)$. The correct term is $-q_0(p_N-p_0)$, as in `PROOF.md` and `break.py`. The formula printed in the preregistration therefore has a counterexample.
+- `PROOF.md` §2.2 gives the unweighted total as `781`. The correct total is `761`.
+- `PROOF.md` §6.3 says that states with $H=6$, $b=0$ have cycles shorter than `124`. This holds only for some of them: such states lie on cycles of length `20`, `52`, `124` and `188`.
+- `PREREG.md` promises all 4096 words for each budget $B = 0,\dots,5$. `break.py` ran one prepared state with $B=2$ and six other states.
+
+One number in `REVIEW.md` needs a remark: the `882` in section 2, item 5, counts the integer and bank values with $u-v=2$ and $E \le 15$. Whether the dynamics reaches all of them was not tested.
+
+The first three points are also recorded in `probes/P-COMMON-HISTORY-FUNDED-RECEIVER-1/ERRATA.md`. The equations in section 2 below are not affected.
 
 ---
 
