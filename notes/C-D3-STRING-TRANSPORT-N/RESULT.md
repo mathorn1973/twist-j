@@ -8,7 +8,8 @@ particle/gate closure is claimed.
 ## Decisive positive result
 
 A five-state integer link field on the fixed D3 graph admits an explicit
-reversible local update whose straight unit-flux strings translate exactly:
+reversible local update whose finite straight unit-flux strings of even length
+along the schedule axis b1 translate exactly (odd lengths do not):
 
     T^m f = tau_(+/- 2m b1) f,       for every integer m.
 

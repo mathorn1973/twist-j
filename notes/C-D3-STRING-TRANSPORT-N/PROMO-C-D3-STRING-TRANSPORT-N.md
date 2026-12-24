@@ -6,7 +6,8 @@ NON-CANONICAL. Reservation #1410. No automatic Canon fold.
 
 A selected balanced five-state link field has a complete local involution
 preserving its derived endpoint-charge multiset and quadratic endpoint
-energy. A fixed two-matching one-axis schedule translates straight strings
+energy. A fixed two-matching one-axis schedule translates even-length straight
+strings along its axis
 exactly for all integer times, including the complete link configuration.
 Single charged endpoints have an explicitly retained half-infinite field
 tail. No particle-position register or future path list is supplied.
