@@ -4,7 +4,7 @@
 Author: A. M. Thorn <thorn@twistj.com>. SPDX-License-Identifier: Apache-2.0.
 Reservation: [#2341](https://github.com/mathorn1973/twist-j/issues/2341).
 
-Public authority is Public Canon v119, tag `canon-v119`, content commit
+The basis of this note is Public Canon v119 (now superseded; see STATUS.md), tag `canon-v119`, content commit
 `d54944337246a2360d710a6fb238ef98bc3e89c5`, `main` at
 `d7805f4ba0d373ebc43cdee7682aea0b8bced2fc`. This note changes no Canon claim,
 frontier entry, gate or source. Every result below is restricted to its stated
