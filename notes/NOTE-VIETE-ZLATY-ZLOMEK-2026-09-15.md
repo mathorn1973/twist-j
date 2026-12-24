@@ -5,7 +5,8 @@ STATUS   NON-CANONICAL. Výpočetní poznámka: kde se ve Vièteově součinu pr
          2/pi a ve zlatém řetězovém zlomku objeví polynomy J, a atribuční
          test. Nezakládá claim, nemění registr, frontier, status ani žádnou
          bránu. Není to sonda a není pinovaná. L1 aritmetika, žádný dekodér,
-         míra ani fyzikální lift.
+         míra ani fyzikální lift. Značky [T] a [H] u vlastních výsledků
+         této poznámky jsou jen návrhy (candidate), ne statusy kánonu.
 BASIS    Public Canon v86 (tag canon-v86, main d008270). Znění řádků
          CM-REAL-DIFFERENT-PRIMARY-SEAM, CM-ALTERNATING-PRIMARY-LATTICE-SEAM
          a J-HARMONIC-SEAM čteno z canon/REGISTRY.tsv na tomto commitu.
@@ -44,8 +45,9 @@ Kořeny q mají zlatý řetězový zlomek. Tady se oba vzorce potkají.
 Zlomek z = 1 + zeta_5^2 J/z má pevné body J a delta = 1 - J
 a k delta konverguje po spirále s násobitelem -conj(J).
 
-Číslicový vzorec i spirála platí pro každé liché p, zlatý styčný bod
-jen pro p = 5. Charakterizace, ne evidence.
+Číslicový vzorec platí pro každé liché p, spirála pro každé prvočíslo
+p >= 5 (pro p = 3 je |J_3| = 1 a nic nekonverguje), zlatý styčný bod
+mezi prvočísly jen pro p = 5. Charakterizace, ne evidence.
 ```
 
 ## 1. Viète jako bity
@@ -116,9 +118,9 @@ Pro z ↦ 1 + w/z s pevnými body a, b je násobitel v a roven b/a. Zlatý zlome
 
 ## 6. Atribuce
 
-- Číslicový vzorec z oddílu 2 a identita w^((p−1)/2)·m_p(2 + w + 1/w) = Φ_p(w) platí pro každé liché p, kontrola A2 pro p = 3 až 13. Pro p = 7 je multiplikátor x³ − 5x² + 6x − 1. Záměnu 5 → 7 to přežije, evidence to tedy není. [T]
+- Číslicový vzorec z oddílu 2 a identita w^((p−1)/2)·m_p(2 + w + 1/w) = Φ_p(w) platí pro každé liché prvočíslo p (číslicový vzorec sám pro každé liché p), kontrola A2 pro prvočísla p = 3 až 13. Dál v tomto oddílu je p liché prvočíslo. Pro p = 7 je multiplikátor x³ − 5x² + 6x − 1. Záměnu 5 → 7 to přežije, evidence to tedy není. [T]
 - Kořen m_p má periodický řetězový zlomek jen tehdy, když je kvadratický (Lagrange), a m_p je ireducibilní stupně (p − 1)/2 (kontrola D1 pro p = 5 a 7, obecně klasické). Zlatý styčný bod tedy existuje jen pro p = 5. Je to stejná podmínka (p − 1)/2 = 2 jako u minimality, takže jde o charakterizaci, ne evidenci. [T]
-- Zkroucený zlomek má torzní pevný bod 1 − J_p = −ζ_p² pro každé p. Který pevný bod přitahuje, závisí na |J_p| ve zvoleném vnoření. Pro p = 7 je v hlavním vnoření |J₇| = 2cos(2π/7) > 1 a přitahuje J₇. [T; C5 numericky]
+- Zkroucený zlomek má torzní pevný bod 1 − J_p = −ζ_p² pro každé liché prvočíslo p. Který pevný bod přitahuje, závisí pro p ≥ 5 na |J_p| ve zvoleném vnoření; pro p = 3 je |J₃| = 1, zobrazení má řád 3 a nepřitahuje žádný. Pro p = 7 je v hlavním vnoření |J₇| = 2cos(2π/7) > 1 a přitahuje J₇. [T; C5 numericky]
 
 ## 7. Čtení
 
