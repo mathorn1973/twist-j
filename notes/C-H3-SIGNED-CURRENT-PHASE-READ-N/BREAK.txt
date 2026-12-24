@@ -1,0 +1,36 @@
+ROW -1 0 current 1 raw_CORR (-4, -1, -3, -2) shell (17, 0, 9, 9)
+ROW -1 1 current 1 raw_CORR (1, 3, -1, 2) shell (17, 0, 9, 9)
+ROW -1 2 current 1 raw_CORR (3, 1, 2, 4) shell (17, 0, 9, 9)
+ROW -1 3 current 1 raw_CORR (2, -2, 1, -1) shell (17, 0, 9, 9)
+ROW -1 4 current 1 raw_CORR (-2, -1, 1, -3) shell (17, 0, 9, 9)
+ROW 0 0 current 0 raw_CORR (-4, -2, -2, -2) shell (12, 0, 4, 4)
+ROW 0 1 current 0 raw_CORR (0, 2, -2, 0) shell (12, 0, 4, 4)
+ROW 0 2 current 0 raw_CORR (2, 2, 2, 4) shell (12, 0, 4, 4)
+ROW 0 3 current 0 raw_CORR (2, -2, 0, 0) shell (12, 0, 4, 4)
+ROW 0 4 current 0 raw_CORR (0, 0, 2, -2) shell (12, 0, 4, 4)
+ROW 1 0 current -1 raw_CORR (-3, -1, 0, -1) shell (8, 0, 1, 1)
+ROW 1 1 current -1 raw_CORR (-1, 0, -3, -1) shell (8, 0, 1, 1)
+ROW 1 2 current -1 raw_CORR (2, 3, 2, 3) shell (8, 0, 1, 1)
+ROW 1 3 current -1 raw_CORR (1, -2, 0, 1) shell (8, 0, 1, 1)
+ROW 1 4 current -1 raw_CORR (1, 0, 1, -2) shell (8, 0, 1, 1)
+ACCOUNTS base [((-3, 0, -1, -1), (0, 0, 0, 0), (250, 0, 117, 117), 383)]
+ACCOUNTS no_signal [((-3, 0, -1, -1), (-4, -4, 0, -4), (218, 0, 101, 101), 335), ((-3, 0, -1, -1), (-4, 0, -4, -4), (218, 0, 101, 101), 335), ((-3, 0, -1, -1), (0, 4, 0, 4), (218, 0, 101, 101), 335), ((-3, 0, -1, -1), (4, 0, 0, 4), (218, 0, 101, 101), 335), ((-3, 0, -1, -1), (4, 0, 4, 0), (218, 0, 101, 101), 335)]
+ACCOUNTS unbiased [((0, 0, 0, 0), (0, 0, 0, 0), (240, 0, 112, 112), 368)]
+ACCOUNTS rotate [((3, 0, 1, 1), (0, 0, 0, 0), (250, 0, 117, 117), 383)]
+RESIDUE (0, 0, 0, 0) matched 5 representative_output_count 6
+RESIDUE (0, 0, 0, 1) matched 0 representative_output_count 1
+RESIDUE (0, 0, 1, 0) matched 0 representative_output_count 1
+RESIDUE (0, 0, 1, 1) matched 1 representative_output_count 2
+RESIDUE (0, 1, 0, 0) matched 0 representative_output_count 1
+RESIDUE (0, 1, 0, 1) matched 1 representative_output_count 2
+RESIDUE (0, 1, 1, 0) matched 1 representative_output_count 2
+RESIDUE (0, 1, 1, 1) matched 1 representative_output_count 2
+RESIDUE (1, 0, 0, 0) matched 0 representative_output_count 1
+RESIDUE (1, 0, 0, 1) matched 1 representative_output_count 2
+RESIDUE (1, 0, 1, 0) matched 1 representative_output_count 2
+RESIDUE (1, 0, 1, 1) matched 1 representative_output_count 2
+RESIDUE (1, 1, 0, 0) matched 1 representative_output_count 2
+RESIDUE (1, 1, 0, 1) matched 1 representative_output_count 2
+RESIDUE (1, 1, 1, 0) matched 1 representative_output_count 2
+RESIDUE (1, 1, 1, 1) matched 0 representative_output_count 1
+PASS 15 funded preparations 45 controls 240 conserved poststage cuts 60 full reversals
