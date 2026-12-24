@@ -7,77 +7,76 @@ No new computation is used here.
 
 ## 1. Read sufficiency is a factorization property
 
-Let (X) be a declared complete state set. Let
+Let $X$ be a declared complete state set. Let
 
-[
-R:X	o Y
-]
+```math
+R:X\to Y
+```
 
-be one read, and let (mathcal F={F_alpha:X	o Z_alpha}) be a declared
+be one read, and let $`\mathcal F=\{F_\alpha:X\to Z_\alpha\}`$ be a declared
 family of admitted responses, future reads or context changes.
 
 ### Definition 1: sufficiency relative to a family
 
-The read (R) is **sufficient for (mathcal F)** when for every
-(alpha) there exists a map
+The read $R$ is **sufficient for $\mathcal F$** when for every
+$\alpha$ there exists a map
 
-[
-ar F_alpha:R(X)	o Z_alpha
-]
+```math
+\bar F_\alpha:R(X)\to Z_\alpha
+```
 
 such that
 
-[
-F_alpha=ar F_alphacirc R.
-]
+```math
+F_\alpha=\bar F_\alpha\circ R.
+```
 
-This is a relative definition. Enlarging (mathcal F) can destroy
-sufficiency without changing (R).
+This is a relative definition. Enlarging $\mathcal F$ can destroy
+sufficiency without changing $R$.
 
 ### Proposition 1: factorization criterion
 
 The following are equivalent:
 
-1. (R) is sufficient for (mathcal F).
-2. For every (x,yin X),
+1. $R$ is sufficient for $\mathcal F$.
+2. For every $x,y\in X$,
 
-   [
+   ```math
    R(x)=R(y)
-   quadLongrightarrowquad
-   F_alpha(x)=F_alpha(y)
-   quad	ext{for every }alpha.
-   ]
+   \quad\Longrightarrow\quad
+   F_\alpha(x)=F_\alpha(y)
+   \quad\text{for every }\alpha.
+   ```
 
 #### Proof
 
-If (F_alpha=ar F_alphacirc R), equal (R)-values give equal
-(F_alpha)-values.
+If $F_\alpha=\bar F_\alpha\circ R$, equal $R$-values give equal
+$F_\alpha$-values.
 
-Conversely, assume condition 2. For (rin R(X)), choose any (x) with
-(R(x)=r) and define
+Conversely, assume condition 2. For $r\in R(X)$, choose any $x$ with
+$R(x)=r$ and define
 
-[
-ar F_alpha(r):=F_alpha(x).
-]
+```math
+\bar F_\alpha(r):=F_\alpha(x).
+```
 
 Condition 2 makes this independent of the chosen representative. Hence
-(F_alpha=ar F_alphacirc R). (square)
+$F_\alpha=\bar F_\alpha\circ R$. $\square$
 
 ### Corollary 1
 
 One witness
 
-[
+```math
 R(x)=R(y),
-qquad
-F_alpha(x)
-e F_alpha(y)
-]
+\qquad
+F_\alpha(x)\ne F_\alpha(y)
+```
 
-is enough to prove that (R) is not a complete predictive state for the
-family containing (F_alpha).
+is enough to prove that $R$ is not a complete predictive state for the
+family containing $F_\alpha$.
 
-This says nothing about whether (R) remains sufficient for a narrower
+This says nothing about whether $R$ remains sufficient for a narrower
 family.
 
 ## 2. Hodge instance: same-source context change
@@ -85,66 +84,65 @@ family.
 Source:
 [`C-HODGE-OBSERVATION-STABILITY-N/PROOF.md`](https://github.com/mathorn1973/twist-j/blob/1bf5b154a049f5b70ac199c3997aee8f0026ce52/notes/C-HODGE-OBSERVATION-STABILITY-N/PROOF.md).
 
-On the declared full real source carrier (W_mathbb R), the source note
+On the declared full real source carrier $W_\mathbb R$, the source note
 defines fixed-direction reads
 
-[
-pi_a(w)=P_+w+Pi_aP_-w.
-]
+```math
+\pi_a(w)=P_+w+\Pi_aP_-w.
+```
 
-For distinct directions (a,b), it constructs
+For distinct directions $a,b$, it constructs
 
-[
-d=t_b-Pi_a t_b
-]
+```math
+d=t_b-\Pi_a t_b
+```
 
 with
 
-[
-pi_a(d)=0,
-qquad
-pi_b(d)=rac45t_b
-e0.
-]
+```math
+\pi_a(d)=0,
+\qquad
+\pi_b(d)=\frac45t_b\ne0.
+```
 
 Apply Proposition 1 with
 
-[
-R=pi_a,
-qquad
-F_b=pi_b.
-]
+```math
+R=\pi_a,
+\qquad
+F_b=\pi_b.
+```
 
-Then (pi_a) is not sufficient for the same-source operation family that
-includes the (b)-context read on all of (W_mathbb R).
+Then $\pi_a$ is not sufficient for the same-source operation family that
+includes the $b$-context read on all of $W_\mathbb R$.
 
 ### Boundary
 
 The source note explicitly keeps two distinctions.
 
-First, on the exact rational or integral algebraic source class, (P_+) can be
+First, on the exact rational or integral algebraic source class, $P_+$ can be
 injective, so the displayed full-real collision does not establish a setwise
 no-go there.
 
 Second, simultaneous symmetry transport
 
-[
-pi_{ga}(gw)=gpi_a(w)
-]
+```math
+\pi_{ga}(gw)=g\pi_a(w)
+```
 
 transforms source and context together. It is not the same problem as
-reconstructing (pi_b(w)) from (pi_a(w)) for one unchanged source.
+reconstructing $\pi_b(w)$ from $\pi_a(w)$ for one unchanged source.
 
 ## 3. Exact reconstruction and real stability are different claims
 
 The same Hodge source proves exact semilinear reconstruction on its algebraic
 class while also exhibiting an unbounded integral family with
 
-[
-P_+w_n	o0,
-qquad
-|P_+Lw_n|	oinfty.
-]
+```math
+P_+w_n\to0,
+\qquad
+|P_+Lw_n|\to\infty.
+```
 
 Therefore set-theoretic exact recovery and continuous one-place real recovery
 are separate properties.
@@ -163,28 +161,28 @@ Source for the obstruction:
 Source for the constructive witness:
 [`P-U-ION-NATIVE-COMPRESSION-1/RESULT.md`](https://github.com/mathorn1973/twist-j/blob/723fc7d8da6a3cb9b626da31bbea247d15666d41/probes/P-U-ION-NATIVE-COMPRESSION-1/RESULT.md).
 
-Let (|xangle,|yangle) be orthogonal pure input codewords and let an exact
-isometry (U) produce the same pure prescribed data codeword
-(|etaangle_D) for both.
+Let $|x\rangle,|y\rangle$ be orthogonal pure input codewords and let an exact
+isometry $U$ produce the same pure prescribed data codeword
+$|\eta\rangle_D$ for both.
 
-Because (U|xangle) and (U|yangle) are pure and have the same pure data
+Because $U|x\rangle$ and $U|y\rangle$ are pure and have the same pure data
 marginal, each output factors as
 
-[
-U|xangle=|etaangle_Dotimes|r_xangle_R,
-qquad
-U|yangle=|etaangle_Dotimes|r_yangle_R.
-]
+```math
+U|x\rangle=|\eta\rangle_D\otimes|r_x\rangle_R,
+\qquad
+U|y\rangle=|\eta\rangle_D\otimes|r_y\rangle_R.
+```
 
 Isometry preserves the inner product, so
 
-[
+```math
 0
 =
-langle x|yangle
+\langle x|y\rangle
 =
-langle r_x|r_yangle.
-]
+\langle r_x|r_y\rangle.
+```
 
 ### Proposition 2: retained distinction
 
@@ -196,42 +194,42 @@ In particular, the complete output cannot be identical.
 
 ### Approximate data-only boundary
 
-For a unitary (V) acting only on the prescribed data and one common target
-(|etaangle), define
+For a unitary $V$ acting only on the prescribed data and one common target
+$|\eta\rangle$, define
 
-[
-p_x=|langleeta|V|xangle|^2,
-qquad
-p_y=|langleeta|V|yangle|^2.
-]
+```math
+p_x=|\langle\eta|V|x\rangle|^2,
+\qquad
+p_y=|\langle\eta|V|y\rangle|^2.
+```
 
-Since the projector onto (operatorname{span}{|xangle,|yangle}) is
+Since the projector onto $`\operatorname{span}\{|x\rangle,|y\rangle\}`$ is
 bounded by the identity,
 
-[
-p_x+p_yle1.
-]
+```math
+p_x+p_y\le1.
+```
 
-Thus at least one complete-data error is at least (1/2). This is the
+Thus at least one complete-data error is at least $1/2$. This is the
 restricted endpoint obstruction already recorded by the source audit.
 
 ## 5. Native-memory instance
 
 For the actual first native collision, the source audit identifies two
-orthogonal inputs with (s=3) and (s=4) that require the same prescribed
+orthogonal inputs with $s=3$ and $s=4$ that require the same prescribed
 data output.
 
 The exact compressed construction at PR #1371 instead returns distinct counted
 memory labels
 
-[
+```math
 M_1=3,
-qquad
+\qquad
 M_1=4,
-]
+```
 
 while all 25 declared complete input/output columns pass with normalized
-amplitude (+1).
+amplitude $+1$.
 
 This instantiates Proposition 2. The information has left the prescribed data
 and remains in the complete state.
@@ -245,7 +243,7 @@ The two instances support the following discipline.
 
 ### Complete state
 
-A complete state (X) contains every degree of freedom whose output may retain
+A complete state $X$ contains every degree of freedom whose output may retain
 information relevant to the declared future operation family. In a physical
 apparatus claim this includes every counted memory, motion, controller, work
 source or environment output that the claim does not explicitly quotient.
@@ -254,12 +252,12 @@ source or environment output that the claim does not explicitly quotient.
 
 A read
 
-[
-R_c:X	o Y_c
-]
+```math
+R_c:X\to Y_c
+```
 
 may be sufficient for one operation family and insufficient for another.
-Its dimension is therefore not automatically the dimension of (X).
+Its dimension is therefore not automatically the dimension of $X$.
 
 ### Event geometry
 
@@ -270,13 +268,13 @@ positions or a trajectory law.
 
 Hence none of the implications
 
-[
-dim X=dim Y_c,
-qquad
-Y_c=mathcal E,
-qquad
-	ext{memory coordinate}=	ext{time coordinate}
-]
+```math
+\dim X=\dim Y_c,
+\qquad
+Y_c=\mathcal E,
+\qquad
+\text{memory coordinate}=\text{time coordinate}
+```
 
 is licensed without an additional bridge.
 
@@ -287,39 +285,39 @@ claim that the input exists.
 
 A proposed complete bridge is a typed tuple
 
-[
-mathcal B=
-(X_{m phys},A,U,C,{R_c},mathcal E,E,
-sim_X,sim_E,mathfrak I,mathfrak A).
-]
+```math
+\mathcal B=
+(X_{\rm phys},A,U,C,\{R_c\},\mathcal E,E,
+\sim_X,\sim_E,\mathfrak I,\mathfrak A).
+```
 
 It must declare at least:
 
-1. **Physical state carrier (X_{m phys}).**
+1. **Physical state carrier $X_{\rm phys}$.**
    All degrees of freedom counted at the claimed endpoints, plus the equality
-   relation (sim_X).
+   relation $\sim_X$.
 
-2. **Preparation domain (Asubseteq X_{m phys}).**
+2. **Preparation domain $A\subseteq X_{\rm phys}$.**
    The actually admitted initial states, including bounds needed for any
    topology or error statement.
 
-3. **Update/contact family (U).**
+3. **Update/contact family $U$.**
    Fixed input-independent rules or a completely accounted controlled family,
    including every retained output resource.
 
-4. **Context family (C) and reads (R_c).**
+4. **Context family $C$ and reads $R_c$.**
    Domain, codomain, equality and physical availability of every context used
    by the claim.
 
-5. **Event carrier (mathcal E), equality (sim_E), and event map (E).**
+5. **Event carrier $\mathcal E$, equality $\sim_E$, and event map $E$.**
    The event object must be independently stated rather than identified with a
    convenient predictive carrier by notation.
 
-6. **Influence relation (mathfrak I).**
-   The rule connecting update/contact relations in (X_{m phys}) to event
-   displacement, causal adjacency or causal order in (mathcal E).
+6. **Influence relation $\mathfrak I$.**
+   The rule connecting update/contact relations in $X_{\rm phys}$ to event
+   displacement, causal adjacency or causal order in $\mathcal E$.
 
-7. **Accuracy structure (mathfrak A).**
+7. **Accuracy structure $\mathfrak A$.**
    A topology, metric or exact equality convention sufficient to distinguish
    algebraic recoverability from finite-precision stability.
 

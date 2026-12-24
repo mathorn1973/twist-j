@@ -4,7 +4,8 @@
 
 Reservation: [#1374](https://github.com/mathorn1973/twist-j/issues/1374).
 
-Public authority remains **Public Canon v97** as declared by `STATUS.md`.
+Authority basis when this note was written: **Public Canon v97**. The current
+authority is the version declared in `STATUS.md`.
 This note changes no Canon file, registry row, frontier row or gate.
 
 ## Purpose
@@ -48,33 +49,33 @@ No line in this table is promoted by appearing in this synthesis.
 
 Write
 
-[
+```math
 X
-]
+```
 
 for a complete declared state, including every degree of freedom that the
 claim counts as part of the system at the relevant endpoint. A context
-(c) supplies a read
+$c$ supplies a read
 
-[
-R_c:X	o Y_c.
-]
+```math
+R_c:X\to Y_c.
+```
 
 An event geometry, if one is later supplied, would require a further typed map
 
-[
-E:X_{m phys}	o mathcal E
-]
+```math
+E:X_{\rm phys}\to \mathcal E
+```
 
 or an equivalent construction with declared equality, contexts and overlap
 rules.
 
 These maps are not interchangeable.
 
-A read (R_c) is a sufficient state for a declared future operation family
-only if every admitted future response factors through (R_c). If two complete
-states have the same (R_c) value but some admitted response distinguishes
-them, then (R_c) is not a complete state for that enlarged family.
+A read $R_c$ is a sufficient state for a declared future operation family
+only if every admitted future response factors through $R_c$. If two complete
+states have the same $R_c$ value but some admitted response distinguishes
+them, then $R_c$ is not a complete state for that enlarged family.
 
 This elementary criterion is proved in [PROOF.md](PROOF.md).
 
@@ -82,17 +83,16 @@ This elementary criterion is proved in [PROOF.md](PROOF.md).
 
 ### Hodge instance
 
-The merged Hodge note constructs, for distinct directions (a,b), an exact
-difference (d) on the full real source carrier with
+The merged Hodge note constructs, for distinct directions $a,b$, an exact
+difference $d$ on the full real source carrier with
 
-[
-pi_a(d)=0,
-qquad
-pi_b(d)=rac45 t_b
-e0.
-]
+```math
+\pi_a(d)=0,
+\qquad
+\pi_b(d)=\frac45 t_b\ne0.
+```
 
-Therefore the (b)-read is not a function of the (a)-read on that declared
+Therefore the $b$-read is not a function of the $a$-read on that declared
 full-real domain. The result does not apply as a set-theoretic no-go to the
 injectively coded rational-source class, and it does not forbid simultaneous
 transport of source and context.
@@ -103,18 +103,18 @@ continuous one-place real stability on an unbounded integral family.
 ### Native-memory instance
 
 At the first actual native collision, two orthogonal inputs corresponding to
-(s=3) and (s=4) require the same prescribed data output. A data-only
+$s=3$ and $s=4$ require the same prescribed data output. A data-only
 unitary endpoint therefore cannot realize both exactly while erasing their
 distinction.
 
 The exact compressed construction instead delivers the same prescribed data
 with orthogonal counted memory labels
 
-[
+```math
 M_1=3,
-qquad
+\qquad
 M_1=4.
-]
+```
 
 The information has moved. It has not been erased.
 
@@ -122,14 +122,14 @@ The information has moved. It has not been erased.
 
 This note explicitly does **not** claim any of the following:
 
-- that the ion memory (M_1) is a Hodge negative line (T_a);
+- that the ion memory $M_1$ is a Hodge negative line $T_a$;
 - that any memory label is a time coordinate;
 - that the six-dimensional complete Hodge predictive state is six-dimensional
   physical spacetime;
 - that the four-dimensional fixed-axis predictive carrier is already a
   manifold of physical events;
 - that a Lorentz state transformation is automatically event displacement;
-- that (DU=LD) by itself selects a physical geometry;
+- that $DU=LD$ by itself selects a physical geometry;
 - that one decoder or one coordinate description must be globally unique;
 - that the 17-ion ideal construction is a calibrated physical apparatus.
 
