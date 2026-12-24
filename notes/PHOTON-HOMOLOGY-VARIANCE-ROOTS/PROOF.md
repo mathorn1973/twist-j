@@ -6,7 +6,7 @@ Na $0<y\le1$ je rozdíl rozptylů kladný pro $L=1,2,3$. **Pro každé $L\ge4$ m
 
 Pro prodloužení téže váhy na celé $y>0$ je počet kořenů jiný. U všech lichých $L\ge5$ přibude jeden, u všech sudých $L\ge4$ přibudou dva. Všechny jsou jednoduché. Přesná celočíselná kontrola pokrývá $L=1,\ldots,127$. Níže jsou jednotné důkazy pro $L\ge128$.
 
-Ověřený výchozí stav je hlava otevřeného návrhu #2331 na revizi `1ad0d8a238e31623205a0591e24b813f7683806d`. Návrh prokazuje obrat při změně délky v pevném Bornově bodě $y=1/2$ a místní výsledek u $g$. Zde se počítají kořeny při změně $y$ za pevné délky. [PR #2331](https://github.com/mathorn1973/twist-j/pull/2331) · [Výchozí odvození](https://github.com/mathorn1973/twist-j/blob/1ad0d8a238e31623205a0591e24b813f7683806d/probes/P-PHOTON-HOMOLOGY-VARIANCE-REVERSAL-1/PREREG.md)
+Ověřený výchozí stav je revize `1ad0d8a238e31623205a0591e24b813f7683806d` návrhu #2331, tehdy ještě otevřeného. Jeho sonda je dnes v hlavní větvi v adresáři `probes/P-PHOTON-HOMOLOGY-VARIANCE-REVERSAL-1`. Návrh prokazuje obrat při změně délky v pevném Bornově bodě $y=1/2$ a místní výsledek u $g$. Zde se počítají kořeny při změně $y$ za pevné délky. [PR #2331](https://github.com/mathorn1973/twist-j/pull/2331) · [Výchozí odvození](https://github.com/mathorn1973/twist-j/blob/1ad0d8a238e31623205a0591e24b813f7683806d/probes/P-PHOTON-HOMOLOGY-VARIANCE-REVERSAL-1/PREREG.md)
 
 ## 1. Přesné vymezení a výsledek
 
