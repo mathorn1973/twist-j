@@ -1,0 +1,6 @@
+T	gate	max_Rhat	min_changes	failed
+16	PASS	1.0303392	481	-
+32	STOP_MIXING	1.5858324	459	poly0,poly1,poly2,wind03,wind13,wind23,flux03,flux13,flux23,global03,global13,global23
+64	STOP_MIXING	1.9445189	468	poly2,wind03,wind13,wind23,flux03,flux13,flux23,global03,global13,global23
+128	STOP_MIXING	1.8425328	445	wind13,wind23,flux03,flux13,flux23,global03,global13,global23
+STOP_PURITY
