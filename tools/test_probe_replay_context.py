@@ -326,7 +326,8 @@ class ReplayContextTests(unittest.TestCase):
         self.context_failure("registered regular Git blob")
 
     def test_unlisted_paths_commands_and_traversal_are_rejected(self) -> None:
-        for bad_path in ("../STATUS.md", "/STATUS.md", "C:/STATUS.md", "tools/injected.py",
+        drive_path = "C:" + "/STATUS.md"
+        for bad_path in ("../STATUS.md", "/STATUS.md", drive_path, "tools/injected.py",
                          "canon/../STATUS.md", "canon\\CANON.md"):
             with self.subTest(path=bad_path):
                 self.entry["context_files"][bad_path] = blob_spec(b"payload")
@@ -426,6 +427,7 @@ class ReviewedRegistrationTests(unittest.TestCase):
     def test_v103_registrations_match_frozen_source_and_bundle_custody(self) -> None:
         root = Path(__file__).resolve().parents[1]
         names = {
+            "P-INTEGER-CUBIC-NOETHER-CLOSURE-1",
             "P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1",
             "P-INTEGER-RECIPROCAL-SOURCE-ACTION-1",
             "P-INTEGER-MAURER-CARTAN-LAPSE-CLOSURE-3",
@@ -514,6 +516,7 @@ class ReviewedRegistrationTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         expected = [root / "probes" / name for name in sorted(context.registrations(root))]
         self.assertEqual({path.name for path in expected}, {
+            "P-INTEGER-CUBIC-NOETHER-CLOSURE-1",
             "P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1",
             "P-INTEGER-RECIPROCAL-SOURCE-ACTION-1",
             "P-FRW-INHOM-K1-BACKREACTION-3",
