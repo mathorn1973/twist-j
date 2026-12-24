@@ -1,0 +1,5 @@
+G01 (faces, closed conflict size, colors): (135, 55, 33) (180, 59, 31)
+G02 alias and Fourier domination: five basis profiles; four-link mass 1/16 and norm squared 81/16
+G03 two nonproduct weighted witness projections: both certified; joint-test control detected
+G04 contact fractions in units 1e-10, sine/tangent: (10187981, 10187982) (811432831, 811432832) ; contact Gram rank one
+G05 mixed seven-link projection (faces, colors): (108, 58) ; isolated tangent 1/64
