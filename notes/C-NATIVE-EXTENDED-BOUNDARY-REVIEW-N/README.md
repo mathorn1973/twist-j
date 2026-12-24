@@ -1,6 +1,25 @@
 # Independent analytical review: native versus extended boundary
 
 PUBLIC / NON-CANONICAL / L1. A. M. Thorn. Apache-2.0.
+
+**Correction. Parts of `REVIEW.md` are wrong.**
+
+- Its audit of target 2 (#1596) does not describe the real text for items
+  B1 and B2. The real #1596 uses `T_A=diag(J,phi)`, the reduction
+  `rho(sum a_k j^k)=sum a_k mod 5` and the carrier `Omega_N=N_0 x F5^6`.
+  `REVIEW.md` used another matrix, a norm and a 100-state carrier. Its
+  item B6 also gave a bank bound that is too small (50 instead of 52).
+  The verdict `ACCEPT` for #1596 is withdrawn.
+- All file sizes, file hashes and run platforms in the table of its
+  section 2.1 are wrong. The sizes and hashes disagree with `SOURCES.tsv`
+  in this directory and with the reviewed files. Use `SOURCES.tsv`.
+- Some owner names and statuses in its sections 5.2 and 6 are not those of
+  the Canon registry.
+
+The algebra checked for target 1 (#1592) and for the comparison with
+#1594 and #1595 is not affected, apart from one wrongly printed matrix in
+section 2.2, which is now corrected. This package is not an independent
+acceptance of #1596.
 Public reviewer session: `muse-native-extended-boundary-20261017-01a14bd4`;
 claim and assignment [#1599](https://github.com/mathorn1973/twist-j/issues/1599),
 parent coordination [#1548](https://github.com/mathorn1973/twist-j/issues/1548),
@@ -77,10 +96,11 @@ pin `7cd625b4779ad28c691ee29ba00eda94f1c7529b`):
   principles; `verify.py` classified as a one-architecture `aarch64`
   `notes/` self-audit rather than a two-architecture `probes/` gate).
 - **Target 2 (`#1596`, `a6d2b0d30b9d6703fffb15b187c58fa6ad71e229`):**
-  scoped verdict `ACCEPT` as a `NON-CANONICAL` `notes/` analytical audit
-  (elementary witnesses B1–B7 verified at their confined `L1` domains and
-  joint verdict B8 = `STOP_UNTYPED` confirmed as the exact diagnostic
-  junction status).
+  the former verdict `ACCEPT` is withdrawn. B1 and B2 were checked against
+  objects that are not in #1596. The calculations for B3–B7 agree with
+  #1596, except for the bank bound in B6, which was 50 and must be 52. Its
+  verdict B8 = `STOP_UNTYPED` is reported here, not independently
+  confirmed.
 - **Comparison (`#1594` at `6a6f2967120866b9f06956169012c0e8213ab268` and
   `#1595` at `b77ce7adabcb71c5ba5dbf46f315352143b05122`):** 100%
   compatible with `#1592` and `#1596` on the shared literal
