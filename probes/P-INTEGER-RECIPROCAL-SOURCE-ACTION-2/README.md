@@ -3,7 +3,7 @@
 NON-CANONICAL, L1. Ownership issue:
 https://github.com/mathorn1973/twist-j/issues/1642.
 
-This probe extends `P-INTEGER-PRIMITIVE-SOURCE-METRIC-1` (Draft PR #1641) with:
+This probe extends `P-INTEGER-PRIMITIVE-SOURCE-METRIC-1` (PR #1641) with:
 
 1. **Finite coupling-selection classification (`Theorem B2`):** Checks that
    `c_1 = coeff_j((H-R)_01)` is the unique coordinate among the eight fixed
@@ -27,7 +27,8 @@ This probe extends `P-INTEGER-PRIMITIVE-SOURCE-METRIC-1` (Draft PR #1641) with:
    `chi_n = a*(1,2,2,1,0,0)_n + beta(w)*(0,1,2,2,1,0)_n`. The variational audit
    verifies 600 vanishing reduced TT metric variations and 120 source variations
    equal to `tau_n = <ell, h_n>/324^n` with single-integer coordinate optimality
-   `A_rec(chi) - A_rec(chi + k e_n) = k^2/2 - k tau_n > 0` for `k in Z \ {0}`.
+   `A_rec(chi) - A_rec(chi + k e_n) = k^2/2 - k tau_n > 0` (checked for `k = 1` and
+   `k = -1`; it follows by algebra for every `k in Z \ {0}`).
 
 ## Read and reproduce
 
@@ -50,7 +51,11 @@ From the repository root, using Python 3.12 and the standard library:
     LC_ALL=C LANG=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 TZ=UTC \
       python3 probes/P-INTEGER-RECIPROCAL-SOURCE-ACTION-2/verify.py
 
-Expected successful output ends with:
+Run it on a checkout of the pin, which carries the Public Canon v103 files. With a
+later Canon the direct command stops with `FALSIFIER=AUTHORITY`; the registered
+v103 inputs for a replay are listed in `tools/probe_replay_contexts.json`.
+
+Expected successful output on the v103 files ends with:
 
     CERTIFICATE_RESULT=PASS
     BREAKER_RAW_BYTES=IDENTICAL
@@ -63,10 +68,10 @@ repository PR workflow performs this replay on both `x86_64` and `aarch64`.
 
 On ready histories, `Phi(P,Q)` is a one-time initial impulse rather than
 sustained feedback at every counter, and the continuous source derivative of
-`A_rec` equals `tau_n = <ell, h_n>/324^n` on-shell, which is generally nonzero
+`A_rec` (called `A_joint` in `PROOF.md`) equals `tau_n = <ell, h_n>/324^n` on-shell, which is generally nonzero
 (satisfying single-integer coordinate optimality rather than continuous source
 stationarity). Explicit errata in the frozen `PROOF.md` text (including the
 withdrawal of section 3.2) are documented in `RESULT.md` and `REVIEW.md`.
 Sustained every-step feedback and continuous joint stationarity (`dA/dh = 0` and
 `dA/dchi = 0`) are established in the separate successor probe
-`P-INTEGER-JOINT-VARIATION-1` (Draft PR #1646, issue #1645).
+`P-INTEGER-JOINT-VARIATION-1` (PR #1646, issue #1645).

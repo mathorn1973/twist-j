@@ -137,8 +137,8 @@ frozen files:
   which combines with the canonical free K1 bound to prove
   `-299/500 < h_n(r) < 499/500`, Lorentz signature `(-,+,+,+)`, and
   `det g_n(r) < -999/250000 < 0` for all `n >= 1`.
-- **Mixed variational property (`B5`):** The frozen action `A_rec` in `PROOF.md`
-  section 5 has a single scalar source variable `chi_n` (with negative source
+- **Mixed variational property (`B5`):** The frozen action `A_joint` in `PROOF.md`
+  section 5 (written `A_rec` in this record) has a single scalar source variable `chi_n` (with negative source
   kinetic term) and constant `f = a + beta(w)`. Its exact source partial
   derivative is
 
@@ -147,8 +147,10 @@ frozen files:
 
   On the selected trajectories `r_n = 0`, leaving a **generally nonzero
   continuous source gradient** `dA_rec / d(chi_n) = tau_n` (for example, at
-  word `0010`, `a=0`, `n=2`, `tau_2 = 1/209952 != 0`). What holds and is checked
-  by the 720 executable tests is:
+  word `0010`, `a=0`, `n=2`, `tau_2 = 1/209952 != 0`). The following holds.
+  The 720 executable tests check only the reduced TT part of item 1 and the shifts
+  `k = 1` and `k = -1` of item 2, at the counters `n = 1, 2, 7, 23` of each of the
+  30 histories; the rest is shown analytically:
   1. Exact continuous stationarity with respect to all metric, lapse, and shift
      components evaluated on the TT representative (`600` reduced TT central
      differences vanish); and
@@ -166,7 +168,7 @@ frozen files:
      interior variations start at `n=2`, while the `n=1` equation holds as the
      declared initial recurrence identity.
 
-### Explicit errata in the frozen `PROOF.md` and `PREREG.md`
+### Explicit errata in the frozen `PROOF.md`, `PREREG.md` and `SOURCE.md`
 
 1. **Off-shell source derivative sign (`PROOF.md` lines 627-629, `PREREG.md` lines 306-308):**
    The printed off-shell formula has the wrong sign on `r_n = chi_{n+1} - chi_n + chi_{n-1} - f`.
@@ -184,26 +186,36 @@ frozen files:
    response `eta_n = beta(w)*(0,1,2,2,1,0)_n` (`eta_0 = eta_1 = 0`,
    `eta_2 = beta(w)`, `eta_3 = 2*beta(w)`, `eta_4 = 2*beta(w)`,
    `eta_5 = beta(w)`, `eta_6 = 0`), which satisfies the constant-forcing
-   recurrence `eta_{n+1} - eta_n + eta_{n-1} = beta(w)` (`n >= 1`) because the
-   one-time impulse at `k=1 -> 2` permanently increments the source register `s`
-   by `beta(w)`. Its first-difference register `r_n = eta_n - eta_{n-1}`
+   recurrence `eta_{n+1} - eta_n + eta_{n-1} = beta(w)` (`n >= 1`) because it is
+   the sum over counters `1,...,n` of the impulse equation below. The impulse
+   `beta(w)` is added to the source register `s` only once, at `k=1 -> 2`. The first-difference register `r_n = eta_n - eta_{n-1}`
    (`r_0 = r_1 = 0`) satisfies the impulse equation
    `r_{n+1} - r_n + r_{n-1} = beta(w) * delta_{n,1}` (`n >= 1`).
 4. **Detector norm and `P_2` norm arithmetic (`PROOF.md` section 4.1):**
    `N(D_0) = 4` (not `6`), `N(A^-1 D_0) = 14` (not `16`), and the Euclidean
    squared norms of `P_2` for word `0010` (free / minus / plus) are `344982`,
-   `343694`, and `346286` (rather than two offsetting `+2` typos in `PROOF.md`).
+   `343694`, and `346286` (`PROOF.md` prints `344978`, `343692` and `346284`, so its displayed energy sums do
+   not add up).
    The executable energy prefixes and sharp banks `344409, 347059` are exact.
 5. **Vector parity wording (`PREREG.md` B2.3):**
    Because `sum_r ell_r = 0`, odd forcing changes the vector residue
    `P_n (mod 2)` rather than the parity of the scalar coordinate sum.
 6. **Withdrawal of `PROOF.md` section 3.2 (unproved secular-resonance no-go):**
-   Section 3.2 of `PROOF.md` is withdrawn as a theorem. Replacing `Phi(P,Q)` by
+   Section 3.2 of `PROOF.md` is withdrawn as a theorem. Claim B3.4 of `PREREG.md`
+   and the no-go row in the choice ledger of `SOURCE.md` are withdrawn with it;
+   no gate tests them. As printed, B3.4 is false for words `0101` and `1010` at
+   `a=0`: there `P_0 = P_1 = (1,1,0,0,0)`, so `<ell,P_n> = 0` and `chi_n = 0` at
+   every counter. Replacing `Phi(P,Q)` by
    `<ell, P_n>` accumulates `a + sum_{t=1}^n <ell, P_t>`, an upper Green bound
    exceeding a threshold does not prove a lower bound, reduction modulo 2 does
    not extend as a ring homomorphism to `Z[1/324]`, and the exact ready-source
    norm is `294 chi^4 + 52 chi^2 + 4`.
+7. **Source rate in the choice ledger of `SOURCE.md` (row on the joint action):**
+   The printed rate `O(324^-(2n-1))` is wrong. The source gradient is
+   `tau_n = <ell,P_n>/(2*324^(2n-1)) = <ell,h_n>/324^n`, so the rate is
+   `O(324^-n)`, as `PROOF.md` section 5.3 states. What is shown is single-integer
+   optimality with fixed neighbors, not source stationarity.
 
 True continuous joint stationarity (`dA/dh = 0` and `dA/dchi = 0` with sustained
 every-step feedback) is achieved in the separate successor probe
-`P-INTEGER-JOINT-VARIATION-1` (Draft PR #1646, issue #1645).
+`P-INTEGER-JOINT-VARIATION-1` (PR #1646, issue #1645).

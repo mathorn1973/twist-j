@@ -17,7 +17,7 @@ first formal execution with `FALSIFIER=INITIAL_DATA` because the literal
 `beta(w)` table had `0` instead of `+1` for word `0100` and `0` instead of `-1`
 for word `1101`. In accordance with `POLICY.md` Section 3,
 `P-INTEGER-RECIPROCAL-SOURCE-ACTION-1` was preserved and closed as
-`Status: FAIL` on its own branch and Draft PR #1643.
+`Status: FAIL` on its own branch and PR #1643, which has since been merged.
 `P-INTEGER-RECIPROCAL-SOURCE-ACTION-2` was then created as a new probe directory
 with corrected literal `beta(w)` values and pinned prospectively before any
 scientific execution.
@@ -26,7 +26,7 @@ scientific execution.
 
 - `verify.py` implements the polynomial quotient ring
   `Z[j] = Z[x]/(1+x+x^2+x^3+x^4)` with `2x2` Hermitian matrix multiplication,
-  explicit operator matrices `C` and `L`, and rational arithmetic via
+  circulant index formulas for `C` and `L`, and rational arithmetic via
   `fractions.Fraction`.
 - `breaker.py` independently implements direct 8-coordinate integer formulas on
   `Herm_2(Z[j])`, explicit `C` and `L` matrices, and exact rational arithmetic.
@@ -49,7 +49,7 @@ the frozen `PROOF.md` / `PREREG.md` text:
    `Phi(P,Q) = beta(w) = Phi(P_1, P_0)` at the first field gate (`k=1 -> 2`) and
    vanishes for `k >= 2` because `P_n == P_1 (mod 2)`.
 2. **Mixed variational property (not continuous source stationarity):** The
-   frozen action `A_rec` has source derivative
+   frozen action `A_joint` (written `A_rec` here) has source derivative
    `dA_rec / d(chi_n) = (chi_{n+1} - chi_n + chi_{n-1} - f) + <ell, h_n>/324^n = r_n + tau_n`
    (the off-shell formula printed in `PROOF.md` lines 627-629 / `PREREG.md`
    lines 306-308 has the wrong sign on `r_n`). On the selected trajectories
@@ -57,8 +57,9 @@ the frozen `PROOF.md` / `PREREG.md` text:
    `1/209952` at word `0010`, `a=0`, `n=2`). The 720 executable checks verify 600
    vanishing reduced TT metric variations and 120 source variations equal to
    `tau_n` together with single-coordinate integer shift optimality
-   `A_rec(chi) - A_rec(chi + k e_n) = k^2/2 - k tau_n > 0` for `k in Z \ {0}`
-   with neighbor `chi` values held fixed.
+   `A_rec(chi) - A_rec(chi + k e_n) = k^2/2 - k tau_n > 0` with neighbor `chi`
+   values held fixed (checked for `k = 1` and `k = -1`; it follows by algebra for
+   every `k in Z \ {0}`).
 3. **Additional frozen-proof errata recorded in `RESULT.md`:**
    - The true nonzero eigenvalues of `L` are `(235 +/- 18*sqrt(5))/324` (not
      `36*sqrt(5)`), which still satisfy the Green bound `5/2` and the true
@@ -74,4 +75,4 @@ the frozen `PROOF.md` / `PREREG.md` text:
      `16`), and the squared norms of `P_2` (free / minus / plus) are `344982`,
      `343694`, `346286`.
    - `PROOF.md` section 3.2 (the claimed secular-resonance no-go for unreduced
-     feedback) is withdrawn as a theorem.
+     feedback) is withdrawn as a theorem, together with claim B3.4 of `PREREG.md`.
