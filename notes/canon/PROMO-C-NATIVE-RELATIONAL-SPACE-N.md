@@ -5,9 +5,15 @@ Astra-RelationalSpace-20261210. Reservation [#2355](https://github.com/mathorn19
 The complete proposal is [C-NATIVE-RELATIONAL-SPACE-N.md](C-NATIVE-RELATIONAL-SPACE-N.md).
 No scientific status, Canon authority or owner adoption is conferred here.
 
+**Historical record.** The intake proposed here was carried out in Public
+Canon v120. H3-REFERENCE-CIRCULATION, H3-RECIPROCAL-AXIS-PHASE-CONTROL and
+H3-C-CONTACT-CURRENT-QUANTIZATION are registered there with status T, and
+their probes are on main. The text below describes the state before that
+fold. The Canon wording decides wherever it differs.
+
 ## Current basis and proposed additions
 
-Active public basis: v119, main
+Public basis at the time of writing: v119, main
 `aec3b579fe6ec3c77d44a555bc2f773017ded43f`, content
 `d54944337246a2360d710a6fb238ef98bc3e89c5`, tag canon-v119 at
 `25a055708bdc3342d6ccd387dbb29b7a02bdfdea`.
@@ -39,7 +45,7 @@ registry item solely to count a verification already supporting a claim.
 | [#2354 reciprocal phase influence](https://github.com/mathorn1973/twist-j/pull/2354) | `c26d03b50a281cd048d817c1242ce440aff7e3b1` | `57924e836ed59a9539c5d1dbaf9cfb13bfa34382` | [48541284397](https://github.com/mathorn1973/twist-j/actions/runs/48541284397), attempt1, both architectures and aggregate passed |
 | [#2349 native contact current](https://github.com/mathorn1973/twist-j/pull/2349) | `89c0b863611c4baa62494e61335c8af94bad3479` | `cf353b9fbddddf7c5a92a73de1e32cc9481383c9` | [48525278225](https://github.com/mathorn1973/twist-j/actions/runs/48525278225), both architectures and aggregate passed |
 
-All three source PRs are draft evidence, not adopted Canon content.
+At the time of writing all three source PRs were draft evidence, not adopted Canon content.
 The #2352 alternate panel correction was result-exposed after the
 completed rejected predecessor #2351. #2354's new panel implementations
 were frozen before their output comparison, using different earlier
