@@ -40,7 +40,7 @@ documentation corrections do not create a new Canon.
 
 This project has a rigorous contribution process to maintain the integrity of the Public Canon. Before contributing:
 
-1. **Read the governance files**: `STATUS.md`, `POLICY.md`, `AGENTS.md`, and `CLAUDE.md` define the authority, policy, and operating procedures.
+1. **Read the governance files**: `STATUS.md` declares authority, `POLICY.md` is the binding policy, and `AGENTS.md` is the operating manual.
 
 2. **Run the verification checks**: From the repository root, run:
    ```bash
@@ -48,14 +48,14 @@ This project has a rigorous contribution process to maintain the integrity of th
    python3 tools/check_ledger.py
    python3 tools/check_canon.py
    ```
-   All checks must pass before proposing changes.
+   Use a full clone: `check_canon.py` tests that the declared content commit is an ancestor of `HEAD`, so it can fail in a shallow clone. All checks must pass before proposing changes.
 
-3. **Fork and branch**: Fork the repository, create a branch from `main` following the naming convention `doc/...` or `fix/...`.
+3. **Fork and branch**: Fork the repository and create a branch from `main` with a short descriptive name. A probe uses the branch `probe/P-NAME` (`POLICY.md`, section 3).
 
 4. **Make your changes**: Keep changes small and single-purpose. Reference claim IDs (see `canon/REGISTRY.tsv`) where applicable.
 
 5. **Submit a Pull Request**: Follow the [pull request template](.github/pull_request_template.md). Ensure all checklist items are addressed.
 
-6. **Pass CI**: The GitHub Actions workflow will run architecture checks and verification. All jobs must succeed.
+6. **Pass CI**: On a pull request the workflow runs an x86_64 and an aarch64 job. The required `check` job passes only if both succeed.
 
 See `.github/workflows/policy.yml` for the full CI configuration.

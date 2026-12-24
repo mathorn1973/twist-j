@@ -36,16 +36,16 @@ python3 tools/check_policy.py
 Do not edit `canon/` files to make a checker pass; a failing check means the
 proposed change is wrong or requires the procedure in `AGENTS.md`.
 
-`tools/check_activation.py` belongs to the release procedure rather than to the
-routine checks above, and CI runs it only on tag and release events. It also
-reads git history: it tests with `merge-base` that every reproduction record's
-candidate and run base are ancestors of `HEAD`. A shallow clone has no such
-history, so the tool reports every record as unrelated and exits `1` on ancestry
-blockers that say nothing about the tree. Run it from a full clone, or run
-`git fetch --unshallow` first; `.github/workflows/policy.yml` checks out with
-`fetch-depth: 0`. On a branch that adds commits above the declared
-`CONTENT_COMMIT` it reports the release-delta blockers by design, because the
-active release delta is exactly `STATUS.md`, `README.md`, and `CITATION.cff`.
+`tools/check_activation.py` belongs to the release procedure, not to the routine
+checks above. CI runs it only in the `publication` job (tag, release and manual
+dispatch events). It tests with `git merge-base` that the candidate and run base
+of each reproduction record are ancestors of `HEAD`. In a shallow clone it can
+therefore report valid records as unrelated or unavailable and exit `1`. Run it
+from a full clone, or run `git fetch --unshallow` first. `tools/check_canon.py`
+needs full history too, because it tests that `CONTENT_COMMIT` is an ancestor of
+`HEAD`. In its active mode `check_activation.py` also reports release-delta
+blockers by design unless the files changed since the declared `CONTENT_COMMIT`
+are exactly `STATUS.md`, `README.md`, and `CITATION.cff`.
 
 ## Working rules
 
