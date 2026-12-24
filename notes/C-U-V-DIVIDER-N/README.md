@@ -3,7 +3,7 @@
 **NON-CANONICAL · L1 · candidate-T (proof) · candidate-C (audit)**
 
 [Claim #2372](https://github.com/mathorn1973/twist-j/issues/2372) ·
-[Public Canon v120](../../STATUS.md) · [Audit plan](PREREG.md) ·
+Basis Public Canon v120 ([current status](../../STATUS.md)) · [Audit plan](PREREG.md) ·
 [Code](audit.py) · [Reproduction](RUN.md)
 
 A single prepared source has the same six registers at ticks 31 and 61.
