@@ -35,3 +35,4 @@ Resolves the two `L1` constructive bridge obligations identified by
 - `EXPECTED.txt` — Exact stdout of `python3 probes/P-INTEGER-K1-SCALED-BRIDGE-4/verify.py`.
 - `RUN.md` — Formal execution record and pin custody.
 - `RESULT.md` — Final `L1` result summary and scope boundaries.
+- `ERRATA.md` — Corrections to the frozen `SOURCE.md` and notes on scope and counts.

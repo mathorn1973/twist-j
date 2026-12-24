@@ -2,6 +2,11 @@
 
 Status: NON-CANONICAL (`L1`, `RESULT=PASS`)
 
+Read with `ERRATA.md`: the frozen `SOURCE.md` names the wrong Canon (the base
+is Public Canon v103, not v1), and the source sign affects the K1 steps only
+through their admission and timing; it is not a source term in the K1
+recurrence.
+
 Public lock: `#1635`.
 Predecessor probe: `P-INTEGER-SOURCE-HOLONOMY-1` (`PR #1633`, issue `#1632`).
 Abandoned pins disclosed before pin:
@@ -31,8 +36,9 @@ Expected stdout SHA-256: `61a71ef6ccee63c4e0e8ebc1f2c08ec48f11768cfa604d3969b220
    cost `E_K1(U, W, k) = 1 + k + ||U||_2^2 + ||W||_2^2`, the Domain-and-Bank
    Reflection rule `F_K1` is a **total bijection on the entire unrestricted
    carrier** with exact inverse `F_K1^-1 = R_K1 o F_K1 o R_K1` and exact
-   conservation of `E_K1 + b`. Audited across `2,184` states (`140` forward/backward
-   steps, `984` domain-congruence reflections, `1,060` bank reflections).
+   conservation of `E_K1 + b`. Audited on `2,184` test entries, some repeated
+   (`140` forward/backward steps, `984` domain reflections at `k = 1` or by
+   failed congruence, `1,060` bank reflections).
 
 2. **Exact Scaled K1 Representation and Lossless Periodic Bounce Cycles (`Claim B2`):**
    For every canonical word `w in W` (`|W| = 10`) and counter `n >= 1`,
@@ -44,7 +50,7 @@ Expected stdout SHA-256: `61a71ef6ccee63c4e0e8ebc1f2c08ec48f11768cfa604d3969b220
    `0` at step `N - 1`, reflects on step `N` (bank reflection), returns through
    `x_(N-1)^(w), ..., x_1^(w)`, and reflects at `k = 1` on step `2N` (lower
    domain boundary `k < 2`), executing a lossless cycle of exact minimal period
-   `2N`. Funding with `B_sharp^(w)(N) - 1` reflects at `k = N - 1` with exact
+   `2N`. For `N >= 2`, funding with `B_sharp^(w)(N) - 1` reflects at `k = N - 1` with exact
    minimal period `2(N - 1)`. Verified across all `30` sharp and `30`
    underfunded bounce cycles (`N in {2, 3, 4}`). For `w = 0010`:
    - `E_K1(x_1^(0010)) = 209956`,
@@ -100,4 +106,5 @@ Expected stdout SHA-256: `61a71ef6ccee63c4e0e8ebc1f2c08ec48f11768cfa604d3969b220
 This result is `NON-CANONICAL` at `L1`. The integer accounting functionals
 `E_K1` and `E_bridge` and the 7-phase coupling schedule are declared `L1`
 constructions; they do not claim canonical uniqueness under `DEF-EVOLUTION` or
-an `L1 -> L2` derivation of the Einstein source law (`O-G-EINSTEIN-SOURCE-LAW-1`).
+an `L1 -> L2` derivation of the Einstein source law (`O-G-EINSTEIN-SOURCE-LAW-1`,
+an informal label of this probe, not a registered Canon claim).
