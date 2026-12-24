@@ -29,3 +29,8 @@ From the repository root:
 Compare the entire stdout byte for byte with EXPECTED.txt and require zero
 exit and empty stderr. Notes-only CI is not this scientific reproduction.
 Independent review is pending. [PROMO.md](PROMO.md) states that next contract.
+
+Note at storage: one personal name in PREREG.md was replaced by "The owner" and
+its line in CODE_SHA256SUMS was updated. Definitions, checks, code and output are
+unchanged. The statements in RESULT.md and RUN.md that the inputs are identical
+to the pin refer to the version before this edit.

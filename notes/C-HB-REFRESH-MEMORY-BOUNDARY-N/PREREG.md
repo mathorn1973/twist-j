@@ -2,7 +2,7 @@
 
 PUBLIC / NON-CANONICAL / L1. No Canon authority.
 Owner session: ChatGPT-20261015-contact-memory. Author A. M. Thorn.
-Original work Apache-2.0. Marek authorized takeover and continuation.
+Original work Apache-2.0. The owner authorized takeover and continuation.
 Parent #1506. This is a NEW scope, not continuation of a sealed probe.
 
 ## Source and collision boundary
