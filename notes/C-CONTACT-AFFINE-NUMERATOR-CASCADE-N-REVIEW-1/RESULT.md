@@ -1,5 +1,8 @@
 # Výsledek nezávislého posudku PR #1865 (fáze 2)
 
+**NON-CANONICAL.** Posudek nepřijímá žádné tvrzení a nemění žádný status.
+`README.md`, `PREREG.md` a `review.py` jsou zmrazené texty fáze 1.
+
 Rozhodnutí: **PASS S POZNÁMKOU**.
 Žádný DIFF-REAL mezi mým zmrazeným ověřovačem z fáze 1 a autorovými
 programy nebyl nalezen. Poznámky (ne porušení kontraktu) jsou dole.
