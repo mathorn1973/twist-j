@@ -10,10 +10,12 @@ basis       Public Canon v104, main e6240e2689bb22aab5f02bad90b75d3692bb96d9,
 origin      vlastníkova otázka: proč je vratnost důležitá a není šipka času
             její opak; vlastník označil čtení „šipka je v modulu“ za důležité
             a zadal je domyslet
-predecessor notes/C-J-U-D-ARROW-LOCALITY-N (issue #1288, nesloučená větev):
+predecessor notes/C-J-U-D-ARROW-LOCALITY-N (issue #1288, dnes na main):
             jeho U1, U2, R2 a odmítnutá tvrzení 1 a 5 se tu citují, nic z nich
             se znovu nezískává ani nemění
-label       [T] na aritmetice v Z[zeta_5] (ověřeno exaktně, jedna noha),
+label       značka [T] u vlastních výsledků poznámky je jen autorské označení
+            přepočtené aritmetiky, ne status kánonu ani přijatý výsledek;
+            [T] na aritmetice v Z[zeta_5] (ověřeno exaktně, jedna noha),
             [T] a [C] na registrovaných řádcích, na které se odkazuje,
             [H] na čtení v §5 s falzifikátory v §6, [O] na druhém místě
 platform    jedna noha, x86_64, Linux, Python 3 standardní knihovna, exaktní
@@ -93,8 +95,8 @@ sdružení + phi^2   fázi otočí automorfismus zadarmo; modul phi^2 nikdo neod
                    symetrie mřížky nepřevede krok na inverzi (#1288, U2, B8)
 prohození míst     sigma_2 a sigma_3 dávají J^-1 až na desetinu otáčky;
                    1 a sigma_4 ne. Inverze až na torzi <=> prohození
-                   archimédovských míst (B2). To je to, co tahle poznámka
-                   přidává k #1288.
+                   archimédovských míst (B2). Je to už v #1288 (PROOF.md,
+                   rovnice (2) a U1); tady je to přepočteno.
 ```
 
 Zpět je tedy jiný prvek a směr je dán už označením J jako kroku, ne vnějším
@@ -108,7 +110,9 @@ Jediný prvek řádu 2 v Galoisově grupě, sigma_4 (Z2-PLACES-SPLIT [T]),
 J neinvertuje ani až na torzi (B5, B7). Involutivní obrácení času proto
 nemůže být symetrie okruhu. Musí mít kus mimo okruh: buď modul phi^{+-2},
 nebo dekodér. Veřejný slovník čte T z obrácení Thue-Morse, ne z Galoise
-(TWO-PLACE-PHYSICS [D]); tohle je aritmetický důvod, proč jinak nemůže.
+(TWO-PLACE-PHYSICS [D]); aritmetika tu
+vylučuje jen to, že by J invertoval (byť až na torzi) involutivní
+automorfismus okruhu; čtení z Thue-Morse nevynucuje (viz F2).
 
 ## 3. Entropie šipku nenese [T]
 
@@ -121,8 +125,8 @@ přenese zpátky. Množství je symetrické, směr přenosu je šipka.
 Registrovaná podoba téhož: pro A = |sigma_1(alpha)|^2, B = |sigma_2(alpha)|^2
 posílá násobení J poměr A/B na phi^{-4} A/B a exponent n orbity se čte
 z tohoto poměru exaktně v Q(sqrt5) (J-UNIT-STRIP-NORMAL-FORM [T]). Poměr
-míst je jediná souřadnice orbity, která jde monotónně. To je šipková
-souřadnice, už v registru.
+míst jde podél orbity monotónně (stejně tak samo A klesá a samo B roste).
+To je šipková souřadnice, už v registru.
 
 Otázka, kterou tohle čtení otevírá [O]: co je fyzikálně druhé místo, tedy kam
 odchází to, co se u nás zkrátí. AXIOM-PROJECTION-DICTIONARY [D] čte modul
@@ -146,8 +150,10 @@ To je jediné místo, kde by šipka ve stavu mohla sedět. Že tam sedí, z toho
 neplyne: slučování hlav samo o sobě disipaci nedokazuje (#1288, odmítnuté
 tvrzení 5).
 
-Ani velikost celých čísel šipku nedává (D1): |J^n|_inf = F_{n+1},
-|J^{-n}|_inf = F_n, obě strany utíkají rychlostí phi.
+Ani velikost celých čísel šipku nedává: pro n dělitelné pěti je
+|J^n|_inf = F_{n+1} a |J^{-n}|_inf = F_n (D1 ověřuje n = 5, 10, 15, 20).
+Pro jiná n tyto rovnosti obecně neplatí, například |J^2|_inf = 1, ale
+F_3 = 2. Obě strany utíkají rychlostí phi.
 
 ## 5. Kde šipka v modulu doopravdy je, v tomhle čtení [H]
 
@@ -164,11 +170,12 @@ bez čtení není modul.
 ```text
 F1  pozorovatelná veličina programu, která nese šipku a je invariantní vůči
     prohození míst (racionální, nebo symetrická funkce obou míst). Entropie,
-    regulátor, stopa, norma jsou slepé, jak čtení žádá. Re Li_2 rozlišuje:
+    regulátor, norma jsou slepé, jak čtení žádá. Stopa je racionální, a přesto J
+    od J^-1 odlišuje (3 proti 2, B8); zda to F1 naplňuje, se tu nerozhoduje. Re Li_2 rozlišuje:
     pi^2/100 u a in {1,4} proti 9 pi^2/100 u a in {2,3}, poměr 9
-    (WALL-LI2-RUNG [T], reálné části). Polylogaritmický most je tedy jediná
+    (WALL-LI2-RUNG [T], reálné části). Polylogaritmický most je tedy
     registrovaná veličina, která místo, a v tomhle čtení šipku v modulu,
-    vidí. Jedna šipková veličina symetrická v místech čtení shodí.
+    vidí, stejně jako poměr A/B z §3. Jedna šipková veličina symetrická v místech čtení shodí.
 F2  vidlička T^2. Kdyby fyzikální T bylo sigma_2 až na torzi, pak
     T^2 = sigma_4, tedy involuce v zeta_5, ze které TWO-PLACE-PHYSICS [D]
     čte CP, a CPT by bylo T^-1 != 1. Standardní QM má T^2 = +-1 a CPT = 1.
