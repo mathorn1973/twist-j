@@ -2,8 +2,11 @@
 
 **Status: PASS of the preregistered exact audit; NON-CANONICAL,
 conditional ideal-model construction.** The candidate-T analytical scope
-is retained without a Canon promotion. Public Canon v97 and the physical
-HOLD remain unchanged.
+is retained without a Canon promotion. Public Canon v97 (the declared
+Canon at the pin) and the physical HOLD remain unchanged. The model is that
+of #1369: one ideal motional mode, one common nonscalar light-shift profile,
+six nonzero pair couplings with admissible intensities, and error-free
+individually addressed carriers. MODEL.md lists all conditions.
 
 The publicly pinned program realizes all 25 complete supplied input/output
 columns with normalized amplitude exactly +1, preserving the occupied
