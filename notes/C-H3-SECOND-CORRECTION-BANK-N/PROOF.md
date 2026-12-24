@@ -203,7 +203,9 @@ vertical contacts are admitted or have
 equal endpoints, and the negative-first
 branch has no B in this column through
 absolute226, with all CLK vertical contacts
-admitted or equal through C227. These
+admitted or equal through C227. Assume also that
+the positive branch has no B in this column before
+113 and no odd-row B at113. These
 are substantial hypotheses: selective
 unequal refusals or extra B are outside
 this theorem. For either matching parity,
