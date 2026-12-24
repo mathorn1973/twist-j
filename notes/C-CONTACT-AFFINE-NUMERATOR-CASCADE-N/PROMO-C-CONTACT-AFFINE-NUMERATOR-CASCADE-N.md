@@ -1,7 +1,7 @@
 # Incubation disposition
 
 Candidate: C-CONTACT-AFFINE-NUMERATOR-CASCADE-N.
-Public lock: issue #1863. Owner: Codex session /root.
+Public lock: issue #1863. Owner: Codex session.
 Status: NON-CANONICAL / L1. No authority or Canon promotion.
 
 Candidate-T: conditional algebraic synthesis of uJ(qn+1) from the selected

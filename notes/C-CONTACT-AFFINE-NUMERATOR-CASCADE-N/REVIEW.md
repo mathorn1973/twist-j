@@ -3,7 +3,7 @@
 Status: NON-CANONICAL / L1. Candidate-T symbolic review and candidate-C finite
 runtime evidence. No public Canon promotion or physical apparatus closure.
 
-Reviewer: independent child session `/root/synthesis_breaker`.
+Reviewer: independent child session `synthesis_breaker`.
 
 ## Verdict
 
@@ -35,6 +35,9 @@ The common public source pin was
 | verify.py | a0d55f34a913063e443f035affae4e99da5796f290e29077b317fe599f3ab679 |
 | blindbreak.py | afee2a28b67f357c03ab9f23e38484d6fe52de6d59ed97a81c5f57e8d1b612e7 |
 | BREAK-SCOPE.md | 0181746faa4ffae392dcbf5a7c173bbe999ef84b123da7b59c49fc20fe5e1a65 |
+
+These are the frozen versions. One local path was removed from the stored
+BREAK-SCOPE.md later.
 
 Only syntax compilation preceded the freeze. Public byte-identical readback
 and explicit run authorization preceded the first scientific execution.

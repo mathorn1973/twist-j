@@ -3,7 +3,7 @@
 Status: NON-CANONICAL / L1. Candidate
 C-CONTACT-AFFINE-NUMERATOR-CASCADE-N. No authority or Canon promotion.
 
-Owner: independent child session `/root/synthesis_breaker`.
+Owner: independent child session `synthesis_breaker`.
 
 ## Frozen sources and order
 
