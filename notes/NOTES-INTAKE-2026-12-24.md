@@ -16,8 +16,10 @@ changed since. Read them with the current `canon/REGISTRY.tsv`.
 Many packages describe themselves as drafts, as waiting for review, or as not to
 be merged. These sentences date from before this intake. The owner approved the
 storage on 2026-12-24. The missing independent review is still missing, and no
-package may be promoted because it is stored here. The texts or reviews of these
-packages asked most directly to wait: #1163, #1403, #1411, #1501, #1503, #1510, #1596, #1744, #1841, #1843, #2126, #2128, #2132, #2134, #2136.
+package may be promoted because it is stored here. These packages asked directly,
+in their text, a review or the pull request, not to be merged yet or to wait for
+a review: #1163, #1304, #1403, #1411, #1501, #1503, #1510, #1596, #1744, #1837, #1839, #1841, #1843, #2103, #2105, #2107, #2110, #2112, #2114, #2116, #2118, #2120, #2122, #2124, #2126, #2128, #2130, #2132, #2134, #2136, #2138.
+Many others say that no merge was requested.
 
 ## What the intake checked
 
@@ -25,9 +27,12 @@ packages asked most directly to wait: #1163, #1403, #1411, #1501, #1503, #1510, 
   looked for false or overclaiming sentences and recomputed main numbers;
 - a second reader tried to refute every proposed correction and read again the
   packages that had none;
-- the scripts of the packages were run on Linux x86_64. Where a package stores
-  its output, the output agreed, apart from a printed Python version (#1862,
-  #1865) and a Canon claim count that has grown since (#1958);
+- the scripts of the packages were run on Linux x86_64, with two gaps. Of the 78
+  scripts in #2333 only some replay and check scripts were run, and no sampler.
+  The tools of #1319 that need input files were not run; their unit tests pass.
+  Where a script that was run has a stored output, the output agreed, apart from
+  a printed Python version (#1862, #1865), a Canon claim count that has grown
+  since (#1958) and the last floating-point digits in two outputs of #2333;
 - the reproduction directories below replay byte for byte;
 - policy, privacy, Canon, ledger, gate and status-label checks pass on the
   merged tree.
@@ -43,6 +48,8 @@ scientific review, and the scripts of the notes were run on one architecture onl
 - The note verifiers of #1304, #1306, #1308, #1319 and #1607 check files of the
   Canon version they were written for, so they stop on a later `main`. For
   #1304, #1306 and #1308 the programs in `reproduce/` run.
+- `joined/replay_compact.py` and `thermal-mass/replay_bands.py` in #2333 need the
+  `.npz` files that were left out.
 
 ## Files that were left out
 
@@ -71,24 +78,25 @@ in the Canon now, so these three pull requests are closed without a merge.
 ## Packages
 
 The last column names what was changed when the package was stored. The exact
-wording is in the commit "Correct the stored package of #N". An empty cell means
-that the package is stored as submitted.
+wording is in the commit "Correct the stored package of #N"; where its message and
+this table differ, the table is right. An empty cell means that the package is
+stored as submitted.
 
 | PR | Head | Path under `notes/` | Title | Change at storage |
 |---|---|---|---|---|
 | #693 | `221a5f34c13c` | `canon/C-GENERATIONS-L3-TYPED-PREDEFINITION-N.md` | notes: type the GENERATIONS-L3 predefinition | state at v122 added (two quoted rows changed) |
 | #695 | `64dc0ed88120` | `canon/C-QS-COUPLING-REV4-TYPED-PREDEFINITION-N.md` | notes: type the QS coupling Rev 4 predefinition |  |
 | #812 | `901ec09d3143` | `canon/C-J-PAIR-LOCAL-INCIDENCE-BREAKER-AUDIT-1.md`<br>`canon/C-J-PAIR-LOCAL-INCIDENCE-BREAKER-AUDIT-1` | Record incidence breaker audit and signed-reduction boundary |  |
-| #910 | `5dfbcbaa9193` | `C-TT-SHIFT-CONSTRAINT-N` | Add C-TT-SHIFT-CONSTRAINT-N: lapse, shift, exact gauge invariance and constraint propagation (NON-CANONICAL) | sign and factor in two equations; the staggering is one choice, not the only one; degree of the root; a rational factorization outside the class; scope of the P5 check |
+| #910 | `5dfbcbaa9193` | `C-TT-SHIFT-CONSTRAINT-N` | Add C-TT-SHIFT-CONSTRAINT-N: lapse, shift, exact gauge invariance and constraint propagation (NON-CANONICAL) | sign and factor in two equations; the staggering is one choice, not the only one; degree of the root; a rational factorization outside the class; scope of the P5 check; `D` must be invertible for sections 5 and 6; state at v122 added |
 | #966 | `a7dc6c267a59` | `C-TM-MOBIUS-DIGIT-ANTIRESONANCE-N.md` | notes: digit antirezonance, filtration alignment, and Möbius Walsh transfer | the bound at dyadic points follows from RH and is not equivalent to it |
 | #1008 | `8c1bb1ae68f8` | `NOTE-BAUER-IKOSAEDR-KROUCENA-STOPA-2026-09-15.check.py`<br>`NOTE-BAUER-IKOSAEDR-KROUCENA-STOPA-2026-09-15.md` | Add NON-CANONICAL note on the Bauer series and the twisted closure trace on X(5) | own labels marked as proposals; the sum converges only conditionally |
-| #1014 | `6931773efcc5` | `NOTE-VIETE-ZLATY-ZLOMEK-2026-09-15.check.py`<br>`NOTE-VIETE-ZLATY-ZLOMEK-2026-09-15.md` | Add NON-CANONICAL note on the Viete product, the golden continued fraction and the two halves of J | the spiral fails for p = 3; own labels marked as proposals |
+| #1014 | `6931773efcc5` | `NOTE-VIETE-ZLATY-ZLOMEK-2026-09-15.check.py`<br>`NOTE-VIETE-ZLATY-ZLOMEK-2026-09-15.md` | Add NON-CANONICAL note on the Viete product, the golden continued fraction and the two halves of J | the spiral fails for p = 3; one identity and the fixed-point statement limited to odd primes; own labels marked as proposals |
 | #1021 | `dd9d5d5d974c` | `canon/RH-PROGRAM-DEPENDENCE-PATCH-2026-09-16.md` | notes: refresh RH program-dependence proposal on Public Canon v87 | pointer to a draft that was never merged; state at v122 added |
 | #1104 | `87ccd4b80575` | `C-PHOTON-POLE-S1-S7-N`<br>`canon/PHOTON-FINITE-TRANSFER-SCOPE.md` | notes: finite photon transfer, Gauss dynamics, and Canon scope | reader note: the statuses in the text are those of v91 |
 | #1163 | `0c534baaf1db` | `C-PHOTON-BCHI-DIRECT-BOUND-N` | notes(photon): positive wiring of the full two-replica measure |  |
 | #1189 | `f4eb29c57abf` | `C-PHOTON-CONTACT-ENTROPY-BUNDLE-XI-N` | NON-CANONICAL: product-bundle signed Xi bound | the bound is limited to base paths with no two parallel edges at distance one; a counterexample outside this class is given |
 | #1194 | `5f781238d339` | `C-MOBIUS-DIVISOR-ANTIRESONANCE-N.md` | NON-CANONICAL: Möbius divisor antiresonance and prime-power first response | formulas with lost backslashes restored |
-| #1211 | `71edc52d1abf` | `C-PHOTON-SECTOR-FLUX-DIAGNOSTIC-N` | NON-CANONICAL: record inconclusive sector-flux diagnostic | private machine label removed; escaped code marks repaired |
+| #1211 | `71edc52d1abf` | `C-PHOTON-SECTOR-FLUX-DIAGNOSTIC-N` | NON-CANONICAL: record inconclusive sector-flux diagnostic | private machine label removed; escaped code marks repaired in RESULT.md and RUN.md |
 | #1222 | `f5a3f9e3d2e9` | `C-PHOTON-DISCRETE-DEFECT-CONTRAST-N` | notes: reduce photon twist response to integer defect contrast | private machine label removed; escaped code marks repaired |
 | #1234 | `8324b6e0f2e5` | `STATUS-MAP-V92-2026-09-27.md` | notes: status map at Public Canon v92 and non-photon attack order (NON-CANONICAL) | two overclaims, one quotation, one count, one path; state at v122 added |
 | #1235 | `943469d9c71b` | `RH-PROGRAM-OVERVIEW-2026-09-27` | notes: RH program overview at Public Canon v92 | private machine label removed; two overclaims; notes that are now on main |
@@ -109,9 +117,9 @@ that the package is stored as submitted.
 | #1510 | `75b72a01974d` | `C-HB-TWO-PROJECTION-INTERFACE-N` | [INCUBATION] Two-projection contact factor and occupied-wave propagation boundary |  |
 | #1527 | `4663229d9c1b` | `C-HB-REFRESH-MEMORY-BOUNDARY-N` | notes: sharp three-coordinate two-contact memory and exact refresh boundary | one personal name replaced |
 | #1596 | `a6d2b0d30b9d` | `C-J-AREA-COMMON-CARRIER-JUNCTION-N` | N: typed common-carrier contract and STOP_UNTYPED boundary (L1) | state at v122 added |
-| #1606 | `4e708468e6c2` | `C-FUNDED-AREA-INDEPENDENT-REVIEW-N` | notes(C-FUNDED-AREA-INDEPENDENT-REVIEW-N): Independent Review R2 of P-FUNDED-AREA-PHASE-RECORD-1 (#1585 / #1588) | bare T and C labels removed; errors in the frozen files listed |
+| #1606 | `4e708468e6c2` | `C-FUNDED-AREA-INDEPENDENT-REVIEW-N` | notes(C-FUNDED-AREA-INDEPENDENT-REVIEW-N): Independent Review R2 of P-FUNDED-AREA-PHASE-RECORD-1 (#1585 / #1588) | bare T and C labels removed; the claimed two-architecture check reduced to the one recorded x86_64 run; errors in the frozen files listed |
 | #1607 | `5a0a9e1b33bc` | `C-J-PHASE-CHAIN-INDEPENDENT-REVIEW-N` | notes: phase-chain review with preserved-pin errata (#1598) | state at v122 and a working run instruction added; a claim ID that does not exist removed |
-| #1608 | `4888f8ee2d9f` | `C-NATIVE-EXTENDED-BOUNDARY-REVIEW-N` | [REVIEW][NON-CANONICAL] Native versus extended boundary: independent audit of #1592 and #1596 | the acceptance of #1596 is withdrawn; false statements corrected and listed at the top |
+| #1608 | `4888f8ee2d9f` | `C-NATIVE-EXTENDED-BOUNDARY-REVIEW-N` | [REVIEW][NON-CANONICAL] Native versus extended boundary: independent audit of #1592 and #1596 | the acceptance of #1596 is withdrawn; false statements are listed at the top and corrected or marked in the text; the wrong sizes, hashes and platforms in the table of section 2.1 are left as they were |
 | #1621 | `5baf51d3019b` | `C-NATIVE-OCCUPIED-EXCHANGE-ENERGY-BOUNDARY-N` | notes: ready exchange and reference constraints on energy selection | one space in two formulas, with a note |
 | #1716 | `c811809c85eb` | `C-HODGE-BOUNDARY-CURRENT-N` | [NON-CANONICAL L1] Boundary-current obstruction and complete arithmetic Hodge map | the pulse model is a chosen auxiliary model from a private draft |
 | #1730 | `f6577662eaa0` | `ARROW-IN-MODULUS-2026-10-23` | [NON-CANONICAL] The arrow of time sits in the modulus, not the phase | one false formula and several overclaims; own labels marked as the author's |
@@ -127,8 +135,8 @@ that the package is stored as submitted.
 | #1862 | `85255b14f40a` | `C-COLLATZ-CONTACT-STEP-RECORD-N` | Finite contact Collatz step with two retained depth records | one local path removed |
 | #1865 | `b67b5f0783a8` | `C-CONTACT-AFFINE-NUMERATOR-CASCADE-N` | Direct contact affine numerator and retained division-depth cascade | one local path removed; what the count 213750 contains |
 | #1869 | `941650ec3349` | `C-CONTACT-FUNDED-TWO-PASS-RENEWAL-N` | notes: funded native source renewal on a fixed Collatz cylinder |  |
-| #1880 | `9e2d05020358` | `C-COLLATZ-CONTACT-STEP-RECORD-N-REVIEW-1` | notes: independent blind review of #1862 (review 1) - PASS WITH NOTES | NON-CANONICAL label added; what the frozen texts say |
-| #1889 | `c8c3d9bba4fe` | `C-CONTACT-AFFINE-NUMERATOR-CASCADE-N-REVIEW-1` | notes: independent blind review of PR #1865 (affine numerator cascade), review 1 | NON-CANONICAL label added; what the frozen texts say |
+| #1880 | `9e2d05020358` | `C-COLLATZ-CONTACT-STEP-RECORD-N-REVIEW-1` | notes: independent blind review of #1862 (review 1) - PASS WITH NOTES | NON-CANONICAL label added; README.md, PREREG.md and review.py marked as frozen phase 1 texts |
+| #1889 | `c8c3d9bba4fe` | `C-CONTACT-AFFINE-NUMERATOR-CASCADE-N-REVIEW-1` | notes: independent blind review of PR #1865 (affine numerator cascade), review 1 | NON-CANONICAL label added; README.md, PREREG.md and review.py marked as frozen phase 1 texts |
 | #1919 | `d3d167eb3eb8` | `C-CONTACT-INTERFACE-RESPONSE-BOUNDARIES-N` | Record contact response bounds and exact return hypotheses | one personal name replaced; two statements limited to their real scope; five source packages are now on main |
 | #1958 | `e8f61772feeb` | `STAVBA-STROJE-2026-11-08`<br>`canon/DEF-FINITE-APPARATUS-ASSEMBLY-CONTRACT.md` | notes: STAVBA-STROJE-2026-11-08, map of the finite apparatus build and an assembly contract (NON-CANONICAL) | state at v122 added; the readers were not independent |
 | #2071 | `948ddd240340` | `C-RH-SEMISTABLE-FRAME-N` | RH algebra: sharper slope bound and commutator certificate (rounds 8-19) | one review title no longer says independent; one space in a formula |
