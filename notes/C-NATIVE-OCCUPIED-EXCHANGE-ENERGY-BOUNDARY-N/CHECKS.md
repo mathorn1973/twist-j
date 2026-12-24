@@ -57,6 +57,11 @@ scientific-verifier pin or a blind experiment.
 | README.md | 9038 | 45325e602f36c239cecadc03a54c21d63289c464b3fa8e79db09915d9f2c283f |
 | REVIEW.md | 7007 | 0d2c17459cba867106bc69010a28be503c1b0e37c91a810578271614f45d5112 |
 
+The table gives the reviewed versions, as of commit
+5baf51d3019b73b8d6cd7cd755c080fe317b2b73. The stored PROOF.md differs from
+its reviewed version only by a space after the colon in two
+formulas (lines 361 and 362).
+
 The contract and source manifest remain byte-identical to the public pin.
 The result descendant adds only PROOF.md, README.md, REVIEW.md and
 CHECKS.md in the same sole note directory. This file contains no

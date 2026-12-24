@@ -358,8 +358,8 @@ Subtracting section 1 cancels every translation, including the
 This is the whole-prefix difference law supplied by #1619. Define
 ordinary integer counts
 \[
- N_1=\#\{i:\delta_i\in\{1,-1\}\},\qquad
- N_2=\#\{i:\delta_i\in\{2,-2\}\}.
+ N_1=\#\{i: \delta_i\in\{1,-1\}\},\qquad
+ N_2=\#\{i: \delta_i\in\{2,-2\}\}.
 \]
 Each is separately conserved by all five letters.
 
