@@ -20,11 +20,14 @@ T2  modes mu = zeta_5^k with face amplitudes (digon, triangle) = (1, r_k),
 T3  r_k mu = 1 + mu^2 = sigma_k(J); k = 1: r = 1/phi = |J|, r mu = J
 T4  lambda_k + 1/r_k^2 = 4; k = 1: (3 - phi) + phi^2 = 4, legs |1 - zeta_5| and phi, hypotenuse 2
 T5  the form 1 + mu^2 iff the reference face is a digon; a triangle gives 1 + mu + mu^2
-T6  census of two-face single-shared-edge Gram cells in the window: (1,1) degenerate,
+T6  census of two-face single-shared-edge Gram cells in the window "all eigenvalues
+    of G in [0, 4)": (1,1) degenerate,
     (1,2) order 10, (1,3) order 8, (2,2) orders 3 and 6, (2,3) order 5, (3,3) wall;
     (2,3) is the only one with modes of order 5; (1,2) reads as the conjugates of J
-    at angles 36 and 108 degrees
-T7  reversed shared edge: r_k mu = -sigma_k(J)
+    with mode angles 36 and 108 degrees and their negatives (digon as reference face;
+    the conjugates themselves have arguments 36 and -72 degrees and their negatives)
+T7  shared edge with the same sign in both faces (one face reversed): r_k changes sign
+    and r_k mu = -sigma_k(J)
 ```
 
 The proof-first conclusion at the declared scope: the polar form of
@@ -81,8 +84,10 @@ frozen in PREREG.md section 3 (G M = |1 - mu|^2 M and the first row of G).
 The orders of the five unweighted cells are already registered in
 FIELD-FIVE-CELL-SHEAR-COMPARISON [T] and are inherited, not re-claimed. The
 identification of this cell's active lattice with Z[zeta_5] and of I + A^2
-with J in the unmerged notes C-FIELD-CYCLOTOMIC-WINDOW-N and
-C-FIELD-CYCLOTOMIC-WINDOW-AUDIT-N (issue 1301, pull request 1304) is
+with J in the notes C-FIELD-CYCLOTOMIC-WINDOW-N and
+C-FIELD-CYCLOTOMIC-WINDOW-AUDIT-N (issue 1301, pull requests 1302 and 1304;
+unmerged at the pin, now stored on main as NON-CANONICAL notes; the first is a
+partial record whose primary audit stopped) is
 credited; this probe adds the per-mode amplitude-ratio form and the
 hypotenuse-2 identity and uses neither note as a dependency.
 
@@ -90,6 +95,8 @@ The incubation lane of the author ran the same checks before the public pin
 (verifier SHA-256 ebfa53264d519d673ba11829a9151efb38b7fbe6d0ae5f4b4c08f53f58431518,
 same stdout SHA-256 as above; independent F_p breaker SHA-256
 9be2a01438938671d734f10f5a92ee635a740587651c63011eb2b99fbae90847, PASS).
+The first incubation run had a wrong expected polynomial for the digon + monogon
+cell; it was corrected before this pin (comment at T6e in verify.py).
 The public pin is the first execution in this repository.
 
 This probe changes no normative Canon file. No physical or native selection
