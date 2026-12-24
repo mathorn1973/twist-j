@@ -150,7 +150,10 @@ that step. The first admitted two-vertex path has least period four.
 
 PROOF.md establishes the exact integer closure and inverse, full-carrier
 funded bijection, full first variation, and the following causal bounds
-for all n>=1, all ten words and all three declared source contexts:
+for all n>=1, all ten words and all three declared source contexts.
+Here h_n(free) is the unforced K1 history for the same word, and
+chi_n(free) is the source with feedback switched off; for n=1,2,... it is
+a times 1,2,2,1,0,0, repeated with period six:
 
     |chi_n-chi_n(free)| < 2/323,
     |chi_n| < 648/323 < 3,

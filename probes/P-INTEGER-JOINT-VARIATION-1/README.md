@@ -26,7 +26,10 @@ sharp budgets and complete least-period paths.
 The first formal run passed with a 589-byte, 21-line stdout. Its raw
 19-line certificate matched the independently authored breaker exactly.
 The finite output is in EXPECTED.txt; the all-counter results are proved
-in PROOF.md, including
+in PROOF.md. They include the following bounds for the thirty ready
+histories only, not for the unrestricted core. Here h_n(free) is the
+unforced K1 history for the same word, and chi_n(free) is the source
+with the field-to-source feedback switched off:
 
     |chi_n-chi_n(free)| < 2/323,
     ||h_n-h_n(free)||_inf < 1630/209304 < 1/125,
@@ -58,7 +61,11 @@ From the repository root, using Python 3.12 and the standard library:
     LC_ALL=C LANG=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 TZ=UTC \
       python3 probes/P-INTEGER-JOINT-VARIATION-1/verify.py
 
-The complete stdout must match EXPECTED.txt byte for byte and ends with:
+Run it on a checkout of the pin, which carries the Public Canon v103
+files. With a later Canon the direct command stops with
+FALSIFIER=AUTHORITY; the registered v103 inputs for a replay are listed in
+tools/probe_replay_contexts.json. On the v103 files the complete stdout
+must match EXPECTED.txt byte for byte and ends with:
 
     CERTIFICATE_RESULT=PASS
     BREAKER_RAW_BYTES=IDENTICAL
