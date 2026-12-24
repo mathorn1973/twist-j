@@ -6,7 +6,9 @@ BASIS       Public Canon v87, tag canon-v87, main fd512f50d90382124e7c00afa926c8
 CONTENT     41c8d4229b71437f09957d959975dc1772e95806
 CANON.md    sha256 a2517c6d8efb1969a7258f94d9874cca3b5b9beb1aecdfd2e39b56f33961a917, 634207 bytes
 DATE        2026-09-16
-SUPERSEDES  notes/canon/RH-PROGRAM-DEPENDENCE-PATCH-2026-09-08.md as a proposal surface
+SUPERSEDES  the draft RH-PROGRAM-DEPENDENCE-PATCH-2026-09-08.md, which was never
+            merged and is not on main
+LATER STATE not folded: Public Canon v122 has no such row and no program RH_FOUNDATION
 ```
 
 This note refreshes the 2026-09-08 proposal against Public Canon v87 and resolves the three proposal-level owner decisions conservatively. It still does not alter Canon bytes. A later fold may copy the proposed row after ordinary policy, collision, registry and gate review.
