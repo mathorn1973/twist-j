@@ -429,6 +429,7 @@ class ReviewedRegistrationTests(unittest.TestCase):
         names = {
             "P-INTEGER-CUBIC-NOETHER-CLOSURE-1",
             "P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1",
+            "P-INTEGER-RECIPROCAL-SOURCE-ACTION-1",
             "P-INTEGER-MAURER-CARTAN-LAPSE-CLOSURE-3",
             "P-INTEGER-PRIMITIVE-SOURCE-METRIC-1",
             "P-INTEGER-AUTONOMOUS-JOINT-ENERGY-1",
@@ -517,6 +518,7 @@ class ReviewedRegistrationTests(unittest.TestCase):
         self.assertEqual({path.name for path in expected}, {
             "P-INTEGER-CUBIC-NOETHER-CLOSURE-1",
             "P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1",
+            "P-INTEGER-RECIPROCAL-SOURCE-ACTION-1",
             "P-FRW-INHOM-K1-BACKREACTION-3",
             "P-INTEGER-MAURER-CARTAN-LAPSE-CLOSURE-3",
             "P-INTEGER-PRIMITIVE-SOURCE-METRIC-1",
