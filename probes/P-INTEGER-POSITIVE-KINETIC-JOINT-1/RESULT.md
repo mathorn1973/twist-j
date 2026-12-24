@@ -2,6 +2,8 @@
 
 Status: `PASS` (`NON-CANONICAL`, `L1`).
 
+Fired falsifiers: none.
+
 ## Summary
 
 `P-INTEGER-POSITIVE-KINETIC-JOINT-1` establishes a positive-kinetic joint
@@ -59,7 +61,10 @@ wording errata in the frozen text.
    `OFFSHELL_VARIATIONS=36` evaluates the 6 gradient components across 6
    off-shell configurations, matching the exact gradient formulas with at
    least one nonzero component per configuration (18 zero and 18 nonzero
-   components).
+   components). The verifier varies only the reduced local action in
+   $(h_n,\chi_n)$, on shell at $n=1,2,5,11$. The variation of all metric
+   components, lapse and shift is proved in `PROOF.md` §4.1 and is not
+   executed.
 
 2. **Positive-definite uncoupled quadratic bond energy, interaction
    account, and discrete work identity:**
@@ -200,7 +205,7 @@ wording errata in the frozen text.
 
 The following terminology clarifications apply to the frozen prose without
 affecting any formula, bound, or executable test:
-1. **Unxentered vs homogeneous/tangent Wronskian:** `PREREG.md` §4.3 and
+1. **Uncentered vs homogeneous/tangent Wronskian:** `PREREG.md` §4.3 and
    `PROOF.md` §4.3 correctly state the uncentered Wronskian conservation
    theorem for $a = 0$; any general-$a$ reading requires tangent variations
    or centering around a common particular solution because
@@ -216,10 +221,11 @@ affecting any formula, bound, or executable test:
    metric $I_6 \succ 0$; $\Omega_n^+$ is the canonical alternating
    symplectic Wronskian associated with $I_6$, rather than a quadratic
    form with signature.
-4. **Reversible funded bijection vs involution:** In `PREREG.md` / `PROOF.md`,
-   "funded involution" means the $\mathrm{Rev}$-reversible bijection
-   $F^{-1} = \mathrm{Rev}\,F\,\mathrm{Rev}$ ($\mathrm{Rev}$ is the
-   involution; $F$ has orbits of periods $2, 4, 6$).
+4. **Reversible funded bijection vs involution:** The funded map $F$ is a
+   $\mathrm{Rev}$-reversible bijection,
+   $F^{-1} = \mathrm{Rev}\,F\,\mathrm{Rev}$. $\mathrm{Rev}$ is an
+   involution; $F$ in general is not (the tested orbits have periods
+   $2, 4, 6$).
 5. **Centered finite differences:** Centered unit differences of
    $A_{\mathrm{pos}}$ equal exact partial derivatives because $A_{\mathrm{pos}}$
    is quadratic; positive definiteness is not required for this identity.
@@ -232,10 +238,15 @@ affecting any formula, bound, or executable test:
   is non-zero in general. An autonomous constant-coupling formulation with
   an exactly conserved interaction-inclusive total Hamiltonian and discrete
   Legendre map is established in the successor probe
-  `P-INTEGER-AUTONOMOUS-JOINT-ENERGY-1` (Draft PR #1650, issue #1649).
+  `P-INTEGER-AUTONOMOUS-JOINT-ENERGY-1` (PR #1650, issue #1649, now merged
+  on `main`), for a different force $a/4$ and an attenuated preparation.
 - The model remains within the linear 3+1 TT metric sector coupled to a
   scalar source on the 5-site ring; full nonlinear discrete gravitational
-  dynamics and constraint propagation remain open.
+  dynamics and constraint propagation remain open. For the autonomous
+  successor model, `P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1` on `main`
+  proves propagation only for a declared auxiliary constraint system along
+  the linear evolution; it does not establish nonlinear gravitational
+  dynamics.
 
 ## Exact Output (`EXPECTED.txt`, 720 bytes, SHA-256 `5b050c5aab38db6bb8865fe00ca5b023a1a73f36b25c9ba3d37c863f3ac8ff0a`)
 

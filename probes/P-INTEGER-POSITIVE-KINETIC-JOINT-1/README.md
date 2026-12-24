@@ -23,6 +23,9 @@ The command runs `verify.py`, launches `breaker.py` in an isolated
 subprocess (`python3 -I`), compares their 23-line (680-byte) certificates
 byte-for-byte, and prints the 25-line (720-byte) `EXPECTED.txt` (SHA-256
 `5b050c5aab38db6bb8865fe00ca5b023a1a73f36b25c9ba3d37c863f3ac8ff0a`).
+Both programs check the Canon v103 files by hash, so run the command in a
+checkout of the pin commit. With a later Canon it prints
+`FALSIFIER=AUTHORITY`, which is not a scientific failure.
 
 ## Contents
 

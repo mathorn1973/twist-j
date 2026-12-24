@@ -80,7 +80,8 @@ files and `EXPECTED.txt` intact:
    is not identically zero. Autonomous constant-coupling evolution with an
    interaction-inclusive conserved total energy and discrete Legendre map
    is established in the successor probe
-   `P-INTEGER-AUTONOMOUS-JOINT-ENERGY-1` (Draft PR #1650, issue #1649).
+   `P-INTEGER-AUTONOMOUS-JOINT-ENERGY-1` (PR #1650, issue #1649, now merged
+   on `main`).
 2. **Linear 3+1 TT and 1D ring idealization:**
    The probe treats the linearized TT sector on the 5-site ring with a
    scalar source; nonlinear gravitational terms and constraint propagation
