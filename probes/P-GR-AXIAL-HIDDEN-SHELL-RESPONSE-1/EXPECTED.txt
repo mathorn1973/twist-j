@@ -1,0 +1,6 @@
+denominator=17 R<=3m=2 R>3m=12 detectors=3
+denominator=19 R<=3m=2 R>3m=15 detectors=3
+rational shell projections and calibrated inversion PASS
+retarded quadrupole dissipation, two integral enclosures PASS
+wavenumber*M >= 1048576: separated reflection amplitude bounds PASS
+causal shifted delta front and smooth-background remainder PASS
