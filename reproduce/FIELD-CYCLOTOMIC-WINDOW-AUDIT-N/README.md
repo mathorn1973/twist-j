@@ -1,5 +1,12 @@
 # Exact field-window successor audit
 
+Note for later Canon versions: the primary pins six source files at Canon v95.
+On a later main this source check cannot pass, so the bridge now skips that
+one check; every mathematical check still runs. On current main run
+`python3 reproduce/FIELD-CYCLOTOMIC-WINDOW-AUDIT-N/verify.py` and compare the
+output with EXPECTED.txt. The bridge hash in RUN.md and RUNNER.txt belongs to
+the original bridge.
+
 PUBLIC / NON-CANONICAL incubation, L1. Authority: none.
 Scientific candidate: ../../notes/C-FIELD-CYCLOTOMIC-WINDOW-AUDIT-N/.
 Owner/reservation: A. M. Thorn / codex-field-cyclotomic-window-audit-20260930,
@@ -18,8 +25,8 @@ PREREG SHA-256: c1d6585c03c703948d7ebafd98af4fddff8d456a2947d95b8e5c252d0c4b893c
 Base authority: b8ba1a07ad776cdd8d878fe0a407e07312c0e263, Public Canon v95.
 
 The bridge's literal guards bind the notes PREREG.md, verify.py and break.py
-to their exact bytes. It calls the two scripts sequentially with stdlib
-runpy, without sharing their scientific implementations. The primary also
+to their exact bytes. It executes the two scripts one after the other,
+without sharing their scientific implementations. The primary also
 checks the six public source hashes listed in PREREG (Canon, registry,
 evidence, dependencies, gates and composition plan). No private input,
 network access, external package or historical checkout is needed.

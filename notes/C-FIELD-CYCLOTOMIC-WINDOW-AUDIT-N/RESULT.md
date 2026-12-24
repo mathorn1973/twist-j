@@ -6,6 +6,14 @@ locally and on public x86_64/aarch64. Public scientific gate PASS in
 PR #1304, run 36784255529, with identical guarded source and stdout hashes.
 The failed predecessor #1301/#1302 is preserved, not amended or rerun.
 
+Note on storage: the basis of this text is Canon v95. Since v96 the matrices,
+the integer split and the image test of the selected cell are part of the Canon
+row FIELD-CONSERVATIVE-CHAIN-LAW; the order five of this cell is in
+FIELD-FIVE-CELL-SHEAR-COMPARISON (v103). The general finite-order theorem for
+every integer C was not taken into Canon and remains a candidate here. On a
+later main verify.py in this directory stops at its v95 source hash check; use
+the bridge in reproduce/FIELD-CYCLOTOMIC-WINDOW-AUDIT-N/.
+
 ## Clause dispositions
 
 | clause | outcome and support |
