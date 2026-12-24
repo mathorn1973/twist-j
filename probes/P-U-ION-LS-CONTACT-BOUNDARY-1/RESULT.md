@@ -43,7 +43,8 @@ projector certificate. It does not numerically integrate arbitrary pulses.
 - The fixed-pure-code reversible extension requires at least four
   distinguishable remainder states. This is necessary information capacity,
   not a sufficient apparatus or a minimal ion count.
-- The isolated endpoint-energy coefficients in (E1,E2,E3,E4), with E0=0,
+- For identical port spectra (up to an additive offset), the isolated
+  endpoint-energy coefficients in (E1,E2,E3,E4), with E0=0,
   are `(1,0,0,1)`, `(-1,1,0,1)`, `(0,-1,1,1)`, `(0,0,-1,2)`, `(0,0,0,0)`.
   These are symbolic bare-energy changes, not apparatus consumption.
 - The explicit unequal-dictionary control conjugates C4 to physical SWAP,
