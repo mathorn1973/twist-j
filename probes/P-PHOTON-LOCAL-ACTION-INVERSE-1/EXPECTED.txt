@@ -1,0 +1,4 @@
+G01 heterogeneous 4D plaquette blocks with true 30-color separation: 2520
+G02 positive native Fisher pivots and final determinant digits: 24 820
+G03 strict physical Hellinger ratio, numerator and denominator bits: 43 48
+G04 independent inverse coordinates and certified error below 1e-4: 24 True

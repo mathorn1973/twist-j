@@ -12,6 +12,7 @@ import hashlib
 import io
 import json
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 # Deterministic UTF-8/LF stdout on every supported platform.
@@ -43,6 +44,12417 @@ SUCCESSOR_MANIFEST_DIR = (
 
 
 
+
+
+
+V111_PRIOR_COMMIT = 'd52f741fe45c8d0d66f9d375ab13325215a3c9af'
+
+V111_INPUT_PATCH = {'REGISTRY.tsv': {'current_sha256': 'e3d97bfa91f7ad7e935f5582b73f05f06999abe582e4ee4d7d9bff612e40124a',
+                  'current_bytes': 601962,
+                  'prior_sha256': '0f9d03185ae0885af59359d06e5e84997779cae5fcf0ee474bdedf67c5c32e20',
+                  'prior_bytes': 595503,
+                  'restore': [(613, 622, '')]},
+ 'NORMATIVE.tsv': {'current_sha256': '17351797694e41e17629f6186fb23de62b5bd541bf12a97c59bf3f35abfd3f96',
+                   'current_bytes': 80175,
+                   'prior_sha256': '28c8b486a9d2c7ca2930e883617479cf05519da8a07b6feaf5d6109539af91ed',
+                   'prior_bytes': 78967,
+                   'restore': [(678, 687, '')]},
+ 'DEPENDENCIES.tsv': {'current_sha256': '0d9f865a5cd086b0257acf81316a8c4e28a3e10e6f6c0225487db1332b2680ae',
+                      'current_bytes': 204996,
+                      'prior_sha256': '508284fafb6299a7524e5de3e464c8497917534ac1bcad755f115f6fe90a4bb1',
+                      'prior_bytes': 202823,
+                      'restore': [(1222, 1235, '')]},
+ 'EVIDENCE.tsv': {'current_sha256': 'e6cef26b9fcecf5124da70922a180c143495f39fad785dfe0b312449fb70a82c',
+                  'current_bytes': 124510,
+                  'prior_sha256': 'd9f364841fc13642c2ca4903e5ef261319f0210756d2ba3031602bf51dd0f24c',
+                  'prior_bytes': 122746,
+                  'restore': [(613, 622, '')]},
+ 'HISTORY.tsv': {'current_sha256': 'fbb9d930bd744dc681bb0491a8568a827a67d2faf08a1ff6de5bee3fb115e9dc',
+                 'current_bytes': 538239,
+                 'prior_sha256': '9b70607eda399cd4a45d903679693e5ab7bc34155aff3bf0616db091b382a42b',
+                 'prior_bytes': 534051,
+                 'restore': [(1161, 1170, '')]},
+ 'GATES.tsv': {'current_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'current_bytes': 13324,
+               'prior_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'prior_bytes': 13324,
+               'restore': []},
+ 'FRONTIER_PROGRAMS.tsv': {'current_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'current_bytes': 1502,
+                           'prior_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'prior_bytes': 1502,
+                           'restore': []},
+ 'CORE_SELECTION.tsv': {'current_sha256': '63abc00f5fe61484f3fc3eb168c094cab9b06c8ef4a10c13fdca706e756105e0',
+                        'current_bytes': 1566,
+                        'prior_sha256': '63abc00f5fe61484f3fc3eb168c094cab9b06c8ef4a10c13fdca706e756105e0',
+                        'prior_bytes': 1566,
+                        'restore': []},
+ 'CANON.md': {'current_sha256': '9a9f80571f4fbfe50dbfda1bf0e8d7e46e3fa1827bc989621eb8fd875aff75e6',
+              'current_bytes': 1532230,
+              'prior_sha256': '38ea0291af871a084a65fe1e4017fa7b0de2546a4430c489190c7baf6dd6a578',
+              'prior_bytes': 1482168,
+              'restore': [(0, 1, '# TWIST-J Public Canon v110\n'),
+                          (2,
+                           3,
+                           '**Release identity.** Public Canon v110. Normative authority and '
+                           'activation\n'),
+                          (14, 24, ''),
+                          (13653, 14755, '')]},
+ 'CORE.md': {'current_sha256': 'dbac1e8dd649eae1cc6cbe9e3b7a53bc4ccd0db3ca65ace833dda5dfbf93c28c',
+             'current_bytes': 55694,
+             'prior_sha256': 'a95d55ff497e2001d2c7d3d1de6a80131765264914fce67ecf6d613b1813a6c9',
+             'prior_bytes': 55281,
+             'restore': [(2,
+                          3,
+                          '**Release identity:** Public Canon v110. Normative authority and '
+                          'activation\n'),
+                         (18,
+                          19,
+                          'Public Canon v110 also declares a discrete architecture. It does not\n'),
+                         (42, 49, '')]},
+ 'FRONTIER.md': {'current_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'current_bytes': 27382,
+                 'prior_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'prior_bytes': 27382,
+                 'restore': []},
+ 'CHANGELOG.md': {'current_sha256': 'e5e05a17ba56203b58de9370d83e3d58d505f025ee05761d57dede13798a6898',
+                  'current_bytes': 221732,
+                  'prior_sha256': '1aae5fbc7e0010ac068715d891a58ff42722fbfa2d33db3a0de40a095da88a91',
+                  'prior_bytes': 220080,
+                  'restore': [(1, 31, ''),
+                              (34, 34, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                              (36, 36, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'STATUS_COUNTS.tsv': {'current_sha256': '8fe3bd0d3f074ecf60323d44318af1a2319de073ccdceabf2c041dcb0ec8e0e0',
+                       'current_bytes': 244,
+                       'prior_sha256': '4cc4f2836dd334028542ddd880eb4759a6e9b8caaa1e909c4eb0c4e25a7c049c',
+                       'prior_bytes': 244,
+                       'restore': [(1, 2, 'claims\t612\n'),
+                                   (3, 4, 'status_T\t468\n'),
+                                   (5, 6, 'status_C\t40\n'),
+                                   (10, 12, 'reproductions\t40\nevidence_none\t191\n'),
+                                   (14, 15, 'evidence_two-architecture\t381\n')]}}
+
+V111_TOOL_PATCH = {'tools/test_architecture_map_report.py': {'current_sha256': '811bfcab77fdc0f376b55508533cb4e40ba567853deb00f2589f46fd9967cb17',
+                                           'current_bytes': 54537,
+                                           'prior_sha256': '898158fe628a9d36ba5d4c135672feecfa186b94fb11cc6845da85a06b4c738a',
+                                           'prior_bytes': 54489,
+                                           'restore': [(377,
+                                                        380,
+                                                        '        # v110 adds three inline L1 '
+                                                        'theorems; all prior statuses stay '
+                                                        'unchanged.\n'
+                                                        '        '
+                                                        'self.assertEqual(self.report.claims, '
+                                                        '612)\n'),
+                                                       (382,
+                                                        383,
+                                                        '            {"C": 40, "D": 59, "F": 19, '
+                                                        '"H": 2, "O": 24, "T": 468},\n'),
+                                                       (387, 388, '                "none": 191,\n'),
+                                                       (390,
+                                                        391,
+                                                        '                "two-architecture": '
+                                                        '381,\n')]}}
+
+V111_NEW_STATUSES = {'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT': 'T',
+ 'RECIPROCAL-J-COMMON-PAYER-BOUND': 'T',
+ 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION': 'T',
+ 'RECIPROCAL-J-FINITE-STOCK-LADDER': 'T',
+ 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION': 'T',
+ 'PLENUM-ALIGNED-ESCAPE-CRITERION': 'T',
+ 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE': 'C',
+ 'PLENUM-PREPARED-PERMANENT-RECORD': 'C',
+ 'RECIPROCAL-J-SIGN-REMOTE-HOLD': 'T'}
+
+V111_CLAIM_ROWS = {'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT': {'claim_id': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+                                          'status': 'T',
+                                          'scope': 'at L1 on all O^4 with the declared marked '
+                                                   'pairs, the total reciprocal J/Jinv '
+                                                   'balance-guarded contact B is an integral '
+                                                   'involution preserving each pair sum, full H '
+                                                   'and positive half-trace E; its nonzero '
+                                                   'branches exchange relative Hermitian accounts, '
+                                                   'while forward full-H conservation is '
+                                                   'equivalent to h(f)=h(J)h(d) for that specified '
+                                                   'reciprocal proposal; the four-slot primitive '
+                                                   'is supplied, not derived from native U',
+                                          'canon_section': '2. Time, space, and the decoder',
+                                          'evidence': 'inline',
+                                          'falsifier': 'fires on wrong admitted balance '
+                                                       'equivalence, nonintegral output, domain '
+                                                       'failure, B^2 != I or account change under '
+                                                       'the exact stated premises; omitted '
+                                                       'physical interpretations are outside '
+                                                       'scope'},
+ 'RECIPROCAL-J-COMMON-PAYER-BOUND': {'claim_id': 'RECIPROCAL-J-COMMON-PAYER-BOUND',
+                                     'status': 'T',
+                                     'scope': 'at L1 for target (2a,0), a in {-1,+1}, one '
+                                              'sign-independent payer (rho J,-rho J) yields the '
+                                              'stated complete B output, pair-Q accounts '
+                                              '(8,6)->(10,4) and total 14; initial payer Q=6 is '
+                                              'sharp only among parity-admitted payers on the '
+                                              'forward reciprocal-J full-H balance surface for '
+                                              'this target, with transfer 2; no minimum over '
+                                              'arbitrary funding laws or physical work is asserted',
+                                     'canon_section': '2. Time, space, and the decoder',
+                                     'evidence': 'inline',
+                                     'falsifier': 'fires on a lower admitted payer, failed witness '
+                                                  'or incorrect full accounts under the exact '
+                                                  'stated premises; omitted physical '
+                                                  'interpretations are outside scope'},
+ 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION': {'claim_id': 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+                                       'status': 'T',
+                                       'scope': 'at L1 no finite word in the declared old two-slot '
+                                                'C_rho contacts, whole-slot permutations and '
+                                                'auxiliary slots all restored exactly realizes B '
+                                                'on all O^4, because the complete residue '
+                                                'histogram modulo 1-j differs on a displayed B '
+                                                'transition; enlarged alphabets or changed '
+                                                'auxiliaries are outside this obstruction',
+                                       'canon_section': '2. Time, space, and the decoder',
+                                       'evidence': 'inline',
+                                       'falsifier': 'fires on an implementation within that exact '
+                                                    'alphabet realizing the mismatching full '
+                                                    'transition under the exact stated premises; '
+                                                    'omitted physical interpretations are outside '
+                                                    'scope'},
+ 'RECIPROCAL-J-FINITE-STOCK-LADDER': {'claim_id': 'RECIPROCAL-J-FINITE-STOCK-LADDER',
+                                      'status': 'T',
+                                      'scope': 'at L1 for every fixed K>=1 and a in {-1,+1}, the '
+                                               'supplied K-payer word sends target (a,-a) to '
+                                               '(aJ^K,-aJ^K), payer i to (rho^i J^(i-1),-rho^i '
+                                               'J^(i-1)), and its reverse restores all 2+2K slots; '
+                                               'initial E=2+2L_(2K+1), with Lucas L0=2,L1=1, so no '
+                                               'fixed finite nonnegative conserved E permits the '
+                                               'same unbounded target trajectory for all K; '
+                                               'preparation and schedule are supplied',
+                                      'canon_section': '2. Time, space, and the decoder',
+                                      'evidence': 'inline',
+                                      'falsifier': 'fires on failed step/balance/inverse, wrong '
+                                                   'Lucas sum or indefinite unbounded target in '
+                                                   'conserved finite E under the exact stated '
+                                                   'premises; omitted physical interpretations are '
+                                                   'outside scope'},
+ 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION': {'claim_id': 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION',
+                                               'status': 'T',
+                                               'scope': 'at L1 there exists a 2-by-2 matrix over '
+                                                        '(1/2)O unitary at both Hermitian places '
+                                                        'whose completion by identity outside its '
+                                                        'full integral-output domain is '
+                                                        'noninjective: W=diag(j,1)C_rho sends '
+                                                        'admitted (1,1) and refused (j,1) to '
+                                                        '(j,1); independent row/column phase '
+                                                        'classification need not classify total '
+                                                        'refusal completions; no quantitative '
+                                                        'census, pair-sum claim or broad '
+                                                        'uniqueness theorem follows',
+                                               'canon_section': '2. Time, space, and the decoder',
+                                               'evidence': 'inline',
+                                               'falsifier': 'fires if the displayed W fails '
+                                                            'unitarity at either place, its '
+                                                            'integral-output domain differs from '
+                                                            'the stated domain, or the two stated '
+                                                            'images are unequal; no assertion of '
+                                                            'pair-sum conservation is made'},
+ 'PLENUM-ALIGNED-ESCAPE-CRITERION': {'claim_id': 'PLENUM-ALIGNED-ESCAPE-CRITERION',
+                                     'status': 'T',
+                                     'scope': 'at L1 in the specified alternating-background C_rho '
+                                              'field, a stationary finite component and at most '
+                                              'one outgoing finite component on each side remain '
+                                              'separated forever from an aligned cut when nonempty '
+                                              'normalized finite state sets close under both '
+                                              'length 2^r substitution blocks, translations are '
+                                              'even and strictly outward, and every intermediate '
+                                              'support obeys the stated one-background-site gap; '
+                                              'exact certificate hypotheses imply all-future '
+                                              'isolation for any sequence of those blocks',
+                                     'canon_section': '2. Time, space, and the decoder',
+                                     'evidence': 'inline',
+                                     'falsifier': 'fires on a field satisfying every exact '
+                                                  'hypothesis with a subsequent intercomponent '
+                                                  'contact or changed stationary component under '
+                                                  'the exact stated premises; omitted physical '
+                                                  'interpretations are outside scope'},
+ 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE': {'claim_id': 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+                                          'status': 'C',
+                                          'scope': 'at L1 the three declared WRITE,FAR,ABSENT '
+                                                   'preparations at boundary 1 have the stated '
+                                                   'complete endpoints and excess S,H,Q after '
+                                                   '196607 raw clock updates through boundary '
+                                                   '196608; six stationary matching checks and 34 '
+                                                   'complete length 8192 outgoing transitions '
+                                                   'close on the stated normalized state sets with '
+                                                   'exact shifts and all-intermediate extrema, '
+                                                   'state limit 16, per-tick span limit 1024 and '
+                                                   'observed maximum span 1; this is a selected '
+                                                   'result-exposed finite certificate, not '
+                                                   'all-time simulation or an all-phase search',
+                                          'canon_section': '2. Time, space, and the decoder',
+                                          'evidence': 'reproduce/plenum-full-chain-record',
+                                          'falsifier': 'fires on any exact endpoint, account, '
+                                                       'closure or all-intermediate extremum '
+                                                       'mismatch under the exact stated premises; '
+                                                       'omitted physical interpretations are '
+                                                       'outside scope'},
+ 'PLENUM-PREPARED-PERMANENT-RECORD': {'claim_id': 'PLENUM-PREPARED-PERMANENT-RECORD',
+                                      'status': 'C',
+                                      'scope': 'at L1 using the accepted computed finite '
+                                               'certificate and generic escape implication, every '
+                                               'integer h>=0 and the specified WRITE/FAR '
+                                               'preparations at n0=2^18 h+1 give fixed site 560 '
+                                               'values m_plus/m_minus at every n>=2^18 h+196608 '
+                                               'with both original writers retained; the phase and '
+                                               'all-future extension are analytical but the '
+                                               'specific claim remains C because of its '
+                                               'computational premise; primary input equality is '
+                                               'only S,H,Q, and receiver-only invariant equality '
+                                               'does not imply whole-field indistinguishability; '
+                                               'receiver and site are supplied after exposure, '
+                                               'with no later active-read or reuse claim',
+                                      'canon_section': '2. Time, space, and the decoder',
+                                      'evidence': 'reproduce/plenum-full-chain-record',
+                                      'falsifier': 'fires on failure of phase identity or later '
+                                                   'fixed-site output under the exact stated '
+                                                   'premises; omitted physical interpretations are '
+                                                   'outside scope'},
+ 'RECIPROCAL-J-SIGN-REMOTE-HOLD': {'claim_id': 'RECIPROCAL-J-SIGN-REMOTE-HOLD',
+                                   'status': 'T',
+                                   'scope': 'at L1 for every d,h>=1, the specified five-layer '
+                                            'reciprocal-B apparatus with L=2d+h+3, P=2L+4, common '
+                                            'stock and a counted clock admits a fixed passive '
+                                            'reader of the declared receiver arcs that returns the '
+                                            'unknown source sign a exactly for n mod P '
+                                            'in{d+2,...,d+h+1} and BLANK otherwise, remaining '
+                                            'correct at every intervening layer boundary inside '
+                                            'each hold; F^P restores each complete prepared state, '
+                                            'on 12L+20 raw cells with H=12L+28-6phi,E=24L+50,S=2a; '
+                                            'the unclocked positive later passage aliases the '
+                                            'negative first passage, and recurrence is not '
+                                            'fresh-input renewal or permanent one-cell storage',
+                                   'canon_section': '2. Time, space, and the decoder',
+                                   'evidence': 'inline',
+                                   'falsifier': 'fires on wrong admitted value, non-BLANK excluded '
+                                                'output, layer-window failure, wrong '
+                                                'return/inverse or whole account under the exact '
+                                                'stated premises; omitted physical interpretations '
+                                                'are outside scope'}}
+
+V111_NORMATIVE_ROWS = {'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT': {'item_id': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+                                          'item_type': 'THEOREM',
+                                          'claim_id': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+                                          'status': 'T',
+                                          'layer': 'L1',
+                                          'gate_ids': '',
+                                          'statement_source': 'canon/CANON.md::RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT'},
+ 'RECIPROCAL-J-COMMON-PAYER-BOUND': {'item_id': 'RECIPROCAL-J-COMMON-PAYER-BOUND',
+                                     'item_type': 'THEOREM',
+                                     'claim_id': 'RECIPROCAL-J-COMMON-PAYER-BOUND',
+                                     'status': 'T',
+                                     'layer': 'L1',
+                                     'gate_ids': '',
+                                     'statement_source': 'canon/CANON.md::RECIPROCAL-J-COMMON-PAYER-BOUND'},
+ 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION': {'item_id': 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+                                       'item_type': 'THEOREM',
+                                       'claim_id': 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+                                       'status': 'T',
+                                       'layer': 'L1',
+                                       'gate_ids': '',
+                                       'statement_source': 'canon/CANON.md::RECIPROCAL-J-RHO-WORD-OBSTRUCTION'},
+ 'RECIPROCAL-J-FINITE-STOCK-LADDER': {'item_id': 'RECIPROCAL-J-FINITE-STOCK-LADDER',
+                                      'item_type': 'THEOREM',
+                                      'claim_id': 'RECIPROCAL-J-FINITE-STOCK-LADDER',
+                                      'status': 'T',
+                                      'layer': 'L1',
+                                      'gate_ids': '',
+                                      'statement_source': 'canon/CANON.md::RECIPROCAL-J-FINITE-STOCK-LADDER'},
+ 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION': {'item_id': 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION',
+                                               'item_type': 'THEOREM',
+                                               'claim_id': 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION',
+                                               'status': 'T',
+                                               'layer': 'L1',
+                                               'gate_ids': '',
+                                               'statement_source': 'canon/CANON.md::HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION'},
+ 'PLENUM-ALIGNED-ESCAPE-CRITERION': {'item_id': 'PLENUM-ALIGNED-ESCAPE-CRITERION',
+                                     'item_type': 'THEOREM',
+                                     'claim_id': 'PLENUM-ALIGNED-ESCAPE-CRITERION',
+                                     'status': 'T',
+                                     'layer': 'L1',
+                                     'gate_ids': '',
+                                     'statement_source': 'canon/CANON.md::PLENUM-ALIGNED-ESCAPE-CRITERION'},
+ 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE': {'item_id': 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+                                          'item_type': 'COMPUTATION',
+                                          'claim_id': 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+                                          'status': 'C',
+                                          'layer': 'L1',
+                                          'gate_ids': '',
+                                          'statement_source': 'canon/CANON.md::PLENUM-FULL-CHAIN-FINITE-CERTIFICATE'},
+ 'PLENUM-PREPARED-PERMANENT-RECORD': {'item_id': 'PLENUM-PREPARED-PERMANENT-RECORD',
+                                      'item_type': 'COMPUTATION',
+                                      'claim_id': 'PLENUM-PREPARED-PERMANENT-RECORD',
+                                      'status': 'C',
+                                      'layer': 'L1',
+                                      'gate_ids': '',
+                                      'statement_source': 'canon/CANON.md::PLENUM-PREPARED-PERMANENT-RECORD'},
+ 'RECIPROCAL-J-SIGN-REMOTE-HOLD': {'item_id': 'RECIPROCAL-J-SIGN-REMOTE-HOLD',
+                                   'item_type': 'THEOREM',
+                                   'claim_id': 'RECIPROCAL-J-SIGN-REMOTE-HOLD',
+                                   'status': 'T',
+                                   'layer': 'L1',
+                                   'gate_ids': '',
+                                   'statement_source': 'canon/CANON.md::RECIPROCAL-J-SIGN-REMOTE-HOLD'}}
+
+V111_EVIDENCE_ROWS = {'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT': {'claim_id': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+                                          'evidence_id': 'EV-RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+                                          'evidence_kind': 'INLINE_CANON',
+                                          'location': 'inline',
+                                          'sha256': 'c88046db33ae3a74f0a18e85559a59ebe19624cdb4b06af9c768deed5535d089',
+                                          'hash_mode': 'registry-scope-sha256-v1',
+                                          'architecture_requirement': 'none'},
+ 'RECIPROCAL-J-COMMON-PAYER-BOUND': {'claim_id': 'RECIPROCAL-J-COMMON-PAYER-BOUND',
+                                     'evidence_id': 'EV-RECIPROCAL-J-COMMON-PAYER-BOUND',
+                                     'evidence_kind': 'INLINE_CANON',
+                                     'location': 'inline',
+                                     'sha256': '3d6aa37ba7d64a4f7440e372e4d9d19d2ead3be6c41f91003088b8e9c1af5d04',
+                                     'hash_mode': 'registry-scope-sha256-v1',
+                                     'architecture_requirement': 'none'},
+ 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION': {'claim_id': 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+                                       'evidence_id': 'EV-RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+                                       'evidence_kind': 'INLINE_CANON',
+                                       'location': 'inline',
+                                       'sha256': '796426b1a24a4c8342b649bc66cd27d86aa86b35d71a9cb2a0dc0b5287175fbc',
+                                       'hash_mode': 'registry-scope-sha256-v1',
+                                       'architecture_requirement': 'none'},
+ 'RECIPROCAL-J-FINITE-STOCK-LADDER': {'claim_id': 'RECIPROCAL-J-FINITE-STOCK-LADDER',
+                                      'evidence_id': 'EV-RECIPROCAL-J-FINITE-STOCK-LADDER',
+                                      'evidence_kind': 'INLINE_CANON',
+                                      'location': 'inline',
+                                      'sha256': '013a952e0e41ac1fe83a4352cb46cc7549559d97fa3d6725d41849bae9b20c53',
+                                      'hash_mode': 'registry-scope-sha256-v1',
+                                      'architecture_requirement': 'none'},
+ 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION': {'claim_id': 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION',
+                                               'evidence_id': 'EV-HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION',
+                                               'evidence_kind': 'INLINE_CANON',
+                                               'location': 'inline',
+                                               'sha256': '311f47e8c91261a6150eb10c134176cbc4a4768bcbfc28dc28538672f9f92181',
+                                               'hash_mode': 'registry-scope-sha256-v1',
+                                               'architecture_requirement': 'none'},
+ 'PLENUM-ALIGNED-ESCAPE-CRITERION': {'claim_id': 'PLENUM-ALIGNED-ESCAPE-CRITERION',
+                                     'evidence_id': 'EV-PLENUM-ALIGNED-ESCAPE-CRITERION',
+                                     'evidence_kind': 'INLINE_CANON',
+                                     'location': 'inline',
+                                     'sha256': '92fb684fab3f383d006366a8b1fb852d73952a557b1a9cde5930c88bd8ef3caf',
+                                     'hash_mode': 'registry-scope-sha256-v1',
+                                     'architecture_requirement': 'none'},
+ 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE': {'claim_id': 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+                                          'evidence_id': 'EV-PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+                                          'evidence_kind': 'REPRODUCTION',
+                                          'location': 'reproduce/plenum-full-chain-record',
+                                          'sha256': '96fbe16e144ee4be37c5477879f84f3588ac8898ee79a9bcde4b428cb73d9772',
+                                          'hash_mode': 'bundle-manifest-sha256-v1',
+                                          'architecture_requirement': 'two-architecture'},
+ 'PLENUM-PREPARED-PERMANENT-RECORD': {'claim_id': 'PLENUM-PREPARED-PERMANENT-RECORD',
+                                      'evidence_id': 'EV-PLENUM-PREPARED-PERMANENT-RECORD',
+                                      'evidence_kind': 'REPRODUCTION',
+                                      'location': 'reproduce/plenum-full-chain-record',
+                                      'sha256': '96fbe16e144ee4be37c5477879f84f3588ac8898ee79a9bcde4b428cb73d9772',
+                                      'hash_mode': 'bundle-manifest-sha256-v1',
+                                      'architecture_requirement': 'two-architecture'},
+ 'RECIPROCAL-J-SIGN-REMOTE-HOLD': {'claim_id': 'RECIPROCAL-J-SIGN-REMOTE-HOLD',
+                                   'evidence_id': 'EV-RECIPROCAL-J-SIGN-REMOTE-HOLD',
+                                   'evidence_kind': 'INLINE_CANON',
+                                   'location': 'inline',
+                                   'sha256': '312556d4a2064856d087df6b7bed9b3208318f214e0fc2d69c9e3b81322c9c29',
+                                   'hash_mode': 'registry-scope-sha256-v1',
+                                   'architecture_requirement': 'none'}}
+
+V111_HISTORY_EVENTS = [{'event_id': 'CANON111-DECLARE-RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+  'event_sequence': '1',
+  'event_date': '2026-11-10',
+  'release': 'canon-v111',
+  'claim_id': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': 'c88046db33ae3a74f0a18e85559a59ebe19624cdb4b06af9c768deed5535d089',
+  'evidence_id': 'EV-RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+  'evidence_location': 'inline',
+  'evidence_sha256': 'c88046db33ae3a74f0a18e85559a59ebe19624cdb4b06af9c768deed5535d089',
+  'rationale': 'Adopt the internally reviewed complete exact L1 proof at its declared carrier, '
+               'preparation and equality; finite audit and physical interpretation remain '
+               'separate.'},
+ {'event_id': 'CANON111-DECLARE-RECIPROCAL-J-COMMON-PAYER-BOUND',
+  'event_sequence': '1',
+  'event_date': '2026-11-10',
+  'release': 'canon-v111',
+  'claim_id': 'RECIPROCAL-J-COMMON-PAYER-BOUND',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '3d6aa37ba7d64a4f7440e372e4d9d19d2ead3be6c41f91003088b8e9c1af5d04',
+  'evidence_id': 'EV-RECIPROCAL-J-COMMON-PAYER-BOUND',
+  'evidence_location': 'inline',
+  'evidence_sha256': '3d6aa37ba7d64a4f7440e372e4d9d19d2ead3be6c41f91003088b8e9c1af5d04',
+  'rationale': 'Adopt the internally reviewed complete exact L1 proof at its declared carrier, '
+               'preparation and equality; finite audit and physical interpretation remain '
+               'separate.'},
+ {'event_id': 'CANON111-DECLARE-RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+  'event_sequence': '1',
+  'event_date': '2026-11-10',
+  'release': 'canon-v111',
+  'claim_id': 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '796426b1a24a4c8342b649bc66cd27d86aa86b35d71a9cb2a0dc0b5287175fbc',
+  'evidence_id': 'EV-RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+  'evidence_location': 'inline',
+  'evidence_sha256': '796426b1a24a4c8342b649bc66cd27d86aa86b35d71a9cb2a0dc0b5287175fbc',
+  'rationale': 'Adopt the internally reviewed complete exact L1 proof at its declared carrier, '
+               'preparation and equality; finite audit and physical interpretation remain '
+               'separate.'},
+ {'event_id': 'CANON111-DECLARE-RECIPROCAL-J-FINITE-STOCK-LADDER',
+  'event_sequence': '1',
+  'event_date': '2026-11-10',
+  'release': 'canon-v111',
+  'claim_id': 'RECIPROCAL-J-FINITE-STOCK-LADDER',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '013a952e0e41ac1fe83a4352cb46cc7549559d97fa3d6725d41849bae9b20c53',
+  'evidence_id': 'EV-RECIPROCAL-J-FINITE-STOCK-LADDER',
+  'evidence_location': 'inline',
+  'evidence_sha256': '013a952e0e41ac1fe83a4352cb46cc7549559d97fa3d6725d41849bae9b20c53',
+  'rationale': 'Adopt the internally reviewed complete exact L1 proof at its declared carrier, '
+               'preparation and equality; finite audit and physical interpretation remain '
+               'separate.'},
+ {'event_id': 'CANON111-DECLARE-HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION',
+  'event_sequence': '1',
+  'event_date': '2026-11-10',
+  'release': 'canon-v111',
+  'claim_id': 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '311f47e8c91261a6150eb10c134176cbc4a4768bcbfc28dc28538672f9f92181',
+  'evidence_id': 'EV-HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION',
+  'evidence_location': 'inline',
+  'evidence_sha256': '311f47e8c91261a6150eb10c134176cbc4a4768bcbfc28dc28538672f9f92181',
+  'rationale': 'Adopt the internally reviewed complete exact L1 proof at its declared carrier, '
+               'preparation and equality; finite audit and physical interpretation remain '
+               'separate.'},
+ {'event_id': 'CANON111-DECLARE-PLENUM-ALIGNED-ESCAPE-CRITERION',
+  'event_sequence': '1',
+  'event_date': '2026-11-10',
+  'release': 'canon-v111',
+  'claim_id': 'PLENUM-ALIGNED-ESCAPE-CRITERION',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '92fb684fab3f383d006366a8b1fb852d73952a557b1a9cde5930c88bd8ef3caf',
+  'evidence_id': 'EV-PLENUM-ALIGNED-ESCAPE-CRITERION',
+  'evidence_location': 'inline',
+  'evidence_sha256': '92fb684fab3f383d006366a8b1fb852d73952a557b1a9cde5930c88bd8ef3caf',
+  'rationale': 'Adopt the internally reviewed complete exact L1 proof at its declared carrier, '
+               'preparation and equality; finite audit and physical interpretation remain '
+               'separate.'},
+ {'event_id': 'CANON111-DECLARE-PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+  'event_sequence': '1',
+  'event_date': '2026-11-10',
+  'release': 'canon-v111',
+  'claim_id': 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'C',
+  'scope_sha256': '8ad075b19f9ae9be46964697cb7aac7ce4f9f52bbbbb26a79754542627eb965f',
+  'evidence_id': 'EV-PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+  'evidence_location': 'reproduce/plenum-full-chain-record',
+  'evidence_sha256': '96fbe16e144ee4be37c5477879f84f3588ac8898ee79a9bcde4b428cb73d9772',
+  'rationale': 'Retain the exact publicly reproduced finite premise as C with explicit '
+               'computational dependence; analytical phase and escape implications do not promote '
+               'it to T.'},
+ {'event_id': 'CANON111-DECLARE-PLENUM-PREPARED-PERMANENT-RECORD',
+  'event_sequence': '1',
+  'event_date': '2026-11-10',
+  'release': 'canon-v111',
+  'claim_id': 'PLENUM-PREPARED-PERMANENT-RECORD',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'C',
+  'scope_sha256': '2ad7f94fc853b9224544c4fcbe82ca7e1c87ca1d782a01119c30add717c2927c',
+  'evidence_id': 'EV-PLENUM-PREPARED-PERMANENT-RECORD',
+  'evidence_location': 'reproduce/plenum-full-chain-record',
+  'evidence_sha256': '96fbe16e144ee4be37c5477879f84f3588ac8898ee79a9bcde4b428cb73d9772',
+  'rationale': 'Retain the exact publicly reproduced finite premise as C with explicit '
+               'computational dependence; analytical phase and escape implications do not promote '
+               'it to T.'},
+ {'event_id': 'CANON111-DECLARE-RECIPROCAL-J-SIGN-REMOTE-HOLD',
+  'event_sequence': '1',
+  'event_date': '2026-11-10',
+  'release': 'canon-v111',
+  'claim_id': 'RECIPROCAL-J-SIGN-REMOTE-HOLD',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '312556d4a2064856d087df6b7bed9b3208318f214e0fc2d69c9e3b81322c9c29',
+  'evidence_id': 'EV-RECIPROCAL-J-SIGN-REMOTE-HOLD',
+  'evidence_location': 'inline',
+  'evidence_sha256': '312556d4a2064856d087df6b7bed9b3208318f214e0fc2d69c9e3b81322c9c29',
+  'rationale': 'Adopt the internally reviewed complete exact L1 proof at its declared carrier, '
+               'preparation and equality; finite audit and physical interpretation remain '
+               'separate.'}]
+
+V111_DEPENDENCY_ROWS = [{'item_id': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The stated proof uses the declared complete integral contact and accounts'},
+ {'item_id': 'RECIPROCAL-J-COMMON-PAYER-BOUND',
+  'depends_on': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+  'relation': 'REQUIRES',
+  'basis': 'The stated construction uses this exact accepted prerequisite at L1'},
+ {'item_id': 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+  'depends_on': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+  'relation': 'REQUIRES',
+  'basis': 'The stated construction uses this exact accepted prerequisite at L1'},
+ {'item_id': 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The stated proof uses the declared complete integral contact and accounts'},
+ {'item_id': 'RECIPROCAL-J-FINITE-STOCK-LADDER',
+  'depends_on': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+  'relation': 'REQUIRES',
+  'basis': 'The stated construction uses this exact accepted prerequisite at L1'},
+ {'item_id': 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The stated proof uses the declared complete integral contact and accounts'},
+ {'item_id': 'PLENUM-ALIGNED-ESCAPE-CRITERION',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The stated proof uses the declared complete integral contact and accounts'},
+ {'item_id': 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The stated proof uses the declared complete integral contact and accounts'},
+ {'item_id': 'PLENUM-PREPARED-PERMANENT-RECORD',
+  'depends_on': 'PLENUM-ALIGNED-ESCAPE-CRITERION',
+  'relation': 'REQUIRES',
+  'basis': 'The exact aligned escape implication extends the accepted finite configuration to all '
+           'future boundaries'},
+ {'item_id': 'PLENUM-PREPARED-PERMANENT-RECORD',
+  'depends_on': 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE',
+  'relation': 'REQUIRES',
+  'basis': 'The specific C consequence depends on the complete computed finite histories and '
+           'all-intermediate closure premises'},
+ {'item_id': 'RECIPROCAL-J-SIGN-REMOTE-HOLD',
+  'depends_on': 'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT',
+  'relation': 'REQUIRES',
+  'basis': 'The stated construction uses this exact accepted prerequisite at L1'},
+ {'item_id': 'PLENUM-PREPARED-PERMANENT-RECORD',
+  'depends_on': 'QDD-INSTRUMENT-APPARATUS',
+  'relation': 'BOUNDED_BY',
+  'basis': 'The supplied L1 record does not provide the target-independent complete physical '
+           'apparatus, active event mechanism or occurrence law owned by this separate obligation'},
+ {'item_id': 'RECIPROCAL-J-SIGN-REMOTE-HOLD',
+  'depends_on': 'QDD-INSTRUMENT-APPARATUS',
+  'relation': 'BOUNDED_BY',
+  'basis': 'The supplied L1 record does not provide the target-independent complete physical '
+           'apparatus, active event mechanism or occurrence law owned by this separate obligation'}]
+
+V111_CORE_ADDITIONS = []
+
+V111_STATUS_PARTITION = {'C': 42, 'D': 59, 'F': 19, 'H': 2, 'O': 24, 'T': 475}
+
+V111_METRICS = {'claims': '621',
+ 'status_T-LOCK': '0',
+ 'status_T': '475',
+ 'status_D': '59',
+ 'status_C': '42',
+ 'status_H': '2',
+ 'status_O': '24',
+ 'status_F': '19',
+ 'live_H_O': '26',
+ 'reproductions': '41',
+ 'evidence_none': '198',
+ 'evidence_one-architecture': '9',
+ 'evidence_recorded-audit': '31',
+ 'evidence_two-architecture': '383'}
+
+V111_REPRODUCTIONS = ('C-FIELD-J-CONTENT-TRANSPORT-N',
+ 'C-FIELD-J-CONTENT-TRANSPORT-REVIEW-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-REVIEW-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-REVIEW-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-REVIEW-N',
+ 'C-FORWARD-ONLY-CAPTURE-FILTER-N',
+ 'C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N',
+ 'PHOTON-Z5-EXACT-HEATBATH-KERNEL',
+ 'alpha-exact-lemma',
+ 'alpha-value',
+ 'born-faces',
+ 'born-quartet',
+ 'census',
+ 'color-ladder',
+ 'cosmology-register',
+ 'coupling-metrology',
+ 'dirac-ladder',
+ 'force-born-dictionary',
+ 'foundations-places',
+ 'gravity-chain',
+ 'hyperplane-codec',
+ 'kernel',
+ 'kernel-connectivity',
+ 'mass-ladder',
+ 'maxwell',
+ 'native-quadratic-obstructions',
+ 'observer-boost',
+ 'pentit-p5-closure',
+ 'photon-electron',
+ 'plenum-full-chain-record',
+ 'qdd-route-a',
+ 'quadratic-memory-l5',
+ 'relative-contact',
+ 's3-height-phase',
+ 'scalar-hermitian-norm',
+ 'status-separation',
+ 'u_raw_residue_port',
+ 'weinberg')
+
+V111_SOURCE_COMMITS = {'probes/P-J-PAIRED-FUNDED-CONTACT-1': '0acd5234a0c7a8cd6f13f30e4e06760e1fc94f7b',
+ 'probes/P-J-FUNDED-PAIR-NETWORK-1': '4fcd9f6ccfb533d06c510e16ae370d41e28f5a76',
+ 'probes/P-J-SIGN-REMOTE-HOLD-1': '326971736a0993a10249cae3fbb3fae3f9858680',
+ 'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N': '326971736a0993a10249cae3fbb3fae3f9858680',
+ 'legacy/plenum-full-chain-record-intake': 'f7ec90fa68d3de2d83aed966afa33ac9bacdb35d',
+ 'reproduce/plenum-full-chain-record': 'f7ec90fa68d3de2d83aed966afa33ac9bacdb35d'}
+
+V111_SOURCE_FILES = {'probes/P-J-PAIRED-FUNDED-CONTACT-1/EXPECTED.txt': {'bytes': 1638,
+                                                     'sha256': 'a69c115b8a54cdf69137484d956888aa8bc3feed566a07ff83c90b0380ed6e16',
+                                                     'git_blob': '65da9680e9926011ad52bb9d0a169fe0598a7a86'},
+ 'probes/P-J-PAIRED-FUNDED-CONTACT-1/PREREG.md': {'bytes': 8882,
+                                                  'sha256': 'dc3b7b59305fe5557b3380958eaf9efe0027ce6b71a61d634308f7069f59229e',
+                                                  'git_blob': '0d4550e5f4a3618bb7b65ce1d01f16080e45b1d3'},
+ 'probes/P-J-PAIRED-FUNDED-CONTACT-1/PROOF.md': {'bytes': 10095,
+                                                 'sha256': '9d85120a2aaa91dc928c66069b4ac21da6b2af11dce2b710a213cc0e88efc172',
+                                                 'git_blob': 'e34061149062402e022e754a81ac5bd5656d0453'},
+ 'probes/P-J-PAIRED-FUNDED-CONTACT-1/RESULT.md': {'bytes': 7087,
+                                                  'sha256': 'bf9d044c461514fbde13bc44da4382b2a63f7c09b77042becc283ce89b965d5e',
+                                                  'git_blob': '680a5eed6ef0f82446f86060b6b9f84122cc579e'},
+ 'probes/P-J-PAIRED-FUNDED-CONTACT-1/RUN.md': {'bytes': 2928,
+                                               'sha256': 'eeea293a0e9766c22ccdaae8c2e8e7d0aa8a82fea1f977e16ccacaf44dddf73f',
+                                               'git_blob': 'c5ee21ed6a45c19873610069cf916042af224bed'},
+ 'probes/P-J-PAIRED-FUNDED-CONTACT-1/verify.py': {'bytes': 12612,
+                                                  'sha256': '04eb70e322348d74266b02936c2aa10e82344ae0798bdf2636007d807afe3e71',
+                                                  'git_blob': '7e8bb76d9d21720428d0b6b061136b59cabc42fe'},
+ 'probes/P-J-FUNDED-PAIR-NETWORK-1/EXPECTED.txt': {'bytes': 781,
+                                                   'sha256': 'b2975a7d25474ba4019fddb51951842bc977e68e97b1f8f162be31ed05dfd569',
+                                                   'git_blob': '44f86e3a684de7d2991e190578c92e768359c95a'},
+ 'probes/P-J-FUNDED-PAIR-NETWORK-1/PREREG.md': {'bytes': 8004,
+                                                'sha256': 'e857aa76a43fd8835b896fd29a42ff556cbad31ba734d2fc05c1b48fec2a85dc',
+                                                'git_blob': '18572ac005ee7df1fc4ab4b97a4c032b190995ad'},
+ 'probes/P-J-FUNDED-PAIR-NETWORK-1/PROOF.md': {'bytes': 11784,
+                                               'sha256': 'f106138801d0017927a067e430f1835b76197cae87af379297f34423db5a20d0',
+                                               'git_blob': 'b4fc40d3f180dc45a0b623ea95394a2ece706294'},
+ 'probes/P-J-FUNDED-PAIR-NETWORK-1/RESULT.md': {'bytes': 7059,
+                                                'sha256': 'aaf4433125d88c15864ec86e7614b309fcd35bdcf357d37e193e11e2792d478c',
+                                                'git_blob': 'af7e3d9a5c31773cc3ea15f32ac977b20d4b4488'},
+ 'probes/P-J-FUNDED-PAIR-NETWORK-1/RUN.md': {'bytes': 3215,
+                                             'sha256': 'a7e1e16978b81dbf766eb6a2691def3d74f4757d316c7eb63e86b6da9b6e8ace',
+                                             'git_blob': 'c922d5f418d56cc24deb621a04614137654a6e90'},
+ 'probes/P-J-FUNDED-PAIR-NETWORK-1/verify.py': {'bytes': 11985,
+                                                'sha256': '77a243645ffdabe503a1f567ae3d0f02c876b3eb0becb9f5fb98471a276a13b0',
+                                                'git_blob': 'c9f0273ef6432f93cf2d47349ecee16b0694118a'},
+ 'probes/P-J-SIGN-REMOTE-HOLD-1/EXPECTED.txt': {'bytes': 1351,
+                                                'sha256': '86671fa7c21d5b5e3a696bf977636fd2c5f57e515bd1920b59455df249252b56',
+                                                'git_blob': '16b15a5db7f5d63d84b3b43569fa10d3595f1df6'},
+ 'probes/P-J-SIGN-REMOTE-HOLD-1/PREREG.md': {'bytes': 17128,
+                                             'sha256': 'f8dea6b82ebad491662b166e386a9383270762d43efef25b6ec8b23dde4dbe29',
+                                             'git_blob': 'ad33e18e7240cf38bfc81f22fd7504940d021ab7'},
+ 'probes/P-J-SIGN-REMOTE-HOLD-1/PROOF.md': {'bytes': 24103,
+                                            'sha256': 'd7ffeaf4b9e2a9f528fcaaecfc945cd9f7eea30ac8f868734dbf406f9f5a0f39',
+                                            'git_blob': '03ca43b9a86521b483c955d7357608f3ed4f2f4a'},
+ 'probes/P-J-SIGN-REMOTE-HOLD-1/RESULT.md': {'bytes': 6973,
+                                             'sha256': '21b4b16fa8bbb555bc361cce2e5dd42cf1f53f7dd1a570a084da2c1881cb47f5',
+                                             'git_blob': '7e51f0bcdea339ce7ca1a54d632f06b2af1d1b9d'},
+ 'probes/P-J-SIGN-REMOTE-HOLD-1/RUN.md': {'bytes': 5226,
+                                          'sha256': 'a8e88ef0319bc12a871fcb75b9cd8a0cd2965bcaa4086424252a3417b26a137c',
+                                          'git_blob': 'a92c3e2af408fe10ec7c9078b7bb9cab2a277119'},
+ 'probes/P-J-SIGN-REMOTE-HOLD-1/verify.py': {'bytes': 22516,
+                                             'sha256': 'c554f070f254fdfc177f3c81ec1ff071258b61266a9a23ac2764d2cb1beed18e',
+                                             'git_blob': '01eb1c12ce8987a3ca4e044f35a016a7fdbcb93a'},
+ 'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/CONSTRUCTION.md': {'bytes': 2423,
+                                                                   'sha256': '25948a68c29d198cc862b37db602414f5eb2341d381af799770cc05495720873',
+                                                                   'git_blob': '73c77b045b6f7fd14c452c195d81f294c72641f0'},
+ 'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/NEXT-VALIDATION.md': {'bytes': 2489,
+                                                                      'sha256': '7f06d14f0a3cba20c3a23c84a0400922eedd4b9b90c74cd249d78d4e94918214',
+                                                                      'git_blob': '6dbe9647a8d9eb46e7c6e2ba398560d3bd128051'},
+ 'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/PROGRAM.md': {'bytes': 13865,
+                                                              'sha256': 'd7922c6afef27cca7152d26e361b40a13db0d941477f4e3cb3daf6e5043f1af7',
+                                                              'git_blob': '0a08fc5361d575540007d4827de0d9efba91e3ae'},
+ 'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/PROOF-ADDENDUM.md': {'bytes': 10567,
+                                                                     'sha256': '2e32f6e6f40b43e88a266f1ad59b6c0af265bf79e399f08c50b24cf49683cd1f',
+                                                                     'git_blob': 'eb9956756468e1bf412f0114b44ae3c32c4b76f2'},
+ 'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/README.md': {'bytes': 6033,
+                                                             'sha256': '0592279c6ba38fdfa58503a236be579db5c3f92b595956bae3471cdc7835696f',
+                                                             'git_blob': 'affb8169a9482f0e2d65595347c8993c92979c99'},
+ 'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/REVIEW.md': {'bytes': 5871,
+                                                             'sha256': 'f84ede47641803f94ecbe51b0af4f7d26b9bd6741c6e7b10af54ac6c33557976',
+                                                             'git_blob': 'bbc3a6c1ec998ad4c86d7c5753a953a137edd6a7'},
+ 'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/SOURCES.tsv': {'bytes': 7060,
+                                                               'sha256': '31c9d965caf9254f96224a1f914cf5560eb70e191c461798d34ee9a08ebe07c7',
+                                                               'git_blob': 'dd255f31fb69dab7caf9d9b3bb8e94194f70801c'},
+ 'legacy/plenum-full-chain-record-intake/MANIFEST.tsv': {'bytes': 1032,
+                                                         'sha256': '60ef183d2e61e8d8d636f0afa8e0a60819f0d4bd310693b5e43296567ee032be',
+                                                         'git_blob': 'b81bb28a41a47f336c1cca401bd2b5a3e6a1b5b7'},
+ 'legacy/plenum-full-chain-record-intake/RECONCILIATION.md': {'bytes': 4308,
+                                                              'sha256': 'a57a68329571619a0c4987d6aece5cb293c1ac61c35c8be2739e9bb91c4d2e66',
+                                                              'git_blob': 'f0c3c9ede62426595f96176db674c1a819c28624'},
+ 'reproduce/plenum-full-chain-record/EXPECTED.txt': {'bytes': 328,
+                                                     'sha256': '5fb4c907ac3a372a2d9c943a61009891a4d507872cd4619fb3af350948bd5986',
+                                                     'git_blob': '538359ccf109ce5b952de1a33aae6e7d177c7b17'},
+ 'reproduce/plenum-full-chain-record/PROOF.md': {'bytes': 12958,
+                                                 'sha256': 'c38aa05112b772d33d210ef70a3a57654beee79d18a309a28fc64747321b89eb',
+                                                 'git_blob': 'e4be012a1c2bcf869662e5ee378cedc818625d43'},
+ 'reproduce/plenum-full-chain-record/PROVENANCE.md': {'bytes': 4436,
+                                                      'sha256': 'b716da1576380f2976a0586472183939f68b6dde29433833b92825cc6f7710e7',
+                                                      'git_blob': 'd7444e065bf6163c0de1e9c12d6358951b6946d1'},
+ 'reproduce/plenum-full-chain-record/README.md': {'bytes': 7057,
+                                                  'sha256': '5b4d514bfe0ed4cae0a349a8c4f5bad413b87492306f739b0c3eb188e2f2de76',
+                                                  'git_blob': 'b46b24947d751ca289bdcc78a5b1df824bf99349'},
+ 'reproduce/plenum-full-chain-record/RESULT.md': {'bytes': 1813,
+                                                  'sha256': 'be8a76e514599d676e3f8f707a7a6f8c081cde193dff68ff0502efc7880b46f6',
+                                                  'git_blob': '18c316c79a253641c1bc42d8a7e9b8a32d0f2abf'},
+ 'reproduce/plenum-full-chain-record/RUN.md': {'bytes': 1857,
+                                               'sha256': 'dc0b9dfad0a05c0d6c1f195890dc30b75c1567fa9f4cb05924acb15347c32bd0',
+                                               'git_blob': '17160c303882d5011893aab7e68780cbe94bc103'},
+ 'reproduce/plenum-full-chain-record/RUNS/aarch64.md': {'bytes': 716,
+                                                        'sha256': '11313e21885197b2d4b1af1a73c6cf3a4459abf29e178765ddc785ad04fcb7fb',
+                                                        'git_blob': '9424e3984f738e36947a57fb4539eb3db0919511'},
+ 'reproduce/plenum-full-chain-record/RUNS/x86_64.md': {'bytes': 719,
+                                                       'sha256': '315d4b4ccce1f09e7d4667a8b4e17942dd8718b200fd37df8b41a70ccae17c06',
+                                                       'git_blob': 'ef15e3c1fb38e5eb33ace7ffe3cfb528a912e967'},
+ 'reproduce/plenum-full-chain-record/certificate.json': {'bytes': 34315,
+                                                         'sha256': '80a21b34b74b8c0bc5bf9e1c92782f8a4fdc2bc41c289029184d2ce33be2182c',
+                                                         'git_blob': 'f0cda4359cc2f1fd0f8fe38468f3989caedaf73d'},
+ 'reproduce/plenum-full-chain-record/verify.py': {'bytes': 9924,
+                                                  'sha256': '6d96fb462a869f832948083810272f5ec3e10adcc46cfc4233cf8b5d26992dcd',
+                                                  'git_blob': 'bea7b4aba4623d5970db49abeceabebed70e77ed'}}
+
+V111_SOURCE_INVENTORIES = {'probes/P-J-PAIRED-FUNDED-CONTACT-1': ('probes/P-J-PAIRED-FUNDED-CONTACT-1/EXPECTED.txt',
+                                        'probes/P-J-PAIRED-FUNDED-CONTACT-1/PREREG.md',
+                                        'probes/P-J-PAIRED-FUNDED-CONTACT-1/PROOF.md',
+                                        'probes/P-J-PAIRED-FUNDED-CONTACT-1/RESULT.md',
+                                        'probes/P-J-PAIRED-FUNDED-CONTACT-1/RUN.md',
+                                        'probes/P-J-PAIRED-FUNDED-CONTACT-1/verify.py'),
+ 'probes/P-J-FUNDED-PAIR-NETWORK-1': ('probes/P-J-FUNDED-PAIR-NETWORK-1/EXPECTED.txt',
+                                      'probes/P-J-FUNDED-PAIR-NETWORK-1/PREREG.md',
+                                      'probes/P-J-FUNDED-PAIR-NETWORK-1/PROOF.md',
+                                      'probes/P-J-FUNDED-PAIR-NETWORK-1/RESULT.md',
+                                      'probes/P-J-FUNDED-PAIR-NETWORK-1/RUN.md',
+                                      'probes/P-J-FUNDED-PAIR-NETWORK-1/verify.py'),
+ 'probes/P-J-SIGN-REMOTE-HOLD-1': ('probes/P-J-SIGN-REMOTE-HOLD-1/EXPECTED.txt',
+                                   'probes/P-J-SIGN-REMOTE-HOLD-1/PREREG.md',
+                                   'probes/P-J-SIGN-REMOTE-HOLD-1/PROOF.md',
+                                   'probes/P-J-SIGN-REMOTE-HOLD-1/RESULT.md',
+                                   'probes/P-J-SIGN-REMOTE-HOLD-1/RUN.md',
+                                   'probes/P-J-SIGN-REMOTE-HOLD-1/verify.py'),
+ 'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N': ('notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/CONSTRUCTION.md',
+                                                   'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/NEXT-VALIDATION.md',
+                                                   'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/PROGRAM.md',
+                                                   'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/PROOF-ADDENDUM.md',
+                                                   'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/README.md',
+                                                   'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/REVIEW.md',
+                                                   'notes/C-SIGN-TRANSPORT-RECORD-CONSOLIDATION-N/SOURCES.tsv'),
+ 'legacy/plenum-full-chain-record-intake': ('legacy/plenum-full-chain-record-intake/MANIFEST.tsv',
+                                            'legacy/plenum-full-chain-record-intake/RECONCILIATION.md'),
+ 'reproduce/plenum-full-chain-record': ('reproduce/plenum-full-chain-record/EXPECTED.txt',
+                                        'reproduce/plenum-full-chain-record/PROOF.md',
+                                        'reproduce/plenum-full-chain-record/PROVENANCE.md',
+                                        'reproduce/plenum-full-chain-record/README.md',
+                                        'reproduce/plenum-full-chain-record/RESULT.md',
+                                        'reproduce/plenum-full-chain-record/RUN.md',
+                                        'reproduce/plenum-full-chain-record/RUNS/aarch64.md',
+                                        'reproduce/plenum-full-chain-record/RUNS/x86_64.md',
+                                        'reproduce/plenum-full-chain-record/certificate.json',
+                                        'reproduce/plenum-full-chain-record/verify.py')}
+
+V111_PROOF_CONTRACTS = {'RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT': {'begin': '### Reciprocal relative contact with '
+                                                   'full-account funding\n',
+                                          'characters': 6047,
+                                          'bytes': 6047,
+                                          'sha256': '55246eadd74a6e23c0ebe1d80a17f4dba4d242b7a16a14ca05f2719be57284d6',
+                                          'claim_marker': '**RECIPROCAL-J-FUNDED-INTEGRAL-CONTACT '
+                                                          '[T].**'},
+ 'RECIPROCAL-J-COMMON-PAYER-BOUND': {'begin': '### Reciprocal relative contact with full-account '
+                                              'funding\n',
+                                     'characters': 6047,
+                                     'bytes': 6047,
+                                     'sha256': '55246eadd74a6e23c0ebe1d80a17f4dba4d242b7a16a14ca05f2719be57284d6',
+                                     'claim_marker': '**RECIPROCAL-J-COMMON-PAYER-BOUND [T].**'},
+ 'RECIPROCAL-J-RHO-WORD-OBSTRUCTION': {'begin': '### Reciprocal relative contact with full-account '
+                                                'funding\n',
+                                       'characters': 6047,
+                                       'bytes': 6047,
+                                       'sha256': '55246eadd74a6e23c0ebe1d80a17f4dba4d242b7a16a14ca05f2719be57284d6',
+                                       'claim_marker': '**RECIPROCAL-J-RHO-WORD-OBSTRUCTION '
+                                                       '[T].**'},
+ 'RECIPROCAL-J-FINITE-STOCK-LADDER': {'begin': '### Reciprocal relative contact with full-account '
+                                               'funding\n',
+                                      'characters': 6047,
+                                      'bytes': 6047,
+                                      'sha256': '55246eadd74a6e23c0ebe1d80a17f4dba4d242b7a16a14ca05f2719be57284d6',
+                                      'claim_marker': '**RECIPROCAL-J-FINITE-STOCK-LADDER [T].**'},
+ 'HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION': {'begin': '### Unitary matrices and total identity '
+                                                        'refusal\n',
+                                               'characters': 1283,
+                                               'bytes': 1283,
+                                               'sha256': '89f6b20fa2a6881d1b4d05d8bfde733f6ed34ff1f3aa88e602c24a12bb42f340',
+                                               'claim_marker': '**HALF-INTEGRAL-UNITARY-REFUSAL-OBSTRUCTION '
+                                                               '[T].**'},
+ 'PLENUM-ALIGNED-ESCAPE-CRITERION': {'begin': '### A prepared permanent fine-value record in the '
+                                              'contact field\n',
+                                     'characters': 11853,
+                                     'bytes': 11853,
+                                     'sha256': 'c9ac119fafa03699bc3a73d84a504fa8d1c2f3cb13ff3a9e62a29014b17f501f',
+                                     'claim_marker': '**PLENUM-ALIGNED-ESCAPE-CRITERION [T].**'},
+ 'PLENUM-FULL-CHAIN-FINITE-CERTIFICATE': {'begin': '### A prepared permanent fine-value record in '
+                                                   'the contact field\n',
+                                          'characters': 11853,
+                                          'bytes': 11853,
+                                          'sha256': 'c9ac119fafa03699bc3a73d84a504fa8d1c2f3cb13ff3a9e62a29014b17f501f',
+                                          'claim_marker': '**PLENUM-FULL-CHAIN-FINITE-CERTIFICATE '
+                                                          '[C].**'},
+ 'PLENUM-PREPARED-PERMANENT-RECORD': {'begin': '### A prepared permanent fine-value record in the '
+                                               'contact field\n',
+                                      'characters': 11853,
+                                      'bytes': 11853,
+                                      'sha256': 'c9ac119fafa03699bc3a73d84a504fa8d1c2f3cb13ff3a9e62a29014b17f501f',
+                                      'claim_marker': '**PLENUM-PREPARED-PERMANENT-RECORD [C].**'},
+ 'RECIPROCAL-J-SIGN-REMOTE-HOLD': {'begin': '### Funded sign transport and a clock-qualified '
+                                            'remote hold\n',
+                                   'characters': 30231,
+                                   'bytes': 30231,
+                                   'sha256': 'd6544b2ff19bb51905f6ef9054074fb4c896d40bec3fdded42adac80830a8471',
+                                   'claim_marker': '**RECIPROCAL-J-SIGN-REMOTE-HOLD [T].**'}}
+
+V111_CHECKS = [['V111-PRIOR-BYTES',
+  'thirteen exact v111 Canon inputs and one metadata-test inverse reconstruct public v110 before '
+  'all 224 unchanged historical guards'],
+ ['V111-CLAIM-LEDGERS',
+  'seven L1 theorems and two L1 computations have exact declarations while all 612 prior claim '
+  'rows and scopes remain unchanged'],
+ ['V111-DEPENDENCIES',
+  'only nine new claims add exact premise and boundary edges; no theorem consumes a computational '
+  'or open premise'],
+ ['V111-OPEN-BOUNDARY',
+  'all 26 live owners, every gate and the Frontier retain exact boundaries; the registry has 621 '
+  'claims'],
+ ['V111-PROOF-SCOPE',
+  'byte-pinned complete contact, finite-stock, refusal, escape, prepared-record and '
+  'clock-qualified remote-hold statements retain their distinct supplied laws and physical limits'],
+ ['V111-EVIDENCE',
+  'seven theorems use inline scope hashes; both plenum computations bind the exact eight-file '
+  'reproduction bundle and require two architectures'],
+ ['V111-SOURCE-CUSTODY',
+  'all 37 accepted source and neutral run-record files retain exact bytes, SHA-256 and Git blob '
+  'identities; structural checking is not independent scientific review'],
+ ['V111-REPRO-INVENTORY',
+  'the exact 41-directory inventory adds only the accepted plenum reproduction to the validated '
+  'historical 40; no scientific verifier is imported or executed']]
+
+
+
+V112_INPUT_PATCH = {'canon/REGISTRY.tsv': {'current_sha256': 'ad6c7df7fdecac7b747e20d1754ca4a0882b055bb4cac94e6932d4ab1ff419c9',
+                        'current_bytes': 609543,
+                        'prior_sha256': 'e3d97bfa91f7ad7e935f5582b73f05f06999abe582e4ee4d7d9bff612e40124a',
+                        'prior_bytes': 601962,
+                        'restore': [(222,
+                                     223,
+                                     'METRO-ADMISSIBILITY\tO\tthe exhaustive residual cover R1 through R8 of '
+                                     'the registered METRO universe: R1=U_RF minus the commuting higher-rank '
+                                     'METRO-ADMISSIBILITY-DIM child, including rank-one, noncommuting, and '
+                                     'otherwise out-of-child finite rational protocols; plus '
+                                     'non-finite-state, unbounded-memory adaptive, non-reducible stochastic, '
+                                     'irrational, out-of-child cross-layer, physical-unit, and mixed-class '
+                                     'protocols\t15. Couplings, instruments, and metrology\tinline\tSTOP '
+                                     'until R1 through R8 each has a typed child and decision condition; '
+                                     'closes only when all eight children close; '
+                                     'METRO-FINITE-STATE-RATIONALITY proves conditional rationality inside '
+                                     'only part of R1 and does not close it\n'),
+                                    (313,
+                                     314,
+                                     'METRO-ADMISSIBILITY-DIM\tO\tthe exact admissibility decision for '
+                                     'finite N^a-indexed commuting digit-word systems over Q with q >= 2, a '
+                                     '>= 2, r >= 1, finite state carrier, nonempty allowed starts, fixed '
+                                     'digit and padding convention, commuting coordinate digit actions, '
+                                     'complete raw L5 stream in Q_(>=0)^r, total tagged L6 normalization '
+                                     'Y_r, and uniform translated-box convergence with an effective modulus; '
+                                     'an independently defined joint certificate must be sound, complete, '
+                                     'and decision-coherent and must cover individual digit maps, the '
+                                     'relevant invariant submodule, allowed-start observable quotient, '
+                                     'primary, peripheral, Jordan, q-adic boundary and residue data, and the '
+                                     'exact terminal value\t15. Couplings, instruments, and metrology\t'
+                                     'inline\tcloses positively when the direct translated-box criterion '
+                                     'decides the complete frozen child, the independent joint certificate '
+                                     'is terminating, sound, complete, and coherent, and every allowed '
+                                     'reduction preserves the decision and terminal value; closes negatively '
+                                     'on an exact admitted counterexample to soundness, completeness, '
+                                     'coherence, total normalization, or reduction invariance; STOP while '
+                                     'any type, endpoint, certificate field, reduction, completeness proof, '
+                                     'boundary theorem, or effective modulus is incomplete\n'),
+                                    (622, 627, '')]},
+ 'canon/NORMATIVE.tsv': {'current_sha256': '8728c326194f48f6e070383c869ab8f3e866849f9eb85357d78899d87c0a44fa',
+                         'current_bytes': 80790,
+                         'prior_sha256': '17351797694e41e17629f6186fb23de62b5bd541bf12a97c59bf3f35abfd3f96',
+                         'prior_bytes': 80175,
+                         'restore': [(687, 692, '')]},
+ 'canon/DEPENDENCIES.tsv': {'current_sha256': 'd1a6bf3bb775a97d26a3df0378156aed5139ff3f2e1081835c48584df91ba6b1',
+                            'current_bytes': 206968,
+                            'prior_sha256': '0d9f865a5cd086b0257acf81316a8c4e28a3e10e6f6c0225487db1332b2680ae',
+                            'prior_bytes': 204996,
+                            'restore': [(517,
+                                         518,
+                                         'METRO-ADMISSIBILITY\tMETRO-REDUCTION-CALCULUS\tREQUIRES\tthe '
+                                         'exhaustive residual class R1 is defined as U_RF minus the '
+                                         "dimensional child and therefore requires the parent's exact U_RF "
+                                         'protocol type\n'),
+                                        (1235, 1244, '')]},
+ 'canon/EVIDENCE.tsv': {'current_sha256': 'd434072f2d0a7f7730d083d6d2a37d3975fe5b103b1d0858258f4c8c242b6128',
+                        'current_bytes': 125419,
+                        'prior_sha256': 'e6cef26b9fcecf5124da70922a180c143495f39fad785dfe0b312449fb70a82c',
+                        'prior_bytes': 124510,
+                        'restore': [(213,
+                                     214,
+                                     'METRO-ADMISSIBILITY\tEV-METRO-ADMISSIBILITY\tINLINE_CANON\tinline\t'
+                                     '48091af4453a15143ebb671f858b2c692b5598c2a11188dc87537071bca45e6d\t'
+                                     'registry-scope-sha256-v1\tnone\n'),
+                                    (304,
+                                     305,
+                                     'METRO-ADMISSIBILITY-DIM\tEV-METRO-ADMISSIBILITY-DIM\tINLINE_CANON\t'
+                                     'inline\t'
+                                     '4607286c31d4fcc8142d1ee01f835f155737363a91a693516f41357deb2c9d31\t'
+                                     'registry-scope-sha256-v1\tnone\n'),
+                                    (622, 627, '')]},
+ 'canon/HISTORY.tsv': {'current_sha256': 'cc10a762ce7d6c910058dfb9f1e65d142935147e4d2e6fe2ac6f855f1e6b23c1',
+                       'current_bytes': 540945,
+                       'prior_sha256': 'fbb9d930bd744dc681bb0491a8568a827a67d2faf08a1ff6de5bee3fb115e9dc',
+                       'prior_bytes': 538239,
+                       'restore': [(1170, 1177, '')]},
+ 'canon/GATES.tsv': {'current_sha256': '57132309a6215bb1855d428cb779920c0f09855e4cbd16a8f6c4e02a1b242550',
+                     'current_bytes': 13957,
+                     'prior_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+                     'prior_bytes': 13324,
+                     'restore': [(7,
+                                  8,
+                                  'GATE-L5-L6-METRO-NORMALIZATION\tMETRO-ADMISSIBILITY-DIM\tL5\tL6\t'
+                                  'OPEN_LIFT\tcloses only when the complete raw L5 stream, total tagged L6 '
+                                  'normalization, uniform translated-box decision with effective modulus, '
+                                  'and independent joint certificate are exactly typed and the certificate '
+                                  'is terminating, sound, complete, coherent, and invariant under every '
+                                  'allowed reduction; otherwise STOP or an exact admitted counterexample '
+                                  'routes negative\n'),
+                                 (27, 28, '')]},
+ 'canon/FRONTIER_PROGRAMS.tsv': {'current_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                                 'current_bytes': 1502,
+                                 'prior_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                                 'prior_bytes': 1502,
+                                 'restore': []},
+ 'canon/CORE_SELECTION.tsv': {'current_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'current_bytes': 349,
+                              'prior_sha256': '63abc00f5fe61484f3fc3eb168c094cab9b06c8ef4a10c13fdca706e756105e0',
+                              'prior_bytes': 1566,
+                              'restore': [(1,
+                                           13,
+                                           '1\tREADING-SPLIT\n'
+                                           '2\tJ-UNIT\n'
+                                           '3\tJ-PROJECTIONS\n'
+                                           '4\tPLENUM-POINT\n'
+                                           '5\tJ-GOLDEN-BRIDGE\n'
+                                           '6\tJ-STEP\n'
+                                           '7\tAXIOM-PROJECTION-DICTIONARY\n'
+                                           '8\tCENSUS-313\n'
+                                           '9\tBORN-HALF-ANGLE\n'
+                                           '10\tBORN-RESIDUAL-SPLIT\n'
+                                           '11\tSPIN-BISECTOR\n'
+                                           '12\tBORN-ORDER-STAIRCASE\n'
+                                           '13\tMEASURE-BORN-VERB\n'
+                                           '14\tMAXWELL-BIANCHI\n'
+                                           '15\tMAXWELL-GAUSS-CHAIN\n'
+                                           '16\tMAXWELL-AMPERE-CHAIN\n'
+                                           '17\tMAXWELL-OBSTRUCTION-P\n'
+                                           '18\tMAXWELL-CLOSED\n'
+                                           '19\tZ2-PLACES-SPLIT\n'
+                                           '20\tTWO-PLACE-PHYSICS\n'
+                                           '21\tFORCE-WEYL-HOLONOMY\n'
+                                           '22\tFORCE-AS-CURVATURE\n'
+                                           '23\tFRW-CANONICAL-FORM\n'
+                                           '24\tGRAVITY-BRIDGE-LAW\n'
+                                           '25\tCOSMOLOGY-READING-DICTIONARY\n'
+                                           '26\tBOOST-READING-SPLIT\n'
+                                           '27\tBOOST-COUNT-LADDER\n'
+                                           '28\tCOLOR-MCKAY-E8\n'
+                                           '29\tCOLOR-LADDER-DICTIONARY\n'
+                                           '30\tCOLOR-KINEMATICAL-GL2\n'
+                                           '31\tINTEGER-HERMITIAN-OCCUPIED-SOURCE\n'
+                                           '32\tINTEGER-PRIMITIVE-SOURCED-METRIC\n'
+                                           '33\tRELATIONAL-DECLARED-BOOST-INERTIA\n'
+                                           '34\tRELATIONAL-CLOSED-RECOIL-RATIO\n'
+                                           '35\tCONTACT-W-SPECTRAL-READING\n'
+                                           '36\tSELECTED-SPECTRAL-ENERGY-SOURCE\n'
+                                           '37\tCM5-POLARIZATION-DICTIONARY\n'
+                                           '38\tCM5-INTEGRAL-PULLBACK-REACHABILITY\n'
+                                           '39\tJM-POSITIVE-REFERENCED-READING\n'
+                                           '40\tJM-FUNDED-INTEGER-PAIR-SOURCE\n'
+                                           '41\tCONTACT-W-BOUND-PAIR-RESPONSE\n'
+                                           '42\tHOMOGENEOUS-CAPTURE-CURRENT-RECORD\n'
+                                           '43\tU-NATIVE-WHOLE-SHEET-RETURN-WINDOWS\n'
+                                           '44\tCOHERENT-W-LOCALIZED-RING-CLOSURE\n'
+                                           '45\tACTIVE-ISOSPECTRAL-RECORD\n'
+                                           '46\tFINITE-COHERENT-BATTERY-DRIFT\n'
+                                           '47\tRELATIVE-CONTACT-FOUR-SLOT-MINIMUM\n'
+                                           '48\tRELATIVE-CONTACT-RETAINED-BANK-CAPACITY\n'
+                                           '49\tRELATIVE-CONTACT-COMMON-APPARATUS-OPEN\n'
+                                           '50\tRELATIVE-CONTACT-RHYTHM-CLASSIFICATION\n'
+                                           '51\tRELATIVE-CONTACT-FINITE-WORKBANK-REUSE\n'
+                                           '52\tU-CARRY-MIRROR-FINITE-CIRCUIT\n'
+                                           '53\tRELATIVE-CONTACT-FIVE-HEIGHT-COMPILER\n'
+                                           '54\tRELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS\n'
+                                           '55\tRELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION\n')]},
+ 'canon/CANON.md': {'current_sha256': '246c76843fca21da8a4e7e16c3324d674690cd12c38b26d7fcd96cf094217534',
+                    'current_bytes': 1554930,
+                    'prior_sha256': '9a9f80571f4fbfe50dbfda1bf0e8d7e46e3fa1827bc989621eb8fd875aff75e6',
+                    'prior_bytes': 1532230,
+                    'restore': [(0, 1, '# TWIST-J Public Canon v111\n'),
+                                (2,
+                                 3,
+                                 '**Release identity.** Public Canon v111. Normative authority and '
+                                 'activation\n'),
+                                (17061, 17379, ''),
+                                (30697,
+                                 30699,
+                                 'Second, METRO-ADMISSIBILITY-DIM [O] is the child on an `N^a`-indexed\n'
+                                 'commuting digit-word system, not an additive action. Its input has\n'),
+                                (30742,
+                                 30749,
+                                 'with one terminal `L` across all valid admissible certificates. The child\n'
+                                 'alone owns GATE-L5-L6-METRO-NORMALIZATION and is STOP until the stream\n'
+                                 'semantics, complete certificate schema, exact checker, reductions,\n'
+                                 'all-parameter proof or fully bounded finite surface, translated-box '
+                                 'theorem,\n'
+                                 'and effective modulus are public. The fixed-length two-state factorwise\n'),
+                                (30753,
+                                 30756,
+                                 'Third, let `C_dim` be exactly the subclass of `U_RF` typed by\n'
+                                 'METRO-ADMISSIBILITY-DIM [O]. Residual METRO-ADMISSIBILITY [O] owns '
+                                 'exactly:\n'),
+                                (33676, 33936, ''),
+                                (34455,
+                                 34487,
+                                 'The live obligations and hypotheses of the program. Each identifier is\n'
+                                 'a registry row with status O or H; the registry carries for every row\n'
+                                 'a concrete falsifier or a decision condition: what closes it\n'
+                                 'positively and what closes it negatively. The COIN-MINIMAL-READ [D]\n'
+                                 'paragraph below is status-separation context for its live O owner, not a\n'
+                                 'frontier row.\n'),
+                                (34517,
+                                 34517,
+                                 '- LAMBDA-COCYCLE-ANGLES [H]. The compact lambda-adic boundary route '
+                                 'remains\n'
+                                 '  open only in cocycle-vector form: an exact realization would require a\n'
+                                 '  vector `v in L^2(O_lambda,Haar)` with\n'
+                                 '  `||sum_(k=0)^(n-1) U_J^k v||^2 = lambda_n` for every `n >= 1`. Such a\n'
+                                 '  vector exists exactly when the Riemann hypothesis holds and every '
+                                 'Cayley\n'
+                                 '  angle `2 arctan(1/(2 gamma))` lies in `2 pi (1/4) Z[1/5]`, equivalently\n'
+                                 '  when every nontrivial zero is `rho = 1/(1 - xi)` with `xi != 1` and\n'
+                                 '  `xi^(4 . 5^a) = 1` for some integer `a >= 0`. The hypothesis is fired by '
+                                 'a\n'
+                                 '  disproof of the Riemann hypothesis or by one exact arithmetic exclusion '
+                                 'of a\n'
+                                 '  nontrivial zero from that form. With\n'
+                                 '  `t_n = lambda_(n+1) + lambda_(n-1) - 2 lambda_n`, `M = 2 lambda_1`, and\n'
+                                 '  `n_A = 4 . 5^A`, failure of the tail limit `t_(n_A) -> M` localizes to '
+                                 'one\n'
+                                 '  such off-grid ordinate. The pointwise inequalities\n'
+                                 '  `0 <= M - t_n <= 2 M` are necessary only: an exact finite violation\n'
+                                 '  contradicts membership, while\n'
+                                 '  satisfaction at finitely many indices does not decide the row. No '
+                                 'general\n'
+                                 '  finite-profile nonfalsifiability or realization theorem is claimed. The '
+                                 'tail\n'
+                                 '  localization and the all-real tail/grid equivalence are supplied '
+                                 'respectively\n'
+                                 '  by LAMBDA-COCYCLE-BRANCH-COLLAPSE [T] and\n'
+                                 '  LAMBDA-COCYCLE-GRID-EQUIVALENCE [T] in section 16.\n'
+                                 '\n'
+                                 'COIN-MINIMAL-READ [D] is the adopted L1 dictionary premise that selects\n'
+                                 '`beta_1` from the complete integer-admissible pair by the two distinct\n'
+                                 'minimum-cost criteria proved in COIN-SELECTION-CONDITIONAL [T].\n'
+                                 'MAXIMAL-REACH remains the named unadopted alternative and selects '
+                                 '`beta_3`.\n'
+                                 'The dictionary does not say that the decoder architecture forces this\n'
+                                 'choice.\n'
+                                 '\n'
+                                 'MINIMAL-READ-DERIVATION [O] is the corresponding open L5-to-L1 decision. '
+                                 'It\n'
+                                 'requires a complete typed decoder class, cover-to-output map,\n'
+                                 'accumulator/equality rule, redundancy theorem, dependency graph, and '
+                                 'layer\n'
+                                 'typing. A complete derivation uniquely forcing `w=1` and `beta_1` closes '
+                                 'it\n'
+                                 'positively; a complete nonempty class supporting both coins, or uniquely\n'
+                                 'forcing `beta_3`, closes it negatively. Missing structure or failure of '
+                                 'only\n'
+                                 'one proposed route is STOP.\n'
+                                 '\n'
+                                 'The v36 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    220 + 1 Kappa falsification row = 221,\n'
+                                 'T:         118, D: 41, C: 24, H: 3, all unchanged,\n'
+                                 'O:         24 - 1 falsified compound route = 23,\n'
+                                 'F:         10 + 1 Kappa row + 1 compound route = 12,\n'
+                                 'live H/O:  27 - 1 = 26.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v36 declares PHOTON-KAPPA-LEMMA [F] at L4 and changes\n'
+                                 'PHOTON-WINDOW-PROOF from O to F. The public two-architecture\n'
+                                 '`P-PHOTON-KAPPA-LEMMA-1` certificate exhibits one admitted connected\n'
+                                 'current with `L=3240` and one ternary filling of support 7993 satisfying\n'
+                                 '`2^7993<=7^3240`. Only `F_occ<=7993` is used. The exact integer exclusion\n'
+                                 'lemma therefore rules out every admissible rational Kappa coefficient '
+                                 'from\n'
+                                 'the frozen universal occupancy proposition. The `F` label classifies that\n'
+                                 'failed positive proposition; the exclusion lemma itself is true.\n'
+                                 '\n'
+                                 'The parent was a conjunction. Falsification of its necessary Kappa '
+                                 'conjunct\n'
+                                 'falsifies the frozen compound route regardless of the separate roughening\n'
+                                 'question. Issue #201 and electric-face roughening remain open, undecided, '
+                                 'and\n'
+                                 'unregistered; no successor is created automatically. KAPPA-SHAPES [C] and\n'
+                                 'MONOPOLE-COST [C] remain unchanged. No filling equality or optimality, '
+                                 'pump\n'
+                                 'family, asymptotic family, broader carrier, Froehlich-Spencer import,\n'
+                                 'massless or Coulomb phase, continuum limit, propagator, physical photon,\n'
+                                 'cross-layer lift, or physical measure is claimed.\n'
+                                 '\n'
+                                 'The explanatory README of the older `reproduce/photon-electron` bundle is\n'
+                                 'updated to point to the later public Kappa probe while preserving that\n'
+                                 "reproduction's own exact scope and unchanged verifier. Its 14 existing\n"
+                                 'evidence consumers are re-pinned to the recomputed bundle hash with '
+                                 'explicit\n'
+                                 'evidence-change history events. The public Kappa probe supplies the new '
+                                 'and\n'
+                                 'parent evidence rows. Mandatory architecture CI replays every public '
+                                 'probe\n'
+                                 'and minimal reproduction because this fold changes `canon/`.\n'
+                                 '\n'
+                                 'The v35 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    220 unchanged,\n'
+                                 'T:         118, C: 24, O: 24, F: 10, all unchanged,\n'
+                                 'D:         40 + 1 dictionary retype = 41,\n'
+                                 'H:         4 - 1 retyped dictionary = 3,\n'
+                                 'live H/O:  28 - 1 = 27.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v35 reclassifies COIN-MINIMAL-READ from H to D at '
+                                 'byte-identical\n'
+                                 'scope and byte-identical falsifier. The registered sentence already '
+                                 'adopts\n'
+                                 '`beta_1` by the MINIMAL-READ dictionary on the complete proved pair and '
+                                 'does\n'
+                                 'not assert that the decoder architecture forces that choice. The public\n'
+                                 'evidence bundle remains `probes/P-BOOST-COHERENCE-1`; no probe file, probe '
+                                 'verifier,\n'
+                                 'or evidence row changes, and no new formal scientific execution or '
+                                 'evidence is\n'
+                                 'introduced. The status-separation audit moves with the fold, and '
+                                 'mandatory\n'
+                                 'architecture CI replay creates no evidence record.\n'
+                                 '\n'
+                                 'MINIMAL-READ-DERIVATION [O] remains the separate live L5-to-L1 decision '
+                                 'and\n'
+                                 'stays O, ROOT, STOP, and owner of GATE-L5-L1-MINIMAL-READ. MAXIMAL-REACH\n'
+                                 'remains named and unadopted. No derivation, closure, theorem, selector,\n'
+                                 'dependency edge, action-layer lift, decoder completion, or physical claim '
+                                 'is\n'
+                                 'added.\n'
+                                 '\n'
+                                 'The v34 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    219 + 1 theorem = 220,\n'
+                                 'T:         117 + 1 abelian CM discriminant-minimum theorem = 118,\n'
+                                 'D:         40, C: 24, H: 4, O: 24, F: 10, all unchanged,\n'
+                                 'live H/O:  28 unchanged.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v34 registers\n'
+                                 'ABELIAN-CM-UNIQUE-EVEN-BIT-DISCRIMINANT-MINIMUM [T] at L1 on the '
+                                 'immutable\n'
+                                 '`probes/P-ABELIAN-CM-UNIQUE-EVEN-BIT-DISCRIMINANT-MINIMUM-1` bundle. The\n'
+                                 'theorem status is earned by the complete owner-accepted proof; the '
+                                 'accepted\n'
+                                 'proof and byte-identical x86_64 and aarch64 transcripts audit its seven '
+                                 'exact\n'
+                                 'gates, with the full execution-integrity record retained in the evidence\n'
+                                 'bundle. The fold adds only the unique absolute-discriminant\n'
+                                 'minimum in the frozen abelian Galois CM unique-even-bit class and the '
+                                 'concise\n'
+                                 'Core synthesis of the two independent field-characterisation results, '
+                                 'neither\n'
+                                 'of which derives or justifies the primitive axiom. It adds no claim\n'
+                                 'that the class, total ramification, or discriminant minimization is '
+                                 'physically\n'
+                                 'selected, no physical-field uniqueness, TWO-PLACE-PHYSICS promotion, '
+                                 'decoder,\n'
+                                 'measure, or L2-L6 lift, and no live H or O row moves.\n'
+                                 '\n'
+                                 'The v33 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    218 + 1 theorem = 219,\n'
+                                 'T:         116 + 1 quartic cyclotomic total-ramification theorem = 117,\n'
+                                 'D:         40, C: 24, H: 4, O: 24, F: 10, all unchanged,\n'
+                                 'live H/O:  28 unchanged.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v33 registers\n'
+                                 'QUARTIC-CYCLOTOMIC-TOTAL-RAMIFICATION-CENSUS [T] at L1 on the immutable\n'
+                                 '`probes/P-QUARTIC-CYCLOTOMIC-TOTAL-RAMIFICATION-CENSUS-1` bundle. The\n'
+                                 'theorem status is earned by the complete independently accepted proof; '
+                                 'the\n'
+                                 'byte-identical x86_64 and aarch64 transcript and the independently frozen\n'
+                                 'blind breaker audit its exact certificates. The fold adds only the '
+                                 'complete\n'
+                                 '`phi(n)=4` index and field quotient, discriminants, ramification '
+                                 'profiles,\n'
+                                 'total-prime locus, residue-unit groups, and inherited `J` compatibility. '
+                                 'It\n'
+                                 'adds no degree-four or broader CM selection, physical-field uniqueness,\n'
+                                 'TWO-PLACE-PHYSICS promotion, decoder, measure, or L2-L6 lift, and no live '
+                                 'H\n'
+                                 'or O row moves.\n'
+                                 '\n'
+                                 'The v32 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    217 + 1 theorem = 218,\n'
+                                 'T:         115 + 1 central-lift phase theorem = 116,\n'
+                                 'D:         40, C: 24, H: 4, O: 24, F: 10, all unchanged,\n'
+                                 'live H/O:  28 unchanged.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v32 registers CENTRAL-LIFT-PHASE [T] at L4 on the immutable\n'
+                                 '`probes/P-CENTRAL-LIFT-PHASE-1` bundle. The theorem status is earned by '
+                                 'the\n'
+                                 'independently accepted proof in its preregistration; the byte-identical\n'
+                                 'x86_64 and aarch64 transcript audits the exact E1-E3 certificates. The '
+                                 'fold\n'
+                                 'adds only the projective fifth, normalized Herm/Sym scalar separation,\n'
+                                 'square-root-free J action, central `zeta_5^2` Sym factor, exact '
+                                 'unit-phase\n'
+                                 'image `mu_5`, and the `mu_10 \\ mu_5` obstruction. It adds no Herm2 cone,\n'
+                                 'rigidity, common carrier, decoder data, U(1), measure, or physical tick, '
+                                 'and\n'
+                                 'no live H or O row moves.\n'
+                                 '\n'
+                                 'The v31 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    216 + 1 theorem = 217,\n'
+                                 'T:         114 + 1 marked-CM semilinear-pair theorem = 115,\n'
+                                 'D:         40, C: 24, H: 4, O: 24, F: 10, all unchanged,\n'
+                                 'live H/O:  28 unchanged.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v31 registers COLOR-CM-2I-SEMILINEAR-PAIR [T] at L4 on the\n'
+                                 'immutable `probes/P-CM-2I-QCARRIER-1` bundle. The theorem status is earned '
+                                 'by\n'
+                                 'the independently accepted proof in its preregistration; the '
+                                 'byte-identical\n'
+                                 'x86_64 and aarch64 verifier transcript audits its exact certificates. The\n'
+                                 'result is relative to the displayed marked representative and creates no\n'
+                                 'marked-lift selector, decoder `QCarrier`, U(1) dictionary, or measure '
+                                 'lift. No\n'
+                                 'live H or O row moves, and both adjacent STOP obligations remain '
+                                 'unchanged.\n'
+                                 '\n'
+                                 'The v30 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    216 unchanged,\n'
+                                 'statuses:  0 T-LOCK, 114 T, 40 D, 24 C, 4 H, 24 O, 10 F, all unchanged,\n'
+                                 'live H/O:  28 unchanged,\n'
+                                 'evidence:  216 unchanged.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v30 registers no claim and retires none. It republishes the '
+                                 'v29\n'
+                                 'ledger unchanged so that a tagged tree passes its own activation readback '
+                                 'and\n'
+                                 'the release can carry assets. The v29 gap is recorded in\n'
+                                 '`notes/canon/V29-RELEASE-ERRATUM.md` and is not repaired by this version.\n'
+                                 '\n'
+                                 'The v29 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    215 + 1 computation = 216,\n'
+                                 'C:         23 + 1 renormalization-return computation = 24,\n'
+                                 'T:         114, D: 40, H: 4, O: 24, F: 10, all unchanged,\n'
+                                 'live H/O:  28 unchanged.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v29 registers ENTROPY-RG-RETURN [C] at L5 on the immutable\n'
+                                 '`probes/P-ENTROPY-RG-RETURN-1` bundle, whose local aarch64 leg and '
+                                 'required\n'
+                                 'GitHub x86_64 leg produced the same 13-gate PASS transcript byte for byte. '
+                                 'The\n'
+                                 'row is closed at birth inside the declared range and no live H or O row '
+                                 'moves.\n'
+                                 'No continuum limit, scaling limit, critical exponent, monotone scale '
+                                 'function,\n'
+                                 'measure or all-scale law is registered with it.\n'
+                                 '\n'
+                                 'The v28 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    214 + 1 theorem = 215,\n'
+                                 'T:         113 + 1 read-redundancy theorem = 114,\n'
+                                 'D:         40, C: 23, H: 4, O: 24, F: 10, all unchanged,\n'
+                                 'live H/O:  28 unchanged.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v28 registers READ-REDUNDANCY-PRIME-SUPPORT [T] at L5 on the\n'
+                                 'immutable `probes/P-READ-REDUNDANCY-1` bundle, whose local aarch64 leg '
+                                 'and\n'
+                                 'required GitHub x86_64 leg produced the same 16-gate PASS transcript byte '
+                                 'for\n'
+                                 'byte. The universal classification rests on the short symbolic proof that '
+                                 'the\n'
+                                 'verifier audits; the three exhaustion legs corroborate it inside their '
+                                 'frozen\n'
+                                 'boxes and establish nothing beyond them.\n'
+                                 '\n'
+                                 'Public Canon v28 also amends the scope and falsifier of\n'
+                                 'TM-SYM2-PHYSICAL-MEASURE, which was O at that release. The row previously '
+                                 'required a future bridge to\n'
+                                 'preserve mu_i = 1/6 and M_TM = (1/3)P1 + (2/15)P5 and to derive the typed\n'
+                                 'factorization 1/6 = (1/2)(1/3); those are the values such a bridge would '
+                                 'be\n'
+                                 'trying to establish, so requiring them in advance stated the answer before '
+                                 'the\n'
+                                 'question. The amendment moves them to the result side and adds the '
+                                 'explicit\n'
+                                 'CIRCULAR rejection, following CANON13-SCOPE-DE-CONFORMAL-WEIGHT. The fired '
+                                 'N2\n'
+                                 'boundary, the complete 48-selector class in four free orbits of 12, the\n'
+                                 'retained reading orientation, the prohibition on enlarging gauge, and the\n'
+                                 'three exact classifications are all preserved without change, and the row\n'
+                                 'stays O and STOP. No status or count moves except the history.\n'
+                                 '\n'
+                                 'The v27 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    210 + 2 theorems + 1 hypothesis + 1 obligation = 214,\n'
+                                 'T:         111 + 2 exact boost/coin theorems = 113,\n'
+                                 'H:         3 + 1 adopted coin premise = 4,\n'
+                                 'O:         23 + 1 derivation owner = 24,\n'
+                                 'live H/O:  26 + 2 = 28.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v27 registers DRIFT-IS-THE-READ [T] at L5 and\n'
+                                 'COIN-SELECTION-CONDITIONAL [T] at the exact L1/L5 comparison boundary. '
+                                 'The\n'
+                                 'first row packages the fixed `beta_1` reflection, division-free spectral\n'
+                                 'skeleton, nonclosing gap, exact drift and range, and all-`N` uniform '
+                                 'bound.\n'
+                                 'Its read interpretation is conditional on P1 and P2; neither premise is\n'
+                                 'derived or physically anchored. The second row proves the complete pair\n'
+                                 '`{beta_1,beta_3}`, endpoint-qualified cover and multiplicity statements,\n'
+                                 'exact uniform constants and squared gaps, and the S1/S2/S3 rankings.\n'
+                                 '\n'
+                                 'The same immutable `probes/P-BOOST-COHERENCE-1` bundle is the sole '
+                                 'evidence\n'
+                                 'for both theorem rows and for the current D/O split. Its one formal\n'
+                                 'aarch64 execution and required GitHub x86_64 reproduction produced the '
+                                 'same\n'
+                                 '8-group, 477-check PASS transcript byte for byte. No probe file is '
+                                 'amended\n'
+                                 'and no `P-BOOST-COHERENCE-1` probe verifier or formal execution is rerun '
+                                 'by\n'
+                                 'this fold.\n'
+                                 '\n'
+                                 'COIN-MINIMAL-READ [D] adopts `beta_1` by MINIMAL-READ and records\n'
+                                 'MAXIMAL-REACH as the unadopted selector of `beta_3`.\n'
+                                 'MINIMAL-READ-DERIVATION [O] separately owns the OPEN_SELECTION gate and\n'
+                                 'remains STOP on incomplete decoder, class, map, accumulator, redundancy,\n'
+                                 'graph, and layer data. No premise-to-theorem promotion, P1/P2 anchoring,\n'
+                                 'decoherence, Born, L6, SI, measurement, collapse, environment, or unique\n'
+                                 'physics is added. The absent incubation identifiers\n'
+                                 '`O-COIN-CANONICAL` and `O-DECOHERENCE-CLAUSE` receive no public '
+                                 'retirement\n'
+                                 'or history event. TM-SYM2-PHYSICAL-MEASURE and every other v26 row remain\n'
+                                 'unchanged.\n'
+                                 '\n'
+                                 'The v26 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    208 + 1 L1 theorem + 1 L5 computation = 210,\n'
+                                 'T:         110 + 1 C8 bilinear-shadow theorem = 111,\n'
+                                 'C:         22 + 1 reduction-arrow computation = 23,\n'
+                                 'O:         23 unchanged,\n'
+                                 'live H/O:  26 unchanged.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v26 registers C8-BILINEAR-SHADOW [T] at its exact L1 '
+                                 'boundary.\n'
+                                 'The proof identifies the two nonzero axes of `<tau>`, the exact '
+                                 'order-eight\n'
+                                 'elements and Frobenius conjugation, proves the all-`n` branch swap and '
+                                 'the\n'
+                                 'branch-invariant record, and shows its strict mod-8 refinement of the '
+                                 'norm\n'
+                                 'channel. The existing public probe supplies byte-identical aarch64 and\n'
+                                 'GitHub x86_64 audit output. No probe file is amended, and no branch '
+                                 'selector,\n'
+                                 'physical gauge equivalence, checkpoint, clock, gravity, SI, force,\n'
+                                 'uniqueness, or L2-L6 statement is introduced.\n'
+                                 '\n'
+                                 'Public Canon v26 also registers METRO-REDUCTION-ARROWS [C] at its exact '
+                                 'L5\n'
+                                 'boundary. The computation freezes the preconditions and transports of the\n'
+                                 'four admitted arrows and their pointwise `tau_R = identity` L5-stream\n'
+                                 'invariance, closing obligations A and C only. Its public '
+                                 'prospective-pinned\n'
+                                 'bundle passed all 17 gates and the exact two-state and three-state '
+                                 'exhaustion.\n'
+                                 'The local and GitHub records are both x86_64 and byte-identical, so this '
+                                 'earns\n'
+                                 'reproduction but not a two-architecture theorem gate and remains C.\n'
+                                 'METRO-REDUCTION-CALCULUS remains O and STOP on obligation B, common `q^k`\n'
+                                 'blocking with decision and terminal-value transport in obligation D, and\n'
+                                 '`approx_red` completeness in obligation E. No L6, cross-layer, physical,\n'
+                                 'or SI claim is added.\n'
+                                 '\n'
+                                 'The v25 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    208 unchanged,\n'
+                                 'T:         109 + 1 KERNEL-Z6 theorem = 110,\n'
+                                 'O:         24 - 1 closed owner = 23,\n'
+                                 'live H/O:  27 - 1 = 26.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v25 promotes KERNEL-Z6-SYNCHRONIZATION from O to T at its\n'
+                                 'unchanged L1 boundary. The self-contained proof establishes the '
+                                 'fixed-time\n'
+                                 '5-to-1 and 2-to-1 sheet laws, non-eventual-periodicity of every '
+                                 'checkpoint\n'
+                                 'trace and trajectory, and the impossibility of any finite autonomous\n'
+                                 'realization. The existing public probe audits the exact finite premises,\n'
+                                 'complete induction cases, and two implementations; its aarch64 and x86_64\n'
+                                 'outputs are byte-identical. No new run, physical interpretation, decoder\n'
+                                 'completion, or L2-L6 lift is introduced.\n'
+                                 '\n'
+                                 'The v24 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'claims:    206 + 2 L1 theorems = 208,\n'
+                                 'T:         107 + 2 = 109,\n'
+                                 'live H/O:  27 unchanged,\n'
+                                 'decoder factor-canonicity definition: +0 claims, +0 dependencies, +0 '
+                                 'gates.\n'
+                                 '```\n'
+                                 '\n'
+                                 'The Gyron-owned transaction registers GYRON-DISCREPANCY-LOG [T] and\n'
+                                 'TM-PAIR-SUBSTITUTION-FIXED-POINT [T], and corrects GYRON-DENSITY [T] '
+                                 'without\n'
+                                 'changing its status or the separate dictionary consumers of its value. '
+                                 'The\n'
+                                 'public proof bundle passed its sole native aarch64 execution and the '
+                                 'first\n'
+                                 'GitHub x86_64 replay byte identically. The corrected density row is '
+                                 're-pinned\n'
+                                 'to that public probe.\n'
+                                 '\n'
+                                 'The decoder-owned transaction extends only\n'
+                                 '`DEF-DECODER-COMPLETION-CONTRACT` with the optional factor-canonicity '
+                                 'audit\n'
+                                 'overlay. It creates no decoder-universality row, scientific claim, '
+                                 'evidence,\n'
+                                 'dependency, gate, probe, result, or status change. No Gyron-to-decoder\n'
+                                 'dependency is added.\n'
+                                 '\n'
+                                 'Both transactions retain their firewalls. The forward pair-substitution\n'
+                                 'operator is not coarse-graining or a decoder factor, and the decoder '
+                                 'schema\n'
+                                 'does not inherit existence, canonicity, maximality, nontriviality, '
+                                 'physical\n'
+                                 'meaning, or cross-layer closure from a commuting square.\n'
+                                 '\n'
+                                 'The v23 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'live H/O: 26 + 1 KERNEL-Z6 owner = 27,\n'
+                                 'claims:    205 + 1 = 206,\n'
+                                 'O:         23 + 1 = 24.\n'
+                                 '```\n'
+                                 '\n'
+                                 'Public Canon v23 registered KERNEL-Z6-SYNCHRONIZATION as one L1\n'
+                                 'owner-definition row at status O. It froze the four candidate '
+                                 'synchronization\n'
+                                 'clauses and their exclusions but supplies no proof, computation, probe,\n'
+                                 'gate, run, physical reading, or L2-L6 lift. No existing claim changes\n'
+                                 'status; no candidate clause is promoted.\n'
+                                 '\n'
+                                 'The v22 ledger change is signed term by term:\n'
+                                 '\n'
+                                 '```text\n'
+                                 'live H/O: 25 - 1 retired KC3 - 1 consumed METRO row\n'
+                                 '              + 3 typed METRO rows = 26,\n'
+                                 'claims:    203 - 1 KC3 - 1 old METRO + 3 split rows\n'
+                                 '              + 1 entropy cursor theorem = 205,\n'
+                                 'T:        106 + 1 = 107,      H: 4 - 1 = 3,\n'
+                                 'O:        21 - 1 + 3 = 23.\n'
+                                 '```\n'
+                                 '\n'
+                                 'The metrology and STOP-surface subfold changes no scientific status. The\n'
+                                 'only new scientific status in v22 is ENTROPY-CYLINDER-NOGO-CURSOR [T],\n'
+                                 'earned by its pinned two-architecture public probe.\n'
+                                 '\n'
+                                 '```\n'
+                                 'MEASUREMENT AND METROLOGY\n'
+                                 '  METRO-REDUCTION-CALCULUS   typed protocol objects, reduction '
+                                 'preconditions,\n'
+                                 '                             w transport, and generated equivalence; STOP\n'
+                                 '  METRO-ADMISSIBILITY-DIM    commuting digit-word N^a child with exact '
+                                 'raw\n'
+                                 '                             L5 stream, tagged L6 normalization, direct\n'
+                                 '                             translated-box decision, and joint '
+                                 'certificate;\n'
+                                 '                             owns the L5-to-L6 gate and remains STOP\n'
+                                 '  METRO-ADMISSIBILITY        exhaustive R1 through R8 residual: U_RF '
+                                 'minus\n'
+                                 '                             C_dim, including rank-one, noncommuting, and\n'
+                                 '                             other out-of-child finite rational '
+                                 'protocols;\n'
+                                 '                             non-finite-state, unbounded adaptive,\n'
+                                 '                             non-reducible stochastic, irrational,\n'
+                                 '                             out-of-child cross-layer, physical-unit, and\n'
+                                 '                             mixed-class protocols; STOP\n'
+                                 '  METRO-EDGE-SCALE           the canonical selector on the commutator\n'
+                                 '                             phi ladder; the SI clause (the second and\n'
+                                 '                             the meter over the single m_e bridge)\n'
+                                 '  DRESS-CROSSCOUNT           the integer crossing count per observable;\n'
+                                 '                             witness 72 alpha^4, labeled\n'
+                                 '  QDD-INSTRUMENT-NONSELECTION\n'
+                                 '                             the L4 rational fibre, diagonal-orbit and\n'
+                                 '                             dilation classification; fixed effects, '
+                                 'weights\n'
+                                 '                             and C = 0 leave infinitely many physical\n'
+                                 '                             post-state classes, and dilation existence '
+                                 'does\n'
+                                 '                             not select an instrument\n'
+                                 '  QDD-J-AFFINE-APPARATUS-NONSELECTION\n'
+                                 '                             four target-independent affine members, four\n'
+                                 '                             sign classes; self-adjoint involutivity '
+                                 'leaves two\n'
+                                 '  QDD-J-CENTRALIZER-NONSELECTION\n'
+                                 '                             complete C_4 centralizer, rational circle '
+                                 'and\n'
+                                 '                             infinite sign-class nonselection boundary\n'
+                                 '  QDD-J-TERMINALITY-SELECTION\n'
+                                 '                             conditional ray terminality gives +/-Q and '
+                                 'strict\n'
+                                 '                             representative idempotence gives +Q\n'
+                                 '  QDD-FRESH-RECORD-EXTENSION\n'
+                                 '                             reversible append-only three-symbol record\n'
+                                 '                             extension for the full two-sided-support '
+                                 'class\n'
+                                 '  QDD-PROJECTIVE-IDEMPOTENCE-NONIMPLICATION\n'
+                                 '                             fresh no-feedback records and repeatability '
+                                 'do\n'
+                                 '                             not imply projective idempotence; witness '
+                                 'R-C\n'
+                                 '  QDD-RECORD-SUFFICIENCY-TERMINALITY\n'
+                                 '                             four-way equivalence only under the full '
+                                 'frozen\n'
+                                 '                             two-sided support equations\n'
+                                 '  QDD-RECORD-COMPLETE-LUEDER-SELECTION\n'
+                                 '                             strict microscopic S_4 law naturality\n'
+                                 '                             conditionally leaves one Lueder sign class\n'
+                                 '  QDD-LAW-NATURALITY-VS-GAUGE-BOUNDARY\n'
+                                 '                             weak S_4 quotient covariance leaves 24 sign\n'
+                                 '                             classes; collapse to one requires a new '
+                                 'gauge\n'
+                                 '                             equality\n'
+                                 '  QDD-INSTRUMENT-APPARATUS   sole owner of the transferred physical debt;\n'
+                                 '                             algebraic projector targets are not physical\n'
+                                 '                             effect identifiers; ETH-QDD-1/2 now select\n'
+                                 '                             a complete effective event and record model,\n'
+                                 '                             while target-independent physical '
+                                 'realization,\n'
+                                 '                             terminal justification and complete '
+                                 'apparatus\n'
+                                 '                             classification remain with this owner and '
+                                 'its\n'
+                                 '                             two children below\n'
+                                 '  QDD-TERMINAL-EVENT-SEMANTICS\n'
+                                 '                             the independently justified physical meaning '
+                                 'of\n'
+                                 '                             a completed terminal event; no saturation law '
+                                 'is\n'
+                                 '                             adopted from the conditional COMM-SAT '
+                                 'theorem\n'
+                                 '  QDD-INSTRUMENT-CLASS-COMPLETENESS\n'
+                                 '                             the complete physical preselection class and\n'
+                                 '                             equality, including memory, ready phase,\n'
+                                 '                             transitions and phase-indexed branch '
+                                 'families\n'
+                                 'THE WALL\n'
+                                 '  QUANT-SUBSTRATE            the Larmor gate and the Schwinger '
+                                 'physical-realization\n'
+                                 '                             gate; the target scalar is exact arithmetic '
+                                 'and its\n'
+                                 '                             production as the first-order coefficient '
+                                 'remains open\n'
+                                 '  COLOR-MEASURE-SELECTION    the typed canonical normalized L4-to-L6\n'
+                                 '                             lift; target carrier, equivalence, '
+                                 'observables,\n'
+                                 '                             action, normalization, and constraints are '
+                                 'STOP\n'
+                                 'GRAVITATIONAL WAVE\n'
+                                 '  QNM-LEAVER-MU              the quasinormal mu decision\n'
+                                 'COSMOLOGY\n'
+                                 '  NS-TILT                    n_s - 1 = -5 alpha; falsifier live, CMB-S4\n'
+                                 '  DE-CONFORMAL-WEIGHT        the typed homogeneous dictionary, if any,\n'
+                                 '                             selecting the dark-energy density character;\n'
+                                 '                             FRW continuity alone is nonunique and no\n'
+                                 '                             trace-Gram dictionary is authorized\n'
+                                 'COLOR\n'
+                                 '  ALPHA-S-RUNNING            the running above the 3/4 seed\n'
+                                 '  SCHEME-DICTIONARY          exact seeds to measured couplings; '
+                                 'source-seed\n'
+                                 '                             domain, named scheme, scale and threshold,\n'
+                                 '                             total map, source manifests, and dependency\n'
+                                 '                             graph are STOP\n'
+                                 '  GENERATIONS-L3             the generation structure at the L3 frontier\n'
+                                 'PLENUM AND KERNEL\n'
+                                 '\n'
+                                 '  SQRT-PHI-TIME-GRAVITY      the typed clock and gravity bridge remains\n'
+                                 '                             after the exact L1 digit lift\n'
+                                 'RAPIDITY EVALUATION\n'
+                                 '  TRIVIAL-RAPIDITY-EVALUATION-BRIDGE\n'
+                                 '                             derive controlled summatory cancellation at\n'
+                                 '                             augmentation from the full integral rapidity\n'
+                                 '                             shell by a non-circular uniform diagonal or\n'
+                                 '                             non-diagonal transfer; STOP\n'
+                                 'ENTROPY BOUNDARY\n'
+                                 '  ENTROPY-LAYER-BRIDGE       F: the complete registered Route A is empty\n'
+                                 '  ENTROPY-MEASURABLE-OBSTRUCTION\n'
+                                 '                             T: no measurable equivariant reader from\n'
+                                 '                             the frozen independent product source\n'
+                                 '  ENTROPY-CYLINDER-NOGO-CURSOR\n'
+                                 '                             exact finite-cylinder no-go at every cursor\n'
+                                 '                             for L = 4..32, with structural zero-residue\n'
+                                 '                             transport to every lambda-depth; T boundary\n'
+                                 '\n'
+                                 'MATTER\n'
+                                 '  NEUTRON-DELTA-EM           the interior compression channel\n'
+                                 '  PROTON-RESIDUAL-IS-QCD     typed exact QCD residual only; carrier,\n'
+                                 '                             normalization, equality, and inference are '
+                                 'STOP\n'
+                                 'OBSERVER\n'
+                                 '  MINIMAL-READ-DERIVATION    decide whether a complete typed decoder '
+                                 'forces\n'
+                                 '                             the beta_1 minimum read; L5-to-L1 gate is '
+                                 'STOP\n'
+                                 'EMPIRICAL HORIZON\n'
+                                 '  MOLLER (sin^2 theta_W); future shadow measurements after a public\n'
+                                 '  inference rule; CMB-S4 (the tilt)\n'
+                                 '```\n'
+                                 '\n')]},
+ 'canon/CORE.md': {'current_sha256': '803270bf8af518966554924b2c0ecaa5e3e61fb5c596957927b4c72fe7fb2731',
+                   'current_bytes': 17207,
+                   'prior_sha256': 'dbac1e8dd649eae1cc6cbe9e3b7a53bc4ccd0db3ca65ace833dda5dfbf93c28c',
+                   'prior_bytes': 55694,
+                   'restore': [(2,
+                                6,
+                                '**Release identity:** Public Canon v111. Normative authority and '
+                                'activation\n'
+                                'state are declared exclusively by [STATUS.md](../STATUS.md).\n'),
+                               (7,
+                                15,
+                                'TWIST-J tests whether physical reality can be modeled as a closed,\n'
+                                'exact, deterministic integer system whose continuum, geometry,\n'
+                                'probability, and fields are readings. Its single algebraic axiom is\n'),
+                               (16, 17, '```\nJ = 1 + zeta_5^2.\n```\n'),
+                               (18,
+                                23,
+                                'TWIST-J posits this as a primitive axiom. No theorem within TWIST-J is\n'
+                                'presented as deriving or justifying it. Where a well-typed comparison '
+                                'family\n'
+                                'exists, uniform and `p = 5`-specific content are distinguished for '
+                                'attribution\n'
+                                'only.\n'),
+                               (24,
+                                28,
+                                'Public Canon v111 also declares a discrete architecture. It does not\n'
+                                'claim that the checkpoint space, the five kernel generators, the\n'
+                                'selector, or the decoder are uniquely derived from J. The architecture\n'
+                                'contains no fitted dimensionless parameter; its one SI calibration\n'
+                                'anchor is the electron mass.\n'),
+                               (29,
+                                43,
+                                'Specified sources and readings are proved by constructing them and '
+                                'verifying\n'
+                                'their stated properties. Their existence does not depend on global decoder\n'
+                                'uniqueness, necessity from J alone or derivation from the original U.\n'
+                                'INTEGER-HERMITIAN-OCCUPIED-SOURCE and INTEGER-PRIMITIVE-SOURCED-METRIC\n'
+                                'give complete reversible integer sources, occupied records and a primitive\n'
+                                'metric reader. RELATIONAL-DECLARED-BOOST-INERTIA and\n'
+                                'RELATIONAL-CLOSED-RECOIL-RATIO give bound objects, moving dynamics and an\n'
+                                'exact finite-clock inertia ratio in their declared common model.\n'
+                                'CONTACT-W-SPECTRAL-READING and SELECTED-SPECTRAL-ENERGY-SOURCE give a\n'
+                                'fixed bounded energy reading, a source with finite energy capacity and\n'
+                                'exact additive conservation, with explicit approximation bounds.\n'
+                                'CM5-POLARIZATION-DICTIONARY and its reachability and Hecke consequences\n'
+                                'supply a separate exact mathematical reading of the specified CM model.\n'
+                                'JM-POSITIVE-REFERENCED-READING and JM-FUNDED-INTEGER-PAIR-SOURCE\n'
+                                'give the selected coherent reading and a funded integer pair source.\n'
+                                'CONTACT-W-BOUND-PAIR-RESPONSE supplies finite prepared packets with a\n'
+                                'proved limiting inertial response under the conserving spectral source.\n'
+                                'The full definitions and proofs distinguish these carriers and '
+                                'operations.\n'),
+                               (44,
+                                45,
+                                'The reciprocal four-slot contact has exact full-account funding and a\n'
+                                'clock-qualified regional record. A separate field uses the conservative\n'
+                                'two-slot contact to retain a prepared fixed-cell value permanently. The '
+                                'latter\n'
+                                'retains C status and depends on an exact finite certificate plus an '
+                                'all-future\n'
+                                'separation proof. Physical occurrence, active reading, calibration and '
+                                'full\n'
+                                'native realization remain separate.\n'),
+                               (46,
+                                54,
+                                'HOMOGENEOUS-CAPTURE-CURRENT-RECORD joins capture, complete physical-cut\n'
+                                'charge current and coherent receiver recording in one specified '
+                                'homogeneous\n'
+                                'model. For its fixed incoming packet the joint asymptotic probability is\n'
+                                'greater than 2/10^28, with old memory transferred to the outgoing carrier.\n'
+                                'Native occupancy charge and the safe-window spectral energy remain '
+                                'distinct.\n'
+                                'Finite physical preparation, selective detection, quantitative retention '
+                                'and\n'
+                                'empirical occurrence remain open; the conditional one-shot coin '
+                                'construction\n'
+                                'is not a premise or repeated-gate implementation of this theorem.\n'),
+                               (55,
+                                63,
+                                'RELATIVE-CONTACT-INTEGRAL-LAW [T] supplies a separate total conservative\n'
+                                'contact on marked integral slots. With exactly four auxiliary slots on\n'
+                                'O^26, initial data (6,0^21) and the declared contact/permutation alphabet,\n'
+                                'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM [T] gives sharp initial auxiliary trace\n'
+                                'accounts 12 for (-3,3,3,3,0^18) and 27 for (3,3,3,3,0^18).\n'
+                                'The account is conserved while the ready bank changes. For N disjoint\n'
+                                'copies of that known-input load, with every changing auxiliary resource\n'
+                                'counted and no uncounted residue exchange, retaining N specified outputs\n'
+                                'needs at least 4N auxiliary slots and initial trace account 12N. Signed\n'
+                                'copies attain both, while positive copies give only the upper bound 27N.\n'
+                                'One fixed word preserves input residue distance. The complete 56-slot\n'
+                                'construction now closes RELATIVE-CONTACT-COMMON-APPARATUS-OPEN [T] for two\n'
+                                'experiments, each chosen independently from ten prepared inputs. One '
+                                'common\n'
+                                'read core processes all 100 pairs; four current archive banks distinguish\n'
+                                'them, retain the first record through reload, and account for every spent\n'
+                                'resource. The common auxiliary preparation has trace account 128 and the\n'
+                                'complete account is 156. Five whole-slot swaps and prepared inputs are\n'
+                                'supplied; the two-experiment stock is finite.\n'),
+                               (64, 65, ''),
+                               (66,
+                                75,
+                                'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE [T] now restores the same entire\n'
+                                '31-slot work core after every input for any chosen finite horizon k.\n'
+                                'It uses 26+25k slots, conserved account 68+74k and 2k fresh archive banks.\n'
+                                'One fixed program handles all 10^k prepared input tuples. The archives '
+                                'alone\n'
+                                'decode the history; exact reversal removes it. Working-bank restoration\n'
+                                'therefore coexists with finite retained-storage consumption.\n'),
+                               (76,
+                                85,
+                                'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER [T] translates five supplied integer\n'
+                                'heights into the exact clock phases with one 95-contact word, returning '
+                                'all\n'
+                                'seven stock coordinates. RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS\n'
+                                '[T] joins that translator to the restored read core for every fixed finite\n'
+                                'horizon k. It accepts independently supplied source messages and heights,\n'
+                                'uses 39+25k slots and two fresh archive banks per input, and decodes the\n'
+                                'ordered history from the retained archives alone. The total positive '
+                                'account\n'
+                                'is 177+78k+10 sum_i t_i^2. RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION\n'
+                                '[T] excludes extension to all integer heights by any finite fixed\n'
+                                'contact/SWAP word on an affine input family with finite common stock.\n'
+                                'Preparation, scheduling and fresh retained storage remain supplied; these\n'
+                                'results do not identify the contact carrier with the native update or '
+                                'close\n'
+                                'physical preparation and autonomous operation.\n'),
+                               (86,
+                                87,
+                                'The separate U-CARRY-MIRROR-FINITE-CIRCUIT [C] uses the actual native '
+                                'first\n'
+                                'receiver, a supplied affine transfer and reversible carry routing on 62 F5\n'
+                                'registers. All 500 admitted inputs preserve the primary post-tick '
+                                'checkpoint\n'
+                                'and retain both carries plus the second native output. Integral carry '
+                                'pairing\n'
+                                'and the additional precision distinguishing J from J inverse have exact\n'
+                                'proofs. Reader conventions, wiring, clean workspace and separately enabled\n'
+                                'native origins remain explicit. Neither carrier supplies autonomous input\n'
+                                'selection, retained-archive regeneration or an identification with the '
+                                'other.\n'),
+                               (88,
+                                95,
+                                'The same contact, ordered left then right on three slots, has a complete\n'
+                                'arithmetic rhythm classification. At maximal difference depth d, put\n'
+                                'A_d=(4^(d+1)-1)/3. The three nondiagonal primitive classes have least '
+                                'periods\n'
+                                'A_d, 2A_d-1 and 5A_d, with sharp relative-account bounds. An exact pair '
+                                'has\n'
+                                'equal E, S and M, local invariant residues and depth history but\n'
+                                'periods five and twenty-five. Sufficient coefficient readings distinguish\n'
+                                'the full state on a fixed sum/account slice. These are conditional L1\n'
+                                'statements, without a native-U or measured-energy identification.\n'),
+                               (96,
+                                105,
+                                'The native zero predicate now has an exact comparison with the declared\n'
+                                'integer field shell: the piston swap carries it to the shell residue\n'
+                                'condition. Exactly twenty of the twenty-five admitted residues have an\n'
+                                "energy-one preimage. The native zero orbit's boundary-three residue has a\n"
+                                'unique minimum-energy integer representative of energy five; its '
+                                'boundary-four\n'
+                                'residue has no unit preimage. This excludes a unit-seed assignment at '
+                                'every\n'
+                                'n>=3 for that fixed origin and comparison; higher-energy lifts remain '
+                                'open.\n'),
+                               (106,
+                                107,
+                                'The fixed preparation families obey different gate conditions. The '
+                                'original\n'
+                                'two-message family never passes, the alternative passes once transiently,\n'
+                                'and occupied one-shot zero passes even before its semantic reader is '
+                                'ready.\n'
+                                'The unchanged rational contact source is blind across messages with '
+                                'identical\n'
+                                'q,r histories and a common complete receiver/protocol. A source-access '
+                                'map,\n'
+                                'complete preparation, funding and physical receiver still need their own\n'
+                                'contracts. The five declared cell shears have matrix orders 4,3,6,5 and\n'
+                                'infinite; this bounded comparison does not select a physical cell or '
+                                'order.\n'
+                                'All existing physical apparatus owners and layer gates retain their '
+                                'scopes.\n'),
+                               (108,
+                                116,
+                                'The fixed F5 quadratic target now has a complete initialized-memory\n'
+                                'classification: no finite ignored register works at ranks one or two,\n'
+                                'six states are necessary and sufficient at rank three, and two suffice\n'
+                                'abstractly at ranks four through six. One constructed global permutation\n'
+                                'can return the complete state after ten steps. '
+                                'QUADRATIC-L5-INITIALIZED-CAPACITY\n'
+                                '[T] does not select the reader or compile a native contact. Fixed affine\n'
+                                'words and the literal selector fail the stated binary contract;\n'
+                                'QUADRATIC-MEMORY-NATIVE-CONTACT [O] requires independently admitted '
+                                'reading,\n'
+                                'actual register-writing gates and complete occupied-memory continuation.\n'),
+                               (117,
+                                123,
+                                'Three separately proved conditional L1 results now compose one residual\n'
+                                'step with its in-machine record. CONTACT-RECORD supplies the complete\n'
+                                'reader contract; ALGEBRAIC-RESIDUAL-REALIZATION supplies the distinct\n'
+                                'algebraic Pi_alg through the fixed finite CW-ALG-1 word; and\n'
+                                'RESIDUAL-STEP-RECORD gives V=A_y T_alg A_x on the same full carrier.\n'
+                                'One preparation r_x=r_y=eta=0 permits arbitrary pistons and unknown q,\n'
+                                'the exact L5 readout step, and records delta(g),delta(Mg). The complete\n'
+                                'inverse, exact one-pass image, occupied-bit continuation and restoration\n'
+                                'of the first record are proved. The declared W gates, reader couplings,\n'
+                                'preparation and reading remain premises. This supplies neither their\n'
+                                'physical admission nor a fresh archive on repetition, and\n'
+                                'QUADRATIC-MEMORY-NATIVE-CONTACT remains open.\n'),
+                               (124,
+                                125,
+                                'SCALAR-HERMITIAN-NORM-IMAGE [T] separately characterizes the full '
+                                'arithmetic\n'
+                                'scalar norm image; RAMIFIED-HERMITIAN-NORM-OBSTRUCTION [T] excludes '
+                                'reciprocal\n'
+                                'Lucas squared lengths even over Q(zeta5), and J-TWO-TRACE-SCALAR-NORM-IMAGE '
+                                '[T]\n'
+                                'recognizes exactly which pure-J trace pairs come from a scalar. These '
+                                'remain\n'
+                                'L1 statements and provide no new physical reading or native Hodge step.\n'),
+                               (126,
+                                133,
+                                'The unchanged native U also transfers the residue sum of arbitrary '
+                                'four-piston\n'
+                                'inputs to a common receiver prepared at (q,r)=(0,1), without putting a\n'
+                                'precomputed answer into the preparation. U-NATIVE-RAW-RESIDUE-READOUT [T]\n'
+                                'gives exact recovery from the current receiver and native counter at every\n'
+                                'n>=3. At most twenty time-context values suffice for that evaluation;\n'
+                                'readiness detection and native context updating are separate obligations.\n'
+                                'U-NATIVE-RECEIVER-ONLY-RESIDUE-NOGO [T] proves that, for every common '
+                                'ready,\n'
+                                'no fixed current-receiver-only reading eventually retains a nonconstant\n'
+                                'function of the original sum on the full input family. The history factor\n'
+                                'also forces a distinct absence label to consume an entire observable '
+                                'class;\n'
+                                'at ready (0,1), this leaves at most four present residue values. These are\n'
+                                'L1 readout and information boundaries, not a physical instrument or '
+                                'reset.\n'),
+                               (134,
+                                137,
+                                'The complete autonomous state and update are\n'
+                                '\n'
+                                '```\n'
+                                'Omega = N_0 x F_5^6,                    omega = (n, psi),\n'
+                                'theta_n = s_2(n) mod 2,\n'
+                                'z_6(psi) = sum_k psi_k mod 5,\n'
+                                'U(n, psi) = (n + 1, g_(z_6(psi) + 2 theta_n mod 5)(psi)),\n'
+                                '(g_0, ..., g_4) = (a, b, c, d, e).\n'
+                                '```\n'
+                                '\n'
+                                '`N_0` is the forward orbit of zero under the 2-adic odometer. No\n'
+                                'Thue-Morse parity function on all of `Z_2` is asserted. The projection\n'
+                                'to `F_5^6` is the finite checkpoint; it is not the whole autonomous\n'
+                                'state. Log streams are derived orbit records.\n'
+                                '\n'
+                                'The decoder is a typed partial interface. Its functional order is\n'
+                                'matter, then geometry, then clock:\n'
+                                '\n'
+                                '```\n'
+                                'D_matter : dom(D_matter) subset K -> MatterData\n'
+                                'D_geom   : dom(D_geom) subset K x MatterData -> GeometryData\n'
+                                'D_clock  : dom(D_clock) subset K x MatterData x GeometryData\n'
+                                '           -> ObservableHistory\n'
+                                '```\n'
+                                '\n'
+                                'Here `K` is the set of forward `U`-orbits. Decoder outputs never feed\n'
+                                'the state update. The public theory may contain more than one\n'
+                                'admissible typed reading of the same substrate. Totality,\n'
+                                'classification of the admissible reading family, compatibility on\n'
+                                'overlaps, and physical completeness remain open. Global uniqueness is\n'
+                                'not a program requirement. Individual registered claims may still ask\n'
+                                'whether a particular operator, selector, reading leg, or restricted\n'
+                                'class is unique at its frozen scope. The public reading split is a\n'
+                                'dictionary at its registered legs (READING-SPLIT [D]), not a\n'
+                                'completeness theorem.\n'
+                                '`DEF-DECODER-COMPLETION-CONTRACT` supplies only the finite typed manifest\n'
+                                'shape against which a future candidate can be audited. Its optional\n'
+                                'factor-canonicity overlay freezes one stage, leg, scope, factor datum, and\n'
+                                'four distinct per-map coherence obligations, together with independent\n'
+                                'equivalence, completeness, maximality, and nonconstancy slots. It supplies\n'
+                                'no surviving factor, classification, universality, carrier, physical\n'
+                                'bridge, completion-wide terminality result, evidence, or status change,\n'
+                                'and it authorizes no verifier or probe.\n'
+                                '\n'
+                                'The complete declared native-word curvature class is nonunique, and its\n'
+                                'total trace subrecord is underdetermined. This decides the corresponding\n'
+                                'operator question without choosing a physical geometry. The native decoder\n'
+                                'has exact readback and memory boundaries, a finite-history phase reader,\n'
+                                'and complete mathematical reader spectra. A fixed common ready now permits\n'
+                                'recovery of every original piston source from the full current state and\n'
+                                'native counter; regenerating a history is not material recording. The\n'
+                                'conditional incidence construction still declares its coupling and '
+                                'calendar.\n'
+                                'No common onset law makes its chronological first outcomes agree with all\n'
+                                'QDD ratios; a permutation scan repairs the marginal only with an '
+                                'additional\n'
+                                'order carrier and law. Three fixed attenuation observables select identity\n'
+                                'even among mixed CP channels, but their physical preservation remains a\n'
+                                'premise. Physical preparation, writing, reset and occurrence remain open.\n'
+                                '\n'
+                                'The relational-reading boundary is now exact. Binary structure, reversible\n'
+                                'faithful writing and the listed scalar symmetries do not select a '
+                                'quadratic\n'
+                                'count; a square is exactly equal matching and nonmatching weight. '
+                                'Occurrence\n'
+                                'needs cycle balance or an independently supplied ensemble, correct pair '
+                                'laws\n'
+                                'do not give independence, and a fixed finite-window reader of the actual\n'
+                                'native trajectory cannot carry all-order product frequencies while every\n'
+                                'finite horizon remains attainable. Addresses, logs, loaders, a finite\n'
+                                'occupancy bank, the registration-pair inverse and the composed record '
+                                'chain\n'
+                                'have exact classifications and identifiability limits. None supplies a\n'
+                                'physical apparatus, event, occurrence law, persistence, reset, spatial\n'
+                                'dimension or measure; those owners remain open.\n'
+                                '\n'
+                                'U-GALOIS-FIBER-CODE [T] supplies a specified coherent four-dimensional\n'
+                                'Galois-fiber code over sixteen original checkpoints whose free native\n'
+                                'pushforward preserves the complete QDD Gram at every step. Under\n'
+                                'U-GALOIS-FIBER-QDD-SPLIT [T], its coarse final coordinates match the\n'
+                                'algebraic LOW/HIGH pair in an explicit shifted source chart. Physical\n'
+                                'realization of this correlated code and a complete target-independent\n'
+                                'apparatus family remain under QDD-INSTRUMENT-APPARATUS [O]. Its source,\n'
+                                'coarse instrument and event law are now explicitly selected in ETH-QDD-1.\n'
+                                '\n'
+                                'Native point preparation through the unchanged apparatus-history port has\n'
+                                'an exact five-label information limit. A separate coherent Galois-code\n'
+                                'comparison admits globally normalized channels with sharp coordinate\n'
+                                'agreement 5/8 and minimum optimal purified auxiliary dimension five.\n'
+                                'These mathematical results use different declared state descriptions;\n'
+                                'physical preparation, coupling, event occurrence, persistent record and\n'
+                                'reset remain open.\n'
+                                '\n'
+                                'The selected passive QDD family now has exact predictive limits. Seven\n'
+                                'additional fixed scalar expectation calibrations are necessary and\n'
+                                'sufficient to recover every quadratic mean for arbitrary preparation\n'
+                                'ensembles, even when the complete passive-record law is known. A specified\n'
+                                'threshold response still admits a sharp interval of count laws after all\n'
+                                'quadratic means are fixed; one further fourth-moment expectation resolves\n'
+                                'that particular law. Recovering the original passive records from native\n'
+                                'checkpoints at n>=3, and for an all-time reader, requires exactly three\n'
+                                'explicitly initialized auxiliary states, or restricted preparation sets '
+                                'with\n'
+                                'the proved cardinality bounds.\n'
+                                'These are conditional mathematical completions; physical preparation,\n'
+                                'calibration, occurrence, apparatus and reset remain open.\n'
+                                '\n'
+                                'The marked exterior J system has an exact three-coordinate semilinear\n'
+                                'Hodge read, a four-dimensional F-linear predictive chart for one fixed '
+                                'axis,\n'
+                                'and a six-dimensional rational containing carrier. Its ramified bracket '
+                                'and\n'
+                                'six-chart atlas are classified. Finite-reader and native-word obstructions\n'
+                                'delimit direct realization routes. Whole-state separable counter readings\n'
+                                'factor through thirteen invariant classes; general readings on the '
+                                'reachable\n'
+                                'domain allow arbitrary amplitudes on 3125 retained labels. These classes\n'
+                                'select neither the target operator nor its amplitudes. All are L1 results;\n'
+                                'physical time, spatial dimension, apparatus and occurrence remain open.\n'
+                                '\n'
+                                'The norm-bounded scalar reader has an exact inverse. Two pure-J traces\n'
+                                'and the full residue modulo 25 determine every nonzero integral scalar of\n'
+                                'norm at most 941, its normalized strip representative and its integer '
+                                'orbit\n'
+                                'coordinate. Norm, ordered magnitudes, normalization and all further pure-J\n'
+                                'traces are derived fields. The observed mod-5 capacity is only 2603 in the\n'
+                                'declared global class without a separately supplied clock; a selected\n'
+                                'normalized codebook with mod-25 reading also restores the current\n'
+                                'synchronized native state. Codebook choice and physical acquisition remain\n'
+                                'premises. This is distinct from the original balanced QDD head amplitude,\n'
+                                'whose four coefficients already have a unique mod-5 lift, including zero.\n'
+                                'The direct QDD write then determines its five algebraic fields; neither '
+                                'this\n'
+                                'representation nor manifest identifiers introduce additional independent\n'
+                                'physical inputs. Lost original heads and the existing physical owners keep\n'
+                                'their stated boundaries.\n'
+                                '\n'
+                                'A separate origin-zero source-only preparation gives an actual native\n'
+                                'one-shot transfer into an initially common receiver. The first selected\n'
+                                'step clears the source; one fixed receiver-only reader retains the five\n'
+                                'possible symbols at every tick from three, distinguishing stored zero\n'
+                                'from an explicit absence preparation. The exact continuation theorem is\n'
+                                'family-specific: all later payload differences remain in the same two\n'
+                                'memory coordinates, so a fresh fixed raw or affine target gains none.\n'
+                                'This transient write is compatible with the synchronized no-write theorem.\n'
+                                'Physical preparation, reusable writing and full QDD apparatus semantics\n'
+                                'remain separate obligations.\n'
+                                '\n'
+                                'Declared integer automata have a separate set of exact construction\n'
+                                'theorems: invariant forms for the chosen F=JG, reversible energy-funded\n'
+                                'gates, charge continuity with contact-flux memory, field-energy '
+                                'positivity,\n'
+                                'triangular shell resonance and finite decision/certificate principles.\n'
+                                'A two-triangle zero mode prevents direct replication of the one-cell\n'
+                                'positive energy. Zero field enforces local neutrality, and bridge flux\n'
+                                'bounds charge separation at fixed energy in the declared geometry.\n'
+                                'These results concern their stated architectures. A separately selected\n'
+                                'positive field cell supplies a complete conservative integer chain for\n'
+                                'every finite N>=2: FIELD-CONSERVATIVE-CHAIN-LAW gives its inverse and '
+                                'actual\n'
+                                'invariant accounts; FIELD-CHAIN-FIRST-WORK gives first arrival N-1, funded\n'
+                                'work N and return of the original receiver N+1 for the declared '
+                                'preparation;\n'
+                                'FIELD-LOCAL-WORK-RECORD adds a reversible local C5 event pointer, '
+                                'initially\n'
+                                'blank and readable at eight boundaries spanning seven elapsed steps from\n'
+                                'its first write. The returned original receiver is not a reset of the\n'
+                                'complete apparatus, and finite-energy recurrence forces eventual return to\n'
+                                'the initial state. Derivation from native U or J, physical energy '
+                                'selection\n'
+                                'and physical realization remain\n'
+                                'open; this mathematical construction supplies no experiment.\n'
+                                '\n'
+                                'A separately selected packet law now has complete conservative transport '
+                                'and\n'
+                                'funded finite records. Its chosen complex extension gives an entire '
+                                'coherent\n'
+                                'LOW/HIGH instrument with source/reference continuation and finite archive\n'
+                                'semantics. Fresh pure bath bits and exact phase-sensitive collisions '
+                                'prepare\n'
+                                'the even pointer bank to any positive tolerance, with one joint error '
+                                'bound\n'
+                                'against the actual remaining output state. A fetched-program port '
+                                'controller\n'
+                                'executes that finite preparation and a supplied nonadaptive context word '
+                                'with\n'
+                                'exact complete-operator equality, including dirty correlated buses. These\n'
+                                'five L1 theorems retain the supplied source coding, catalogue, graph, '
+                                'phases,\n'
+                                'pure baths and abstract tick. They do not select one actual result, derive\n'
+                                'an occurrence measure, implement native U, or close a physical apparatus\n'
+                                'owner. In particular a supported WRITE, occupied archive and actual\n'
+                                'LOW/HIGH event are distinct; the last remains unprovided by this '
+                                'construction.\n'
+                                '\n'
+                                'A retained archive is now separated from predictive Hodge memory by six\n'
+                                'conditional L1 theorems. Faithful native continuation and a direct present\n'
+                                'reading force the axial memory to factor through the original data and\n'
+                                'counter. For a\n'
+                                'specified passive-archive family, the connected light-shift responses '
+                                'admit\n'
+                                'no nonzero affine Hodge reading at the stated nondegenerate profiles; an\n'
+                                'exact finite response graph decides arbitrary nonlinear readings and gives\n'
+                                'both compatible and obstructed profiles. Nonlinear scores of joint '
+                                'outcomes\n'
+                                'remain mixture-linear, but at those nondegenerate profiles nonzero '
+                                'compatible\n'
+                                'scores cannot be recovered from only six means over the full declared '
+                                'mixture\n'
+                                'family. Code-subspace\n'
+                                'transport retains its separate unitary premise. These results select no\n'
+                                'calibrated profile, detector, postmeasurement continuation, four physical\n'
+                                'coordinates or physical time; the existing apparatus obligations remain '
+                                'open.\n'
+                                '\n'
+                                'Three decisions have exact dispositions. The complete measurable\n'
+                                'product-source Route A is empty, so ENTROPY-LAYER-BRIDGE closes at F with\n'
+                                'its separate obstruction theorem T. BELL-CAUSAL-ACCOUNTING closes at D\n'
+                                'on the complete adopted ETH-QDD-2 contract: five contexts exclude the\n'
+                                'entire setting-independent Bell-local class although every CHSH slice is\n'
+                                'nonviolating; complete local-record laws permit no controllable message.\n'
+                                'The pair source, records and occurrence measure have distinct D gates.\n'
+                                '\n'
+                                'On the stable native sheets z in {1,4}, U preserves an inserted signed\n'
+                                'port deviation for every finite wait without changing the free source\n'
+                                'trajectory. Entrance and archive interactions are additional resources.\n'
+                                'The exact affine/control, energy and ion-sideband results delimit and\n'
+                                'realize specified mathematical control models. ETH-QDD-1/2 adopt coherent\n'
+                                'preparation, controlled coarse instruments, one-outcome Born occurrence,\n'
+                                'ordered persistent records and explicit renewal resources. These choices\n'
+                                'complete an effective theory; independent physical realization, terminal\n'
+                                'justification and whole apparatus-class completeness remain open.\n'
+                                '\n'
+                                'TT-VECTOR-STATE-NORMALIZATION closes at D on ETH-TT-1/ETH-COS-1. A '
+                                'complete\n'
+                                'non-Gaussian outgoing vector state and a separately prepared dynamical\n'
+                                'curvature scalar share one scalar-clock background, Cauchy surface and\n'
+                                'coordinate/time/scale dictionary. At positive supported powers their\n'
+                                'exact geometric ratios are 60+24sqrt(5) and 60-24sqrt(5). Both powers\n'
+                                'vanish at transfer nodes and the ratio there is undefined. This selected\n'
+                                'decelerating planar finite-band model is not an isotropic primordial CMB\n'
+                                'spectrum, quantum vacuum or SI calibration. All additional model inputs\n'
+                                'are explicit; mathematical replay establishes their consequences, not\n'
+                                'experimental adequacy or derivation from J.\n'
+                                '\n'
+                                'The finite counter-model comparison now has a sharp overlap price: the\n'
+                                'complete ETH-QDD-2 numerical table needs exactly 1/16, without selecting a\n'
+                                'physical latent variable or causal mechanism. ENC4 common blocking has an\n'
+                                'exact admission criterion and an initialized MSD augmentation; the broader\n'
+                                'metrology calculus remains open. A self-contained conditional-variance '
+                                'proof\n'
+                                'in the chosen finite photon measure gives b>=25rho and chi>=rho. These '
+                                'common\n'
+                                'local floors do not give a positive b-25chi margin. The 26 live H/O owners\n'
+                                'remain open, including apparatus realization and the physical photon '
+                                'bridge.\n'
+                                '\n'
+                                '## Native movement and specified finite apparatuses\n'
+                                '\n'
+                                'U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS [T] classifies actual native return\n'
+                                'windows. A separately supplied X1 sheet gives nonzero densities 1/4,\n'
+                                '11/24 and 1/2 at lengths four, six and eight, with exact dyadic counts.\n'
+                                'On the whole actually occupied sheet the four-tick density is 1/3.\n'
+                                'Whole-sheet quantification excludes extra returns of special individual\n'
+                                'states. Overlapping movement windows are not independent prepared '
+                                'contacts.\n'
+                                '\n'
+                                'The seven coherent-W theorems give exact Clifford identities, spatial\n'
+                                'propagation, localized amplitude closure, a specified native residue '
+                                'factor\n'
+                                'and normalized spectral-energy conservation. They distinguish raw O,\n'
+                                'amplitudes O[1/5] and F5 residues. The factor uses an additional '
+                                'three-tick\n'
+                                'intercell coupling. Scalar finite-support injectivity is not injectivity\n'
+                                'of the entire four-channel reduction or a faithful residue realization\n'
+                                'of the Hilbert-space energy.\n'
+                                '\n'
+                                'ACTIVE-ISOSPECTRAL-RECORD [T] constructs two active sources with the same\n'
+                                'complete spectral distribution and different three-step receiver reading.\n'
+                                'THERMAL-ORIGINAL-PORT-APPARATUS and COMPACT-ACTIVE-RECORD-APPARATUS [T]\n'
+                                'give distinct supplied finite implementations with explicit read windows,\n'
+                                'resources, errors and later returns. Their locality and energy operators\n'
+                                'are not identified. FINITE-COHERENT-BATTERY-DRIFT [T] bounds a complete '
+                                'word\n'
+                                'with one finite coherent source and gives an energy-rounding error that\n'
+                                'does not accumulate with time.\n'
+                                '\n'
+                                'OCCUPIED-RECORD-EXPORT-REUSE and LOCAL-THERMAL-TWO-ATTEMPT [T] retain old\n'
+                                'memory, failed branches, output correlations and all spent stock. The '
+                                'latter\n'
+                                'is conditional on its own complete thermal core and uniform channel\n'
+                                'premises. DIRAC-CONTACT-COMPLETE-ACCOUNT and '
+                                'DIRAC-CONTACT-SOURCE-COHERENCE\n'
+                                '[T] give the full signed energy law, an exact conserving completion and\n'
+                                'sharp limits of stationary sources in their specified two-walk model.\n'
+                                'None of these statements equates its conserved account with every other\n'
+                                'time generator or supplies a physical outcome-selection law.\n'
+                                'All 26 live H/O owners and their decision conditions remain unchanged.\n'
+                                '\n'
+                                '## Reader and contact boundaries\n'
+                                '\n'
+                                'U-RAW-RESIDUE-CONTEXT-BOUNDARY [T] excludes every finite autonomous,\n'
+                                'source-independent context for a nonconstant permanent raw-residue '
+                                'reading.\n'
+                                'A supplied current Thue-Morse bit permits an explicit 23-state observer;\n'
+                                'neither its physical acquisition nor autonomous implementation follows.\n'
+                                'CONTEXT-COMPLETE-PRODUCT-LIFT-OBSTRUCTION [T] excludes a bijective '
+                                'complete-\n'
+                                'product lift of that particular nonsurjective update, not all reversible\n'
+                                'observers. FIELD-RETAINED-CONTACT-ARCHIVE [T] gives a sharp three-value\n'
+                                'last-gain code for the declared contacts, unbounded archive capacity '
+                                'across\n'
+                                'horizons, and an exact extension using two unbounded integer registers.\n'
+                                '\n'
+                                'The native two-message results separate three contracts. A common raw\n'
+                                'reset obstructs affine readings of any dimension. A global nonlinear chart\n'
+                                'has a common raw blank and permanent second-message readback. On its fixed\n'
+                                '550-point prepared family, affine observation dimension three and two-\n'
+                                'coordinate polynomial degree two are sharp when only semantic blank is\n'
+                                'required. A different 150-point joint preparation permits affine dimension\n'
+                                'two with a nonlinear decoder; its raw blank already contains the second\n'
+                                'message. Both messages are initially present in every construction. These\n'
+                                'are the precise scopes of U-ORIGIN-AFFINE-COMMON-RESET-BOUND,\n'
+                                'U-ORIGIN-NONLINEAR-TWO-MESSAGE-READOUT, U-FIXED-FAMILY-READOUT-COMPLEXITY\n'
+                                'and U-ALTERNATIVE-AFFINE-SEMANTIC-READOUT [T]. They supply no later '
+                                'independent\n'
+                                'loading, source depletion, local physical detector or indefinite renewal.\n'
+                                '\n'
+                                'SIGNED-PORT-OCCUPIED-REVERSIBILITY [T] gives complete rational wave/tape\n'
+                                'inverses and a positive conserved energy for the declared signed port.\n'
+                                'Finite/infinite agreement is limited to its prepared first two cold cuts.\n'
+                                'FUNDED-CONTACT-INVOLUTION [T] supplies a retained-direction contact with a\n'
+                                'bounded rational store, sharp blank budgets 2/5 and 8/5 on the stated\n'
+                                'receiver sets, and an explicit occupied-state funding boundary. Bounded\n'
+                                'energy does not bound precision or establish a physical reservoir. All\n'
+                                '26 live H/O owners and their decision conditions remain unchanged.\n'
+                                '\n'
+                                '## Two field characterisations involving five\n'
+                                '\n'
+                                'Two independent L1 theorems characterize two narrow arithmetic classes\n'
+                                'involving five. Neither derives or justifies the primitive axiom.\n'
+                                '\n'
+                                '- QUARTIC-CYCLOTOMIC-TOTAL-RAMIFICATION-CENSUS [T] says that among full\n'
+                                '  quartic cyclotomic fields, the complete total-ramification locus is '
+                                'exactly\n'
+                                '  `{(K_5,5),(K_8,2)}`. Their residue-unit groups are respectively `C_4` '
+                                'and\n'
+                                '  `C_1`.\n'
+                                '- ABELIAN-CM-UNIQUE-EVEN-BIT-DISCRIMINANT-MINIMUM [T] says that among '
+                                'finite\n'
+                                '  abelian Galois CM fields with exactly one nontrivial quadratic '
+                                'character,\n'
+                                '  even on CM conjugation, `Q(zeta_5)` is the unique absolute-discriminant\n'
+                                '  minimizer, with minimum `125`.\n'
+                                '\n'
+                                'These are separate frozen classes, not a physical-selection chain or '
+                                'evidence\n'
+                                'for the axiom. Total ramification is not a premise of the minimum theorem,\n'
+                                'and neither theorem says that its class or optimization rule is forced by\n'
+                                '`J`, the decoder, or Nature.\n'
+                                'TWO-PLACE-PHYSICS remains [D], and no live H or O row moves.\n'),
+                               (141, 143, ''),
+                               (144,
+                                146,
+                                '- J-UNIT [T]: Q(zeta_5)\n'
+                                '- J-PROJECTIONS [T]: in the principal archimedean embedding, J = 1 + '
+                                'zeta_5^2 has modulus 1/phi and principal argument 2 pi/5\n'
+                                '- PLENUM-POINT [T]: in Z[i, zeta_5], T_pl = s_J + i phi = 2i(1 - J), with '
+                                's_J^2 = 3 - phi, abs(T_pl) = 2, arg(T_pl) = 3 pi/10, zeta_5 T_pl^2 + 4 = 0, '
+                                'T_pl^10 = -2^10, and T_pl/2 = zeta_20^3 = zeta_4^-1 zeta_5^2\n'
+                                '- J-GOLDEN-BRIDGE [T]: Z[zeta_5]\n'
+                                '- J-STEP [T]: Z^4, the regular representation\n'
+                                '- AXIOM-PROJECTION-DICTIONARY [D]: the modulus projection read as gravity '
+                                'and scale, the argument projection as electromagnetism and phase, the CRT '
+                                'factors of T_pl as the prime 5 write and prime 2 read, and the unit and '
+                                'ramified chords as gravity and space channels; a dictionary resting on '
+                                'J-PROJECTIONS, PLENUM-POINT, J-MODULUS-CHORD, and J-RAMIFIED-CHORD, with no '
+                                'uniqueness claim\n'
+                                '- CENSUS-313 [C]: the full enumeration of Z_5^6 under the Thue-Morse driven '
+                                'kernel, warmup 400, window 300, closure and stability checked\n'
+                                '- BORN-HALF-ANGLE [T]: every Born unit of A_8 = Z[zeta_8]/5; the normalized '
+                                'root on the 11 non antipodal units of the norm gated half (the squares of '
+                                'the cyclic unit group of order 24); at u = -1 the bisector vanishes and '
+                                'normalization is undefined\n'
+                                '- BORN-RESIDUAL-SPLIT [T]: the residual rings Z[i]/5 and Z[zeta_8]/5 and '
+                                'their conjugation swap\n'
+                                '- SPIN-BISECTOR [T]: the integer skeleton and the SL_2(F_25) shadow of '
+                                'order 8; no positivity claim\n'
+                                '- BORN-ORDER-STAIRCASE [T]: root orders 4, 8, 16 first realized at F_5, '
+                                'F_25, F_625, with minimality against every smaller degree (16 divides none '
+                                'of 4, 24, 124); the gate is the square condition on the bisector norm\n'
+                                '- MEASURE-BORN-VERB [D]: the measure read as the Born square of the verb, '
+                                'resting on the exact BORN-FACE-WEIGHTS theorem layer\n'
+                                '- MAXWELL-BIANCHI [T]: on the 3+1 tesseract the Bianchi identity dF = d(dA) '
+                                '= 0 holds identically in the 32 independent edge symbols on all 8 cubes, '
+                                'and gauge invariance F[A + d Lambda] = F[A] is an identity in 16 more '
+                                'vertex symbols on all 24 faces\n'
+                                '- MAXWELL-GAUSS-CHAIN [T]: Gauss as the boundary equation bd E = rho on the '
+                                'closed 2 x 2 x 2 spatial torus: the Smith form of the boundary has all '
+                                'seven elementary divisors equal to 1, a constructive two edge dipole solves '
+                                'the point pair exactly, and the integrated law holds on every one of the '
+                                '256 vertex regions\n'
+                                '- MAXWELL-AMPERE-CHAIN [T]: the inhomogeneous pair as the face boundary '
+                                'equation on the 2^4 spacetime torus: conservation bd1 bd2 = 0 is an exact '
+                                'identity in the 96 face symbols, the Smith form of the face boundary has '
+                                'all 45 divisors equal to 1, and H_1 is free of rank 4 with the four winding '
+                                'certificates pairing to the identity on the elementary winding currents\n'
+                                '- MAXWELL-OBSTRUCTION-P [T]: the obstruction pair is counted in p = 5: over '
+                                'F_5 Gauss is solvable iff the total charge vanishes mod 5 (rank 7 with the '
+                                'augmentation annihilating the image, constructive solution and exhibited '
+                                'obstruction), and the current pair is solvable iff the current is conserved '
+                                'and all four winding numbers vanish mod 5 (the exact rank identity 45 = 64 '
+                                '- 19, the single winding obstructed, five parallel windings solved)\n'
+                                '- MAXWELL-CLOSED [D]: the dictionary reading: the classical Maxwell system '
+                                'of the decoder closes exactly on the chain complex, the electric and '
+                                'magnetic laws as boundary equations with their obstructions counted in p; '
+                                'no continuum limit is claimed\n'
+                                '- Z2-PLACES-SPLIT [T]: the cyclotomic Galois involutions sit at exactly two '
+                                'places: one involution at zeta_5 (the single order 2 element of the cyclic '
+                                'Galois group) and a complete Klein four at zeta_8; 5 = (2 + i)(2 - i) in '
+                                'Z[i] with conjugation swapping the two Gaussian primes above 5\n'
+                                '- TWO-PLACE-PHYSICS [D]: the v_5 place read as the write side for geometry, '
+                                'gravity, and the pentit substrate, the v_2 place as the read side for '
+                                'Clifford, Born, and the foreign qubit; CP read from zeta_5 and Gaussian '
+                                'conjugation, T from Thue-Morse reversal, and CPT as their composition; the '
+                                'Born square declared as the cross-place descent reading; no uniqueness or '
+                                'physical CPT-operator theorem is claimed\n'
+                                '- FORCE-WEYL-HOLONOMY [T]: the finite Weyl pair on five basis states '
+                                'satisfies Z X Z^-1 X^-1 = zeta_5 I exactly; the commutator phase is '
+                                'primitive of order 5 with principal argument 2 pi/5\n'
+                                '- FORCE-AS-CURVATURE [D]: the finite Weyl commutator read as a force '
+                                'curvature and, through AXIOM-PROJECTION-DICTIONARY, the two J projections '
+                                'read as the two abelian force channels; no uniqueness or completeness of '
+                                'the force dictionary is claimed\n'
+                                '- FRW-CANONICAL-FORM [T]: the rank 1 lapse action closes the displayed (00) '
+                                'constraint algebra: the lapse variation gives 3 H^2 = lambda rho, lambda = '
+                                '216 pi gives H^2 = 72 pi rho, the coefficient 3 = C(3,2) counts the spatial '
+                                '2-planes, continuity gives the second Friedmann equation, and the '
+                                'Hamiltonian constraint takes the canonical form; the fiber multiplier k_f = '
+                                '1 is forced by the displayed master identity against G_nat = 27 = d^3 with '
+                                'V_cell = 864 pi carrying exactly one fiber 2 pi; no source-projector '
+                                'uniqueness, amplitude ansatz, or E_total claim is included\n'
+                                '- GRAVITY-BRIDGE-LAW [D]: the equation layer of the SI bridge on the single '
+                                'anchor m_e: alpha B g = 1 identically with B = alpha^-1/g; g = 2^5 phi^2 '
+                                'sqrt(3 - phi) with g^2 = 1024 phi^4 (3 - phi) and 3 - phi = |1 - zeta_5|^2 '
+                                'exactly; G_T = (32/33)^2 alpha^20 / g with (32/33)^2 = (2^5/(2^5 + 1))^2 '
+                                'and alpha content exactly alpha^20; the wall spelling ell_P / lambda_e = '
+                                '(32/33) alpha^10 / sqrt(g) is equivalent under ell_P^2 = 27 ell_G^2; the SI '
+                                'value of G is not claimed and stays on the frontier\n'
+                                '- COSMOLOGY-READING-DICTIONARY [D]: the zero linear variation in '
+                                'TT-LINEAR-ZERO read as zero linear tensor response and r_T = 0 at the '
+                                'declared isotropic dictionary layer, GYRON-DENSITY read as the mass-ladder '
+                                'prefactor, and the committed COSMOLOGY-REGISTER forms read as cosmological '
+                                'observables; no unique decoder or full perturbation theorem is claimed\n'
+                                '- BOOST-READING-SPLIT [T]: for every n >= 0 in Q(sqrt5), C_n = phi^n + '
+                                'phi^-n and S_n = phi^n - phi^-n read as (L_n, sqrt5 F_n) for even n and '
+                                '(sqrt5 F_n, L_n) for odd n; beta_n = S_n/C_n obeys the exact index-addition '
+                                'law and C_n^2 - S_n^2 = 4\n'
+                                '- BOOST-COUNT-LADDER [D]: the integer exponent n read as the substrate '
+                                'rapidity count n ln phi and beta_n as the decoder velocity; Einstein '
+                                'composition read as index addition, resting on BOOST-READING-SPLIT\n'
+                                '- COLOR-MCKAY-E8 [T]: tensoring by the spin row gives affine E8 with '
+                                'dimension marks; the moments are Catalan through degree 10 and first differ '
+                                'at degree 12 by 133 = 132 + 1; the verb weights are {4 phi^-2, 4 phi^2}\n'
+                                '- COLOR-LADDER-DICTIONARY [D]: the exact D5 to 2I to affine E8 '
+                                'representation and invariant ladder read as the nonabelian color door, with '
+                                'color su(3) on the traceless endomorphisms of the three dimensional trace '
+                                'kernel; no unique color assignment, QCD running, confinement, or complete '
+                                'measure lift is claimed\n'
+                                '- COLOR-KINEMATICAL-GL2 [D]: the special-linear kinematical image read as '
+                                'GL_2(F_5) of order 480 on the antisymmetric plane, embedded by g -> (det '
+                                'g)^-1 direct-sum g along 3 = 1 + 2\n'
+                                '- INTEGER-HERMITIAN-OCCUPIED-SOURCE [T]: Conditional L1 theorem of the '
+                                'explicitly specified model. The explicitly specified six-phase Hermitian '
+                                'source and occupied record map is a total reversible funded bijection with '
+                                'conserved proper account and finite shells; equal-account source signs with '
+                                'common bank772 produce fixed reader outputs−1,+1, sharp banks716/772 and '
+                                'recoverable old detector data.\n'
+                                '- INTEGER-PRIMITIVE-SOURCED-METRIC [T]: Conditional L1 theorem of the '
+                                'explicitly specified model. The explicit seven-phase integer extension and '
+                                'congruence inverse have a total funded completion; its primitive '
+                                'current-state reader exactly realizes the declared source-forced recurrence '
+                                'with all-counter denominator2*324^(n−1), ready-history Lorentz signature '
+                                'and same-counter source contrastell/162.\n'
+                                '- RELATIONAL-DECLARED-BOOST-INERTIA [T]: Conditional L1 theorem of the '
+                                'explicitly specified model. On the elliptic sector delta>0, the explicit '
+                                'declared H=sqrt(h squared+c squared P transpose gamma P) completion has the '
+                                'displayed full planar Poincare generators and stable moving family; the h10 '
+                                'object has energy/force inertia10/c squared under that common law.\n'
+                                '- RELATIONAL-CLOSED-RECOIL-RATIO [T]: Conditional L1 theorem of the '
+                                'explicitly specified model. The declared closed two-species apparatus with '
+                                'h10 and h45, shared boost law and finite spectator clocks admits the exact '
+                                'energy77 momentum-zero recoil at p24 with energies26 and51, and '
+                                'clock-adjusted inertial ratio9/2.\n'
+                                '- CONTACT-W-SPECTRAL-READING [T]: For the explicitly supplied '
+                                'contact-after-streaming walk W=exp[-i(2pi/5)P0]SG on ell2(Z_R x Z_r) tensor '
+                                'C4, G=((I+2iX) tensor (I+2iX))/5: the whole spectrum has two proved gaps of '
+                                'width at least acos(7/25)-2pi/5>0; the fixed cut alpha=3pi/10 defines a '
+                                'bounded self-adjoint H=i Log_alpha(W), exp(-iH)=W, with an explicit '
+                                'exponential spatial bound and ||[H,R]||<=csc^2[(acos(7/25)-2pi/5)/4]. '
+                                'Existence and correctness of this nominated reading; no uniqueness, '
+                                'finite-range, native derivation, particle identification or empirical '
+                                'reading claim.\n'
+                                '- SELECTED-SPECTRAL-ENERGY-SOURCE [T]: For every specified bounded '
+                                '0<=H_S<=h on a separable Hilbert space and specified unitary V, the '
+                                'continuous battery L2([0,L+2h]) with fixed sine preparation admits a '
+                                'unitary U conserving H_S+H_B exactly, with joint vector error '
+                                '<=pi||V*H_SV-H_S||/L, half-diamond error <=min(1,pi^2 h '
+                                'osc(V*H_SV-H_S)/(2L^2)) and work error <=pi^2 h^2 osc(V*H_SV-H_S)/(4L^2). '
+                                'The selected contact-walk energy and two moving copies with V_eta=exp[i '
+                                'eta(R-Y)] satisfy these bounds, preserve common translations, and have the '
+                                'displayed q-schedule errors. A bounded autonomous generator realizes one '
+                                'combined period. Finite energy capacity with infinite Hilbert dimension; no '
+                                'exact universal target channel, uniform full-apparatus locality, finite '
+                                'integer realization, native derivation, species identification or '
+                                'self-stopping clock claim.\n'
+                                '- CM5-POLARIZATION-DICTIONARY [T]: Specified complex Jacobian '
+                                'B=Jac(y^2=x^5-1) with its canonical principal polarization and chosen '
+                                'fifth-root action: full integral endomorphism ring, Rosati conjugation, NS '
+                                'identification with O_F, ample cone and norm/intersection/degree formula, '
+                                'full origin-preserving automorphism orbits in bijection with integral '
+                                'F-ideals, content/type and unique fundamental cone. Existence and '
+                                'correctness for this model, with no uniqueness/native selection '
+                                'requirement.\n'
+                                '- CM5-INTEGRAL-PULLBACK-REACHABILITY [T]: Specified CM5 positive integral '
+                                'classes modulo positive units, integral endomorphism pullbacks with no '
+                                'content division; exact inert-valuation criterion, parity invariants, '
+                                'prime-norm table and no finite universal seed set. Fixed-model '
+                                'interpretation only.\n'
+                                '- JM-POSITIVE-REFERENCED-READING [T]: L1 positive outer record and '
+                                'mass-projector reconstruction up to sign; homogeneous scale obstruction; '
+                                'injective affine-reference reading on the specified S and G\n'
+                                '- JM-FUNDED-INTEGER-PAIR-SOURCE [T]: L1 Cartesian integer cell source with '
+                                'declared positive integer resource functional, finite fixed-budget levels, '
+                                'funded reversible dynamics and port-independent sharp K-round bank\n'
+                                '- CONTACT-W-BOUND-PAIR-RESPONSE [T]: For the explicitly specified '
+                                'contact-after-streaming W with mu=2 and g=2pi/5, the relative compact state '
+                                'at center momentum zero continues to a simple exponentially localized '
+                                "branch exp[-i Omega(P)] with Omega even and Omega''(0)=sqrt(16phi+7)/20. "
+                                'Finite unprojected binomial packets, with q=5^j, N=q^4, eta=2atan(1/q) and '
+                                'averaging time T=q, have actual mean displacement divided by the actual '
+                                'principal-momentum impulse tending to this curvature. Two moving copies '
+                                'with the specified continuous energy source of capacity q+8pi retain '
+                                'opposite responses and relative limit twice the curvature, while conserving '
+                                'the selected additive energy and total circular momentum. The first '
+                                'post-kick tick has zero bare-kick velocity; the claim is the stated '
+                                'averaged limit. No global closed contact-dispersion polynomial, '
+                                'positive-energy massless-particle interpretation, physical species, native '
+                                'carrier bridge, finite-dimensional source or intrinsic stopping clock is '
+                                'asserted.\n'
+                                '- HOMOGENEOUS-CAPTURE-CURRENT-RECORD [T]: L1 specified homogeneous one-pair '
+                                'one-carrier one-receiver occupancy model: a normalized relative-ac incoming '
+                                'packet has zero free bound weight and joint asymptotic capture-and-record '
+                                'probability p_full>=p_window>2/10^28; the same law intertwines the complete '
+                                'native physical-cut charge current and coherently transfers arbitrary '
+                                'encoded old-memory/reference correlations, with unaliased spectral energy '
+                                'only on the stated one-carrier safe window.\n'
+                                '- U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS [T]: At L1 for unchanged native U on '
+                                'the complete F5 trace sheets and the origin-zero Thue-Morse clock: on X1 '
+                                'separately supplied at every start, a whole-sheet pure fibre translation '
+                                'returning all pistons occurs exactly at even length with final clock bit '
+                                'one; the shortest nonzero length is four, with words 0011 and 1001 and r '
+                                'shifts +2 and -2. Lengths 2,4,6,8 have exact nonzero densities '
+                                '0,1/4,11/24,1/2 and the stated all-start dyadic counts, including '
+                                '0,1023,1876,2049 at N=4096. On the whole actually occupied sheet of an '
+                                'uninterrupted X1-union-X4 trajectory the four-tick return density is '
+                                'instead 1/3, directions 1/6 each, with no identities in that class. Six '
+                                'standard basis inputs certify affine whole-sheet translations. These '
+                                'overlapping-counter densities do not count every special pointwise return '
+                                'or supply prepared-contact rates, physical occurrence or renewal.\n'),
+                               (147,
+                                153,
+                                '- ACTIVE-ISOSPECTRAL-RECORD [T]: L1 on the fixed v105 homogeneous U_rec and '
+                                'its pinned active source: '
+                                'psi_plus/minus=(I+/-(U_rec^2-U_rec^-2))chi/sqrt(Z) have identical initial '
+                                'populations and complete spectral measures for all 26 old-memory labels and '
+                                'passive references; on the 25-label unwritten-memory family their exact '
+                                'three-step write contrast is greater than 1/50; supplied complete '
+                                'preparation and coherent setting gates preserve their controlled phases; no '
+                                'incoming-unbound capture, occurrence or native compilation\n'
+                                '- FINITE-COHERENT-BATTERY-DRIFT [T]: L1 for any supplied bounded '
+                                '0<=Q<=Delta I, d>0, m=ceil(Delta/d), integer N>=2m and the stated '
+                                'sine-ready finite battery: complete total-charge sectors define a '
+                                'full-space unitary representation Gamma(U) conserving floor(Q/d)*d+B '
+                                'exactly; joint reference-uniform whole-word error is at most 2m '
+                                'sin(pi/(2L)), L=N-2m+2; every rounded-energy-conserving unitary changes '
+                                'original Q+B by an operator between -d I and d I; supplied coherence and '
+                                'spectral gates, not exact original-energy conservation or locality\n'
+                                '- RELATIVE-CONTACT-FOUR-SLOT-MINIMUM [T]: at L1 on O^26 with O=Z[j], '
+                                'rho=j^2, the declared total relative contact, arbitrary whole-slot '
+                                'permutations, initial data (6,0^21), exactly four arbitrary auxiliary slots '
+                                'and complete endpoint equality, the least initial auxiliary positive trace '
+                                'account is 27 for (3,3,3,3,0^18) and 12 for (-3,3,3,3,0^18); complete '
+                                'endpoint accounts and inverse witnesses attain both; no shortest length, '
+                                'common unknown-input encoder, native realization or physical energy '
+                                'interpretation is asserted\n'
+                                '- RELATIVE-CONTACT-RETAINED-BANK-CAPACITY [T]: at L1 in the same declared '
+                                'contact/permutation alphabet, the stated used banks cannot return to their '
+                                'initial states while prepared output data stay fixed and every other '
+                                'resource returns exactly; for N disjoint known-input loads and N retained '
+                                'signed or positive outputs, all changing auxiliary resources satisfy '
+                                'L_aux>=4N and E_aux(initial)>=12N; signed disjoint copies attain both, '
+                                'while positive copies give only the upper bound 27N; initial loads and '
+                                'sites are supplied and no clean or autonomous renewal is asserted\n'
+                                '- RELATIVE-CONTACT-COMMON-APPARATUS-OPEN [T]: at L1 the supplied total '
+                                'relative contact and five declared whole-slot transpositions admit one '
+                                'complete fixed program on O^56, with O=Z[j], that processes every ordered '
+                                'pair from the ten-input prepared family {0,1} times Z/5 through the same '
+                                'read core; the 46 designated auxiliary coordinates have one common initial '
+                                'state of positive half-trace account 128 and the complete account is 156; '
+                                'the current four archive banks distinguish all 100 input pairs, the first '
+                                'archives retain their addresses and values throughout reload and the second '
+                                'experiment, the shared controls become ready with initially funded fresh '
+                                'second banks, and every spent input and bank remains in the exact final '
+                                'state; the construction positively decides the common-apparatus existence '
+                                'question at the declared two-experiment horizon, with within-stage '
+                                'retention at complete read and step boundaries, and asserts no raw-input '
+                                'synthesis, arbitrary external post-start loading, contact-only '
+                                'implementation of the transpositions, regeneration of used memory, '
+                                'unbounded reuse, resource minimum, native-U realization or physical '
+                                'interpretation\n'
+                                '- RELATIVE-CONTACT-RHYTHM-CLASSIFICATION [T]: at L1 on O^3, O=Z[j], '
+                                'rho=j^2, with the supplied total integral relative contact and fixed tick '
+                                'F(x)=C23(C12(x)) acting left first, every trajectory is a cycle; doubling '
+                                'has first even return time 1+4r and changes least period/refusal totals by '
+                                '(P,R)->(P+4R,4R); the simultaneous-parity section is reached within at most '
+                                'eight ticks unless the complete primitive one- or five-cycle is recognized, '
+                                'and eight is sharp; with finite maximal common difference depth d and '
+                                'A_d=(4^(d+1)-1)/3, every nondiagonal cycle has exactly one primitive type '
+                                'with (P,R)=(A_d,4^d),(2A_d-1,2*4^d),or(5A_d,5*4^d), all attained; the fully '
+                                'diagonal case has (P,R,M)=(1,0,0) and infinite depth; the schedule and '
+                                'arithmetic carrier are supplied\n'
+                                '- RELATIVE-CONTACT-FINITE-WORKBANK-REUSE [T]: at L1, for every k>=1 fixed '
+                                'in advance, one supplied contact/SWAP word P_k on 26+25k slots accepts all '
+                                '10^k tuples from ({0,1} times Z/5)^k with one common preparation of the '
+                                '26+20k auxiliary slots; each cycle writes two records, copies them to fresh '
+                                'archive banks and reverses the complete 31-slot work core, restoring the '
+                                'same work-bank addresses and the current prepared source and clock; fixed '
+                                'swaps load prequeued inputs and retain all actual earlier inputs, the 2k '
+                                'archive banks alone decode the ordered input tuple, and each completed '
+                                'archive is untouched through the remainder of the forward P_k; total '
+                                'account is 68+74k, auxiliary account 68+60k and ring sum 2(k+1); P_k has '
+                                '26870k contacts and 5(k-1) swaps, and its unreduced inverse has 107480k '
+                                'contacts and 5(k-1) swaps and restores every initial coordinate while '
+                                'removing the records; B five-valued marked banks alone require 5^B>=10^k, '
+                                'so 2k is a construction upper bound and not a storage minimum; no one '
+                                'finite carrier retaining unlimited history, occupied-archive regeneration, '
+                                'post-start external loading, autonomous schedule, contact-only swap '
+                                'compilation, native-U realization or physical interpretation follows\n'
+                                '- U-CARRY-MIRROR-FINITE-CIRCUIT [C]: At L1 the hash-bound discrete compiler '
+                                'witness in P-NATIVE-RECEIVER-CARRY-MIRROR-1 expands into 40348 '
+                                'SUM/EQ/MUL/SHIFT/REFLECT/SCALE primitives on 50 compiler cells, including '
+                                '48 clean work cells; its literal reversed and primitive-inverted word '
+                                'realizes I on every two-digit input. The finite audit checks all 25 inputs '
+                                'in each direction, an untouched archive sentinel and five marked mirrors '
+                                'with complete undo. On the declared 62-cell carrier, only four primary '
+                                'pistons vary and 58 other initial cells are common; all 500 admitted s!=0 '
+                                'preparations execute the actual primary origin tick, live receiver shear, '
+                                'forward word, secondary SUM and origin tick, carry/archive swap, literal '
+                                'inverse word and inverse shear. Complete endpoints restore the primary '
+                                'post-tick checkpoint, retain high=s and archive=3s and the full secondary '
+                                'output at a=2s, and restore all 48 work cells at both multiplier '
+                                'boundaries. Each input uses 80705 primitives and two supplied native ticks, '
+                                'with four boundary classes of 125. The 62 count excludes the supplied '
+                                'origins and program control; no pulse execution, circuit minimum, extra '
+                                'carry coefficient, native global inverse, autonomous controller, '
+                                'contact-bank bridge or archive regeneration is established.\n'
+                                '- RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER [T]: at L1 on the supplied integral '
+                                'contact carrier O^15, O=Z[j], rho=j^2, lambda=1-j, B=1-rho and J=1+rho, one '
+                                'explicit fixed 95-contact word with seven common stock coordinates Z takes '
+                                '(G_t,J,-J,Z) to (G_t,rho^(t+2)J,-rho^(t+2)J,Z) for every t in '
+                                '{-2,-1,0,1,2}, where G_t=(lambda+tB,lambda-tB,0,0,1+j-2j^3,2); every '
+                                'non-clock coordinate returns exactly, the common stock has Q=80, Hermitian '
+                                'account 33+14phi and sum (-4,-10,-6,-10), and the literal 380-contact '
+                                'inverse restores the entire initial state; all primitive sum, Hermitian, '
+                                'positive half-trace and labelled-residue invariants hold; the preparation, '
+                                'seven stock values and schedule are supplied, no word or stock minimum or '
+                                'classification of success at other individual integers is asserted, and no '
+                                'autonomous control, native-U realization or physical interpretation '
+                                'follows\n'
+                                '- RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS [T]: at L1 for every '
+                                'k>=1 fixed before choosing inputs, one supplied contact/SWAP program on '
+                                '39+25k slots processes all 10^k sequences (n_i,t_i) in ({0,1} times '
+                                '{-2,-1,0,1,2})^k, with independently supplied Y_(n_i) and prepared height '
+                                'pairs, through the same source, translated clock and read core; each A U_i '
+                                'A^-1 cycle restores the complete translator and work core, keeps two '
+                                'fresh-target archive records and parks every earlier raw input through five '
+                                'fixed reload swaps; the 2k current archive banks alone decode the ordered '
+                                'input tuple and every completed archive is untouched during the remaining '
+                                'forward program; common auxiliaries number 39+20k with account 177+60k, the '
+                                'total account is 177+78k+10 sum_i t_i^2, '
+                                'H=70+37phi+k(30+18phi)+(4+2phi)sum_i t_i^2 and sum=(1+4k,-9-2k,-6,-12); '
+                                'forward counts are 27345k contacts and 5(k-1) swaps, and the unreduced '
+                                'inverse has 109380k contacts and the same swaps and restores all initial '
+                                'coordinates while removing the records; the result is finite-k induction '
+                                'with supplied prepared inputs and growing archives, not input synthesis, '
+                                'arbitrary post-start loading, occupied-archive regeneration, unlimited '
+                                'history on one finite carrier, autonomous scheduling, contact-only swap '
+                                'compilation, native-U realization or physical interpretation\n'
+                                '- RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION [T]: at L1, for every '
+                                'finite m, affine all-integer preparation A+tD in O^m with arbitrary finite '
+                                'common stock included, and finite fixed word of total integral contacts and '
+                                'whole-slot SWAPs, the integer domain admits a finite partition into dyadic '
+                                'cylinders on each of which the full output is affine in its integer '
+                                'parameter; any designated output coordinate whose positive half-trace '
+                                'account is bounded for all t is constant on each cylinder and hence '
+                                'dyadic-periodic; therefore no such word produces the exact output '
+                                'rho^(t+c)J for every integer t, for any fixed integer c, even with '
+                                'unrestricted retained remainder coordinates; this excludes the stated '
+                                'all-integer finite-word class only and neither obstructs the five-height '
+                                'compiler nor classifies its success at other individual integers, nonlinear '
+                                'input preparation or unbounded programs\n'),
+                               (155,
+                                155,
+                                'Time is a counter. Space is read through commutators. The modulus and\n'
+                                'argument of J provide two exact algebraic projections. Their physical\n'
+                                'interpretations are only as strong as the registered dictionary rows.\n'
+                                '\n'
+                                'The selected FRW-INHOM dictionary supplies one continuous homogeneous FRW\n'
+                                'metric with separately marked finite inhomogeneous source and constraint\n'
+                                'records. Its complete joint-action proof closes the positive existence\n'
+                                'clause; it supplies no full continuous inhomogeneous metric, physical TT\n'
+                                'emission, scalar-spectrum comparison or SI calibration.\n'
+                                '\n'
+                                'The selected TT-SOURCE dictionary maps the unchanged native K1 packet to\n'
+                                'one zero-start outgoing TT history through Phi=H1-H0. The '
+                                'complete-transfer\n'
+                                'condition, relative sign and isolated onset are explicit choices. Its '
+                                'linear\n'
+                                'source equations and quadratic work/auxiliary records are compatible; no\n'
+                                'complete microscopic source depletion, physical occurrence, outgoing '
+                                'vector\n'
+                                'state, scalar comparison, numerical r_T or L2-L6 output is supplied.\n'
+                                '\n'
+                                'The authoritative current state is `canon/REGISTRY.tsv`.\n'
+                                '`canon/CANON.md` gives complete scopes and `canon/FRONTIER.md` gives\n'
+                                'the live obligations grouped by scheduler-only program metadata from\n'
+                                '`canon/FRONTIER_PROGRAMS.tsv`. That metadata creates no scientific edge or\n'
+                                'status. Reproductions under `reproduce/` must exit zero\n'
+                                'with byte-identical stdout.\n')]},
+ 'canon/FRONTIER.md': {'current_sha256': 'd32f4a06f8f7a3d9a5b8351fd2119ce90c8828450e781b779b5a4655d43cc8ea',
+                       'current_bytes': 27712,
+                       'prior_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                       'prior_bytes': 27382,
+                       'restore': [(23,
+                                    24,
+                                    '- METRO-ADMISSIBILITY [O]: the exhaustive residual cover R1 through R8 '
+                                    'of the registered METRO universe: R1=U_RF minus the commuting '
+                                    'higher-rank METRO-ADMISSIBILITY-DIM child, including rank-one, '
+                                    'noncommuting, and otherwise out-of-child finite rational protocols; '
+                                    'plus non-finite-state, unbounded-memory adaptive, non-reducible '
+                                    'stochastic, irrational, out-of-child cross-layer, physical-unit, and '
+                                    'mixed-class protocols\n'),
+                                   (26,
+                                    27,
+                                    '- METRO-ADMISSIBILITY-DIM [O]: the exact admissibility decision for '
+                                    'finite N^a-indexed commuting digit-word systems over Q with q >= 2, a '
+                                    '>= 2, r >= 1, finite state carrier, nonempty allowed starts, fixed '
+                                    'digit and padding convention, commuting coordinate digit actions, '
+                                    'complete raw L5 stream in Q_(>=0)^r, total tagged L6 normalization Y_r, '
+                                    'and uniform translated-box convergence with an effective modulus; an '
+                                    'independently defined joint certificate must be sound, complete, and '
+                                    'decision-coherent and must cover individual digit maps, the relevant '
+                                    'invariant submodule, allowed-start observable quotient, primary, '
+                                    'peripheral, Jordan, q-adic boundary and residue data, and the exact '
+                                    'terminal value\n'),
+                                   (28,
+                                    29,
+                                    '  Decision: closes positively when the direct translated-box criterion '
+                                    'decides the complete frozen child, the independent joint certificate is '
+                                    'terminating, sound, complete, and coherent, and every allowed reduction '
+                                    'preserves the decision and terminal value; closes negatively on an '
+                                    'exact admitted counterexample to soundness, completeness, coherence, '
+                                    'total normalization, or reduction invariance; STOP while any type, '
+                                    'endpoint, certificate field, reduction, completeness proof, boundary '
+                                    'theorem, or effective modulus is incomplete\n')]},
+ 'canon/CHANGELOG.md': {'current_sha256': '7fc1910fb4f4443ca7f4b63b23484d521aa899beb9e6ff8b09417f0126ce056b',
+                        'current_bytes': 222577,
+                        'prior_sha256': 'e5e05a17ba56203b58de9370d83e3d58d505f025ee05761d57dede13798a6898',
+                        'prior_bytes': 221732,
+                        'restore': [(1, 19, ''),
+                                    (22, 22, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                                    (24, 24, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'canon/STATUS_COUNTS.tsv': {'current_sha256': '3c32622df5adf1fe866b6029daa3c199e8c3ff7683ace58349ebf192c2ddf2af',
+                             'current_bytes': 244,
+                             'prior_sha256': '8fe3bd0d3f074ecf60323d44318af1a2319de073ccdceabf2c041dcb0ec8e0e0',
+                             'prior_bytes': 244,
+                             'restore': [(1, 2, 'claims\t621\n'),
+                                         (3, 6, 'status_T\t475\nstatus_D\t59\nstatus_C\t42\n'),
+                                         (10, 12, 'reproductions\t41\nevidence_none\t198\n'),
+                                         (14, 15, 'evidence_two-architecture\t383\n')]},
+ 'tools/test_architecture_map_report.py': {'current_sha256': 'ab935346436bc0226e6da258f2afed3e89c08fd2109a689cc89145f792fccc3a',
+                                           'current_bytes': 54579,
+                                           'prior_sha256': '811bfcab77fdc0f376b55508533cb4e40ba567853deb00f2589f46fd9967cb17',
+                                           'prior_bytes': 54537,
+                                           'restore': [(377,
+                                                        380,
+                                                        '        # v111 adds seven inline L1 theorems and '
+                                                        'two reproduced C claims.\n'
+                                                        '        # All 612 prior claim statuses stay '
+                                                        'unchanged.\n'
+                                                        '        self.assertEqual(self.report.claims, '
+                                                        '621)\n'),
+                                                       (382,
+                                                        383,
+                                                        '            {"C": 42, "D": 59, "F": 19, "H": 2, '
+                                                        '"O": 24, "T": 475},\n'),
+                                                       (387, 388, '                "none": 198,\n'),
+                                                       (390,
+                                                        391,
+                                                        '                "two-architecture": 383,\n'),
+                                                       (396,
+                                                        397,
+                                                        '        '
+                                                        'self.assertEqual(len(self.report.direct_architecture_requires), '
+                                                        '202)\n'),
+                                                       (398,
+                                                        399,
+                                                        '            '
+                                                        'len(self.report.transitive_architecture_dependents), '
+                                                        '385\n'),
+                                                       (400,
+                                                        401,
+                                                        '        '
+                                                        'self.assertEqual(len(self.report.dependency_terminals), '
+                                                        '84)\n')]}}
+
+V112_METADATA_TEST = 'tools/test_architecture_map_report.py'
+
+V112_SOURCE_INVENTORIES = {'probes/P-METRO-ENC4-CLOSURE-1': ('probes/P-METRO-ENC4-CLOSURE-1/EXPECTED.txt',
+                                   'probes/P-METRO-ENC4-CLOSURE-1/PREREG.md',
+                                   'probes/P-METRO-ENC4-CLOSURE-1/RESULT.md',
+                                   'probes/P-METRO-ENC4-CLOSURE-1/RUN.md',
+                                   'probes/P-METRO-ENC4-CLOSURE-1/auxiliary.py',
+                                   'probes/P-METRO-ENC4-CLOSURE-1/check.py',
+                                   'probes/P-METRO-ENC4-CLOSURE-1/common.py',
+                                   'probes/P-METRO-ENC4-CLOSURE-1/generate.py',
+                                   'probes/P-METRO-ENC4-CLOSURE-1/polynomial.py',
+                                   'probes/P-METRO-ENC4-CLOSURE-1/verify.py'),
+ 'reproduce/metro-enc4-review': ('reproduce/metro-enc4-review/EXPECTED.txt',
+                                 'reproduce/metro-enc4-review/README.md',
+                                 'reproduce/metro-enc4-review/verify.py'),
+ 'reproduce/h3-referenced-record': ('reproduce/h3-referenced-record/EXPECTED.txt',
+                                    'reproduce/h3-referenced-record/README.md',
+                                    'reproduce/h3-referenced-record/RUNS/aarch64.md',
+                                    'reproduce/h3-referenced-record/RUNS/x86_64.md',
+                                    'reproduce/h3-referenced-record/verify.py'),
+ 'legacy/canon-v112-intake': ('legacy/canon-v112-intake/IDENTIFICATIONS.tsv',
+                              'legacy/canon-v112-intake/RECONCILIATION.md',
+                              'legacy/canon-v112-intake/SOURCE_IDENTITIES.tsv'),
+ 'legacy/h3-referenced-record-intake': ('legacy/h3-referenced-record-intake/README.md',
+                                        'legacy/h3-referenced-record-intake/SOURCE_IDENTITIES.tsv')}
+
+V112_SOURCE_FILES = {'legacy/canon-v112-intake/IDENTIFICATIONS.tsv': {'bytes': 6399,
+                                                  'sha256': 'a4b8ad6228ed2c99180da7803d8b5d7da3ed8011bb21d85836be6ab65eb07b55',
+                                                  'git_blob': '35ee3bb8f208653044ebed7ecff8e05948c53696',
+                                                  'source_commit': '97869bc99f3bce867265fd9d22c669ac797704bf'},
+ 'legacy/canon-v112-intake/RECONCILIATION.md': {'bytes': 6428,
+                                                'sha256': 'dfcdcaa9217170f4930d07250d2a979b1fc82b22a95e74b61a877bd57fef5393',
+                                                'git_blob': '882d1b27b0ec80454552c382dcca19a0d75b08a1',
+                                                'source_commit': '97869bc99f3bce867265fd9d22c669ac797704bf'},
+ 'legacy/canon-v112-intake/SOURCE_IDENTITIES.tsv': {'bytes': 2096,
+                                                    'sha256': '7d6352370d6dcd50311ff53acc663b7e804e8f5834f8f810c4dbbb0e50fe119f',
+                                                    'git_blob': 'f6ead7412f629305b66202becfd9be0e4522028d',
+                                                    'source_commit': '97869bc99f3bce867265fd9d22c669ac797704bf'},
+ 'legacy/h3-referenced-record-intake/README.md': {'bytes': 2000,
+                                                  'sha256': '0826a5ebe5882de1a4d0b67623622c54005c60efb9d93a63ec3342cdaf856d5f',
+                                                  'git_blob': '185c45625cad9f6d6f521f53527d1b61f8744e64',
+                                                  'source_commit': '5750adfce695b1a5460eed6ba847b3af8c97dbef'},
+ 'legacy/h3-referenced-record-intake/SOURCE_IDENTITIES.tsv': {'bytes': 571,
+                                                              'sha256': 'ccb026a054740c5cc684a058df5d23cb558bb4923289e5f3d070df010310e95d',
+                                                              'git_blob': '219cfca404eafb34ba29d2026f47730fc6bcd7ed',
+                                                              'source_commit': '5750adfce695b1a5460eed6ba847b3af8c97dbef'},
+ 'notes/canon/METRO-ENC4-CLOSURE-2026-11-13.md': {'bytes': 15758,
+                                                  'sha256': 'af1da9656d78ea2589b6b2a70476dd1b30b56a4dc5ed5f9d7a49f0ab586a0846',
+                                                  'git_blob': '0f3be8d79dfd08cd651e58e6a292880dc129f085',
+                                                  'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'notes/canon/METRO-ENC4-REVIEW-RESPONSE-2026-11-13.md': {'bytes': 2882,
+                                                          'sha256': '660eb5f425ed0aa86933c62e17b8ae8c8cbbf8a9361188e3e3fad95e5db64460',
+                                                          'git_blob': '65c441b3e1d1d55f3b038cd97181775fb71d87d0',
+                                                          'source_commit': '7addc15b11b4ed594b36a9edd288f1de27899e45'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/EXPECTED.txt': {'bytes': 155,
+                                                'sha256': 'ee17a7ff46f25bb50afa62c4313dafa42c1d412423ef40b4cf44a878a1e491d5',
+                                                'git_blob': '0e80b6b8fce3b31d590ce832793f7be5ea8f4fa5',
+                                                'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/PREREG.md': {'bytes': 5199,
+                                             'sha256': '59c629a8272daae92b4011aba1011cad7aa77b7a6db4a0dc7b664beb9c0ccc3e',
+                                             'git_blob': 'a183e1feb70235d4e171044b3ebcd508cbb043dc',
+                                             'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/RESULT.md': {'bytes': 1796,
+                                             'sha256': '014c1e0657c1bddd0caa9320ad878d0296771a1b1f71ae95cb5d8540234b61d8',
+                                             'git_blob': 'c3d5ce1320d150b4b16c09706444273d4f6ba942',
+                                             'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/RUN.md': {'bytes': 2026,
+                                          'sha256': 'fd9c89bab9e2cc2c6ce39a5498e4a5efeeaf182e5927744eb886448c7e55b119',
+                                          'git_blob': '68ce9bef26d58420565a4d9467410b5f53346dbb',
+                                          'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/auxiliary.py': {'bytes': 10812,
+                                                'sha256': 'fd7ee07ee5f559e943d9ebb590f6c0fb154b248506ba004cb7fcd6f18dc7e3fe',
+                                                'git_blob': '4fe5e91ae7aabb089d629505b8311d1c163fe322',
+                                                'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/check.py': {'bytes': 7088,
+                                            'sha256': '5a8fb2aa9d6bfbe302719ce0871576539c1f5043ec96944aa153c44a768b9ccf',
+                                            'git_blob': '8db60515c408e9f0f5d9250b2eaab6da918de338',
+                                            'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/common.py': {'bytes': 7604,
+                                             'sha256': '27a5bac2040105bd092edc4a279e5f7a5673362de2cfb32bf183520f5019c7ab',
+                                             'git_blob': 'eb6de6a6fecaeaaa20a9e1e96f532a1fe51d32bf',
+                                             'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/generate.py': {'bytes': 6016,
+                                               'sha256': 'b6e3169260944d4bff772d8c68d0b8e261cc4076b08d6e1e52dfca6c1c444de4',
+                                               'git_blob': '88dd6de10a7797c771406c436fbf54b63fc58e13',
+                                               'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/polynomial.py': {'bytes': 5214,
+                                                 'sha256': 'f1f3dcb0857d6054beeffe6f7811949e28083540f1a8ea0f5fad5b2236932e60',
+                                                 'git_blob': '9a2b6c99b98fc22c3099b262d5db64c24624bbc7',
+                                                 'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'probes/P-METRO-ENC4-CLOSURE-1/verify.py': {'bytes': 6502,
+                                             'sha256': '54d54cd95273d0c8a7fcb8e74174f221ef72b8043728447d3996be2097459da9',
+                                             'git_blob': '8e719c9d56dff9848c23ec12e44f3824e6cdba87',
+                                             'source_commit': 'd7639aa2c5faf3c5ebcebb48ef20e98dc3e18332'},
+ 'reproduce/h3-referenced-record/EXPECTED.txt': {'bytes': 442,
+                                                 'sha256': '236164bad41772f516600e2f573d28791dd350ff32de8c28d1033f4386a80c1d',
+                                                 'git_blob': '902cd6f7ecb0d1fd7a2093bc79d5eadd8e835927',
+                                                 'source_commit': '5750adfce695b1a5460eed6ba847b3af8c97dbef'},
+ 'reproduce/h3-referenced-record/README.md': {'bytes': 4674,
+                                              'sha256': 'e48ddd3d964756c0c0e00b4eebde769004fa2cc09ef3d916d1af32eeada56b14',
+                                              'git_blob': '6082f1af2a47918666eac76bf9fff4ca20a7c4c3',
+                                              'source_commit': '5750adfce695b1a5460eed6ba847b3af8c97dbef'},
+ 'reproduce/h3-referenced-record/RUNS/aarch64.md': {'bytes': 814,
+                                                    'sha256': 'ee0235052f19d8ace36d5e5ec82966edb89b08c077a3cc5b4b99a98bd55f0939',
+                                                    'git_blob': '8905dd4fd4d8ebe506c3cc9cddd0f7dcb7ce58d3',
+                                                    'source_commit': '5cb1547cb5d03d0301327958092e97db30707b53'},
+ 'reproduce/h3-referenced-record/RUNS/x86_64.md': {'bytes': 814,
+                                                   'sha256': 'e1bd2b6f7e14b2ed10a258ff704fe250f81c6c9df78171ee789d3b4fcabfd3fe',
+                                                   'git_blob': 'ddedb1dcf1ab8be82b11833ed989fbf40898da4d',
+                                                   'source_commit': '5cb1547cb5d03d0301327958092e97db30707b53'},
+ 'reproduce/h3-referenced-record/verify.py': {'bytes': 20745,
+                                              'sha256': '4553945d3bf32574ffd55de917859497e9644394f506aaf01ff9492adb8eeedd',
+                                              'git_blob': 'fd215e24fefbbebf83cf3985d8ebcedd590aa709',
+                                              'source_commit': '5750adfce695b1a5460eed6ba847b3af8c97dbef'},
+ 'reproduce/metro-enc4-review/EXPECTED.txt': {'bytes': 325,
+                                              'sha256': 'e7d185b32901eb2ab6a68de00d9f5ae23f665cac412aaf0927ea668e5db9bf55',
+                                              'git_blob': 'f2f6ee0c4f18c340d80bb8c3cd19a47436a70e24',
+                                              'source_commit': '7addc15b11b4ed594b36a9edd288f1de27899e45'},
+ 'reproduce/metro-enc4-review/README.md': {'bytes': 1106,
+                                           'sha256': '6eb0038d5fbe3b0cb38638ae7a0284bcadbd9f114e4ca9a17cdff4735b82758e',
+                                           'git_blob': 'b0dd1e2fb212d367ed11c47e4e8a096c2b4ff9dc',
+                                           'source_commit': '7addc15b11b4ed594b36a9edd288f1de27899e45'},
+ 'reproduce/metro-enc4-review/verify.py': {'bytes': 10354,
+                                           'sha256': 'd62551b675a3b2f48658c38a520fcf0373438392072e8adfded39fdca1a4bb2d',
+                                           'git_blob': 'bb40f24fbaa09ab55c66d83da79072d31c61a663',
+                                           'source_commit': '7addc15b11b4ed594b36a9edd288f1de27899e45'}}
+
+V112_TABLE_ADDITIONS = {'REGISTRY.tsv': [{'claim_id': 'COMPLETE-STATE-OBSERVATION-CONTRACT',
+                   'status': 'T',
+                   'scope': 'At L1, over an effective field with fixed finite coordinate order, the '
+                            'first-nonzero field section with its retained scalar and dimension-tagged zero '
+                            'is lossless; retaining all additional complete-state context transports every '
+                            'permitted deterministic transition, inverse and observation by exact conjugacy, '
+                            'without assuming homogeneity. Output factorization is equivalent to constancy '
+                            'on declared fibres; a quotient-state transition requires transition congruence, '
+                            'while history-only equivalence means equality of every admitted future output. '
+                            'In Q(zeta_5), the optional primitive integral section follows under the three '
+                            'named existing arithmetic premises. On a fixed nonzero-reference slice (a,b), '
+                            'its K-ray is injective, and each embedded rank-one projector has the displayed '
+                            'exact inverse and two-sided budget-controlled metric bounds. The admitted '
+                            'signed H3 preparation gives an exact three-tick failure of the specifically '
+                            'declared ray-only continuation. No local archive or account list is thereby a '
+                            'complete field; no native decoding circuit, physical gauge, occurrence law, '
+                            'calibration or cross-layer equivalence is supplied.',
+                   'canon_section': '2. Time, space, and the decoder',
+                   'evidence': 'inline',
+                   'falsifier': 'An admitted effective-field vector, complete-state transition or '
+                                'fixed-reference pair violating a displayed reconstruction, section, '
+                                'conjugacy, factor criterion or projector identity/bound; a violation of the '
+                                'explicit native signed three-tick witness under its defined preparation and '
+                                'quotient. Changed reference slices, missing state variables, history-only '
+                                'claims substituted for state congruence, or physical interpretations are '
+                                'outside scope.'},
+                  {'claim_id': 'H3-FUNDED-LONGWAVE-SECTOR',
+                   'status': 'T',
+                   'scope': 'At L1 for the fully defined integer H3 law on the even torus nx=2N, ny=2, with '
+                            'even N and N > 2 max_(l in S)|l| for the prescribed common finite Fourier '
+                            'support S (maximum zero when S is empty) and only row-zero CORR nonzero, '
+                            'matter-zero invariance makes B inactive under the unchanged law. Its admitted '
+                            'two-tick Laurent symbol is unitary at both embeddings, with Hermitian generator '
+                            'G and squared speeds (5+sqrt(5))/8 and (5-sqrt(5))/8. For supplied '
+                            'two-embedding finite-Fourier initial data, positive integer D, horizon '
+                            'Ttime>=0, and integer H>=10 floor(Ttime N/5), the specified integer preparation '
+                            'at scale A=D 2^H is admitted through H; its fixed ten-tick reader has joint L2 '
+                            'error at most 4/D+(Ttime/N)||Psi0 second derivative||, including full-mode '
+                            'rounding error, and complete stock Q=N A^2||Z||_N^2. The inherited first-order '
+                            'initial-velocity condition, finite paid horizon and exponentially growing '
+                            'resource scale of this construction are retained. Matter-zero 2D transport is a '
+                            'product of axis walks, not isotropic propagation. The displayed X_A,Y_A coupled '
+                            'preparations rule out a common unrestricted normalized continuity modulus. No '
+                            'native preparer/detector, interacting general limit, optimal cost, physical '
+                            'speed, action/SI/qIKA or embedding selection follows.',
+                   'canon_section': '2. Time, space, and the decoder',
+                   'evidence': 'inline',
+                   'falsifier': 'A legal state or specified prepared finite-band family violating sector '
+                                'invariance, the exact symbol/Gram/generator identities, the full-horizon '
+                                'admission, the declared joint state-error or stock formula, or the '
+                                'displayed guard-discontinuity counterexample; arbitrary wave velocities, '
+                                'different guard classes and physical identifications are outside scope.'},
+                  {'claim_id': 'H3-FINITE-REFERENCED-RECORD',
+                   'status': 'C',
+                   'scope': 'At L1 for the literal six fixed H3 histories with nx=8, ny in {4,6}, the named '
+                            'row-and-rail-matched ABSENT_ROW0/PLUS/MINUS preparations, initial phase zero '
+                            'and horizon 14: 174 full/post-C cuts and 84 full transitions preserve the '
+                            'complete global accounts and exact inverse; the actual reference CORR(4,ny-1)=8 '
+                            'rho^4 remains fixed through cut 14 and contributes q=128 exactly once to total '
+                            'Q=27392. The actual archive CORR(2,ny-1) is stationary at both stages of cuts '
+                            '4..13 and its fixed trace reader returns 0,+1,-1 with q values 128,313,73. At '
+                            'cut 14 the signed q values are both 163 and reader values 1/6,-1/2, ending the '
+                            'hold. Whole-field field-chart-plus-scalar encodings retain phase/context, '
+                            'reconstruct every coordinate/account and carry exact native continuation; '
+                            'anchored pair charts preserve the stated outputs but do not replace the whole '
+                            'field. No permanence, ny=6 all-time absence, source preparation mechanism, '
+                            'native trace circuit, arbitrary renewal, coupled continuum or physical '
+                            'interpretation is asserted.',
+                   'canon_section': '2. Time, space, and the decoder',
+                   'evidence': 'reproduce/h3-referenced-record',
+                   'falsifier': 'An exact contradiction of a stated field, event, inverse, reconstruction, '
+                                'account, reference, hold/unlock, reader or projector assertion on one of '
+                                'the six declared histories rejects the corresponding finite claim. A '
+                                'timeout, nonzero exit, stderr, custody failure or stdout-byte mismatch '
+                                'prevents reproduction acceptance and remains STOP unless it exhibits such a '
+                                'mathematical contradiction. An untested geometry, horizon, input, active '
+                                'reader or physical interpretation is outside scope.'},
+                  {'claim_id': 'METRO-ENC4-TRANSLATED-BOX',
+                   'status': 'T',
+                   'scope': 'At L5 for every finite deterministic digit-word tuple with q>=2, a>=2, r>=1, '
+                            'nonempty allowed starts A0, rational nonnegative r-vector readout, commuting '
+                            'distinct-coordinate digit actions, ordered input/output bases and one common '
+                            'ENC4 convention: the finite rational aligned-limit set G decides uniform '
+                            'translated-box raw convergence exactly by singleton G and tagged aggregate '
+                            'convergence exactly by an identically zero stream or zero-free G with one '
+                            'common normalized direction. A finite exact joint certificate is terminating, '
+                            'sound, complete and decision-coherent, includes observable '
+                            'quotient/primary/peripheral/Jordan/boundary/residue data and rejection '
+                            'witnesses, and yields an effective modulus uniform in all translations and '
+                            'allowed starts. Relabeling, reachable restriction, congruence-checked Nerode '
+                            'quotient, transported coordinate permutation, common Pre_blk blocking and '
+                            'initialized MSD blocking preserve the decision and terminal. No completeness '
+                            'classification of all stream-equivalent tuples, outside-ENC4 convention, '
+                            'physical units or occurrence law is asserted.',
+                   'canon_section': '15. Couplings, instruments, and metrology',
+                   'evidence': 'inline',
+                   'falsifier': 'An admitted exact counterexample to the aligned-limit construction, '
+                                'zero-family lemma, finite certificate soundness/completeness/coherence, '
+                                'translated-box modulus, or decision/terminal invariance under an admitted '
+                                'reduction. A finite-audit integrity failure without an exact mathematical '
+                                'negation is STOP.'},
+                  {'claim_id': 'METRO-ENC4-NORMALIZATION',
+                   'status': 'D',
+                   'scope': 'The explicitly adopted dimensionless L5-to-L6 tagged aggregate contract on '
+                            'precisely the common ENC4 domain of METRO-ENC4-TRANSLATED-BOX: first average '
+                            'the complete rational nonnegative raw stream over each translated box, then '
+                            'apply total Normalize, returning ZERO at zero mass or its probability vector '
+                            'otherwise. The exact theorem supplies INADMISSIBLE or the unique uniform '
+                            'ADMISSIBLE(L) and effective modulus. RAW convergence is a separate diagnostic, '
+                            'not an additional admission requirement; no pointwise-before-average '
+                            'normalization, physical unit or occurrence law is selected.',
+                   'canon_section': '15. Couplings, instruments, and metrology',
+                   'evidence': 'inline',
+                   'falsifier': 'An exact discrepancy with the declared ZERO/probability tag, normalized box '
+                                'mean or accepted terminal under the adopted formula and exact common ENC4 '
+                                'scope.'}],
+ 'NORMATIVE.tsv': [{'item_id': 'COMPLETE-STATE-OBSERVATION-CONTRACT',
+                    'item_type': 'THEOREM',
+                    'claim_id': 'COMPLETE-STATE-OBSERVATION-CONTRACT',
+                    'status': 'T',
+                    'layer': 'L1',
+                    'gate_ids': '',
+                    'statement_source': 'canon/CANON.md::COMPLETE-STATE-OBSERVATION-CONTRACT'},
+                   {'item_id': 'H3-FUNDED-LONGWAVE-SECTOR',
+                    'item_type': 'THEOREM',
+                    'claim_id': 'H3-FUNDED-LONGWAVE-SECTOR',
+                    'status': 'T',
+                    'layer': 'L1',
+                    'gate_ids': '',
+                    'statement_source': 'canon/CANON.md::H3-FUNDED-LONGWAVE-SECTOR'},
+                   {'item_id': 'H3-FINITE-REFERENCED-RECORD',
+                    'item_type': 'COMPUTATION',
+                    'claim_id': 'H3-FINITE-REFERENCED-RECORD',
+                    'status': 'C',
+                    'layer': 'L1',
+                    'gate_ids': '',
+                    'statement_source': 'canon/CANON.md::H3-FINITE-REFERENCED-RECORD'},
+                   {'item_id': 'METRO-ENC4-TRANSLATED-BOX',
+                    'item_type': 'THEOREM',
+                    'claim_id': 'METRO-ENC4-TRANSLATED-BOX',
+                    'status': 'T',
+                    'layer': 'L5',
+                    'gate_ids': '',
+                    'statement_source': 'canon/CANON.md::METRO-ENC4-TRANSLATED-BOX'},
+                   {'item_id': 'METRO-ENC4-NORMALIZATION',
+                    'item_type': 'DICTIONARY',
+                    'claim_id': 'METRO-ENC4-NORMALIZATION',
+                    'status': 'D',
+                    'layer': 'L6',
+                    'gate_ids': 'GATE-L5-L6-METRO-ENC4-NORMALIZATION',
+                    'statement_source': 'canon/CANON.md::METRO-ENC4-NORMALIZATION'}],
+ 'EVIDENCE.tsv': [{'claim_id': 'COMPLETE-STATE-OBSERVATION-CONTRACT',
+                   'evidence_id': 'EV-COMPLETE-STATE-OBSERVATION-CONTRACT',
+                   'evidence_kind': 'INLINE_CANON',
+                   'location': 'inline',
+                   'sha256': '7215aa2efbb135b84b5be297cc16ad1c2ff583523a97d2f46bbc67492c1b3754',
+                   'hash_mode': 'registry-scope-sha256-v1',
+                   'architecture_requirement': 'none'},
+                  {'claim_id': 'H3-FUNDED-LONGWAVE-SECTOR',
+                   'evidence_id': 'EV-H3-FUNDED-LONGWAVE-SECTOR',
+                   'evidence_kind': 'INLINE_CANON',
+                   'location': 'inline',
+                   'sha256': '17bc6219e15a48032a6e31decd175e372ce9117c5a5461f6e761c5dc4c760ff1',
+                   'hash_mode': 'registry-scope-sha256-v1',
+                   'architecture_requirement': 'none'},
+                  {'claim_id': 'H3-FINITE-REFERENCED-RECORD',
+                   'evidence_id': 'EV-H3-FINITE-REFERENCED-RECORD',
+                   'evidence_kind': 'REPRODUCTION',
+                   'location': 'reproduce/h3-referenced-record',
+                   'sha256': '58f315117882f7caf1afda8805dc83704e075e872a3431b563ff3fe767395253',
+                   'hash_mode': 'bundle-manifest-sha256-v1',
+                   'architecture_requirement': 'two-architecture'},
+                  {'claim_id': 'METRO-ENC4-TRANSLATED-BOX',
+                   'evidence_id': 'EV-METRO-ENC4-TRANSLATED-BOX',
+                   'evidence_kind': 'INLINE_CANON',
+                   'location': 'inline',
+                   'sha256': '7aba820afbced96a964c630bb6342d820f23a3fd1f7c4f62ffd9790d4a4e88d1',
+                   'hash_mode': 'registry-scope-sha256-v1',
+                   'architecture_requirement': 'none'},
+                  {'claim_id': 'METRO-ENC4-NORMALIZATION',
+                   'evidence_id': 'EV-METRO-ENC4-NORMALIZATION',
+                   'evidence_kind': 'INLINE_CANON',
+                   'location': 'inline',
+                   'sha256': '3ea8f67765396f52726a90e12c96ed65b2a437e6146973e57168234f5ca720f5',
+                   'hash_mode': 'registry-scope-sha256-v1',
+                   'architecture_requirement': 'none'}],
+ 'DEPENDENCIES.tsv': [{'item_id': 'COMPLETE-STATE-OBSERVATION-CONTRACT',
+                       'depends_on': 'CYCLOTOMIC-CLASS-NUMBER-ONE',
+                       'relation': 'REQUIRES',
+                       'basis': 'Optional primitive integral section only; the field chart, generic '
+                                'conjugacy and fixed-reference proof are independent of this arithmetic '
+                                'premise.'},
+                      {'item_id': 'COMPLETE-STATE-OBSERVATION-CONTRACT',
+                       'depends_on': 'J-HARMONIC-SEAM',
+                       'relation': 'REQUIRES',
+                       'basis': 'Optional primitive integral section only; the field chart, generic '
+                                'conjugacy and fixed-reference proof are independent of this arithmetic '
+                                'premise.'},
+                      {'item_id': 'COMPLETE-STATE-OBSERVATION-CONTRACT',
+                       'depends_on': 'J-UNIT-STRIP-NORMAL-FORM',
+                       'relation': 'REQUIRES',
+                       'basis': 'Optional primitive integral section only; the field chart, generic '
+                                'conjugacy and fixed-reference proof are independent of this arithmetic '
+                                'premise.'},
+                      {'item_id': 'H3-FINITE-REFERENCED-RECORD',
+                       'depends_on': 'COMPLETE-STATE-OBSERVATION-CONTRACT',
+                       'relation': 'REQUIRES',
+                       'basis': 'Field-chart reconstruction, exact complete-state conjugacy and '
+                                'fixed-reference projector identities used by the finite audit; no primitive '
+                                'integral section implementation is required.'},
+                      {'item_id': 'METRO-ENC4-TRANSLATED-BOX',
+                       'depends_on': 'DEF-ARCHITECTURE',
+                       'relation': 'REQUIRES',
+                       'basis': 'The typed U_RF finite digit-word carrier and declared pointwise L5 stream '
+                                'semantics.'},
+                      {'item_id': 'METRO-ENC4-TRANSLATED-BOX',
+                       'depends_on': 'METRO-COMMON-BLOCKING',
+                       'relation': 'REQUIRES',
+                       'basis': 'The already proved pointwise stream transport for common Pre_blk blocking '
+                                'and initialized MSD augmentation; the other four arrow transports are '
+                                'proved directly here, without relying on their C-grade censuses.'},
+                      {'item_id': 'METRO-ENC4-NORMALIZATION',
+                       'depends_on': 'METRO-ENC4-TRANSLATED-BOX',
+                       'relation': 'REQUIRES',
+                       'basis': 'The exact common ENC4 decision, total tagged result and uniform effective '
+                                'modulus provide the mathematical source of this adopted L5-to-L6 '
+                                'dictionary.'},
+                      {'item_id': 'METRO-ENC4-NORMALIZATION',
+                       'depends_on': 'DEF-ACTION-LAYERS',
+                       'relation': 'REQUIRES',
+                       'basis': 'The complete raw L5 stream and dimensionless tagged L6 endpoint retain '
+                                'their distinct protocol types.'},
+                      {'item_id': 'METRO-ADMISSIBILITY-DIM',
+                       'depends_on': 'METRO-ENC4-TRANSLATED-BOX',
+                       'relation': 'BOUNDED_BY',
+                       'basis': 'The exact common ENC4 theorem delimits the discharged subdomain C_ENC4; the '
+                                'open obligation retains only C_dim minus that subdomain and keeps the full '
+                                'C_dim for R1/R6 ownership.'}],
+ 'HISTORY.tsv': [{'event_id': 'CANON112-DECLARE-COMPLETE-STATE-OBSERVATION-CONTRACT',
+                  'event_sequence': '1',
+                  'event_date': '2026-11-16',
+                  'release': 'canon-v112',
+                  'claim_id': 'COMPLETE-STATE-OBSERVATION-CONTRACT',
+                  'event_type': 'DECLARE',
+                  'previous_status': '-',
+                  'new_status': 'T',
+                  'scope_sha256': '7215aa2efbb135b84b5be297cc16ad1c2ff583523a97d2f46bbc67492c1b3754',
+                  'evidence_id': 'EV-COMPLETE-STATE-OBSERVATION-CONTRACT',
+                  'evidence_location': 'inline',
+                  'evidence_sha256': '7215aa2efbb135b84b5be297cc16ad1c2ff583523a97d2f46bbc67492c1b3754',
+                  'rationale': 'Adopt the complete displayed mathematical contract and proof at its exact '
+                               'scope.'},
+                 {'event_id': 'CANON112-DECLARE-H3-FUNDED-LONGWAVE-SECTOR',
+                  'event_sequence': '1',
+                  'event_date': '2026-11-16',
+                  'release': 'canon-v112',
+                  'claim_id': 'H3-FUNDED-LONGWAVE-SECTOR',
+                  'event_type': 'DECLARE',
+                  'previous_status': '-',
+                  'new_status': 'T',
+                  'scope_sha256': '17bc6219e15a48032a6e31decd175e372ce9117c5a5461f6e761c5dc4c760ff1',
+                  'evidence_id': 'EV-H3-FUNDED-LONGWAVE-SECTOR',
+                  'evidence_location': 'inline',
+                  'evidence_sha256': '17bc6219e15a48032a6e31decd175e372ce9117c5a5461f6e761c5dc4c760ff1',
+                  'rationale': 'Adopt the complete displayed mathematical contract and proof at its exact '
+                               'scope.'},
+                 {'event_id': 'CANON112-DECLARE-H3-FINITE-REFERENCED-RECORD',
+                  'event_sequence': '1',
+                  'event_date': '2026-11-16',
+                  'release': 'canon-v112',
+                  'claim_id': 'H3-FINITE-REFERENCED-RECORD',
+                  'event_type': 'DECLARE',
+                  'previous_status': '-',
+                  'new_status': 'C',
+                  'scope_sha256': '5143d842147bb8f4f9d7c67d8cd0cf928c269451ec37842c44d19d1db535ff42',
+                  'evidence_id': 'EV-H3-FINITE-REFERENCED-RECORD',
+                  'evidence_location': 'reproduce/h3-referenced-record',
+                  'evidence_sha256': '58f315117882f7caf1afda8805dc83704e075e872a3431b563ff3fe767395253',
+                  'rationale': 'Retain finite computation status for the publicly frozen complete-field '
+                               'reproduction; no infinite-time or physical lift.'},
+                 {'event_id': 'CANON112-DECLARE-METRO-ENC4-TRANSLATED-BOX',
+                  'event_sequence': '1',
+                  'event_date': '2026-11-16',
+                  'release': 'canon-v112',
+                  'claim_id': 'METRO-ENC4-TRANSLATED-BOX',
+                  'event_type': 'DECLARE',
+                  'previous_status': '-',
+                  'new_status': 'T',
+                  'scope_sha256': '7aba820afbced96a964c630bb6342d820f23a3fd1f7c4f62ffd9790d4a4e88d1',
+                  'evidence_id': 'EV-METRO-ENC4-TRANSLATED-BOX',
+                  'evidence_location': 'inline',
+                  'evidence_sha256': '7aba820afbced96a964c630bb6342d820f23a3fd1f7c4f62ffd9790d4a4e88d1',
+                  'rationale': 'Adopt the complete displayed mathematical contract and proof at its exact '
+                               'scope.'},
+                 {'event_id': 'CANON112-DECLARE-METRO-ENC4-NORMALIZATION',
+                  'event_sequence': '1',
+                  'event_date': '2026-11-16',
+                  'release': 'canon-v112',
+                  'claim_id': 'METRO-ENC4-NORMALIZATION',
+                  'event_type': 'DECLARE',
+                  'previous_status': '-',
+                  'new_status': 'D',
+                  'scope_sha256': '3ea8f67765396f52726a90e12c96ed65b2a437e6146973e57168234f5ca720f5',
+                  'evidence_id': 'EV-METRO-ENC4-NORMALIZATION',
+                  'evidence_location': 'inline',
+                  'evidence_sha256': '3ea8f67765396f52726a90e12c96ed65b2a437e6146973e57168234f5ca720f5',
+                  'rationale': 'Adopt the specified common ENC4 aggregate normalization; no occurrence or '
+                               'unit law.'},
+                 {'event_id': 'CANON112-SCOPE-METRO-ADMISSIBILITY-DIM',
+                  'event_sequence': '2',
+                  'event_date': '2026-11-16',
+                  'release': 'canon-v112',
+                  'claim_id': 'METRO-ADMISSIBILITY-DIM',
+                  'event_type': 'SCOPE_CHANGE',
+                  'previous_status': 'O',
+                  'new_status': 'O',
+                  'scope_sha256': '0816bf68f1d9ce9049ea7c102296eb259e103336d098577af63ee9cbb6fdd69d',
+                  'evidence_id': 'EV-METRO-ADMISSIBILITY-DIM',
+                  'evidence_location': 'inline',
+                  'evidence_sha256': '0816bf68f1d9ce9049ea7c102296eb259e103336d098577af63ee9cbb6fdd69d',
+                  'rationale': 'Remove only the explicitly proved and adopted common ENC4 child from the '
+                               'residual debt; preserve the full dimensional domain in R1 and all '
+                               'outside-ENC4 obligations.'},
+                 {'event_id': 'CANON112-CLARIFY-METRO-ADMISSIBILITY',
+                  'event_sequence': '15',
+                  'event_date': '2026-11-16',
+                  'release': 'canon-v112',
+                  'claim_id': 'METRO-ADMISSIBILITY',
+                  'event_type': 'SCOPE_CHANGE',
+                  'previous_status': 'O',
+                  'new_status': 'O',
+                  'scope_sha256': '61e60ebdee322f73e49046a3f07b2e28722d44a87d1b49a653f4547e64a6c24e',
+                  'evidence_id': 'EV-METRO-ADMISSIBILITY',
+                  'evidence_location': 'inline',
+                  'evidence_sha256': '61e60ebdee322f73e49046a3f07b2e28722d44a87d1b49a653f4547e64a6c24e',
+                  'rationale': 'Clarify that R1 remains the complement of the full original dimensional '
+                               'class including common ENC4; the parent residual domain and status do not '
+                               'change.'}],
+ 'GATES.tsv': [{'gate_id': 'GATE-L5-L6-METRO-ENC4-NORMALIZATION',
+                'owner_item_id': 'METRO-ENC4-NORMALIZATION',
+                'from_layer': 'L5',
+                'to_layer': 'L6',
+                'gate_kind': 'DICTIONARY_LIFT',
+                'decision_condition': 'closed at D by adopting A_R=Normalize(sum_(n in R) '
+                                      'W5(state(s,n))/|R|) on precisely the common ENC4 class of '
+                                      'METRO-ENC4-TRANSLATED-BOX, with ZERO at zero mass and one division by '
+                                      'total mass after box averaging otherwise; the proved finite joint '
+                                      'certificate returns INADMISSIBLE or the unique uniform ADMISSIBLE(L) '
+                                      'with an effective modulus; RAW is a separate diagnostic and no '
+                                      'physical unit or occurrence law is adopted'}]}
+
+V112_TABLE_REPLACEMENTS = {'REGISTRY.tsv': [{'claim_id': 'METRO-ADMISSIBILITY',
+                   'status': 'O',
+                   'scope': 'the exhaustive residual cover R1 through R8 of the registered METRO universe: '
+                            'R1=U_RF minus the full original commuting higher-rank dimensional class C_dim, '
+                            'including the adopted common ENC4 part and the remaining '
+                            'METRO-ADMISSIBILITY-DIM portion; R1 includes rank-one, noncommuting, and '
+                            'otherwise out-of-child finite rational protocols; plus non-finite-state, '
+                            'unbounded-memory adaptive, non-reducible stochastic, irrational, out-of-child '
+                            'cross-layer, physical-unit, and mixed-class protocols',
+                   'canon_section': '15. Couplings, instruments, and metrology',
+                   'evidence': 'inline',
+                   'falsifier': 'STOP until R1 through R8 each has a typed child and decision condition; '
+                                'closes only when all eight children close; METRO-FINITE-STATE-RATIONALITY '
+                                'proves conditional rationality inside only part of R1 and does not close '
+                                'it'},
+                  {'claim_id': 'METRO-ADMISSIBILITY-DIM',
+                   'status': 'O',
+                   'scope': 'The remaining outside-common-ENC4 portion C_dim\\C_ENC4 of the original full '
+                            'dimensional class C_dim: finite N^a-indexed commuting digit-word systems over Q '
+                            'with q>=2, a>=2, r>=1, finite carrier, nonempty allowed starts, fixed digit and '
+                            'padding convention, complete rational nonnegative raw L5 stream, total tagged '
+                            'L6 normalization and uniform translated-box convergence with an effective '
+                            'modulus. C_ENC4 is exactly the common MSD-E0/MSD-Z0/LSD-E0/LSD-Z0 subdomain '
+                            'admitted by METRO-ENC4-TRANSLATED-BOX and METRO-ENC4-NORMALIZATION. The '
+                            'remaining independent joint certificate must cover individual digits, invariant '
+                            'submodule, allowed-start observable quotient, '
+                            'primary/peripheral/Jordan/boundary/residue data and exact terminal, and be '
+                            'terminating, sound, complete, coherent and invariant under admitted reductions. '
+                            'C_dim remains the full union, including C_ENC4, for residual R1 and R6 '
+                            'ownership.',
+                   'canon_section': '15. Couplings, instruments, and metrology',
+                   'evidence': 'inline',
+                   'falsifier': 'Closes positively only when the complete remaining C_dim\\C_ENC4 class has '
+                                'the fully typed direct decision and total normalization, terminating sound '
+                                'complete coherent independent joint certificate, effective uniform '
+                                'translated-box modulus, and decision/terminal invariance under every '
+                                'admitted reduction. Closes negatively on an exact admitted counterexample '
+                                'to these clauses in that residual class; otherwise STOP. The adopted ENC4 '
+                                'child does not close the remaining encoding obligation or '
+                                'METRO-REDUCTION-CALCULUS.'}],
+ 'EVIDENCE.tsv': [{'claim_id': 'METRO-ADMISSIBILITY',
+                   'evidence_id': 'EV-METRO-ADMISSIBILITY',
+                   'evidence_kind': 'INLINE_CANON',
+                   'location': 'inline',
+                   'sha256': '61e60ebdee322f73e49046a3f07b2e28722d44a87d1b49a653f4547e64a6c24e',
+                   'hash_mode': 'registry-scope-sha256-v1',
+                   'architecture_requirement': 'none'},
+                  {'claim_id': 'METRO-ADMISSIBILITY-DIM',
+                   'evidence_id': 'EV-METRO-ADMISSIBILITY-DIM',
+                   'evidence_kind': 'INLINE_CANON',
+                   'location': 'inline',
+                   'sha256': '0816bf68f1d9ce9049ea7c102296eb259e103336d098577af63ee9cbb6fdd69d',
+                   'hash_mode': 'registry-scope-sha256-v1',
+                   'architecture_requirement': 'none'}],
+ 'DEPENDENCIES.tsv': [{'item_id': 'METRO-ADMISSIBILITY',
+                       'depends_on': 'METRO-REDUCTION-CALCULUS',
+                       'relation': 'REQUIRES',
+                       'basis': 'the exhaustive residual class R1 is U_RF minus the full original '
+                                'dimensional class C_dim, including the adopted common ENC4 part and '
+                                'remaining outside-ENC4 part, and requires the exact U_RF protocol type'}],
+ 'GATES.tsv': [{'gate_id': 'GATE-L5-L6-METRO-NORMALIZATION',
+                'owner_item_id': 'METRO-ADMISSIBILITY-DIM',
+                'from_layer': 'L5',
+                'to_layer': 'L6',
+                'gate_kind': 'OPEN_LIFT',
+                'decision_condition': 'OPEN_LIFT for C_dim\\C_ENC4 only: closes when the complete residual '
+                                      'raw L5 stream and total tagged L6 normalization, uniform '
+                                      'translated-box decision with effective modulus, and independent joint '
+                                      'certificate are exactly typed and the certificate is terminating, '
+                                      'sound, complete, coherent and invariant under every admitted '
+                                      'reduction; otherwise STOP or an exact residual admitted '
+                                      'counterexample routes negative; the common ENC4 lift is owned '
+                                      'separately by GATE-L5-L6-METRO-ENC4-NORMALIZATION'}]}
+
+V112_PROOF_SECTIONS = {'COMPLETE-STATE-OBSERVATION-CONTRACT': (b'\n### Exact state representations, reference slices and native co'
+                                         b'ntinuation\n',
+                                         b'\n### Native law, full accounts and a funded long-wave sector\n',
+                                         'ccb1df655a4d4134536cedcc5f4c5785f2ca178c8d5de1a2b61c3d182348bc9e'),
+ 'H3-FUNDED-LONGWAVE-SECTOR': (b'\n### Native law, full accounts and a funded long-wave sector\n',
+                               b'\n### A finite native record with a counted fixed reference\n',
+                               '4bd1883449887353edbcfd381ca18c71dffbbbaae2f03b3a8a6b1b42db1ae637'),
+ 'H3-FINITE-REFERENCED-RECORD': (b'\n### A finite native record with a counted fixed reference\n',
+                                 b'\n## 3. The kernel and the census\n',
+                                 'ae22f069f79082a4a942de0f8e4dd086f04627c43cd60f5176fcd7a397a603cf'),
+ 'METRO-ENC4-TRANSLATED-BOX': (b'\n### METRO-ENC4-TRANSLATED-BOX [T]\n',
+                               b'\n### METRO-ENC4-NORMALIZATION [D]\n',
+                               'c9686fcbb467620ffe3509edbe40e23e9922e0e7c68b0cb9ce02b92250e5c6b3'),
+ 'METRO-ENC4-NORMALIZATION': (b'\n### METRO-ENC4-NORMALIZATION [D]\n',
+                              b'\n### Remaining dimensional metrology obligation\n',
+                              'fa9f8c98520ffdc40e2f9f1878ba1a2a7c013db6fcb31d3df273a705d03c5f26')}
+
+V112_FRONTIER_SECTION = (b'\n## 18. The frontier\n',
+ b'\n## 19. Verification and the registry\n',
+ '69698c1bc76c0422b0e7415d958a2ddc097b47e245ef032cfddd240a166f7d8c')
+
+V112_NEW_STATUSES = {'COMPLETE-STATE-OBSERVATION-CONTRACT': 'T',
+ 'H3-FUNDED-LONGWAVE-SECTOR': 'T',
+ 'H3-FINITE-REFERENCED-RECORD': 'C',
+ 'METRO-ENC4-TRANSLATED-BOX': 'T',
+ 'METRO-ENC4-NORMALIZATION': 'D'}
+
+V112_STATUS_PARTITION = {'T': 478, 'D': 60, 'C': 43, 'H': 2, 'O': 24, 'F': 19}
+
+V112_STATUS_ITEM_TYPES = {'T': 'THEOREM', 'C': 'COMPUTATION', 'D': 'DICTIONARY'}
+
+V112_CORE_SELECTION = [{'rank': '1', 'claim_id': 'J-STEP'},
+ {'rank': '2', 'claim_id': 'J-PROJECTIONS'},
+ {'rank': '3', 'claim_id': 'READING-SPLIT'},
+ {'rank': '4', 'claim_id': 'J-CIRCULAR-QDD-DUAL-SIMPLEX-BRIDGE'},
+ {'rank': '5', 'claim_id': 'RELATIVE-CONTACT-INTEGRAL-LAW'},
+ {'rank': '6', 'claim_id': 'COHERENT-W-LOCALIZED-RING-CLOSURE'},
+ {'rank': '7', 'claim_id': 'PLENUM-PREPARED-PERMANENT-RECORD'},
+ {'rank': '8', 'claim_id': 'COMPLETE-STATE-OBSERVATION-CONTRACT'},
+ {'rank': '9', 'claim_id': 'H3-FUNDED-LONGWAVE-SECTOR'},
+ {'rank': '10', 'claim_id': 'H3-FINITE-REFERENCED-RECORD'},
+ {'rank': '11', 'claim_id': 'METRO-ENC4-TRANSLATED-BOX'},
+ {'rank': '12', 'claim_id': 'METRO-ENC4-NORMALIZATION'}]
+
+V112_METRICS = {'claims': '626',
+ 'status_T-LOCK': '0',
+ 'status_T': '478',
+ 'status_D': '60',
+ 'status_C': '43',
+ 'status_H': '2',
+ 'status_O': '24',
+ 'status_F': '19',
+ 'live_H_O': '26',
+ 'reproductions': '43',
+ 'evidence_none': '202',
+ 'evidence_one-architecture': '9',
+ 'evidence_recorded-audit': '31',
+ 'evidence_two-architecture': '384'}
+
+V112_CHECKS = [('V112-PRIOR-BYTES',
+  'thirteen exact v112 Canon inputs and one metadata-test inverse reconstruct public v111 before all 232 '
+  'historical guards'),
+ ('V112-CLAIM-LEDGERS',
+  'all 621 prior identifiers and statuses remain, two METRO scope rows change explicitly, and five new rows '
+  'and seven events are exact'),
+ ('V112-DEPENDENCIES',
+  'the R1 basis clarification and only the declared new edges change the premise ledger; no theorem requires '
+  'a computational or open premise'),
+ ('V112-OPEN-BOUNDARY',
+  'all 26 live owners and ten roots remain, with the residual METRO lift open and the separate ENC4 '
+  'normalization adopted at D'),
+ ('V112-PROOF-SCOPE',
+  'the five byte-pinned statements preserve complete-state hypotheses, funded finite-time bounds, the finite '
+  'H3 record and the common ENC4 domain'),
+ ('V112-EVIDENCE',
+  'four new inline rows and both scoped METRO rows match scope hashes; finite H3 evidence binds the exact '
+  'three-file two-architecture bundle'),
+ ('V112-PRESENTATION',
+  'the twelve Core selections are exact and section 18 retains all twelve normative owners and the full '
+  'rapidity evaluation obligation'),
+ ('V112-SOURCE-CUSTODY',
+  'the accepted public ENC4, H3 and intake files retain exact bytes, SHA-256 and Git blob identities'),
+ ('V112-REPRO-INVENTORY',
+  'the exact 43-directory inventory restores the historical 41 after validating both supplements; no '
+  'scientific verifier is imported or executed')]
+
+V112_SCOPE_CHANGES = frozenset(('METRO-ADMISSIBILITY', 'METRO-ADMISSIBILITY-DIM'))
+V112_ADDED_REPRODUCTIONS = frozenset(('h3-referenced-record', 'metro-enc4-review'))
+# Stored after v122 with NON-CANONICAL notes (pull request 2387). No Canon claim uses them.
+V122_NOTES_REPRODUCTIONS = frozenset((
+    'C-FINITE-HAMILTONIAN-READOUT-N',
+    'C-HOMOGENEOUS-RECORD-RETENTION-BALANCE-N',
+    'C-HOMOGENEOUS-RECORD-RETENTION-N',
+    'C-THERMAL-LAUNCH-CAPACITY-N',
+    'FIELD-CYCLOTOMIC-WINDOW-AUDIT-N',
+    'FIELD-L5-ENERGY-FUNDED-COUPLING-N',
+    'FIELD-TWO-CELL-ENERGY-TRANSFER-N',
+    'field-finite-chain-first-delivery-n',
+    'field-work-record-unit-n',
+))
+V112_STANDALONE_SOURCES = frozenset(('notes/canon/METRO-ENC4-CLOSURE-2026-11-13.md',
+ 'notes/canon/METRO-ENC4-REVIEW-RESPONSE-2026-11-13.md'))
+
+
+
+
+# Invert only the v122 reference and witness edits. All older hashes remain binding.
+V122_DELTA = {'canon/CANON.md': (1691033,
+                    '77c920b667ed99210766ece2883de8a7e756f893628afae4ef501343f4999e2c',
+                    [(0,
+                      3,
+                      '# TWIST-J Public Canon v121\n'
+                      '\n'
+                      '**Release identity.** Public Canon v121. Normative authority and '
+                      'activation\n'),
+                     (24548,
+                      24551,
+                      'ratio EM to strong is 15 : 4. Dark\n'
+                      'energy w = -14/15. Running and scheme are frontier rows\n'),
+                     (24627, 24629, ''),
+                     (24634, 24644, ''),
+                     (24656,
+                      24658,
+                      'Empirical comparison would require a separately registered source,\n'
+                      'comparison window, and inference rule.\n'),
+                     (24674,
+                      24676,
+                      'free: alpha^-1, sin^2 theta_W, w = -14/15, L, Omega_b = pi^2/200, the\n'),
+                     (29906,
+                      29910,
+                      'reading above. Dark\n'
+                      'energy w = -14/15; Omega_b = pi^2 / 200; Omega_DM / Omega_b =\n'
+                      '18 p^3 ln^2(phi) / pi^4, and the dark matter ratio 5 : 1 follows from\n')]),
+ 'canon/CHANGELOG.md': (229402,
+                        'bce58c2db937d467399e746efd0eaa9f44f299e9ce05ce0445937cfebdc0c2ee',
+                        [(2, 10, '## Public Canon v121\n'), (15, 20, '')]),
+ 'canon/CORE.md': (17207,
+                   'b6fa2d7f72b001bfd6841026a0c6eb799955e0cf49aea0b5280b677a2bc79b41',
+                   [(2,
+                     3,
+                     '**Release identity:** Public Canon v121. Authority and activation are '
+                     'declared\n'),
+                    (12, 13, 'Public Canon v121 also declares a discrete architecture.\n')]),
+ 'canon/DEPENDENCIES.tsv': (212913,
+                            'baf50b3c6a20e2f94e6cd4a6ae18eaf309830e3037c1e603f2d33f436d6b7f60',
+                            [(643,
+                              644,
+                              'COSMOLOGY-REGISTER\tDE-W-CONSTANT\tBOUNDED_BY\tthe committed '
+                              'dark-energy form is additionally armed as a live empirical row\n'),
+                             (645,
+                              646,
+                              'DE-CONFORMAL-WEIGHT\tDE-W-CONSTANT\tBOUNDED_BY\tthe armed reading '
+                              'supplies no source, no typed dictionary, and no selection premise, '
+                              'and the CIRCULAR clause rejects any closure that assumes w = '
+                              '-14/15\n')]),
+ 'canon/HISTORY.tsv': (555896,
+                       'a31257a7f0809d7fd7bb3feb4b89eede6e2ba51209c785d70112a2e902ca8a16',
+                       [(1210, 1211, '')]),
+ 'canon/REGISTRY.tsv': (639957,
+                        'f54fdb4b3a53db94e315b458e053d7acdf4b8b40307e83052050919dbd7cb988',
+                        [(181,
+                          182,
+                          'COSMOLOGY-REGISTER\tD\tthe committed register forms on the observable '
+                          'list: w = -14/15, Omega_b = pi^2/200, Omega_DM/Omega_b = 18 p^3 '
+                          'ln^2(phi)/pi^4 with the 5 : 1 reading equal to (1 - f_00)/f_00 exactly, '
+                          'and the tilt form n_s - 1 = -5 alpha with NS-TILT live; every form pi '
+                          'even and delta free; N is the cosmic clock at its committed labels; the '
+                          'measured comparisons stay fenced and no value is claimed beyond the '
+                          'committed forms\t13. Gravity and cosmology\t'
+                          'reproduce/cosmology-register\t\n')]),
+ 'canon/SHA256SUMS': (415,
+                      'de0dfeef712cee59e86d61fe549c9bc9f4c549b470f9c086c9a30ca14aa1ce1f',
+                      [(0,
+                        2,
+                        '5a37cf9bc8dceb293cf9fa82d92a4ebc5a6456f765f18036e55033cea57d72f8  '
+                        'canon/CANON.md\n'
+                        'f64deda15b9d61341567b0c6b39d5bcd6cd77a32869bc89f2735908df51acca8  '
+                        'canon/CORE.md\n'),
+                       (3,
+                        5,
+                        'f4c4f7d8fbbc3f5366f0b27fd7224cfd0c85e3aee80791aa59667799b82a5f0d  '
+                        'canon/REGISTRY.tsv\n'
+                        'dbb866c382be76dcc99b63872e8108be3711727cc2fda3e35f75e0ce6ef77f2e  '
+                        'canon/CHANGELOG.md\n')])}
+
+V122_CHECKS = (
+    ('V122-PRIOR-BYTES', 'all v121 inputs restored for 284 historical guards'),
+    ('V122-STATUS', 'only the registry pointer and edge explanations change, with identical statuses and endpoints'),
+    ('V122-READINGS', 'failed constant w, live tilt and open density and QCD residual remain distinct'),
+    ('V122-PROTON', 'the fenced proton mass-ratio discrepancy rounds to -1.074 ppm and about -61650 measurement uncertainties'),
+)
+
+
+@lru_cache(maxsize=1)
+def v122_current_inputs():
+    """Bind the current files before reconstructing the prior release."""
+    current, previous = {}, {}
+    try:
+        for relative, old in V119_INPUT_PATCH.items():
+            v120 = V120_DELTA.get(relative, (old['current_bytes'], old['current_sha256'], ()))
+            size, digest, _ = V121_DELTA.get(relative, v120)
+            length, expected, edits = V122_DELTA.get(relative, (size, digest, ()))
+            data = v117_exact_path(ROOT / relative)
+            if len(data) != length or hashlib.sha256(data).hexdigest() != expected:
+                return None
+            prior = v111_restore_bytes(data, {
+                'restore': edits, 'prior_bytes': size, 'prior_sha256': digest,
+            })
+            if prior is None:
+                return None
+            current[relative], previous[relative] = data, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v122_proton_witness():
+    """Interval arithmetic for the measured witness, independent of any QCD map."""
+    from fractions import Fraction as Q
+
+    def atan_bounds(q):
+        # Successive partial sums of the alternating series enclose atan(1/q).
+        lower = sum(Q((-1)**k, (2*k+1)*q**(2*k+1)) for k in range(16))
+        return lower, lower + Q(1, 33*q**33)
+
+    a, b = atan_bounds(5)
+    c, d = atan_bounds(239)
+    pi_lo, pi_hi = 16*a - 4*d, 16*b - 4*c
+    sources = v117_exact_path(ROOT / 'data/EXTERNAL_SOURCES.tsv').decode('utf-8')
+    row, = [r for r in csv.DictReader(io.StringIO(sources), delimiter='\t')
+            if r['source_id'] == 'SRC-CODATA-2022-PROTON']
+    measured, u = Q(row['value']), Q(row['uncertainty'])
+    if (measured, u) != (Q('1836.152673426'), Q('0.000000032')):
+        return False
+    if row['DOI_or_record'] != 'https://physics.nist.gov/cuu/pdf/all.pdf#page=3':
+        return False
+    if b'both ends read 137.035999190' not in v117_exact_path(
+            ROOT / 'reproduce/alpha-value/EXPECTED.txt'):
+        return False
+    # The form increases in pi and decreases in inverse alpha.
+    for pi, inverse in ((pi_lo, Q('137.0359991905')), (pi_hi, Q('137.0359991895'))):
+        mass = 6*pi**5 * (1 + 1/(3*inverse**2))
+        delta = mass - measured
+        if not (round(mass, 9) == Q('1836.150700637')
+                and round(delta, 9) == Q('-0.001972789')
+                and round(delta*1000000/measured, 3) == Q('-1.074')
+                and round(delta/u) == -61650):
+            return False
+    return True
+
+
+def v122_current_checks():
+    failed = [(tag, desc, False) for tag, desc in V122_CHECKS]
+    inputs = v122_current_inputs()
+    if inputs is None:
+        return failed
+    current, previous = inputs
+    try:
+        reg, deps = 'canon/REGISTRY.tsv', 'canon/DEPENDENCIES.tsv'
+        pointer = b' (constant empirical reading: DE-W-CONSTANT [F])'
+        old_edges, new_edges = [
+            [line.split(b'\t', 3)[:3] for line in data[deps].splitlines()]
+            for data in (previous, current)
+        ]
+        preserved = (
+            current[reg].count(pointer) == 1
+            and current[reg].replace(pointer, b'') == previous[reg]
+            and old_edges == new_edges
+            and all(current['canon/' + file] == previous['canon/' + file] for file in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'STATUS_COUNTS.tsv',
+                'NORMATIVE.tsv', 'EVIDENCE.tsv', 'GATES.tsv',
+            ))
+        )
+        rows = {r[0]: r for r in (line.split(b'\t') for line in current[reg].splitlines())}
+        canon = current['canon/CANON.md']
+        separated = (
+            pointer in rows[b'COSMOLOGY-REGISTER'][2]
+            and all(rows[key][1] == status for key, status in (
+                (b'COSMOLOGY-REGISTER', b'D'), (b'DE-W-CONSTANT', b'F'),
+                (b'DE-CONFORMAL-WEIGHT', b'O'), (b'NS-TILT', b'H'),
+                (b'MASS-LADDER-FORMS', b'D'), (b'PROTON-RESIDUAL-IS-QCD', b'O'),
+            ))
+            and all(b'DE-W-CONSTANT [F]' in canon.split(b'\n## %d. ' % n)[1].split(b'\n## ')[0]
+                    for n in (5, 7, 13))
+            and b'SRC-CODATA-2022-PROTON' in canon
+        )
+        proton = v122_proton_witness()
+    except (OSError, ValueError, ArithmeticError, KeyError, IndexError, TypeError):
+        return failed
+    return [(tag, desc, ok) for (tag, desc), ok in
+            zip(V122_CHECKS, (True, preserved, separated, proton))]
+
+
+# Restore the exact v120 inputs before applying any older inverse edits.
+V121_DELTA = {'canon/CANON.md': (1690035,
+                    '5a37cf9bc8dceb293cf9fa82d92a4ebc5a6456f765f18036e55033cea57d72f8',
+                    [(0, 1, '# TWIST-J Public Canon v120\n'),
+                     (2,
+                      3,
+                      '**Release identity.** Public Canon v120. Normative authority and '
+                      'activation\n'),
+                     (19254, 19439, '')]),
+ 'canon/CHANGELOG.md': (228834,
+                        'dbb866c382be76dcc99b63872e8108be3711727cc2fda3e35f75e0ce6ef77f2e',
+                        [(2, 3, '## Public Canon v120\n'),
+                         (5,
+                          6,
+                          'Registry snapshot: 654 claims; 0 T-LOCK, 495 T, 62 D, 53 C, 2 H, 23 O, '
+                          '19 F; 25 live H/O.\n'),
+                         (9, 25, '')]),
+ 'canon/CORE.md': (17207,
+                   'f64deda15b9d61341567b0c6b39d5bcd6cd77a32869bc89f2735908df51acca8',
+                   [(2,
+                     3,
+                     '**Release identity:** Public Canon v120. Authority and activation are '
+                     'declared\n'),
+                    (12, 13, 'Public Canon v120 also declares a discrete architecture.\n')]),
+ 'canon/DEPENDENCIES.tsv': (212885,
+                            '2afb5d2aa6162fa2689beb4ccf909b2b028091e6ff896fdd7a751ccbcca11ea9',
+                            [(1277, 1281, '')]),
+ 'canon/EVIDENCE.tsv': (132350,
+                        '26417aadd7ec23debaaa654ceacf7b60f42dff076e16b88aa92659261911e24f',
+                        [(655, 659, '')]),
+ 'canon/HISTORY.tsv': (555500,
+                       'a694e44c0a11ff924afb36ad0db3b3a28c60f593d6e80330cea40b1b68c986db',
+                       [(1206, 1210, '')]),
+ 'canon/NORMATIVE.tsv': (84863,
+                         'b5a290d868a2b2601b19ad681ff4f4c1d8d2a5c791d641915e2b0a0399ad918c',
+                         [(720, 724, '')]),
+ 'canon/REGISTRY.tsv': (639909,
+                        'f4c4f7d8fbbc3f5366f0b27fd7224cfd0c85e3aee80791aa59667799b82a5f0d',
+                        [(655, 659, '')]),
+ 'canon/SHA256SUMS': (415,
+                      '1292b61d340c5312b519baeb3b6ebaf00580e19421fed995bb69e0aded6c560c',
+                      [(0,
+                        2,
+                        '248a6a25ca6c068cd029d16f11467c7cc46aca47e22b65423d14db06260f09c8  '
+                        'canon/CANON.md\n'
+                        '847b01a5483d6f1afd4efe9a06b9f46835f76b885ad85ab6ed300d3a5b482870  '
+                        'canon/CORE.md\n'),
+                       (3,
+                        5,
+                        '9ac1922f1d3505136f71a33ac2cc0b51ca600880b02c5c74752a22fb67b852b7  '
+                        'canon/REGISTRY.tsv\n'
+                        '4e65699f89e2365633ff2d9b7281a7f9f19d518531302cfaa41ccaa8b4adb433  '
+                        'canon/CHANGELOG.md\n')]),
+ 'canon/STATUS_COUNTS.tsv': (244,
+                             '7b923a0b2a0b22ea24d09b742c650738c2ff397ffa4ce70dd64d1ad57abe29ba',
+                             [(1, 2, 'claims\t654\n'),
+                              (3, 4, 'status_T\t495\n'),
+                              (5, 6, 'status_C\t53\n'),
+                              (14, 15, 'evidence_two-architecture\t405\n')]),
+ 'tools/test_architecture_map_report.py': (64084,
+                                           '39e0522b940197104dfc857b54218f7b39fb33e6738349fc641e6727260956c3',
+                                           [(518, 563, ''),
+                                            (565,
+                                             567,
+                                             '        # v120 adds three L1 theorems and one finite '
+                                             'L4 computation.\n'
+                                             '        self.assertEqual(self.report.claims, 654)\n'),
+                                            (569,
+                                             570,
+                                             '            {"C": 53, "D": 62, "F": 19, "H": 2, "O": '
+                                             '23, "T": 495},\n'),
+                                            (577,
+                                             578,
+                                             '                "two-architecture": 405,\n')])}
+V121_CLAIMS = {
+    'H3-ONE-SEED-MEETING': 'C',
+    'H3-ONE-SEED-TRANSVERSE': 'C',
+    'H3-ONE-SEED-METRIC-AMBIGUITY': 'T',
+    'H3-BALANCED-PAIR-PROJECTION': 'T',
+}
+V121_PROBE = 'probes/P-H3-ONE-SEED-MEETING-1'
+V121_SHA256 = 'e0729351919d2104e225b91bbfb723d82502926ec2184021f895dce850687344'
+V121_CHECKS = (
+    ('V121-PRIOR-BYTES', 'the inverse edits reconstruct all v120 inputs for 280 historical guards'),
+    ('V121-CLAIM-LEDGERS', 'two L1 computations and two L1 theorems extend the prior ledgers'),
+    ('V121-EVIDENCE', 'all four declarations bind the same complete six-file probe and proof'),
+    ('V121-BOUNDARY', 'only the native H3 premise is used and the live frontier and gates persist'),
+)
+
+
+@lru_cache(maxsize=1)
+def v121_current_inputs():
+    """Recover v120 from the byte-checked v121 view without using Git."""
+    latest = v122_current_inputs()
+    if latest is None:
+        return None
+    current, previous = {}, {}
+    try:
+        for relative, old in V119_INPUT_PATCH.items():
+            prior_size, prior_hash, _ = V120_DELTA.get(
+                relative, (old['current_bytes'], old['current_sha256'], ())
+            )
+            size, digest, edits = V121_DELTA.get(relative, (prior_size, prior_hash, ()))
+            data = latest[1][relative]
+            if len(data) != size or hashlib.sha256(data).hexdigest() != digest:
+                return None
+            prior = v111_restore_bytes(data, {
+                'restore': edits, 'prior_bytes': prior_size, 'prior_sha256': prior_hash,
+            })
+            if prior is None:
+                return None
+            current[relative], previous[relative] = data, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v121_current_checks():
+    failed = [(tag, description, False) for tag, description in V121_CHECKS]
+    inputs = v121_current_inputs()
+    if inputs is None:
+        return failed
+    current, previous = inputs
+
+    def additions(name, key=0):
+        relative = 'canon/' + name + '.tsv'
+        data, prefix = current[relative], previous[relative]
+        if not data.startswith(prefix):
+            raise ValueError(name)
+        rows = [line.split('\t') for line in data[len(prefix):].decode('utf-8').splitlines()]
+        by_claim = {row[key]: row for row in rows}
+        if len(rows) != len(by_claim) or by_claim.keys() != V121_CLAIMS.keys():
+            raise ValueError(name)
+        return by_claim
+
+    try:
+        registry, normative = additions('REGISTRY'), additions('NORMATIVE')
+        evidence, history = additions('EVIDENCE'), additions('HISTORY', 4)
+        dependencies = additions('DEPENDENCIES')
+        canon = current['canon/CANON.md'].decode('utf-8')
+        section = '2. Time, space, and the decoder'
+        path = V121_PROBE + '/RESULT.md'
+        custody = v120_bundle_digest(V121_PROBE) == V121_SHA256
+        declarations = True
+        for claim, status in V121_CLAIMS.items():
+            heading = f'\n### {claim} [{status}]\n'
+            before = canon[:canon.index(heading)]
+            row, event = registry[claim], history[claim]
+            kind = 'THEOREM' if status == 'T' else 'COMPUTATION'
+            declarations = declarations and (
+                canon.count(heading) == 1
+                and before.rsplit('\n## ', 1)[-1].splitlines()[0] == section
+                and row[1] == status and row[3:5] == [section, path] and bool(row[5])
+                and normative[claim][1:6] == [kind, claim, status, 'L1', '']
+            )
+            custody = custody and (
+                evidence[claim][2:] == ['PUBLIC_PROBE', path, V121_SHA256,
+                                        'bundle-manifest-sha256-v1', 'two-architecture']
+                and event[3:8] == ['canon-v121', claim, 'DECLARE', '-', status]
+                and event[8] == hashlib.sha256(row[2].encode('utf-8')).hexdigest()
+                and event[9:12] == [evidence[claim][1], path, V121_SHA256]
+            )
+        boundary = (
+            all(row[1:3] == ['H3-FUNDED-LONGWAVE-SECTOR', 'REQUIRES']
+                for row in dependencies.values())
+            and all(current['canon/' + name] == previous['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'CORE_SELECTION.tsv', 'GATES.tsv',
+            ))
+            and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
+        )
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [(tag, description, ok) for (tag, description), ok in
+            zip(V121_CHECKS, (True, declarations, custody, boundary))]
+
+
+# v120 uses the v119 byte contracts as its reverse-fold targets.
+# Each delta records the new byte count, SHA-256 and inverse line edits.
+V120_DELTA = {'canon/CANON.md': (1680481,
+                    '248a6a25ca6c068cd029d16f11467c7cc46aca47e22b65423d14db06260f09c8',
+                    [(0,
+                      3,
+                      '# TWIST-J Public Canon v119\n'
+                      '\n'
+                      '**Release identity.** Public Canon v119. Normative authority and '
+                      'activation\n'),
+                     (19116, 19254, ''),
+                     (25763, 25841, '')]),
+ 'canon/CHANGELOG.md': (228059,
+                        '4e65699f89e2365633ff2d9b7281a7f9f19d518531302cfaa41ccaa8b4adb433',
+                        [(2, 3, '## Public Canon v119\n'),
+                         (5,
+                          6,
+                          'Registry snapshot: 650 claims; 0 T-LOCK, 492 T, 62 D, 52 C, 2 H, 23 '
+                          'O, 19 F; 25 live H/O.\n'),
+                         (8, 23, '')]),
+ 'canon/CORE.md': (17207,
+                   '847b01a5483d6f1afd4efe9a06b9f46835f76b885ad85ab6ed300d3a5b482870',
+                   [(2,
+                     3,
+                     '**Release identity:** Public Canon v119. Authority and activation are '
+                     'declared\n'),
+                    (12, 13, 'Public Canon v119 also declares a discrete architecture.\n')]),
+ 'canon/DEPENDENCIES.tsv': (212204,
+                            'c2adf3456c79bc1075ea48cfed1ab9246a288ac163ae8059f9e37417ec05d119',
+                            [(1271, 1277, '')]),
+ 'canon/EVIDENCE.tsv': (131490,
+                        '65e33bf2e5d500a98ed9fe75599f6e997716726f867ef61fbe8278bc080b562e',
+                        [(651, 655, '')]),
+ 'canon/HISTORY.tsv': (553765,
+                       'a491c6215f6df80c8eb9e462437204a9f706af91ae5edcb7a39d10c34fd0c356',
+                       [(1202, 1206, '')]),
+ 'canon/NORMATIVE.tsv': (84435,
+                         '9b7a4b11317fcc62b3e39ecbab01766fc1a55237d71f1ac87675b5dbe09e8810',
+                         [(716, 720, '')]),
+ 'canon/REGISTRY.tsv': (637002,
+                        '9ac1922f1d3505136f71a33ac2cc0b51ca600880b02c5c74752a22fb67b852b7',
+                        [(651, 655, '')]),
+ 'canon/SHA256SUMS': (415,
+                      'ce36fa06041cf71f078193a5763d6cb9439a415881d7adb670a69571cddebe84',
+                      [(0,
+                        2,
+                        '3e88ebe52bafbcb521285dbe8ce907ee3324975c1563791575d7aa5d89b77b3d  '
+                        'canon/CANON.md\n'
+                        'eec97140475262e23ccf790aad5c60b0eeb363639d7b9a3b0aac93d86dc06b43  '
+                        'canon/CORE.md\n'),
+                       (3,
+                        5,
+                        '03096040d7facb31b33bc1414f253cc870611ee2addac2368626b06915605802  '
+                        'canon/REGISTRY.tsv\n'
+                        '9091102c13feeb8faf4af13ff74c61d9440c6a4fe18dd523a92275758c8426fd  '
+                        'canon/CHANGELOG.md\n')]),
+ 'canon/STATUS_COUNTS.tsv': (244,
+                             '922b7b4e56e0af94afbdc2e69c97862e3205a1552dd85a0bf1014f5f12e84143',
+                             [(1, 2, 'claims\t650\n'),
+                              (3, 4, 'status_T\t492\n'),
+                              (5, 6, 'status_C\t52\n'),
+                              (14, 15, 'evidence_two-architecture\t401\n')]),
+ 'tools/test_architecture_map_report.py': (61717,
+                                           '2f5ffb752d65119ae3eb1a1379b1dbcb4c65ea3d5cb79fa66e831244394940a9',
+                                           [(470, 518, ''),
+                                            (520,
+                                             522,
+                                             '        # v119 adds four L1 theorems and one '
+                                             'bounded computation.\n'
+                                             '        self.assertEqual(self.report.claims, '
+                                             '650)\n'),
+                                            (524,
+                                             525,
+                                             '            {"C": 52, "D": 62, "F": 19, "H": 2, '
+                                             '"O": 23, "T": 492},\n'),
+                                            (532,
+                                             533,
+                                             '                "two-architecture": 401,\n'),
+                                            (540,
+                                             541,
+                                             '            '
+                                             'len(self.report.transitive_architecture_dependents), '
+                                             '393\n')])}
+
+V120_CLAIMS = {'PHOTON-FOUR-SITE-VACUUM-SPECTRA': ('C',
+                                     '9. The photon and the electron',
+                                     'probes/P-PHOTON-FOUR-SITE-VACUUM-SPECTRA-1/RESULT.md'),
+ 'H3-REFERENCE-CIRCULATION': ('T',
+                              '2. Time, space, and the decoder',
+                              'probes/P-H3-REFERENCE-CIRCULATION-2/RESULT.md'),
+ 'H3-RECIPROCAL-AXIS-PHASE-CONTROL': ('T',
+                                      '2. Time, space, and the decoder',
+                                      'probes/P-H3-RELATIONAL-SUPPORT-1/RESULT.md'),
+ 'H3-C-CONTACT-CURRENT-QUANTIZATION': ('T',
+                                       '2. Time, space, and the decoder',
+                                       'probes/P-H3-NATIVE-CLOSED-FLOW-1/RESULT.md')}
+V120_REJECTED = 'probes/P-H3-REFERENCE-CIRCULATION-1'
+V120_REJECTED_SHA256 = '02b6c414d9b15bc99c4ce8a6b463ae387ca82d137cfd9351a5f8c90ffdc4cf69'
+V120_CHECKS = (
+    ('V120-PRIOR-BYTES', 'the inverse edits reconstruct all v119 inputs for 276 historical guards'),
+    ('V120-CLAIM-LEDGERS', 'three L1 theorems and one finite L4 computation extend the old ledgers'),
+    ('V120-EVIDENCE', 'four complete source bundles and the separate rejected comparison remain pinned'),
+    ('V120-BOUNDARY', 'the frontier, gates, core selection and reproduction set are unchanged'),
+)
+
+
+@lru_cache(maxsize=1)
+def v120_current_inputs():
+    """Restore v119 from the byte-checked v120 view."""
+    latest = v121_current_inputs()
+    if latest is None:
+        return None
+    current, previous = {}, {}
+    try:
+        for relative, old in V119_INPUT_PATCH.items():
+            data = latest[1][relative]
+            size, digest, edits = V120_DELTA.get(
+                relative, (old['current_bytes'], old['current_sha256'], ())
+            )
+            if len(data) != size or hashlib.sha256(data).hexdigest() != digest:
+                return None
+            prior = v111_restore_bytes(data, {
+                'restore': edits, 'prior_bytes': old['current_bytes'],
+                'prior_sha256': old['current_sha256'],
+            })
+            if prior is None:
+                return None
+            current[relative], previous[relative] = data, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v120_bundle_digest(directory):
+    folder = ROOT / directory
+    if folder.is_symlink() or not folder.is_dir():
+        raise ValueError(directory)
+    paths = []
+    for path in folder.rglob('*'):
+        parts = path.relative_to(folder).parts
+        if '__pycache__' in parts or 'RUNS' in parts or path.suffix == '.pyc':
+            continue
+        if path.is_symlink():
+            raise ValueError(directory)
+        if path.is_file():
+            paths.append(path.relative_to(ROOT).as_posix())
+    manifest = ''.join(
+        hashlib.sha256(v117_exact_path(ROOT / path)).hexdigest() + '  ' + path + '\n'
+        for path in sorted(paths)
+    )
+    return hashlib.sha256(manifest.encode('utf-8')).hexdigest()
+
+
+def v120_current_checks():
+    failed = [(tag, description, False) for tag, description in V120_CHECKS]
+    inputs = v120_current_inputs()
+    if inputs is None:
+        return failed
+    current, previous = inputs
+
+    def added(name, key=0):
+        relative = 'canon/' + name + '.tsv'
+        data, prefix = current[relative], previous[relative]
+        if not data.startswith(prefix):
+            raise ValueError(name)
+        rows = [line.split('\t') for line in data[len(prefix):].decode('utf-8').splitlines()]
+        by_claim = {row[key]: row for row in rows}
+        if len(rows) != len(by_claim) or by_claim.keys() != V120_CLAIMS.keys():
+            raise ValueError(name)
+        return by_claim
+
+    try:
+        registry, normative = added('REGISTRY'), added('NORMATIVE')
+        evidence, history = added('EVIDENCE'), added('HISTORY', 4)
+        canon = current['canon/CANON.md'].decode('utf-8')
+        declarations = True
+        custody = v120_bundle_digest(V120_REJECTED) == V120_REJECTED_SHA256
+        for claim, (status, section, path) in V120_CLAIMS.items():
+            heading = f'\n### {claim} [{status}]\n'
+            before = canon[:canon.index(heading)]
+            row = registry[claim]
+            layer = 'L4' if status == 'C' else 'L1'
+            declarations = declarations and (
+                canon.count(heading) == 1
+                and before.rsplit('\n## ', 1)[-1].splitlines()[0] == section
+                and row[1] == status and row[3:5] == [section, path]
+                and normative[claim][2:6] == [claim, status, layer, '']
+            )
+            digest = v120_bundle_digest(path.rsplit('/', 1)[0])
+            event = history[claim]
+            custody = custody and (
+                evidence[claim][2:] == ['PUBLIC_PROBE', path, digest,
+                                        'bundle-manifest-sha256-v1', 'two-architecture']
+                and event[3:8] == ['canon-v120', claim, 'DECLARE', '-', status]
+                and event[8] == hashlib.sha256(row[2].encode('utf-8')).hexdigest()
+                and event[9:12] == [evidence[claim][1], path, digest]
+            )
+        boundary = (
+            current['canon/DEPENDENCIES.tsv'].startswith(previous['canon/DEPENDENCIES.tsv'])
+            and all(current['canon/' + name] == previous['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'CORE_SELECTION.tsv', 'GATES.tsv',
+            ))
+            and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
+            and not any(path.is_symlink() for path in REPRODUCE.iterdir())
+            and frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
+            == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS
+            | V117_REPRODUCTIONS | V119_REPRODUCTIONS | V122_NOTES_REPRODUCTIONS
+        )
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [(tag, description, ok) for (tag, description), ok in
+            zip(V120_CHECKS, (True, declarations, custody, boundary))]
+
+# Byte-pinned v119 inputs and their inverse into v118.
+V119_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1668531,
+                    'current_sha256': '3e88ebe52bafbcb521285dbe8ce907ee3324975c1563791575d7aa5d89b77b3d',
+                    'prior_bytes': 1651097,
+                    'prior_sha256': '90a803672b13ec663d8f6d224bf54764e511469b43e85534f6dbc379dda0d17b',
+                    'restore': [(0, 1, '# TWIST-J Public Canon v118\n'),
+                                (2,
+                                 3,
+                                 '**Release identity.** Public Canon v118. Normative authority and '
+                                 'activation\n'),
+                                (1136, 1169, ''),
+                                (14977, 15061, ''),
+                                (19088, 19116, ''),
+                                (20657, 20714, '')]},
+ 'canon/CHANGELOG.md': {'current_bytes': 227291,
+                        'current_sha256': '9091102c13feeb8faf4af13ff74c61d9440c6a4fe18dd523a92275758c8426fd',
+                        'prior_bytes': 226471,
+                        'prior_sha256': '5df0849616c5a7ec1957ef9a9ca01b04b4fb955d8a8e0626ae48a6f96b7ddec9',
+                        'restore': [(1, 19, ''),
+                                    (22, 22, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                                    (24, 24, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'canon/CORE.md': {'current_bytes': 17207,
+                   'current_sha256': 'eec97140475262e23ccf790aad5c60b0eeb363639d7b9a3b0aac93d86dc06b43',
+                   'prior_bytes': 17207,
+                   'prior_sha256': '8d52ea6da07a207473e7c04255ea3a01d97cb0b27535238d5e98ff003a8bceb9',
+                   'restore': [(2,
+                                3,
+                                '**Release identity:** Public Canon v118. Authority and activation '
+                                'are declared\n'),
+                               (12,
+                                13,
+                                'Public Canon v118 also declares a discrete architecture.\n')]},
+ 'canon/CORE_SELECTION.tsv': {'current_bytes': 349,
+                              'current_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'prior_bytes': 349,
+                              'prior_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'restore': []},
+ 'canon/DEPENDENCIES.tsv': {'current_bytes': 211243,
+                            'current_sha256': '3990ba583d04cb06020c9937a58cf69f0d685be26d09400491220e8985026357',
+                            'prior_bytes': 209771,
+                            'prior_sha256': 'e50c3a81d53b7b5562f389f93286b6cd3d96897b7d4faf19915e6f2a03b67b85',
+                            'restore': [(1262, 1271, '')]},
+ 'canon/EVIDENCE.tsv': {'current_bytes': 130561,
+                        'current_sha256': '84d475c77f7ce1df3d2a88aee271d45530cc0672f1d808ec971c10eff2b6cee3',
+                        'prior_bytes': 129441,
+                        'prior_sha256': '41f75d6a8dcf6d11a3d11d4b4209e1a1c70c35eee6c59ff5739116e672ae8ca5',
+                        'restore': [(646, 651, '')]},
+ 'canon/FRONTIER.md': {'current_bytes': 25630,
+                       'current_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'prior_bytes': 25630,
+                       'prior_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'restore': []},
+ 'canon/FRONTIER_PROGRAMS.tsv': {'current_bytes': 1444,
+                                 'current_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'prior_bytes': 1444,
+                                 'prior_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'restore': []},
+ 'canon/GATES.tsv': {'current_bytes': 13927,
+                     'current_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'prior_bytes': 13927,
+                     'prior_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'restore': []},
+ 'canon/HISTORY.tsv': {'current_bytes': 551969,
+                       'current_sha256': 'c107c1895062014cdbc90a452e15735f973e24467fad5c32552f09594466acd4',
+                       'prior_bytes': 549802,
+                       'prior_sha256': '60a4bae4899e79fcbf541e7a4431910098e2c2d1d8d529a86ee3c2c65882cd9e',
+                       'restore': [(1197, 1202, '')]},
+ 'canon/LEDGER.md': {'current_bytes': 5531,
+                     'current_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'prior_bytes': 5531,
+                     'prior_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'restore': []},
+ 'canon/NORMATIVE.tsv': {'current_bytes': 83939,
+                         'current_sha256': '586c4fe3d231199a3517097883a875276528fe301b52c06e4bd21ca8fad0bb2c',
+                         'prior_bytes': 83281,
+                         'prior_sha256': '7cd701d8b71fc46bdafa85d7d877146505d5f2a6e009b5d8e538d5caaedded43',
+                         'restore': [(711, 716, '')]},
+ 'canon/REGISTRY.tsv': {'current_bytes': 633942,
+                        'current_sha256': '03096040d7facb31b33bc1414f253cc870611ee2addac2368626b06915605802',
+                        'prior_bytes': 629317,
+                        'prior_sha256': 'e8d3228870b432f3fa51cc5154a85386d8eca398e4a409cd1ad02e60ce290afb',
+                        'restore': [(646, 651, '')]},
+ 'canon/SHA256SUMS': {'current_bytes': 415,
+                      'current_sha256': 'e2b3d8f797a76ddc30b7cfa2d21f37cbdc8cee998309b30bec057f3d39b62c94',
+                      'prior_bytes': 415,
+                      'prior_sha256': '5f806403c2876b98ceeda1c3fa4f05b8a9347236e7bccef383d0d1c2b9cce5b3',
+                      'restore': [(0,
+                                   2,
+                                   '90a803672b13ec663d8f6d224bf54764e511469b43e85534f6dbc379dda0d17b  '
+                                   'canon/CANON.md\n'
+                                   '8d52ea6da07a207473e7c04255ea3a01d97cb0b27535238d5e98ff003a8bceb9  '
+                                   'canon/CORE.md\n'),
+                                  (3,
+                                   5,
+                                   'e8d3228870b432f3fa51cc5154a85386d8eca398e4a409cd1ad02e60ce290afb  '
+                                   'canon/REGISTRY.tsv\n'
+                                   '5df0849616c5a7ec1957ef9a9ca01b04b4fb955d8a8e0626ae48a6f96b7ddec9  '
+                                   'canon/CHANGELOG.md\n')]},
+ 'canon/STATUS_COUNTS.tsv': {'current_bytes': 244,
+                             'current_sha256': '7eb1d3c6359b1f4028388b84f18ea7ae4950ced8e7b88d4f2d41ac381294439c',
+                             'prior_bytes': 244,
+                             'prior_sha256': '7d20da53559c5672fed0642b8b6da4eca4641e8572f6755eba194f1c2128f2f8',
+                             'restore': [(1, 2, 'claims\t645\n'),
+                                         (3, 4, 'status_T\t488\n'),
+                                         (5, 6, 'status_C\t51\n'),
+                                         (10, 12, 'reproductions\t45\nevidence_none\t208\n'),
+                                         (14, 15, 'evidence_two-architecture\t397\n')]},
+ 'tools/test_architecture_map_report.py': {'current_bytes': 59134,
+                                           'current_sha256': '60aba1a5f909128d213113599b50935323b7a0b0537a402de66b4c123f929eac',
+                                           'prior_bytes': 55235,
+                                           'prior_sha256': '889cbf39014275b39fedf3a00f6a40a2cec58b0340e7ef570d3791644cb541b3',
+                                           'restore': [(155, 156, ''),
+                                                       (179, 180, ''),
+                                                       (241, 242, ''),
+                                                       (256,
+                                                        259,
+                                                        '                if item == owner else '
+                                                        '"inline",\n'),
+                                                       (392, 470, ''),
+                                                       (472,
+                                                        474,
+                                                        '        # v118 adds the reviewed L1 '
+                                                        'declarations.\n'
+                                                        '        '
+                                                        'self.assertEqual(self.report.claims, '
+                                                        '645)\n'),
+                                                       (476,
+                                                        477,
+                                                        '            {"C": 51, "D": 62, "F": 19, '
+                                                        '"H": 2, "O": 23, "T": 488},\n'),
+                                                       (481, 482, '                "none": 208,\n'),
+                                                       (484,
+                                                        485,
+                                                        '                "two-architecture": '
+                                                        '397,\n'),
+                                                       (490,
+                                                        491,
+                                                        '        '
+                                                        'self.assertEqual(len(self.report.direct_architecture_requires), '
+                                                        '203)\n'),
+                                                       (492,
+                                                        493,
+                                                        '            '
+                                                        'len(self.report.transitive_architecture_dependents), '
+                                                        '392\n')]}}
+V119_ADDITIONS = {'DEPENDENCIES.tsv': [('RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                       'RELATIVE-CONTACT-INTEGRAL-LAW',
+                       'REQUIRES',
+                       'The integral guard fixes each branch action and the parity class of each '
+                       'compatible input.'),
+                      ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                       'U-NATIVE-CHART-AND-QDD-READBACK',
+                       'REQUIRES',
+                       'the indexed native dynamics reach the stated full affine sheet at each '
+                       'synchronized counter'),
+                      ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                       'DEF-KERNEL-GENERATORS',
+                       'REQUIRES',
+                       'the exact native generator formulas give the signed identity and signed '
+                       'simultaneous mirror swap on within-sheet differences'),
+                      ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                       'DEF-ARCHITECTURE',
+                       'REQUIRES',
+                       'the native selector and origin-zero Thue-Morse counter fix branch choices '
+                       'and force the first swap'),
+                      ('J-INERT-NORM-ORDER',
+                       'J-UNIT',
+                       'REQUIRES',
+                       'The cyclotomic unit and its norm specify the reduction.'),
+                      ('J-INERT-NORM-ORDER',
+                       'J-RESIDUE-PERIOD',
+                       'REQUIRES',
+                       'The residue-period identity relates the Fibonacci period to the order of '
+                       'the reduced unit.'),
+                      ('J-INERT-NORM-ORDER',
+                       'J-BINARY-NORM-INDEX',
+                       'REQUIRES',
+                       'The binary norm-one endpoint fixes the characteristic-two case.'),
+                      ('H3-SIGNED-CURRENT-PHASE-READ',
+                       'H3-FUNDED-LONGWAVE-SECTOR',
+                       'REQUIRES',
+                       'The shared native law and exact accounts in its subsection specify the H3 '
+                       'matching and collision law used in the proof.'),
+                      ('H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                       'H3-SIGNED-CURRENT-PHASE-READ',
+                       'REQUIRES',
+                       'The fifteen preparations, native cuts and signed-current and marked-phase '
+                       'reads fixed for the theorem are the baseline for the deletion and reversal '
+                       'controls.')],
+ 'EVIDENCE.tsv': [('RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                   'EV-RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                   'PUBLIC_PROBE',
+                   'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md',
+                   '9c78a45ace141a8f482ddb17fa6e4f26273dbda23b76ed3896ffd7133043c6dc',
+                   'bundle-manifest-sha256-v1',
+                   'two-architecture'),
+                  ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                   'EV-U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                   'PUBLIC_PROBE',
+                   'probes/P-U-OBSERVATION-HORIZON-1/RESULT.md',
+                   '94adbe37d89253577ead07c6d0ad93919c12a4adbe575b9b1fddca8aeb8e5e92',
+                   'bundle-manifest-sha256-v1',
+                   'two-architecture'),
+                  ('J-INERT-NORM-ORDER',
+                   'EV-J-INERT-NORM-ORDER',
+                   'PUBLIC_PROBE',
+                   'probes/P-J-INERT-NORM-ORDER-1/RESULT.md',
+                   '7e3aaebbb96414cb674d5a3d6a068cbf20ed4aeb96b58d001f782e8635f30c77',
+                   'bundle-manifest-sha256-v1',
+                   'two-architecture'),
+                  ('H3-SIGNED-CURRENT-PHASE-READ',
+                   'EV-H3-SIGNED-CURRENT-PHASE-READ',
+                   'INLINE_CANON',
+                   'inline',
+                   'a53e4e340ad746279a1b57b027ed8bd3735ad539fd0e636b3ad1987f4e364d31',
+                   'registry-scope-sha256-v1',
+                   'none'),
+                  ('H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                   'EV-H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                   'REPRODUCTION',
+                   'reproduce/h3-signed-current-phase-read',
+                   'c7ff7ea07ad733d0b1e17680c785f7260803b9413a3543328c584bcdcc3f8b49',
+                   'bundle-manifest-sha256-v1',
+                   'two-architecture')],
+ 'HISTORY.tsv': [('CANON119-DECLARE-RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'ff07593847a6e9ec3ca223ea338bfa13bba6f8bd2159d0e6a05eed1d389b8cf2',
+                  'EV-RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                  'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md',
+                  '9c78a45ace141a8f482ddb17fa6e4f26273dbda23b76ed3896ffd7133043c6dc',
+                  'Declare the conditional five-slot channel bounds from #2165 with distinct '
+                  'finite-pair and unrestricted preparation domains.'),
+                 ('CANON119-DECLARE-U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'a39d96c9498d0f06c39ed7ae7c875f0c0c5f5d73390bb997a7f891cfe86592d8',
+                  'EV-U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                  'probes/P-U-OBSERVATION-HORIZON-1/RESULT.md',
+                  '94adbe37d89253577ead07c6d0ad93919c12a4adbe575b9b1fddca8aeb8e5e92',
+                  'Declare the synchronized passive linear observation horizon with both sharp '
+                  'witnesses and the exact partition census from #2168.'),
+                 ('CANON119-DECLARE-J-INERT-NORM-ORDER',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'J-INERT-NORM-ORDER',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'd945b6fe1bfc0421172d23e02cd5c94c275f55a92eff44f0b078c98a35e60b6d',
+                  'EV-J-INERT-NORM-ORDER',
+                  'probes/P-J-INERT-NORM-ORDER-1/RESULT.md',
+                  '7e3aaebbb96414cb674d5a3d6a068cbf20ed4aeb96b58d001f782e8635f30c77',
+                  'Declare the proof-first classification on all inert primes from #2148 while '
+                  'retaining the finite census separately.'),
+                 ('CANON119-DECLARE-H3-SIGNED-CURRENT-PHASE-READ',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'H3-SIGNED-CURRENT-PHASE-READ',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'a53e4e340ad746279a1b57b027ed8bd3735ad539fd0e636b3ad1987f4e364d31',
+                  'EV-H3-SIGNED-CURRENT-PHASE-READ',
+                  'inline',
+                  'a53e4e340ad746279a1b57b027ed8bd3735ad539fd0e636b3ad1987f4e364d31',
+                  'Declare the marked-word read and sharp next-edge bound from #2182 on its '
+                  'prepared fields.'),
+                 ('CANON119-DECLARE-H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                  '1',
+                  '2026-12-05',
+                  'canon-v119',
+                  'H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                  'DECLARE',
+                  '-',
+                  'C',
+                  'ffc6c5ec2c9653d87f1354e10dd334e8273923397936820a84c44332c8e0a43f',
+                  'EV-H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                  'reproduce/h3-signed-current-phase-read',
+                  'c7ff7ea07ad733d0b1e17680c785f7260803b9413a3543328c584bcdcc3f8b49',
+                  'Register the matched finite controls and reversals from #2182 using both frozen '
+                  'implementations.')],
+ 'NORMATIVE.tsv': [('RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                    'THEOREM',
+                    'RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX'),
+                   ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                    'THEOREM',
+                    'U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON'),
+                   ('J-INERT-NORM-ORDER',
+                    'THEOREM',
+                    'J-INERT-NORM-ORDER',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::J-INERT-NORM-ORDER'),
+                   ('H3-SIGNED-CURRENT-PHASE-READ',
+                    'THEOREM',
+                    'H3-SIGNED-CURRENT-PHASE-READ',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::H3-SIGNED-CURRENT-PHASE-READ'),
+                   ('H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                    'COMPUTATION',
+                    'H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                    'C',
+                    'L1',
+                    '',
+                    'canon/CANON.md::H3-SIGNED-CURRENT-PHASE-CONTROLS')],
+ 'REGISTRY.tsv': [('RELATIVE-CONTACT-FIVE-SLOT-OPTICAL-MINIMAX',
+                   'T',
+                   'At L1, for the five-slot guarded contact schedule 12,34 then 23,45, '
+                   'conditional on the marked five-mode coherent-state encoding with a fixed '
+                   'nonzero common gain and one deterministic CPTP light-only channel with '
+                   'input-independent auxiliaries, the exact minimax trace-distance error on O^5 '
+                   'is 15/16, also on the zero-sum subcarrier with all slots zero modulo 1-j. For '
+                   'the prescribed matched Q=45 pair at squared gain 1/10 the optimal worst-of-two '
+                   'error is (s_o-s_i)/2 > 1/4, with ideal displaced two-port vacuum contrast > '
+                   '5/8 and channel contrast < 1/3.',
+                   '2. Time, space, and the decoder',
+                   'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md',
+                   'A channel or admitted preparation violating either side of the minimax '
+                   'equality in its stated domain, or a failure of the pair optimum or contrast '
+                   'bounds at the specified calibration.'),
+                  ('U-NATIVE-PASSIVE-LINEAR-OBSERVATION-HORIZON',
+                   'T',
+                   'for the unchanged origin-zero native U on the full reachable affine sheet at '
+                   'each known common counter n>=3, a supplied fixed passive linear reader R has '
+                   'all-future equality classes given by differences h in ker(tau) with Rh=RSh=0, '
+                   'where tau is total trace and S swaps the two piston coordinate pairs; the '
+                   'first three consecutive observations suffice and two transitions are sharp on '
+                   'each trace; the 42176 instantaneous equality partitions per sheet have 512 '
+                   'stable at the start, 41664 strictly refined, 15625 eventually fully separating '
+                   'and 512 distinct possible limits; the passive mathematical observation '
+                   'contract supplies the clock and reader',
+                   '2. Time, space, and the decoder',
+                   'probes/P-U-OBSERVATION-HORIZON-1/RESULT.md',
+                   'fails if an admitted synchronized pair has a future equality class different '
+                   'from its first-three-observation class, either trace lacks a two-transition '
+                   'sharp witness, or an exact restricted-row-space census count differs; '
+                   'off-phase, cross-counter and adaptive observations are outside the claim'),
+                  ('J-INERT-NORM-ORDER',
+                   'T',
+                   'at L1 for every rational prime p congruent to 2 or 3 modulo 5, in '
+                   'Z[zeta_5]/(p) = F_(p^4), J = 1+zeta_5^2 lies in H_p = ker N_(F_(p^4)/F_p) and '
+                   'has order 5*pi(p), where the Pisano period pi(p) divides 2(p+1) and phi = '
+                   '-zeta_5^2-zeta_5^3 satisfies phi^p=1-phi and phi^(p+1)=-1. For odd p, '
+                   '[H_p:<J>] = ((p^2+1)/10)*(2(p+1)/pi(p)), with both factors integral and the '
+                   'second odd and coprime to five. At p=2 and p=3 the Pisano periods are 3 and 8 '
+                   'and the J orders are 15 and 40, respectively. Full generation of H_p holds '
+                   'exactly at p=2,3.',
+                   '3. The kernel and the census',
+                   'probes/P-J-INERT-NORM-ORDER-1/RESULT.md',
+                   'An inert prime in the stated congruence classes with a different norm '
+                   'membership, Pisano order, index factor or full-generation outcome.'),
+                  ('H3-SIGNED-CURRENT-PHASE-READ',
+                   'T',
+                   'At L1 on the prescribed periodic 8 by 4 native H3 fields with bits 0 then 1, '
+                   'all fifteen supplied preparations have identical complete initial accounts '
+                   'with Q=383. The first post-B receiver CORR word gives the signed first-rail '
+                   'intake I=-s by its scalar account 20+5I and distinguishes all five phase marks '
+                   'in the fixed ring basis. The next pre-collision one-edge CORR read at (7,0), '
+                   'for any common fixed partner word on that transfer, has at most six distinct '
+                   'outputs and the blank partner attains six. Common radiation rotation leaves '
+                   'each corresponding material history and collision tag unchanged.',
+                   '2. Time, space, and the decoder',
+                   'inline',
+                   'An admitted preparation with a different account, intake, first CORR word or '
+                   'scalar trace from the proof; an alias of two different label pairs; a common '
+                   'fixed partner giving more than six next-cut outputs or a blank partner giving '
+                   'other than the six specified words; or a material history or collision-tag '
+                   'change under common radiation rotation.'),
+                  ('H3-SIGNED-CURRENT-PHASE-CONTROLS',
+                   'C',
+                   'At L1 on the prescribed periodic 8 by 4 integer H3 field, both exact '
+                   'implementations check the fifteen baselines and three controls per baseline '
+                   "through two ticks: all 240 poststage cuts preserve their preparation's own "
+                   'accounts and all 60 fields rewind exactly. Deleting the active incident CORR '
+                   'word makes the first post-B receiver CORR zero. Deleting the receiver '
+                   'reference gives equal first post-B receiver CORR for opposite nonzero material '
+                   'preparations at each fixed phase. Globally reversing the prepared material and '
+                   'reference preserves the radiation field and collision tags through both ticks.',
+                   '2. Time, space, and the decoder',
+                   'reproduce/h3-signed-current-phase-read',
+                   'Any of the 60 specified fields with a cut violating its complete initial '
+                   'accounts or an inexact two-tick rewind, or any of the prescribed deletions or '
+                   'material reversals violating the indicated comparison.')]}
+V119_SOURCE_DIGESTS = {'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/BREAK.txt': 'bd526aa393ffb06f97430681731cbacf70d3e8b60d9088b038f5abe066808949',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/EXPECTED.txt': 'b70bea0e671c8623d159af4fa429d0a068fb5983f552679da3454f8476fa676b',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/PREREG.md': '54ecc5fd3719d8fcfae48eeeba98c4bb2a667656c84c5a20ea699025a1d370f3',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/README.md': 'd19abcd47525869c88d8c6e6c03a7004620cfdd65568268936a46de863445391',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/RUN.md': '6e56284745a4747d344b4401f79bf90cee4c2cee49bf6816966eff165d84d7be',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/SHA256SUMS': '8cf05c5d42f695395f4e5cbd8967289cc70d4fe74031d18fedc959f6b46d37bc',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/break.py': '8f94eb9a792c6663f7374973ebd7c0e33954b34a402c788d57a40ebdde8b1ad7',
+ 'notes/C-H3-SIGNED-CURRENT-PHASE-READ-N/verify.py': '4d6abec12aded0f116978c0a900b054a9b91969be68b5b79e0725e97fd40a0a9',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/EXPECTED.txt': '85da1651ca1749178dfaa67a1ea769ecb4bb0ec1b8e295e12f61b83132fc6466',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/PREREG.md': '5a5181623511d057bd522de97517b8c89896b33c17f9a0e6eeacb3d3b09087e2',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RESULT.md': 'f8a3acfe16cfbc94609ebc7ec87adf2bb3e586bb22595d20ecd6913016a40709',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/RUN.md': '81722aa59c9412c7a679ce0ae91a6855173a5e2828dd601efdd82ce24149a61b',
+ 'probes/P-CONTACT-FIVE-OPTICAL-CYCLE-1/verify.py': 'cc4afe9db430a237afdfbcdb4ffc8b16038934f7c007772639b165bbf38c3da2',
+ 'probes/P-J-INERT-NORM-ORDER-1/EXPECTED.txt': '4230655cd416cc481dd68258005ce9e41ffbd999b7adeb4b6da4b5feb04b631d',
+ 'probes/P-J-INERT-NORM-ORDER-1/PREREG.md': '8486063588767aa68ac9177b69d45da7a5198538535a992edbad5920050697cc',
+ 'probes/P-J-INERT-NORM-ORDER-1/RESULT.md': '06f96bd78af257ab1c880aacc2e98924c4b3401f73063e527beb1096ecef0796',
+ 'probes/P-J-INERT-NORM-ORDER-1/RUN.md': 'fc617352a842abc669a6ce57ac169d0a976c37a9c5b55582f94fb07b469a5aee',
+ 'probes/P-J-INERT-NORM-ORDER-1/verify.py': '2c8d2931c80e959492855a8c93d92c924db7eda79e4311b2dc88e930f14aef3f',
+ 'probes/P-U-OBSERVATION-HORIZON-1/EXPECTED.txt': '118a1c7e5f15d277b633bd8dff6d3f751c0c5e5fd98f9f039069e38147dd7726',
+ 'probes/P-U-OBSERVATION-HORIZON-1/PREREG.md': '5f91b5f560aee533fa9e5439217d3e6e6a7042a1bc75d824d971218678ad0aed',
+ 'probes/P-U-OBSERVATION-HORIZON-1/RESULT.md': '991c8928e262b9e0815685003eee95ee2262c1a2f3cda4d6c8a55544bd59e1c8',
+ 'probes/P-U-OBSERVATION-HORIZON-1/RUN.md': 'a239148b4957958137c717e0052ba2a8f7fc35578b0dda0918e47d8f8b7b7165',
+ 'probes/P-U-OBSERVATION-HORIZON-1/verify.py': 'd123018c75f8b40a8a5065c5abe794f60681c7a6241c179030779cb06e65360b',
+ 'reproduce/h3-signed-current-phase-read/EXPECTED.txt': 'f0a7122f0323e042566432ac8ffa67377d8f912ef577f6083a38019170f103f8',
+ 'reproduce/h3-signed-current-phase-read/README.md': 'f56aabc6633a1a01ea1855b06ba7b616be60ffb158ca7926b3677a93dc5053a1',
+ 'reproduce/h3-signed-current-phase-read/verify.py': '1751e8afcd0d427b528f40bb46515adefa67db36c09b37801281bac4e24738a8'}
+V119_REPRODUCTIONS = frozenset(('h3-signed-current-phase-read',))
+
+V119_CHECKS = (
+    ('V119-PRIOR-BYTES',
+     'the pinned reverse fold reconstructs exact v118 inputs before all 272 historical guards'),
+    ('V119-CLAIM-LEDGERS',
+     'four L1 theorems and one finite computation have their own Canon headings and preserve prior rows'),
+    ('V119-EVIDENCE',
+     'the new evidence and lifecycle rows bind the exact source and reproduction bytes'),
+    ('V119-BOUNDARY',
+     'the 25 live owners and gate ledgers persist with the declared edges and one new reproduction'),
+)
+
+
+@lru_cache(maxsize=1)
+def v119_current_inputs():
+    """Restore v118 from the byte-checked v119 view."""
+    latest = v120_current_inputs()
+    if latest is None:
+        return None
+    if V119_INPUT_PATCH.keys() != V118_INPUT_PATCH.keys():
+        return None
+    current, previous = {}, {}
+    try:
+        for relative, contract in V119_INPUT_PATCH.items():
+            data = latest[1][relative]
+            if (len(data) != contract['current_bytes']
+                    or hashlib.sha256(data).hexdigest() != contract['current_sha256']):
+                return None
+            prior = v111_restore_bytes(data, contract)
+            if prior is None:
+                return None
+            current[relative], previous[relative] = data, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v118_reproduction_dirs():
+    """Project the current reproduction directory set back to v118."""
+    return (frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
+            - V119_REPRODUCTIONS - V122_NOTES_REPRODUCTIONS)
+
+
+def v119_current_checks():
+    failed = [(tag, description, False) for tag, description in V119_CHECKS]
+    inputs = v119_current_inputs()
+    if inputs is None:
+        return failed
+    current, previous = inputs
+
+    def appended(name):
+        relative = 'canon/' + name
+        suffix = ''.join('\t'.join(fields) + '\n' for fields in V119_ADDITIONS[name])
+        return current[relative] == previous[relative] + suffix.encode('utf-8')
+
+    try:
+        declarations = all(appended(name) for name in ('REGISTRY.tsv', 'NORMATIVE.tsv'))
+        canon = current['canon/CANON.md'].decode('utf-8')
+        for claim, status, _, section, _, _ in V119_ADDITIONS['REGISTRY.tsv']:
+            heading = f'\n### {claim} [{status}]\n'
+            heading_at = canon.index(heading)
+            section_at = canon.rfind('\n## ', 0, heading_at)
+            declarations = (declarations and canon.count(heading) == 1 and section_at >= 0
+                            and canon[section_at + 4:].splitlines()[0] == section)
+        provenance = (
+            appended('EVIDENCE.tsv') and appended('HISTORY.tsv')
+            and all(hashlib.sha256(v117_exact_path(ROOT / name)).hexdigest() == digest
+                    for name, digest in V119_SOURCE_DIGESTS.items())
+        )
+        boundary = (
+            appended('DEPENDENCIES.tsv')
+            and all(current['canon/' + name] == previous['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'CORE_SELECTION.tsv', 'GATES.tsv',
+            ))
+            and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
+            and not any(path.is_symlink() for path in REPRODUCE.iterdir())
+            and frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
+            == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS
+            | V117_REPRODUCTIONS | V119_REPRODUCTIONS | V122_NOTES_REPRODUCTIONS
+        )
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [(tag, description, ok) for (tag, description), ok in
+            zip(V119_CHECKS, (True, declarations, provenance, boundary))]
+
+
+# Byte-pinned v118 inputs and their inverse into v117.
+V118_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1651097,
+                    'current_sha256': '90a803672b13ec663d8f6d224bf54764e511469b43e85534f6dbc379dda0d17b',
+                    'prior_bytes': 1624192,
+                    'prior_sha256': '93a8d0c17ed88d93a62b56c44d65b6903c980654f7e5ea82da7e363a510a22a9',
+                    'restore': [(0, 1, '# TWIST-J Public Canon v117\n'),
+                                (2,
+                                 3,
+                                 '**Release identity.** Public Canon v117. Normative authority and '
+                                 'activation\n'),
+                                (14690, 14944, ''),
+                                (18912, 18970, '')]},
+ 'canon/CHANGELOG.md': {'current_bytes': 226471,
+                        'current_sha256': '5df0849616c5a7ec1957ef9a9ca01b04b4fb955d8a8e0626ae48a6f96b7ddec9',
+                        'prior_bytes': 225498,
+                        'prior_sha256': '3e8d20e6ec9caf2abb1e09c9e657e4d738f968b71410ef57f6084a6a83be4b34',
+                        'restore': [(1, 20, ''),
+                                    (23, 23, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                                    (25, 25, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'canon/CORE.md': {'current_bytes': 17207,
+                   'current_sha256': '8d52ea6da07a207473e7c04255ea3a01d97cb0b27535238d5e98ff003a8bceb9',
+                   'prior_bytes': 17207,
+                   'prior_sha256': '6b5e15ce3bc50b38bcbea3c77cac5873e43b8d799a508388f775436e1de5baef',
+                   'restore': [(2,
+                                3,
+                                '**Release identity:** Public Canon v117. Authority and activation '
+                                'are declared\n'),
+                               (12,
+                                13,
+                                'Public Canon v117 also declares a discrete architecture.\n')]},
+ 'canon/CORE_SELECTION.tsv': {'current_bytes': 349,
+                              'current_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'prior_bytes': 349,
+                              'prior_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'restore': []},
+ 'canon/DEPENDENCIES.tsv': {'current_bytes': 209771,
+                            'current_sha256': 'e50c3a81d53b7b5562f389f93286b6cd3d96897b7d4faf19915e6f2a03b67b85',
+                            'prior_bytes': 208812,
+                            'prior_sha256': 'ae5c4b464da6571c7c4b360d11526bd993def73c3dbe867b1cedcda46d396d1e',
+                            'restore': [(1257, 1262, '')]},
+ 'canon/EVIDENCE.tsv': {'current_bytes': 129441,
+                        'current_sha256': '41f75d6a8dcf6d11a3d11d4b4209e1a1c70c35eee6c59ff5739116e672ae8ca5',
+                        'prior_bytes': 128168,
+                        'prior_sha256': 'e2485cf2420dec447f47c20079405add54c05f63cee5db2e906a4872c6978ac8',
+                        'restore': [(640, 646, '')]},
+ 'canon/FRONTIER.md': {'current_bytes': 25630,
+                       'current_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'prior_bytes': 25630,
+                       'prior_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'restore': []},
+ 'canon/FRONTIER_PROGRAMS.tsv': {'current_bytes': 1444,
+                                 'current_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'prior_bytes': 1444,
+                                 'prior_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'restore': []},
+ 'canon/GATES.tsv': {'current_bytes': 13927,
+                     'current_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'prior_bytes': 13927,
+                     'prior_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'restore': []},
+ 'canon/HISTORY.tsv': {'current_bytes': 549802,
+                       'current_sha256': '60a4bae4899e79fcbf541e7a4431910098e2c2d1d8d529a86ee3c2c65882cd9e',
+                       'prior_bytes': 546722,
+                       'prior_sha256': '6fc05d25c552f55f89c583173c80004d23ef0a4a790785dd7b6c379c9ce83eb0',
+                       'restore': [(1191, 1197, '')]},
+ 'canon/LEDGER.md': {'current_bytes': 5531,
+                     'current_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'prior_bytes': 5531,
+                     'prior_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'restore': []},
+ 'canon/NORMATIVE.tsv': {'current_bytes': 83281,
+                         'current_sha256': '7cd701d8b71fc46bdafa85d7d877146505d5f2a6e009b5d8e538d5caaedded43',
+                         'prior_bytes': 82335,
+                         'prior_sha256': '6f13f3bb75e076790033e456d1b94ffd58d516c9bb70c9b1fba056f3892d061d',
+                         'restore': [(705, 711, '')]},
+ 'canon/REGISTRY.tsv': {'current_bytes': 629317,
+                        'current_sha256': 'e8d3228870b432f3fa51cc5154a85386d8eca398e4a409cd1ad02e60ce290afb',
+                        'prior_bytes': 624210,
+                        'prior_sha256': 'c3890ddd11f97afc16b716f8bcde03d690a9ffcd959f951dc60a7bc266438f87',
+                        'restore': [(640, 646, '')]},
+ 'canon/SHA256SUMS': {'current_bytes': 415,
+                      'current_sha256': '5f806403c2876b98ceeda1c3fa4f05b8a9347236e7bccef383d0d1c2b9cce5b3',
+                      'prior_bytes': 415,
+                      'prior_sha256': '6dc61a44b0e31d0a17b6744160d28f4aaae22d563894dd4754fe0d2e7ac6df53',
+                      'restore': [(0,
+                                   2,
+                                   '93a8d0c17ed88d93a62b56c44d65b6903c980654f7e5ea82da7e363a510a22a9  '
+                                   'canon/CANON.md\n'
+                                   '6b5e15ce3bc50b38bcbea3c77cac5873e43b8d799a508388f775436e1de5baef  '
+                                   'canon/CORE.md\n'),
+                                  (3,
+                                   5,
+                                   'c3890ddd11f97afc16b716f8bcde03d690a9ffcd959f951dc60a7bc266438f87  '
+                                   'canon/REGISTRY.tsv\n'
+                                   '3e8d20e6ec9caf2abb1e09c9e657e4d738f968b71410ef57f6084a6a83be4b34  '
+                                   'canon/CHANGELOG.md\n')]},
+ 'canon/STATUS_COUNTS.tsv': {'current_bytes': 244,
+                             'current_sha256': '7d20da53559c5672fed0642b8b6da4eca4641e8572f6755eba194f1c2128f2f8',
+                             'prior_bytes': 244,
+                             'prior_sha256': '900d913689b9f463ce9afd96d29861c0227252aac86e20982ad88315f2343999',
+                             'restore': [(1, 2, 'claims\t639\n'),
+                                         (3, 4, 'status_T\t483\n'),
+                                         (5, 6, 'status_C\t50\n'),
+                                         (11, 12, 'evidence_none\t203\n'),
+                                         (14, 15, 'evidence_two-architecture\t396\n')]},
+ 'tools/test_architecture_map_report.py': {'current_bytes': 55235,
+                                           'current_sha256': '889cbf39014275b39fedf3a00f6a40a2cec58b0340e7ef570d3791644cb541b3',
+                                           'prior_bytes': 54476,
+                                           'prior_sha256': '2ad96bf79a70e122f8619ba4cfc23a4e024daabed0d0b31ec765b0e25470375c',
+                                           'restore': [(153, 155, ''),
+                                                       (174, 179, ''),
+                                                       (191,
+                                                        192,
+                                                        '            self.assertNotIn(item, '
+                                                        'self.report.dependency_terminals)\n'),
+                                                       (235, 240, ''),
+                                                       (389,
+                                                        391,
+                                                        '        # v117 adds four L1 theorems and '
+                                                        'one finite H3 computation.\n'
+                                                        '        '
+                                                        'self.assertEqual(self.report.claims, '
+                                                        '639)\n'),
+                                                       (393,
+                                                        394,
+                                                        '            {"C": 50, "D": 62, "F": 19, '
+                                                        '"H": 2, "O": 23, "T": 483},\n'),
+                                                       (398, 399, '                "none": 203,\n'),
+                                                       (401,
+                                                        402,
+                                                        '                "two-architecture": '
+                                                        '396,\n'),
+                                                       (411,
+                                                        412,
+                                                        '        '
+                                                        'self.assertEqual(len(self.report.dependency_terminals), '
+                                                        '94)\n')]}}
+V118_ADDITIONS = {'DEPENDENCIES.tsv': [('RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP',
+                       'RELATIVE-CONTACT-INTEGRAL-LAW',
+                       'REQUIRES',
+                       'The admitted named contact supplies the exact linear map in the declared '
+                       'slot carrier.'),
+                      ('RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP',
+                       'RELATIVE-CONTACT-INTEGRAL-LAW',
+                       'REQUIRES',
+                       'The total parity-guarded pair law supplies admission, integrality, '
+                       'reversal and fifth powers.'),
+                      ('C-H3-P7-QUINTIC-MATERIAL-READER-N',
+                       'H3-FUNDED-LONGWAVE-SECTOR',
+                       'REQUIRES',
+                       'The shared native law and exact accounts in its subsection specify the H3 '
+                       'step and conserved quantities used by the finite experiment.'),
+                      ('RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                       'RELATIVE-CONTACT-INTEGRAL-LAW',
+                       'REQUIRES',
+                       'The admitted pair formula gives every parity-block numerator in the '
+                       'literal slot basis.'),
+                      ('RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT',
+                       'RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                       'REQUIRES',
+                       'The parity-frame leading residue characterizes a bad transfer and supplies '
+                       'the rank-one top residue of the tail ending in its only half block.')],
+ 'EVIDENCE.tsv': [('RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP',
+                   'EV-RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP',
+                   'INLINE_CANON',
+                   'inline',
+                   'ebc458e59b9363ad8b96c9aba2ff60f96320e34e58d8c8febaf64a7ec7b40182',
+                   'registry-scope-sha256-v1',
+                   'none'),
+                  ('RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP',
+                   'EV-RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP',
+                   'INLINE_CANON',
+                   'inline',
+                   'c8c3c4ddfeb673c041a451af2753efcd33738af75d70bc65ff817201e5cd9591',
+                   'registry-scope-sha256-v1',
+                   'none'),
+                  ('C-H3-P7-QUINTIC-MATERIAL-READER-N',
+                   'EV-C-H3-P7-QUINTIC-MATERIAL-READER-N',
+                   'PUBLIC_PROBE',
+                   'probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/RESULT.md',
+                   'cb8b773df2c6c8dd5f13fd952d23b69c093edb0a2e60cff5c8dabf491770321c',
+                   'bundle-manifest-sha256-v1',
+                   'two-architecture'),
+                  ('RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION',
+                   'EV-RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION',
+                   'INLINE_CANON',
+                   'inline',
+                   'df46e151225f1209309fd51ee986678b53aaa5a6e5988ea7183949e61e3e5ec9',
+                   'registry-scope-sha256-v1',
+                   'none'),
+                  ('RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                   'EV-RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                   'INLINE_CANON',
+                   'inline',
+                   '0c88880362ccac3e931263f6a306c0294d0041f8b99403982607a619817885ac',
+                   'registry-scope-sha256-v1',
+                   'none'),
+                  ('RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT',
+                   'EV-RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT',
+                   'INLINE_CANON',
+                   'inline',
+                   'c83f09edef0e6e355be4ec4b76761b5b26d85f087f1b7a6b0dfca5a208beab13',
+                   'registry-scope-sha256-v1',
+                   'none')],
+ 'HISTORY.tsv': [('CANON118-DECLARE-RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP',
+                  '1',
+                  '2026-11-29',
+                  'canon-v118',
+                  'RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'ebc458e59b9363ad8b96c9aba2ff60f96320e34e58d8c8febaf64a7ec7b40182',
+                  'EV-RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP',
+                  'inline',
+                  'ebc458e59b9363ad8b96c9aba2ff60f96320e34e58d8c8febaf64a7ec7b40182',
+                  'Declare the exact theorem audited in public probe '
+                  'P-CONTACT-FOUR-SLOT-AND-GUARDED-PATH-1 (#2152). Public source '
+                  '81f7710e484736316fe95bb66cd7be3f86b34b76.'),
+                 ('CANON118-DECLARE-RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP',
+                  '1',
+                  '2026-11-29',
+                  'canon-v118',
+                  'RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'c8c3c4ddfeb673c041a451af2753efcd33738af75d70bc65ff817201e5cd9591',
+                  'EV-RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP',
+                  'inline',
+                  'c8c3c4ddfeb673c041a451af2753efcd33738af75d70bc65ff817201e5cd9591',
+                  'Declare the exact theorem audited in public probe '
+                  'P-CONTACT-FOUR-SLOT-AND-GUARDED-PATH-1 (#2152). Public source '
+                  '81f7710e484736316fe95bb66cd7be3f86b34b76.'),
+                 ('CANON118-DECLARE-C-H3-P7-QUINTIC-MATERIAL-READER-N',
+                  '1',
+                  '2026-11-29',
+                  'canon-v118',
+                  'C-H3-P7-QUINTIC-MATERIAL-READER-N',
+                  'DECLARE',
+                  '-',
+                  'C',
+                  '61cf5ac54cc4c5c87e087627005007f5b4a30bce4df6b82ea58b709e9117e8a8',
+                  'EV-C-H3-P7-QUINTIC-MATERIAL-READER-N',
+                  'probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/RESULT.md',
+                  'cb8b773df2c6c8dd5f13fd952d23b69c093edb0a2e60cff5c8dabf491770321c',
+                  'Declare the bounded receiver result and its integral-representative collision '
+                  'from public probe P-H3-P7-QUINTIC-MATERIAL-READER-1 (#2150).'),
+                 ('CANON118-DECLARE-RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION',
+                  '1',
+                  '2026-11-29',
+                  'canon-v118',
+                  'RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'df46e151225f1209309fd51ee986678b53aaa5a6e5988ea7183949e61e3e5ec9',
+                  'EV-RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION',
+                  'inline',
+                  'df46e151225f1209309fd51ee986678b53aaa5a6e5988ea7183949e61e3e5ec9',
+                  'Declare the exact classification in the global unitary group, count and '
+                  'matching-lattice theorem audited in public probe P-CONTACT-DENOMINATOR-TWO-1 '
+                  '(#2153). Public source b6f8229a527f0ab384e078dcac9d748314828cfc.'),
+                 ('CANON118-DECLARE-RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                  '1',
+                  '2026-11-29',
+                  'canon-v118',
+                  'RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  '0c88880362ccac3e931263f6a306c0294d0041f8b99403982607a619817885ac',
+                  'EV-RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                  'inline',
+                  '0c88880362ccac3e931263f6a306c0294d0041f8b99403982607a619817885ac',
+                  'Declare the public five-slot criterion, cyclic obstruction and contextual-loss '
+                  'witness from #2154, and derive the complete odd-chain local splitting criterion '
+                  'algebraically from the spectral formula. Public source '
+                  'fbe2086e78eee1464169737083640be5dde40468.'),
+                 ('CANON118-DECLARE-RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT',
+                  '1',
+                  '2026-11-29',
+                  'canon-v118',
+                  'RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT',
+                  'DECLARE',
+                  '-',
+                  'T',
+                  'c83f09edef0e6e355be4ec4b76761b5b26d85f087f1b7a6b0dfca5a208beab13',
+                  'EV-RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT',
+                  'inline',
+                  'c83f09edef0e6e355be4ec4b76761b5b26d85f087f1b7a6b0dfca5a208beab13',
+                  'Declare the all-length isolated-segment theorem from the exact fixed-input '
+                  'proof, with bounded public audit P-CONTACT-FIVE-ISOLATED-SEGMENT-1. Public '
+                  'source 5fe399d10a50cee34fd10e6800f5489249ce6094.')],
+ 'NORMATIVE.tsv': [('RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP',
+                    'THEOREM',
+                    'RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP'),
+                   ('RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP',
+                    'THEOREM',
+                    'RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP'),
+                   ('C-H3-P7-QUINTIC-MATERIAL-READER-N',
+                    'COMPUTATION',
+                    'C-H3-P7-QUINTIC-MATERIAL-READER-N',
+                    'C',
+                    'L1',
+                    '',
+                    'canon/CANON.md::C-H3-P7-QUINTIC-MATERIAL-READER-N'),
+                   ('RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION',
+                    'THEOREM',
+                    'RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION'),
+                   ('RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                    'THEOREM',
+                    'RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION'),
+                   ('RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT',
+                    'THEOREM',
+                    'RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT',
+                    'T',
+                    'L1',
+                    '',
+                    'canon/CANON.md::RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT')],
+ 'REGISTRY.tsv': [('RELATIVE-CONTACT-FOUR-SLOT-LINEAR-GROUP',
+                   'T',
+                   'At L1 on the sum-zero subspace of four labelled slots over Q(j) or Q_2(j), the '
+                   'linear contacts at 12, 23 and 34 generate (C_5 x C_5)*C_5. In the ordered '
+                   'frame E=(1,1,-1,-1), F=(1,-1,1,-1), G=(1,-1,-1,1), the dyadic denominator '
+                   'depth of each reduced alternating word is the number of nonidentity middle '
+                   'blocks plus the number of end blocks with unequal phases.',
+                   '2. Time, space, and the decoder',
+                   'inline',
+                   'A reduced word with a different depth in the stated frame, or a nonempty '
+                   'reduced word acting as identity.'),
+                  ('RELATIVE-CONTACT-FINITE-PATH-GUARDED-GROUP',
+                   'T',
+                   'At L1 on O^n for every finite path with n>=2 labelled slots, the individually '
+                   'selectable total parity-guarded adjacent contacts have exactly the fifth-power '
+                   'relations and commutations of disjoint edges. An integral witness is '
+                   'constructed for every nonempty graphically reduced word. The same presentation '
+                   'holds on the integral sum-zero subspace for odd n.',
+                   '2. Time, space, and the decoder',
+                   'inline',
+                   'A nonempty graphically reduced word acting identically on the full carrier, or '
+                   'on the integral sum-zero carrier for an odd number of slots.'),
+                  ('C-H3-P7-QUINTIC-MATERIAL-READER-N',
+                   'C',
+                   'At L1 on the fixed even-first 8 by 6 H3 torus, the Q=82523 receiver produces '
+                   'the five prescribed full16 signed material pairs and distinct '
+                   'tick-17-through-20 native B-tag codes on all 30 specified p=7 fields. All 500 '
+                   'funded within-account full16 substitutions preserve the host cut accounts and '
+                   'radiation and give the donor quartets and tags at the four ports, as do their '
+                   'register-only controls. Payment-only controls retain the host outcome. The '
+                   'trajectories reverse exactly. The ten beta=8 controls retain their respective '
+                   'marks but give the blank signed material and code 0000; the original-order '
+                   'n=1,4 pair has marks j^4 and j with equal initial slotwise norms and complete '
+                   'ledgers at total Q=82785.',
+                   '2. Time, space, and the decoder',
+                   'probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/RESULT.md',
+                   'An exact replay contradicting the registered marks, finite material or action '
+                   'table, incoming radiation, funded or single-intervention outcome, account or '
+                   'cone check, inverse, source-off control or beta=8 collision rejects the '
+                   'affected finite result. Custody, runtime or stdout-byte failure without an '
+                   'exact contradiction is STOP.'),
+                  ('RELATIVE-CONTACT-DENOMINATOR-TWO-CLASSIFICATION',
+                   'T',
+                   'At L1 in the full ordinary slot basis for every finite N>=1, a Hermitian '
+                   'unitary over O[1/2] fixing the all-ones vector and congruent to the identity '
+                   'modulo 1-j satisfies 2g integral exactly when it is the uniquely phased '
+                   'matching of disjoint order-five pair rotations. Their number at size N is the '
+                   'stated matching sum and recurrence. The elements carrying the matching '
+                   'congruence lattice into Z_2[j]^N are precisely its stabilizer, the phases on '
+                   'that matching, and distinct matching lattices have no transporter in the '
+                   'global group.',
+                   '2. Time, space, and the decoder',
+                   'inline',
+                   'A matrix satisfying the hypotheses and denominator bound outside the unique '
+                   'matching classification, an incorrect matching count, a lattice inclusion '
+                   'outside the asserted stabilizer, or a transporter between distinct matching '
+                   'lattices.'),
+                  ('RELATIVE-CONTACT-FIVE-SLOT-LEADING-DIRECTION',
+                   'T',
+                   'At L1 in the literal linear five-slot basis on O[1/2]^5, the leading residue '
+                   'of an alternating m-block word is governed by the two-dimensional parity-frame '
+                   'matrix product. Its rank and projective directions give exactly when '
+                   'denominator depth m survives. For cyclically alternating words with at most '
+                   'one bad cyclic half-to-half transfer a rotation has depth m, forcing a '
+                   'nonidentity word. The odd-chain parity-projection eigenvalues have the stated '
+                   'cyclotomic expression. For odd N>=3 this simple spectrum splits over Q_2(j) '
+                   'exactly at N=3,5,15,17. At N=17 the primitive trace belongs to Q_2(j) while '
+                   'the primitive root does not. For odd N>=7 the global spectrum is not contained '
+                   'in the real quadratic subfield of Q(j). The displayed finite word has one bad '
+                   'linear transfer and depth 20 of 22, while its isolated bad interval has depth '
+                   '12 of 13. Full five-slot linear faithfulness remains open.',
+                   '2. Time, space, and the decoder',
+                   'inline',
+                   'An alternating word violating the leading-residue factorization, rank or '
+                   'projective criterion, a cyclically alternating identity with at most one bad '
+                   'transfer, a mismatch in either exact depth of the displayed contextual '
+                   'example, or a violation of the stated odd-chain spectrum or the stated local '
+                   'splitting classification for odd N>=3.'),
+                  ('RELATIVE-CONTACT-FIVE-SLOT-ISOLATED-SEGMENT',
+                   'T',
+                   'At L1 in the ordinary linear five-slot basis on O[1/2]^5, an isolated '
+                   'alternating word of an initial half block, r>=0 full blocks and a terminal '
+                   'half block has depth r+2 for a good half-to-half transfer and r+1 for a bad '
+                   'transfer. This isolated rule does not extend to counting bad transfers in '
+                   'arbitrary words, as shown by the stated 22-block contextual counterexample.',
+                   '2. Time, space, and the decoder',
+                   'inline',
+                   'An isolated word of the stated form whose exact ordinary-basis denominator '
+                   'depth differs from the prescribed value, or an exact replay contradicting the '
+                   'displayed contextual counterexample.')]}
+V118_SOURCE_DIGESTS = {'probes/P-CONTACT-DENOMINATOR-TWO-1/PREREG.md': 'c86624fdd8a4c1f27a5aad55cf63dea576f60ccd419eb8d964756b6a9004e39b',
+ 'probes/P-CONTACT-FIVE-ISOLATED-SEGMENT-1/PREREG.md': 'e03a4b2b5440cef1d166882b6f4fa40dff2798ff988a3502669a63cdfc0d5ad9',
+ 'probes/P-CONTACT-FIVE-LEADING-DIRECTION-1/PREREG.md': '956b8e7a3e329fa8d0703dc66171adb7ab86ee5f0d42ef486d10ea6e8f9661db',
+ 'probes/P-CONTACT-FOUR-SLOT-AND-GUARDED-PATH-1/PREREG.md': 'e979694186d4b1710c548163312e0c593cfdb242d43c4bf778c981cefd2a6e76',
+ 'probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/EXPECTED.txt': '066c5c5551f03f712c5dd15b3ae1138ea71dd935b884511448a69a0658ad6176',
+ 'probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/PREREG.md': '2c4dc91212d7b6a32251ad5d07c8e0f267c0728e05a14d75a09673c373210418',
+ 'probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/RESULT.md': 'ce504c4799d124a0b16d8e4aa35fd53920e03b5853f4bd46d3bc0a0e1103a2b3',
+ 'probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/RUN.md': '68ca62aa024ebac5599ad9a223c164116804aa3ac7f49ba741bea7235fdcadea',
+ 'probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/receiver.json': '72787e2013eb067a0079d6179917159fa358d00dbb50f10674de68bee254ed50',
+ 'probes/P-H3-P7-QUINTIC-MATERIAL-READER-1/verify.py': '3e72d9e8a8b832b16cad3d1b2c2d4d137d858911a13fd91b8fd35fcb1379606c'}
+V118_CHECKS = (('V118-PRIOR-BYTES',
+  'the pinned reverse fold reconstructs exact v117 inputs before all 268 historical guards'),
+ ('V118-CLAIM-LEDGERS',
+  'the declared L1 rows have their own Canon headings and preserve all prior registry and '
+  'normative rows'),
+ ('V118-EVIDENCE', 'the declared evidence and history rows bind the reviewed public source bytes'),
+ ('V118-BOUNDARY',
+  'the live owners, gate ledgers and reproduction inventory persist, with only the declared '
+  'dependency additions'))
+
+
+@lru_cache(maxsize=1)
+def v118_current_inputs():
+    """Check v118 inputs and reconstruct exact v117 bytes for the historical audit."""
+    if V118_INPUT_PATCH.keys() != V117_INPUT_PATCH.keys():
+        return None
+    latest = v119_current_inputs()
+    if latest is None:
+        return None
+    current, previous = {}, {}
+    try:
+        for relative, contract in V118_INPUT_PATCH.items():
+            data = latest[1][relative]
+            if (len(data) != contract['current_bytes']
+                    or hashlib.sha256(data).hexdigest() != contract['current_sha256']):
+                return None
+            prior = v111_restore_bytes(data, contract)
+            if prior is None:
+                return None
+            current[relative], previous[relative] = data, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v118_current_checks():
+    failed = [(tag, description, False) for tag, description in V118_CHECKS]
+    inputs = v118_current_inputs()
+    if inputs is None:
+        return failed
+    current, previous = inputs
+
+    def appended(name):
+        old = previous['canon/' + name]
+        new = current['canon/' + name]
+        expected = V118_ADDITIONS.get(name, [])
+        suffix = ''.join('\t'.join(fields) + '\n' for fields in expected)
+        return new == old + suffix.encode('utf-8')
+
+    try:
+        declarations = all(appended(file) for file in ('REGISTRY.tsv', 'NORMATIVE.tsv'))
+        canon = current['canon/CANON.md'].decode('utf-8')
+        for claim, status, _, section, _, _ in V118_ADDITIONS['REGISTRY.tsv']:
+            heading = f'\n### {claim} [{status}]\n'
+            heading_at = canon.index(heading)
+            section_at = canon.rfind('\n## ', 0, heading_at)
+            declarations = (declarations and canon.count(heading) == 1 and section_at >= 0
+                            and canon[section_at + 4:].splitlines()[0] == section)
+        provenance = (
+            appended('EVIDENCE.tsv') and appended('HISTORY.tsv')
+            and all(hashlib.sha256(v117_exact_path(ROOT / name)).hexdigest() == digest
+                    for name, digest in V118_SOURCE_DIGESTS.items())
+        )
+        boundary = (
+            appended('DEPENDENCIES.tsv')
+            and all(current['canon/' + name] == previous['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'CORE_SELECTION.tsv', 'GATES.tsv',
+            ))
+            and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
+            and not any(path.is_symlink() for path in REPRODUCE.iterdir())
+            and v118_reproduction_dirs()
+            == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS | V117_REPRODUCTIONS
+        )
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [(tag, description, ok) for (tag, description), ok in
+            zip(V118_CHECKS, (True, declarations, provenance, boundary))]
+
+
+
+# Byte-pinned inputs for v117 and their inverse into v116.
+V117_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1624192,
+                    'current_sha256': '93a8d0c17ed88d93a62b56c44d65b6903c980654f7e5ea82da7e363a510a22a9',
+                    'prior_bytes': 1568802,
+                    'prior_sha256': 'ea4f924dc02838fcfe47d9b983bc0be929da7378ee9278c48831f34a5c393695',
+                    'restore': [(0,
+                                 3,
+                                 '# TWIST-J Public Canon v116\n'
+                                 '\n'
+                                 '**Release identity.** Public Canon v116. Normative authority and '
+                                 'activation\n'),
+                                (5672, 5846, ''),
+                                (9920, 10769, ''),
+                                (11282, 11295, ''),
+                                (18608, 18658, '')]},
+ 'canon/CHANGELOG.md': {'current_bytes': 225498,
+                        'current_sha256': '3e8d20e6ec9caf2abb1e09c9e657e4d738f968b71410ef57f6084a6a83be4b34',
+                        'prior_bytes': 224809,
+                        'prior_sha256': '2e03900a71752a782586982d78b548556a8a7fffb7dc66fb331ee2b5f9c69266',
+                        'restore': [(2, 18, ''),
+                                    (20, 20, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                                    (22, 22, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'canon/CORE.md': {'current_bytes': 17207,
+                   'current_sha256': '6b5e15ce3bc50b38bcbea3c77cac5873e43b8d799a508388f775436e1de5baef',
+                   'prior_bytes': 17207,
+                   'prior_sha256': 'f41407b96706513e772a09660b746e0cd0e5574e796f291698c9eccf66ddaa32',
+                   'restore': [(2,
+                                3,
+                                '**Release identity:** Public Canon v116. Authority and activation '
+                                'are declared\n'),
+                               (12,
+                                13,
+                                'Public Canon v116 also declares a discrete architecture.\n')]},
+ 'canon/CORE_SELECTION.tsv': {'current_bytes': 349,
+                              'current_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'prior_bytes': 349,
+                              'prior_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'restore': []},
+ 'canon/DEPENDENCIES.tsv': {'current_bytes': 208812,
+                            'current_sha256': 'ae5c4b464da6571c7c4b360d11526bd993def73c3dbe867b1cedcda46d396d1e',
+                            'prior_bytes': 207257,
+                            'prior_sha256': 'f1a692670236ad92e2e8cd80e9903ab19c8a7037da4c5ce6e3f3e230a3c3e957',
+                            'restore': [(1247, 1257, '')]},
+ 'canon/EVIDENCE.tsv': {'current_bytes': 128168,
+                        'current_sha256': 'e2485cf2420dec447f47c20079405add54c05f63cee5db2e906a4872c6978ac8',
+                        'prior_bytes': 127134,
+                        'prior_sha256': '3ed0f2eff146e6ef96608c55946b3ca8afc7c34176732dc50e61a6225083e4b7',
+                        'restore': [(635, 640, '')]},
+ 'canon/FRONTIER.md': {'current_bytes': 25630,
+                       'current_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'prior_bytes': 25630,
+                       'prior_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'restore': []},
+ 'canon/FRONTIER_PROGRAMS.tsv': {'current_bytes': 1444,
+                                 'current_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'prior_bytes': 1444,
+                                 'prior_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'restore': []},
+ 'canon/GATES.tsv': {'current_bytes': 13927,
+                     'current_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'prior_bytes': 13927,
+                     'prior_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'restore': []},
+ 'canon/HISTORY.tsv': {'current_bytes': 546722,
+                       'current_sha256': '6fc05d25c552f55f89c583173c80004d23ef0a4a790785dd7b6c379c9ce83eb0',
+                       'prior_bytes': 544678,
+                       'prior_sha256': '21cf01792441308828555d86350d33b7ae9794e0a860195cc7745f5c65fa3e64',
+                       'restore': [(1186, 1191, '')]},
+ 'canon/LEDGER.md': {'current_bytes': 5531,
+                     'current_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'prior_bytes': 5531,
+                     'prior_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'restore': []},
+ 'canon/NORMATIVE.tsv': {'current_bytes': 82335,
+                         'current_sha256': '6f13f3bb75e076790033e456d1b94ffd58d516c9bb70c9b1fba056f3892d061d',
+                         'prior_bytes': 81707,
+                         'prior_sha256': '8ebf804e00c48adc955d4512b3c996ede7448edb3f25e086d02da113fc6d08ff',
+                         'restore': [(700, 705, '')]},
+ 'canon/REGISTRY.tsv': {'current_bytes': 624210,
+                        'current_sha256': 'c3890ddd11f97afc16b716f8bcde03d690a9ffcd959f951dc60a7bc266438f87',
+                        'prior_bytes': 618354,
+                        'prior_sha256': '740774deb54a761b459a3dd09fd287646386f197adceada7f2194adab56ee058',
+                        'restore': [(635, 640, '')]},
+ 'canon/SHA256SUMS': {'current_bytes': 415,
+                      'current_sha256': '6dc61a44b0e31d0a17b6744160d28f4aaae22d563894dd4754fe0d2e7ac6df53',
+                      'prior_bytes': 415,
+                      'prior_sha256': '8d987a0b89f15f179e365726b910cb2b34dda9b686073de25fb59228a2673c9d',
+                      'restore': [(0,
+                                   2,
+                                   'ea4f924dc02838fcfe47d9b983bc0be929da7378ee9278c48831f34a5c393695  '
+                                   'canon/CANON.md\n'
+                                   'f41407b96706513e772a09660b746e0cd0e5574e796f291698c9eccf66ddaa32  '
+                                   'canon/CORE.md\n'),
+                                  (3,
+                                   5,
+                                   '740774deb54a761b459a3dd09fd287646386f197adceada7f2194adab56ee058  '
+                                   'canon/REGISTRY.tsv\n'
+                                   '2e03900a71752a782586982d78b548556a8a7fffb7dc66fb331ee2b5f9c69266  '
+                                   'canon/CHANGELOG.md\n')]},
+ 'canon/STATUS_COUNTS.tsv': {'current_bytes': 244,
+                             'current_sha256': '900d913689b9f463ce9afd96d29861c0227252aac86e20982ad88315f2343999',
+                             'prior_bytes': 244,
+                             'prior_sha256': '8b39ecb746c80c6af64a2e4ad416be5c153d2900529f8244b53cfc1e7ed00e4b',
+                             'restore': [(1, 2, 'claims\t634\n'),
+                                         (3, 4, 'status_T\t479\n'),
+                                         (5, 6, 'status_C\t49\n'),
+                                         (10, 12, 'reproductions\t43\nevidence_none\t201\n'),
+                                         (14, 15, 'evidence_two-architecture\t393\n')]},
+ 'tools/test_architecture_map_report.py': {'current_bytes': 54476,
+                                           'current_sha256': '2ad96bf79a70e122f8619ba4cfc23a4e024daabed0d0b31ec765b0e25470375c',
+                                           'prior_bytes': 54462,
+                                           'prior_sha256': '39a51eb1487a0a2f4f1146bc504d1d1aefde54f3f01cae2c3be1b6a74b13511b',
+                                           'restore': [(377,
+                                                        379,
+                                                        '        # v116 adds two finite H3 relay '
+                                                        'computations.\n'
+                                                        '        '
+                                                        'self.assertEqual(self.report.claims, '
+                                                        '634)\n'),
+                                                       (381,
+                                                        382,
+                                                        '            {"C": 49, "D": 62, "F": 19, '
+                                                        '"H": 2, "O": 23, "T": 479},\n'),
+                                                       (386, 387, '                "none": 201,\n'),
+                                                       (389,
+                                                        390,
+                                                        '                "two-architecture": '
+                                                        '393,\n'),
+                                                       (397,
+                                                        400,
+                                                        '            '
+                                                        'len(self.report.transitive_architecture_dependents), '
+                                                        '389\n'
+                                                        '        )\n'
+                                                        '        '
+                                                        'self.assertEqual(len(self.report.dependency_terminals), '
+                                                        '92)\n')]}}
+
+# Pinned public source heads and SHA-256 of the corresponding file bytes.
+V117_SOURCE_FILES = {'probes/P-H3-ROW0-PULSE-RETURN-1/RESULT.md': ('47e02915bf34608d270ed598a7275c05224bf287',
+                                               'ce1ef09cceb0f978c3942c8c3550779a1330d21bb13330233eaaee2df3c4b8a8'),
+ 'notes/QDD-STAR-LOCALIZATION/README.md': ('d91453e6d6256320a8e51e0a164b0cbf9f4910a3',
+                                           '3c8a1fb37ab93cf5b40fc54e88158152eae0f51f05e915de7883ac5dfbbd68cf'),
+ 'notes/QUADRATIC-MEMORY-SOURCE-SYMMETRY/README.md': ('5c47b58bd1fcd5702625b12f5766cfb150fc5414',
+                                                      'bf8b3cccfdb820f68ce6d716c80add9b03e09081442e62d831b1c06bcd918092'),
+ 'notes/C-QUADRATIC-MEMORY-AFFINE-BRANCH-COUNT-N/README.md': ('0ff48f747195a38e08c57ee5bf94a33315e4f112',
+                                                              'f897618c7831e74b70c939b006d2e39ed4e41919174a49cd7f39d93dde3b682a'),
+ 'notes/C-QUADRATIC-MEMORY-NATIVE-WORD-COUNT-N/README.md': ('16bfe6eeda21622e3b309a076b9369b8e970fe2f',
+                                                            '9080438280ee552901c2d70a905d23a3f3b42fd43eb9cc066066d8ae71ac0523'),
+ 'notes/C-QUADRATIC-MEMORY-AFFINE-BRANCH-COUNT-N/verify.py': ('0ff48f747195a38e08c57ee5bf94a33315e4f112',
+                                                              'bc1c3872a6f696fc88a3b818b0e34fb6d11028f6f92edbee3843a195249a147c'),
+ 'notes/C-QUADRATIC-MEMORY-AFFINE-BRANCH-COUNT-N/EXPECTED.txt': ('0ff48f747195a38e08c57ee5bf94a33315e4f112',
+                                                                 'a4ef2e5ab3d6098012499e52ca1a2cbecc878b4c7b10379fa334c418fb49d325'),
+ 'notes/C-QUADRATIC-MEMORY-NATIVE-WORD-COUNT-N/verify.py': ('16bfe6eeda21622e3b309a076b9369b8e970fe2f',
+                                                            'c2f7e5758ca92fe408764ed959218b9f53616b90a0faa196e122e7d990aa4fb2'),
+ 'notes/C-QUADRATIC-MEMORY-NATIVE-WORD-COUNT-N/EXPECTED.txt': ('16bfe6eeda21622e3b309a076b9369b8e970fe2f',
+                                                               '63744ea999067ea6db7d4e184c7537a6390c0510273323121643cc0707bd0f7f')}
+
+V117_SECTION = '2. Time, space, and the decoder'
+V117_CLAIMS = {
+    'C-H3-ROW0-PULSE-RETURN-N': (
+        'C', 'PUBLIC_PROBE', 'probes/P-H3-ROW0-PULSE-RETURN-1', '2059',
+        'probes/P-H3-ROW0-PULSE-RETURN-1/RESULT.md',
+    ),
+    'QDD-PAIR-INTERVENTION-LOCALIZATION': (
+        'T', 'INLINE_CANON', 'inline', '2061', 'notes/QDD-STAR-LOCALIZATION/README.md',
+    ),
+    'QUADRATIC-L5-SOURCE-SYMMETRY': (
+        'T', 'INLINE_CANON', 'inline', '2063', 'notes/QUADRATIC-MEMORY-SOURCE-SYMMETRY/README.md',
+    ),
+    'QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT': (
+        'T', 'REPRODUCTION', 'reproduce/quadratic-affine-alternatives', '2068',
+        'notes/C-QUADRATIC-MEMORY-AFFINE-BRANCH-COUNT-N/README.md',
+    ),
+    'QUADRATIC-L5-NATIVE-WORD-COUNT': (
+        'T', 'REPRODUCTION', 'reproduce/quadratic-native-word-count', '2072',
+        'notes/C-QUADRATIC-MEMORY-NATIVE-WORD-COUNT-N/README.md',
+    ),
+}
+V117_REPRODUCTIONS = frozenset(
+    Path(location).name for _, kind, location, _, _ in V117_CLAIMS.values()
+    if kind == 'REPRODUCTION'
+)
+V117_DEPENDENCIES = {
+    'QUADRATIC-L5-SOURCE-SYMMETRY': {'DEF-QUADRATIC-MEMORY-L5', 'QUADRATIC-L5-INITIALIZED-CAPACITY'},
+    'QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT': {'DEF-QUADRATIC-MEMORY-L5'},
+    'QUADRATIC-L5-NATIVE-WORD-COUNT': {
+        'DEF-QUADRATIC-MEMORY-L5', 'DEF-RESIDUAL-CONTACT-ARCHITECTURE',
+        'KERNEL-WEDGE-AFFINITY', 'KERNEL-WEDGE-COUPLING',
+    },
+}
+V117_CHECKS = (
+    ('V117-PRIOR-BYTES', 'the pinned reverse fold reconstructs exact v116 inputs before all 262 historical guards'),
+    ('V117-CLAIM-LEDGERS', 'four L1 theorems and one finite L1 computation extend 634 prior registry rows unchanged'),
+    ('V117-EVIDENCE', 'the five declarations bind the reviewed source bytes, inline scopes and both promoted exact verifiers'),
+    ('V117-BOUNDARY', 'the 25 live owners and gate ledgers persist, with ten explicit edges and two additional reproduction directories'),
+    ('V117-H3-PULSE-RETURN', 'the frozen fresh transcript distinguishes three intact rescues from their three exchanged copies and silent controls'),
+    ('V117-QUADRATIC-COUNTS', 'the promoted finite checks distinguish affine occupied continuation from the ready-slice native word bound'),
+)
+
+
+@lru_cache(maxsize=1)
+def v117_current_inputs():
+    """Validate the v117 snapshot and reconstruct the exact v116 snapshot."""
+    if V117_INPUT_PATCH.keys() != V116_INPUT_PATCH.keys():
+        return None
+    latest = v118_current_inputs()
+    if latest is None:
+        return None
+    current, previous = {}, {}
+    try:
+        for relative, contract in V117_INPUT_PATCH.items():
+            content = latest[1][relative]
+            if (len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            prior = v111_restore_bytes(content, contract)
+            if prior is None:
+                return None
+            current[relative], previous[relative] = content, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v117_previous_reproduction_dirs():
+    return v118_reproduction_dirs() - V117_REPRODUCTIONS
+
+
+def v117_exact_path(path):
+    if not path.is_file() or path.is_symlink():
+        raise ValueError(f'Expected a regular pinned source file at {path.relative_to(ROOT)}')
+    return path.read_bytes()
+
+
+def v117_reproduction_digest(location, source):
+    directory = ROOT / location
+    if directory.is_symlink() or not directory.is_dir():
+        return None
+    names = {'README.md', 'verify.py', 'EXPECTED.txt'}
+    paths = [
+        path for path in directory.iterdir()
+        if path.name not in {'RUNS', '__pycache__'} and path.suffix != '.pyc'
+    ]
+    if {path.name for path in paths} != names:
+        return None
+    contents = {name: v117_exact_path(directory / name) for name in names}
+    for name in ('verify.py', 'EXPECTED.txt'):
+        if contents[name] != v117_exact_path((ROOT / source).with_name(name)):
+            return None
+    manifest = ''.join(
+        f'{hashlib.sha256(contents[name]).hexdigest()}  {location}/{name}\n'
+        for name in sorted(names)
+    )
+    return hashlib.sha256(manifest.encode('utf-8')).hexdigest()
+
+
+def v117_pulse_return():
+    base = ROOT / 'probes/P-H3-ROW0-PULSE-RETURN-1'
+    raw = v117_exact_path(base / 'EXPECTED.txt')
+    record = json.loads(raw)
+    if (
+        record['status'] != 'PASS' or len(record['predicates']) != 11
+        or set(record['predicates'].values()) != {'PASS'}
+        or record['canonical_calls_sha256'] != '974e575231cdda6ad36d2d6e0e592a23be8ce7b8e2b38dc350b38f6e8ff9d60d'
+        or f"stdout_sha256: {hashlib.sha256(raw).hexdigest()}"
+        not in v117_exact_path(base / 'RUN.md').decode('utf-8')
+    ):
+        return False
+    fresh = record['fresh']['totals']
+    arms = fresh['arms']
+    rescues = fresh['full_opportunities']
+    return (
+        arms['FULL']['baseline'] == {'presentations': 1600, 'correct': 1597, 'silent': 3, 'wrong': 0}
+        and all(arms[arm]['selected'] == {'presentations': 1600, 'correct': 1600, 'silent': 0, 'wrong': 0}
+                for arm in ('FULL', 'SWAP'))
+        and sum(arms[arm]['selected']['silent'] for arm in ('HEAD', 'TAIL', 'Q')) == 3220
+        and sum(arms[arm]['selected']['writes'] for arm in ('HEAD', 'TAIL', 'Q')) == 0
+        and fresh['signed_baseline_changes'] == fresh['exact_control_writes'] == 0
+        and fresh['marginal_full']['correct_additions'] == fresh['marginal_swap']['correct_additions'] == 3
+        and len(rescues) == 3
+        and all(row['truth'] == 'POS' and row['matches_historical_rescue_row0'] for row in rescues)
+        and len({row['raw_late_row0_sha256'] for row in rescues}) == 1
+    )
+
+
+def v117_quadratic_count_scopes(claims):
+    affine = claims['QUADRATIC-L5-AFFINE-ALTERNATIVE-COUNT']['scope']
+    native = claims['QUADRATIC-L5-NATIVE-WORD-COUNT']['scope']
+    affine_output = v117_exact_path(REPRODUCE / 'quadratic-affine-alternatives/EXPECTED.txt').decode('ascii')
+    native_output = v117_exact_path(REPRODUCE / 'quadratic-native-word-count/EXPECTED.txt').decode('ascii')
+    return (
+        all(fragment in affine for fragment in (
+            'no selection among five', '29/125', 'fibres of size at most two',
+            'Gram identity on the ready layer', 'six alternatives on the ready layer',
+            'fifteen on reachable occupied states', 'fallback on unreachable occupied states',
+        ))
+        and all(fragment in native for fragment in (
+            '25', '65', '74 elements', 'fixed value of the radical coordinates',
+            'fixed residual-alphabet word satisfies the Gram identity throughout those inputs',
+            'satisfying the Gram identity on all common-ready inputs',
+        ))
+        and all(fragment in affine_output for fragment in (
+            '[PASS] C46', '[PASS] C47', 'shears 13, conjugations 2', 'ALL CHECKS PASS (47 checks)',
+        ))
+        and all(fragment in native_output for fragment in (
+            '[PASS] C22', '65 listed maps', '[PASS] C24', 'maps used 74', 'ALL CHECKS PASS (27 checks)',
+        ))
+    )
+
+
+def v117_current_checks():
+    failed = [(tag, description, False) for tag, description in V117_CHECKS]
+    inputs = v117_current_inputs()
+    if inputs is None:
+        return failed
+    current, prior = inputs
+    ids = V117_CLAIMS.keys()
+
+    def split_rows(name, key):
+        relative = 'canon/' + name
+        rows = v87_table_bytes(current[relative])
+        additions = [row for row in rows if row[key] in ids]
+        by_id = v112_rows_by_id(additions, key)
+        unchanged = [row for row in rows if row[key] not in ids]
+        exact = (
+            len(additions) == len(ids) and by_id.keys() == ids
+            and unchanged == v87_table_bytes(prior[relative])
+        )
+        return rows, by_id, exact
+
+    try:
+        registry, claims, unchanged_registry = split_rows('REGISTRY.tsv', 'claim_id')
+        _, normative, unchanged_normative = split_rows('NORMATIVE.tsv', 'item_id')
+        evidence_rows, evidence, unchanged_evidence = split_rows('EVIDENCE.tsv', 'claim_id')
+        _, history, unchanged_history = split_rows('HISTORY.tsv', 'claim_id')
+        partition = {status: sum(row['status'] == status for row in registry) for status in 'TDCHOF'}
+        architectures = [row['architecture_requirement'] for row in evidence_rows]
+        members = (
+            unchanged_registry and unchanged_normative and len(registry) == 639
+            and partition == {'T': 483, 'D': 62, 'C': 50, 'H': 2, 'O': 23, 'F': 19}
+        )
+        provenance = (
+            unchanged_evidence and unchanged_history and architectures.count('none') == 203
+            and architectures.count('two-architecture') == 396
+            and all(hashlib.sha256(v117_exact_path(ROOT / name)).hexdigest() == expected
+                    for name, (_, expected) in V117_SOURCE_FILES.items())
+        )
+        canon = current['canon/CANON.md'].decode('utf-8')
+        for claim, (status, kind, location, number, source) in V117_CLAIMS.items():
+            row, declaration = claims[claim], normative[claim]
+            heading = f'### {claim} [{status}]\n'
+            heading_at = canon.index(heading)
+            section_at = canon.rfind('\n## ', 0, heading_at)
+            section = canon[section_at + 4:].splitlines()[0]
+            members = (
+                members and canon.count(heading) == 1 and row['status'] == status
+                and row['canon_section'] == section == V117_SECTION
+                and (declaration['item_type'], declaration['claim_id'], declaration['status'],
+                     declaration['layer'], declaration['gate_ids'], declaration['statement_source'])
+                == ('COMPUTATION' if status == 'C' else 'THEOREM', claim, status,
+                    'L1', '', f'canon/CANON.md::{claim}')
+            )
+            scope_hash = v112_scope_hash(row)
+            if kind == 'INLINE_CANON':
+                digest, mode, architecture = scope_hash, 'registry-scope-sha256-v1', 'none'
+            else:
+                if kind == 'PUBLIC_PROBE':
+                    digest = v114_probe_digest(Path(location).name)
+                    provenance = (
+                        provenance
+                        and digest == '883d606ae49d9e383228064b71fd4f3bf0eb8e67f4d320dbdbb96dba6ff7bdcc'
+                    )
+                else:
+                    digest = v117_reproduction_digest(location, source)
+                mode, architecture = 'bundle-manifest-sha256-v1', 'two-architecture'
+            ev, event = evidence[claim], history[claim]
+            evidence_id = 'EV-' + claim
+            source_commit = V117_SOURCE_FILES[source][0]
+            provenance = (
+                provenance and digest is not None and row['evidence'] == location
+                and (ev['evidence_id'], ev['evidence_kind'], ev['location'], ev['sha256'],
+                     ev['hash_mode'], ev['architecture_requirement'])
+                == (evidence_id, kind, location, digest, mode, architecture)
+                and (event['event_id'], event['event_sequence'], event['event_date'], event['release'],
+                     event['event_type'], event['previous_status'], event['new_status'],
+                     event['scope_sha256'], event['evidence_id'], event['evidence_location'],
+                     event['evidence_sha256'])
+                == ('CANON117-DECLARE-' + claim, '1', '2026-11-23', 'canon-v117', 'DECLARE', '-', status,
+                    scope_hash, evidence_id, location, digest)
+                and f'#{number} at {source_commit}' in event['rationale']
+            )
+
+        dependencies = v87_table_bytes(current['canon/DEPENDENCIES.tsv'])
+        old_dependencies = v87_table_bytes(prior['canon/DEPENDENCIES.tsv'])
+        new_edges = dependencies[len(old_dependencies):]
+        expected_edges = {
+            (head, tail, 'REQUIRES')
+            for head, tails in V117_DEPENDENCIES.items() for tail in tails
+        } | {
+            ('QUADRATIC-MEMORY-NATIVE-CONTACT', tail, 'BOUNDED_BY')
+            for tail in V117_DEPENDENCIES
+        }
+        boundary = (
+            all(current['canon/' + name] == prior['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'CORE_SELECTION.tsv', 'GATES.tsv',
+            ))
+            and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
+            and dependencies[:len(old_dependencies)] == old_dependencies
+            and len(new_edges) == len(expected_edges) == 10
+            and {(row['item_id'], row['depends_on'], row['relation']) for row in new_edges} == expected_edges
+            and not any(path.is_symlink() for path in REPRODUCE.iterdir())
+            and v118_reproduction_dirs()
+            == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS | V117_REPRODUCTIONS
+        )
+        pulse = provenance and v117_pulse_return()
+        quadratic = provenance and v117_quadratic_count_scopes(claims)
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [(tag, description, ok) for (tag, description), ok in
+            zip(V117_CHECKS, (True, members, provenance, boundary, pulse, quadratic))]
+
+
+# Byte-pinned inputs for v116 and their minimal inverse edits.
+V116_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1568802,
+                    'current_sha256': 'ea4f924dc02838fcfe47d9b983bc0be929da7378ee9278c48831f34a5c393695',
+                    'prior_bytes': 1565061,
+                    'prior_sha256': '38afba3f5c815aa1c623f8cec9992f0e5f89659e493e85dc61054e8fdfa253cf',
+                    'restore': [(0, 1, '# TWIST-J Public Canon v115\n'),
+                                (2,
+                                 3,
+                                 '**Release identity.** Public Canon v115. Normative authority and '
+                                 'activation\n'),
+                                (17504, 17573, '')]},
+ 'canon/CHANGELOG.md': {'current_bytes': 224809,
+                        'current_sha256': '2e03900a71752a782586982d78b548556a8a7fffb7dc66fb331ee2b5f9c69266',
+                        'prior_bytes': 224304,
+                        'prior_sha256': '360c2e9084d5fa7cb96263a7430e86fec659e9da879d0c1c79862ac37214b39f',
+                        'restore': [(1, 15, ''),
+                                    (18, 18, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                                    (20, 20, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'canon/CORE.md': {'current_bytes': 17207,
+                   'current_sha256': 'f41407b96706513e772a09660b746e0cd0e5574e796f291698c9eccf66ddaa32',
+                   'prior_bytes': 17207,
+                   'prior_sha256': '8e97bfeac41bbcc50831736610f34463f85d0f9264eb83d06c73780fc2d13ef2',
+                   'restore': [(2,
+                                3,
+                                '**Release identity:** Public Canon v115. Authority and activation are '
+                                'declared\n'),
+                               (12, 13, 'Public Canon v115 also declares a discrete architecture.\n')]},
+ 'canon/CORE_SELECTION.tsv': {'current_bytes': 349,
+                              'current_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'prior_bytes': 349,
+                              'prior_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'restore': []},
+ 'canon/DEPENDENCIES.tsv': {'current_bytes': 207257,
+                            'current_sha256': 'f1a692670236ad92e2e8cd80e9903ab19c8a7037da4c5ce6e3f3e230a3c3e957',
+                            'prior_bytes': 207257,
+                            'prior_sha256': 'f1a692670236ad92e2e8cd80e9903ab19c8a7037da4c5ce6e3f3e230a3c3e957',
+                            'restore': []},
+ 'canon/EVIDENCE.tsv': {'current_bytes': 127134,
+                        'current_sha256': '3ed0f2eff146e6ef96608c55946b3ca8afc7c34176732dc50e61a6225083e4b7',
+                        'prior_bytes': 126707,
+                        'prior_sha256': 'f04ce625b7b81eed708a8534dbd4d05e007e6c848012d25d11080cc0c7ef287d',
+                        'restore': [(633, 635, '')]},
+ 'canon/FRONTIER.md': {'current_bytes': 25630,
+                       'current_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'prior_bytes': 25630,
+                       'prior_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'restore': []},
+ 'canon/FRONTIER_PROGRAMS.tsv': {'current_bytes': 1444,
+                                 'current_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'prior_bytes': 1444,
+                                 'prior_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'restore': []},
+ 'canon/GATES.tsv': {'current_bytes': 13927,
+                     'current_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'prior_bytes': 13927,
+                     'prior_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'restore': []},
+ 'canon/HISTORY.tsv': {'current_bytes': 544678,
+                       'current_sha256': '21cf01792441308828555d86350d33b7ae9794e0a860195cc7745f5c65fa3e64',
+                       'prior_bytes': 543823,
+                       'prior_sha256': '2a21c71fa52e30c0217511cc57b9fe04e21a57d8a598934045136c35c2ec6111',
+                       'restore': [(1184, 1186, '')]},
+ 'canon/LEDGER.md': {'current_bytes': 5531,
+                     'current_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'prior_bytes': 5531,
+                     'prior_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'restore': []},
+ 'canon/NORMATIVE.tsv': {'current_bytes': 81707,
+                         'current_sha256': '8ebf804e00c48adc955d4512b3c996ede7448edb3f25e086d02da113fc6d08ff',
+                         'prior_bytes': 81474,
+                         'prior_sha256': 'd45b3a52ec5b2bfdf8b459f6fb980ef8971c94af155b162e6fed24373b105b30',
+                         'restore': [(698, 700, '')]},
+ 'canon/REGISTRY.tsv': {'current_bytes': 618354,
+                        'current_sha256': '740774deb54a761b459a3dd09fd287646386f197adceada7f2194adab56ee058',
+                        'prior_bytes': 615808,
+                        'prior_sha256': '86cd8571e35ae89e2eb6b4db1096b674c27d1c547eef826cf99a90d2db359d45',
+                        'restore': [(633, 635, '')]},
+ 'canon/SHA256SUMS': {'current_bytes': 415,
+                      'current_sha256': '8d987a0b89f15f179e365726b910cb2b34dda9b686073de25fb59228a2673c9d',
+                      'prior_bytes': 415,
+                      'prior_sha256': 'ee6aa36e6cea449486711043eeeed792f850cd355caaecedc96a80d1a57c34ab',
+                      'restore': [(0,
+                                   2,
+                                   '38afba3f5c815aa1c623f8cec9992f0e5f89659e493e85dc61054e8fdfa253cf  '
+                                   'canon/CANON.md\n'
+                                   '8e97bfeac41bbcc50831736610f34463f85d0f9264eb83d06c73780fc2d13ef2  '
+                                   'canon/CORE.md\n'),
+                                  (3,
+                                   5,
+                                   '86cd8571e35ae89e2eb6b4db1096b674c27d1c547eef826cf99a90d2db359d45  '
+                                   'canon/REGISTRY.tsv\n'
+                                   '360c2e9084d5fa7cb96263a7430e86fec659e9da879d0c1c79862ac37214b39f  '
+                                   'canon/CHANGELOG.md\n')]},
+ 'canon/STATUS_COUNTS.tsv': {'current_bytes': 244,
+                             'current_sha256': '8b39ecb746c80c6af64a2e4ad416be5c153d2900529f8244b53cfc1e7ed00e4b',
+                             'prior_bytes': 244,
+                             'prior_sha256': 'cbf7049fb5bb81a7c6d63ecbdb3f272c9935a4d5a08065515262372db1ba47dd',
+                             'restore': [(1, 2, 'claims\t632\n'),
+                                         (5, 6, 'status_C\t47\n'),
+                                         (14, 15, 'evidence_two-architecture\t391\n')]},
+ 'tools/test_architecture_map_report.py': {'current_bytes': 54462,
+                                           'current_sha256': '39a51eb1487a0a2f4f1146bc504d1d1aefde54f3f01cae2c3be1b6a74b13511b',
+                                           'prior_bytes': 54456,
+                                           'prior_sha256': 'ad5a4228ab7e1f160e2501699119396c53d56d8c22ab7b647ac1ff25ab3ac507',
+                                           'restore': [(377,
+                                                        379,
+                                                        '        # v115 adds two finite H3 computations.\n'
+                                                        '        self.assertEqual(self.report.claims, '
+                                                        '632)\n'),
+                                                       (381,
+                                                        382,
+                                                        '            {"C": 47, "D": 62, "F": 19, "H": 2, '
+                                                        '"O": 23, "T": 479},\n'),
+                                                       (389,
+                                                        390,
+                                                        '                "two-architecture": 391,\n'),
+                                                       (399,
+                                                        400,
+                                                        '        '
+                                                        'self.assertEqual(len(self.report.dependency_terminals), '
+                                                        '90)\n')]}}
+V116_PROBES = {
+    'C-H3-RECEIVER-OUTPUT-RELAY-N': 'P-H3-RECEIVER-OUTPUT-RELAY-1',
+    'C-H3-RELAY-CONTINUATION-N': 'P-H3-RELAY-CONTINUATION-1',
+}
+V116_CHECKS = (
+    ('V116-PRIOR-BYTES', 'the pinned reverse fold reconstructs exact v115 inputs before all 256 historical guards'),
+    ('V116-CLAIM-LEDGERS', 'two finite L1 H3 computations enter at C with all 632 prior claim rows unchanged'),
+    ('V116-EVIDENCE', 'the two declarations bind distinct sealed public probes and their two-architecture evidence'),
+    ('V116-BOUNDARY', 'the v115 Frontier, dependency and gate bytes and all 43 reproduction directories are preserved'),
+    ('V116-H3-RELAY', 'the original interval has individual third-cell deliveries, two fixed refusals and zero compatible pairs'),
+    ('V116-H3-CONTINUATION', 'the later interval preserves the fixed positive B2, zero reference readiness and zero pairs with a new B1'),
+)
+
+
+@lru_cache(maxsize=1)
+def v116_current_inputs():
+    """Validate the v116 snapshot and reconstruct the exact v115 snapshot."""
+    latest = v117_current_inputs()
+    if latest is None or V116_INPUT_PATCH.keys() != V115_INPUT_PATCH.keys():
+        return None
+    current, previous = {}, {}
+    try:
+        for relative, contract in V116_INPUT_PATCH.items():
+            content = latest[1][relative]
+            if (len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            prior = v111_restore_bytes(content, contract)
+            if prior is None:
+                return None
+            current[relative], previous[relative] = content, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v116_probe_records(claim, sections):
+    directory = ROOT / 'probes' / V116_PROBES[claim]
+    raw = (directory / 'EXPECTED.txt').read_bytes()
+    rows = [json.loads(line) for line in raw.decode('utf-8').splitlines()]
+    run = (directory / 'RUN.md').read_text(encoding='utf-8')
+    if (tuple(row['section'] for row in rows) != sections
+            or f'stdout_sha256: {hashlib.sha256(raw).hexdigest()}' not in run):
+        raise ValueError('source execution record does not match frozen stdout')
+    return {row['section']: row['value'] for row in rows}, run
+
+
+def v116_h3_relay(claim, text):
+    records, run = v116_probe_records(claim, ('input', 'scan', 'fixed', 'alternative', 'confirmation'))
+    fixed = records['fixed']
+    return (
+        records['input']['rank'] == 43
+        and records['scan'] == {
+            'limit': 67108864, 'ticks': 67108864, 'recurrent_B2_site1': 153059,
+            'reads_B1': 554, 'reads_B2': 159, 'relays_B1': 102, 'relays_B2': 13,
+            'pending_B1': 0, 'pending_B2': 0,
+        }
+        and not records['alternative']
+        and [(arm['event']['read'], arm['event']['reader_tag'], arm['relay']['stop_tick'],
+              arm['relay']['stop_stage'], arm['relay']['stop_site'], arm['relay']['attempts'],
+              arm['relay']['refused_rails'], arm['relay']['moved_rails']) for arm in fixed]
+        == [(7390475, 1, 7390476, 'B', 2, 1, 2, 0), (9915383, 2, 9915384, 'B', 2, 1, 2, 0)]
+        and all(arm['first3_admitted'] == arm['first3_moved'] == [False, False]
+                for arm in records['confirmation']['arms'].values())
+        and records['confirmation']['events'] == 2 and records['confirmation']['full_replayed'] == 0
+        and 'two events and two full replays' in run
+        and 'sizes 44 and 48 and intersection size 3' in run
+        and 'sizes 17 and 9 and intersection size 0' in run
+        and all(token in text for token in (
+            '67108864', '7390475', '9915383', '7390476', '9915384', '554', '159', '102', '13',
+        ))
+        and all(phrase in text for phrase in (
+            'there are 44 b1 keys and 48 b2 keys with three shared keys.',
+            'there are 17 b1 keys and nine b2 keys and their intersection is empty.',
+            'overwrites the held output later in each of those ticks.',
+            'at 36442233 b2 the read matches the local input arrival and output of 9915383 b2.',
+        ))
+    )
+
+
+def v116_h3_continuation(claim, text):
+    records, _ = v116_probe_records(claim, (
+        'launch', 'prefix', 'continuation', 'fixed_B2', 'readiness', 'compatible_pairs', 'endpoint',
+        'retrospective_confirmation',
+    ))
+    fixed, prefix, later = records['fixed_B2'], records['prefix'], records['continuation']
+    return (
+        records['launch']['rank'] == 43
+        and [prefix['end_tick'], later['end_tick']] == [67108864, 1073741824]
+        and [prefix['recurrent_source_writes'], later['recurrent_source_writes']] == [153059, 3657170]
+        and prefix['B1']['reads'] == 554 and prefix['B2']['reads'] == 159
+        and prefix['B1']['delivered'] == 102 and prefix['B2']['delivered'] == 13
+        and later['B1'] == {'reads': 6940, 'delivered': 702, 'returned_to_1': 885,
+                            'overwritten_at_2': 5353, 'pending': 0}
+        and later['B2'] == {'reads': 2852, 'delivered': 188, 'returned_to_1': 32,
+                            'overwritten_at_2': 2632, 'pending': 0}
+        and [fixed[key] for key in ('prior', 'write', 'read', 'delivery', 'moved_rails', 'third_branch')]
+        == [8176761, 36442231, 36442233, 36442234, 2, 0]
+        and fixed['readiness'] == [[2, 2, 2, 2], [-2, -2, -2, -2], [4, 2, 4, 2],
+                                   [3, 2, 0, 4], [4, 2, 4, 2], [6, 2, 2, 4]]
+        and fixed['third_pre'] == [[-1, 0, -1, 0], [1, 0, 1, 0]]
+        and fixed['third_contact'] == [[0, 1, 0, 2], [0, -1, 0, -2]]
+        and records['readiness'] == {'contacts': 503316480, 'pre_four': 0, 'full_six': 0}
+        and records['compatible_pairs'] == {'fixed': 0, 'historical': 0, 'full': 0}
+        and records['endpoint'] == {
+            'next_bit': 1, 'account': [[-9, 2, -2, -3], [19, 7, 5, 19], [463, 0, 152, 152], 774],
+            'field_sha256': 'b05fee6196a0be63a6ab150a2db111114633a66a8c74dc76c8945964c1c7acfa',
+        }
+        and records['retrospective_confirmation'] is True
+        and all(phrase in text for phrase in (
+            '67108864 < t <= 1073741824', '6940', '2852', '702', '188', '503316480',
+            'the comparison excludes old b1 reads paired with new b2 reads.', 'q9 remains open.',
+        ))
+    )
+
+
+def v116_current_checks():
+    failed = [(tag, description, False) for tag, description in V116_CHECKS]
+    inputs = v116_current_inputs()
+    if inputs is None:
+        return failed
+    current, prior = inputs
+    ids = V116_PROBES.keys()
+
+    def split_rows(name, key):
+        relative = 'canon/' + name
+        rows = v87_table_bytes(current[relative])
+        additions = [row for row in rows if row[key] in ids]
+        unchanged = [row for row in rows if row[key] not in ids]
+        by_id = v112_rows_by_id(additions, key)
+        return rows, by_id, (len(additions) == len(ids) and by_id.keys() == ids
+                              and unchanged == v87_table_bytes(prior[relative]))
+
+    try:
+        registry, claims, unchanged_registry = split_rows('REGISTRY.tsv', 'claim_id')
+        _, normative, unchanged_normative = split_rows('NORMATIVE.tsv', 'item_id')
+        _, evidence, unchanged_evidence = split_rows('EVIDENCE.tsv', 'claim_id')
+        _, history, unchanged_history = split_rows('HISTORY.tsv', 'claim_id')
+        partition = {status: sum(row['status'] == status for row in registry) for status in 'TDCHOF'}
+        members = unchanged_registry and unchanged_normative and len(registry) == 634 and partition == {
+            'T': 479, 'D': 62, 'C': 49, 'H': 2, 'O': 23, 'F': 19,
+        }
+        provenance = unchanged_evidence and unchanged_history
+        canon = current['canon/CANON.md'].decode('utf-8')
+        statements = {}
+        for claim, probe in V116_PROBES.items():
+            row, definition = claims[claim], normative[claim]
+            heading = f'### {claim} [C]\n'
+            heading_at = canon.index(heading)
+            section_at = canon.rfind('\n## ', 0, heading_at)
+            section = canon[section_at + 4:].splitlines()[0]
+            statement = canon[heading_at + len(heading):].partition('\n### ')[0].partition('\n## ')[0]
+            statements[claim] = ' '.join((statement + ' ' + row['scope']).lower().split()).replace(',', '')
+            members = (
+                members and row['status'] == 'C' and canon.count(heading) == 1
+                and row['canon_section'] == section == '2. Time, space, and the decoder'
+                and (definition['item_type'], definition['claim_id'], definition['status'],
+                     definition['layer'], definition['gate_ids'], definition['statement_source'])
+                == ('COMPUTATION', claim, 'C', 'L1', '', f'canon/CANON.md::{claim}')
+            )
+            location = 'probes/' + probe
+            evidence_id = 'EV-' + claim
+            bundle = v114_probe_digest(probe)
+            ev, event = evidence[claim], history[claim]
+            provenance = (
+                provenance and bundle is not None and row['evidence'] == location
+                and (ev['evidence_id'], ev['evidence_kind'], ev['location'], ev['sha256'],
+                     ev['hash_mode'], ev['architecture_requirement'])
+                == (evidence_id, 'PUBLIC_PROBE', location, bundle,
+                    'bundle-manifest-sha256-v1', 'two-architecture')
+                and (event['event_id'], event['event_sequence'], event['event_date'], event['release'],
+                     event['event_type'], event['previous_status'], event['new_status'],
+                     event['scope_sha256'], event['evidence_id'], event['evidence_location'],
+                     event['evidence_sha256'])
+                == ('CANON116-DECLARE-' + claim, '1', '2026-11-21', 'canon-v116', 'DECLARE', '-', 'C',
+                    v112_scope_hash(row), evidence_id, location, bundle)
+            )
+        boundary = (
+            all(current['canon/' + name] == prior['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'DEPENDENCIES.tsv', 'GATES.tsv',
+            ))
+            and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
+            and not any(path.is_symlink() for path in REPRODUCE.iterdir())
+            and v117_previous_reproduction_dirs()
+            == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS
+        )
+        relay, continuation = V116_PROBES
+        relay_ok = provenance and v116_h3_relay(relay, statements[relay])
+        continuation_ok = provenance and v116_h3_continuation(continuation, statements[continuation])
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [
+        (tag, description, ok) for (tag, description), ok in
+        zip(V116_CHECKS, (True, members, provenance, boundary, relay_ok, continuation_ok))
+    ]
+
+
+# Byte-pinned inputs for v115 and their minimal inverse edits.
+V115_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1565061,
+                    'current_sha256': '38afba3f5c815aa1c623f8cec9992f0e5f89659e493e85dc61054e8fdfa253cf',
+                    'prior_bytes': 1560551,
+                    'prior_sha256': 'd920b1dfbda526f24336d97bfd9dfe33aa77923a4c33f0dca19c0dc38516d21e',
+                    'restore': [(0, 1, '# TWIST-J Public Canon v114\n'),
+                                (2,
+                                 3,
+                                 '**Release identity.** Public Canon v114. Normative authority and '
+                                 'activation\n'),
+                                (17426, 17504, '')]},
+ 'canon/CHANGELOG.md': {'current_bytes': 224304,
+                        'current_sha256': '360c2e9084d5fa7cb96263a7430e86fec659e9da879d0c1c79862ac37214b39f',
+                        'prior_bytes': 223727,
+                        'prior_sha256': '52f8d25ddd1f3e9599dd28387d456394c7865aabe38b9ae344952c41dc80972d',
+                        'restore': [(1, 16, ''),
+                                    (19, 19, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                                    (21, 21, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'canon/CORE.md': {'current_bytes': 17207,
+                   'current_sha256': '8e97bfeac41bbcc50831736610f34463f85d0f9264eb83d06c73780fc2d13ef2',
+                   'prior_bytes': 17207,
+                   'prior_sha256': 'b9ba9855e98b360cddaa11a3cc4dff7c0d10c2a6e1d9562991da8c2e7e8cb3c8',
+                   'restore': [(2,
+                                3,
+                                '**Release identity:** Public Canon v114. Authority and activation are '
+                                'declared\n'),
+                               (12, 13, 'Public Canon v114 also declares a discrete architecture.\n')]},
+ 'canon/CORE_SELECTION.tsv': {'current_bytes': 349,
+                              'current_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'prior_bytes': 349,
+                              'prior_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'restore': []},
+ 'canon/DEPENDENCIES.tsv': {'current_bytes': 207257,
+                            'current_sha256': 'f1a692670236ad92e2e8cd80e9903ab19c8a7037da4c5ce6e3f3e230a3c3e957',
+                            'prior_bytes': 207257,
+                            'prior_sha256': 'f1a692670236ad92e2e8cd80e9903ab19c8a7037da4c5ce6e3f3e230a3c3e957',
+                            'restore': []},
+ 'canon/EVIDENCE.tsv': {'current_bytes': 126707,
+                        'current_sha256': 'f04ce625b7b81eed708a8534dbd4d05e007e6c848012d25d11080cc0c7ef287d',
+                        'prior_bytes': 126271,
+                        'prior_sha256': '51eb70dc5cde88cf2c46e8d9052db39373b68424d08921445dbf1a24d0582e4c',
+                        'restore': [(631, 633, '')]},
+ 'canon/FRONTIER.md': {'current_bytes': 25630,
+                       'current_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'prior_bytes': 25630,
+                       'prior_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'restore': []},
+ 'canon/FRONTIER_PROGRAMS.tsv': {'current_bytes': 1444,
+                                 'current_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'prior_bytes': 1444,
+                                 'prior_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'restore': []},
+ 'canon/GATES.tsv': {'current_bytes': 13927,
+                     'current_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'prior_bytes': 13927,
+                     'prior_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'restore': []},
+ 'canon/HISTORY.tsv': {'current_bytes': 543823,
+                       'current_sha256': '2a21c71fa52e30c0217511cc57b9fe04e21a57d8a598934045136c35c2ec6111',
+                       'prior_bytes': 542925,
+                       'prior_sha256': '1e0050ef6150340b3f564605c552310e366d97ab0dbba20065dd3a4f92c2d871',
+                       'restore': [(1182, 1184, '')]},
+ 'canon/LEDGER.md': {'current_bytes': 5531,
+                     'current_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'prior_bytes': 5531,
+                     'prior_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'restore': []},
+ 'canon/NORMATIVE.tsv': {'current_bytes': 81474,
+                         'current_sha256': 'd45b3a52ec5b2bfdf8b459f6fb980ef8971c94af155b162e6fed24373b105b30',
+                         'prior_bytes': 81232,
+                         'prior_sha256': 'db77566e7330a6517fb7865af93db7bfb80052b56bdf463fcf59f6d0b1497e08',
+                         'restore': [(696, 698, '')]},
+ 'canon/REGISTRY.tsv': {'current_bytes': 615808,
+                        'current_sha256': '86cd8571e35ae89e2eb6b4db1096b674c27d1c547eef826cf99a90d2db359d45',
+                        'prior_bytes': 612606,
+                        'prior_sha256': '2bf58e05aa53405ebf7e54bc58f4cfc98cf9eb01f7a771dc4514111a3302f6a5',
+                        'restore': [(631, 633, '')]},
+ 'canon/SHA256SUMS': {'current_bytes': 415,
+                      'current_sha256': 'ee6aa36e6cea449486711043eeeed792f850cd355caaecedc96a80d1a57c34ab',
+                      'prior_bytes': 415,
+                      'prior_sha256': '1fa3c585cdad25e4de168688c8c40719e0ab3fb757b62ce7825cd5e051c652ef',
+                      'restore': [(0,
+                                   2,
+                                   'd920b1dfbda526f24336d97bfd9dfe33aa77923a4c33f0dca19c0dc38516d21e  '
+                                   'canon/CANON.md\n'
+                                   'b9ba9855e98b360cddaa11a3cc4dff7c0d10c2a6e1d9562991da8c2e7e8cb3c8  '
+                                   'canon/CORE.md\n'),
+                                  (3,
+                                   5,
+                                   '2bf58e05aa53405ebf7e54bc58f4cfc98cf9eb01f7a771dc4514111a3302f6a5  '
+                                   'canon/REGISTRY.tsv\n'
+                                   '52f8d25ddd1f3e9599dd28387d456394c7865aabe38b9ae344952c41dc80972d  '
+                                   'canon/CHANGELOG.md\n')]},
+ 'canon/STATUS_COUNTS.tsv': {'current_bytes': 244,
+                             'current_sha256': 'cbf7049fb5bb81a7c6d63ecbdb3f272c9935a4d5a08065515262372db1ba47dd',
+                             'prior_bytes': 244,
+                             'prior_sha256': 'e76d374eba8b687c0ee50e0667c6ee2ca3686117259d2189c00c28d847a5ed34',
+                             'restore': [(1, 2, 'claims\t630\n'),
+                                         (5, 6, 'status_C\t45\n'),
+                                         (14, 15, 'evidence_two-architecture\t389\n')]},
+ 'tools/test_architecture_map_report.py': {'current_bytes': 54456,
+                                           'current_sha256': 'ad5a4228ab7e1f160e2501699119396c53d56d8c22ab7b647ac1ff25ab3ac507',
+                                           'prior_bytes': 54481,
+                                           'prior_sha256': '818d285a99bfbc065cf34a91321a628d4c3432efd3735bd6f19d5da29a9e7482',
+                                           'restore': [(377,
+                                                        379,
+                                                        '        # v114 adds one equilibrium theorem and two '
+                                                        'finite computations.\n'
+                                                        '        self.assertEqual(self.report.claims, '
+                                                        '630)\n'),
+                                                       (381,
+                                                        382,
+                                                        '            {"C": 45, "D": 62, "F": 19, "H": 2, '
+                                                        '"O": 23, "T": 479},\n'),
+                                                       (389,
+                                                        390,
+                                                        '                "two-architecture": 389,\n'),
+                                                       (399,
+                                                        400,
+                                                        '        '
+                                                        'self.assertEqual(len(self.report.dependency_terminals), '
+                                                        '88)\n')]}}
+V115_PROBES = {
+    'C-H3-RENEWED-WORD-CHOICE-N': 'P-H3-RENEWED-WORD-CHOICE-1',
+    'C-H3-DOUBLE-RENEWED-TRANSFER-N': 'P-H3-DOUBLE-RENEWED-TRANSFER-1',
+}
+V115_CHECKS = (
+    ('V115-PRIOR-BYTES', 'the pinned reverse fold reconstructs exact v114 inputs before all 250 historical guards'),
+    ('V115-CLAIM-LEDGERS', 'two finite L1 H3 computations enter at C with all 630 prior claim rows unchanged'),
+    ('V115-EVIDENCE', 'the two declarations bind distinct public probe bundles, two-architecture requirements and exact scope hashes'),
+    ('V115-BOUNDARY', 'the v114 Frontier, dependency and gate bytes and all 43 reproduction directories are preserved'),
+    ('V115-H3-RENEWED', 'the shorter census separates the writer 28 negative boundary, one recurrent two-transfer pair and the default and supplementary Python checks'),
+    ('V115-H3-DOUBLE', 'the extended witness binds two recurrent words held at writer 1, both material transfers at receiver 2, and the local and complete Python checks'),
+)
+
+
+@lru_cache(maxsize=1)
+def v115_current_inputs():
+    """Validate the entire v115 input and the exact inverse into v114."""
+    latest = v116_current_inputs()
+    if latest is None or V115_INPUT_PATCH.keys() != V114_INPUT_PATCH.keys():
+        return None
+    current, previous = {}, {}
+    try:
+        for relative, contract in V115_INPUT_PATCH.items():
+            content = latest[1][relative]
+            if (len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            prior = v111_restore_bytes(content, contract)
+            if prior is None:
+                return None
+            current[relative], previous[relative] = content, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v115_probe_records(claim):
+    directory = ROOT / 'probes' / V115_PROBES[claim]
+    raw = (directory / 'EXPECTED.txt').read_bytes()
+    records = [json.loads(line) for line in raw.decode('utf-8').splitlines()]
+    run = (directory / 'RUN.md').read_text(encoding='utf-8')
+    if f'stdout_sha256: {hashlib.sha256(raw).hexdigest()}' not in run:
+        raise ValueError('execution record does not bind the frozen stdout')
+    return records, run
+
+
+def v115_unique_record(records, section):
+    value, = (row['value'] for row in records if row['section'] == section)
+    return value
+
+
+def v115_h3_renewed(claim, text):
+    records, run = v115_probe_records(claim)
+    totals = v115_unique_record(records, 'pair_totals')
+    zero = {'ANY': 0, 'MARKED_MOVED': 0, 'BOTH_MOVED': 0}
+    if totals != {
+        'A': zero, 'AA': zero, 'A181': zero,
+        'R': {'ANY': 60, 'MARKED_MOVED': 8, 'BOTH_MOVED': 1},
+        'RR': {'ANY': 4, 'MARKED_MOVED': 4, 'BOTH_MOVED': 0},
+    }:
+        return False
+    inputs = v115_unique_record(records, 'inputs')
+    counts = [dict(zip(inputs['rank_fields'], row['value']['census']))
+              for row in records if row['section'] == 'rank']
+    certificate, = (row['value']['events'] for row in records
+                    if row['section'] == 'certificate'
+                    and (row['value']['class'], row['value']['transfer']) == ('R', 'BOTH_MOVED'))
+    events = sorted(certificate, key=lambda event: event['read'])
+    first, second = events
+    return (
+        len(counts) == 85 and {row['rank'] for row in counts} == set(range(85))
+        and {row['rank']: row['anchors'] for row in counts if row['anchors']}
+        == {0: 842, 22: 826, 43: 12938}
+        and tuple(sum(row[key] for row in counts)
+                  for key in ('ticks', 'repeats', 'anchors', 'anchor_contacts', 'anchor_moved', 'anchor_active'))
+        == (1851392, 104259, 14606, 14613, 0, 0)
+        and v115_unique_record(records, '181_to_182') == {'0': [0, 0, 0], '22': [0, 0, 0], '43': [0, 0, 0]}
+        and [(e['rank'], e['writer'], e['reader'], e['write'], e['read'], e['writer_tag'],
+              e['reader_tag'], e['prior']) for e in events]
+        == [(43, 1, 0, 598058, 598060, 2, 1, 330940), (43, 1, 0, 720019, 720028, 1, 2, 0)]
+        and first['reader_pre'] == second['reader_pre']
+        and first['reader_c'][2:] == second['reader_c'][2:]
+        and all(e['reader_pre'][:2] != e['reader_c'][:2] and not e['anchor'] for e in events)
+        and v115_unique_record(records, 'independent') == {'events': 4, 'full_replayed': 0}
+        and 'through tick 735779' in run and 'All four events passed' in run
+        and all(phrase in text for phrase in (
+            'writer 28', 'zero material transfers during contact c', 'zero material-changing receiver operations',
+            'a supplementary independent replay checks the four reported certificate encounters from launch',
+        ))
+        and all(tick in text.replace(',', '') for tick in ('14613', '598060', '720028'))
+    )
+
+
+def v115_h3_double(claim, text):
+    records, run = v115_probe_records(claim)
+    events = v115_unique_record(records, 'witness')
+    confirmation = v115_unique_record(records, 'confirmation')
+    first, second = events
+    return (
+        v115_unique_record(records, 'coverage') == [
+            {'limit': 16777216, 'moved_active_reads': 3222, 'rank': 43,
+             'repeats': 784474, 'ticks': 9915383}]
+        and [(e['rank'], e['writer'], e['reader'], e['bit'], e['prior'], e['write'], e['read'],
+              e['writer_tag'], e['reader_tag']) for e in events]
+        == [(43, 1, 2, 1, 7316785, 7390473, 7390475, 2, 1),
+            (43, 1, 2, 1, 8176761, 9915381, 9915383, 2, 2)]
+        and first['reader_pre'] == second['reader_pre']
+        and first['reader_c'][2:] == second['reader_c'][2:]
+        and [e['writer_b'][0] for e in events] == [[0, 0, 0, 2], [0, -2, 0, -2]]
+        and all(first[key][:2] != second[key][:2] for key in ('writer_b', 'reader_c', 'reader_b'))
+        and all(not e['anchor'] and all(pre != post for pre, post
+                in zip(e['reader_pre'][:2], e['reader_c'][:2])) for e in events)
+        and (confirmation['events'], confirmation['full_replayed']) == (2, 0)
+        and [arm['material_rails_moved'] for arm in confirmation['arms']] == [[True, True], [True, True]]
+        and [(arm['f'], arm['h_d'], arm['h_f']) for arm in confirmation['arms']]
+        == [([-1, 0, 1, -1], [3, 0, -2, -2], [4, 0, 1, 1]),
+            ([-1, 0, 1, -1], [9, 0, 5, 5], [4, 0, 1, 1])]
+        and 'through tick 9,915,383' in run and 'two events and two full replays' in run
+        and all(phrase in text for phrase in (
+            'writer 1', 'both contacts change both material rails', 'q9 remains open',
+            'the default verifier independently checks both local certificates',
+            'a separate full five-coordinate replay from launch',
+        ))
+        and all(tick in text.replace(',', '') for tick in ('7390475', '9915383'))
+    )
+
+
+def v115_current_checks():
+    failed = [(tag, description, False) for tag, description in V115_CHECKS]
+    inputs = v115_current_inputs()
+    if inputs is None:
+        return failed
+    current, prior = inputs
+    ids = V115_PROBES.keys()
+
+    def split_rows(name, key):
+        relative = 'canon/' + name
+        rows = v87_table_bytes(current[relative])
+        additions = [row for row in rows if row[key] in ids]
+        unchanged = [row for row in rows if row[key] not in ids]
+        by_id = v112_rows_by_id(additions, key)
+        return rows, by_id, (
+            len(additions) == len(ids) and by_id.keys() == ids
+            and unchanged == v87_table_bytes(prior[relative])
+        )
+
+    try:
+        registry, claims, unchanged_registry = split_rows('REGISTRY.tsv', 'claim_id')
+        _, normative, unchanged_normative = split_rows('NORMATIVE.tsv', 'item_id')
+        _, evidence, unchanged_evidence = split_rows('EVIDENCE.tsv', 'claim_id')
+        _, history, unchanged_history = split_rows('HISTORY.tsv', 'claim_id')
+        partition = {status: sum(row['status'] == status for row in registry) for status in 'TDCHOF'}
+        members = unchanged_registry and unchanged_normative and len(registry) == 632 and partition == {
+            'T': 479, 'D': 62, 'C': 47, 'H': 2, 'O': 23, 'F': 19,
+        }
+        provenance = unchanged_evidence and unchanged_history
+        canon = current['canon/CANON.md'].decode('utf-8')
+        statements = {}
+        for claim, probe in V115_PROBES.items():
+            row, definition = claims[claim], normative[claim]
+            heading = f'### {claim} [C]\n'
+            heading_at = canon.index(heading)
+            section_at = canon.rfind('\n## ', 0, heading_at)
+            section = canon[section_at + 4:].splitlines()[0]
+            statement = canon[heading_at + len(heading):].partition('\n### ')[0].partition('\n## ')[0]
+            statements[claim] = ' '.join((statement + ' ' + row['scope']).lower().split())
+            members = (
+                members and row['status'] == 'C' and canon.count(heading) == 1
+                and row['canon_section'] == section == '2. Time, space, and the decoder'
+                and (definition['item_type'], definition['claim_id'], definition['status'],
+                     definition['layer'], definition['gate_ids'], definition['statement_source'])
+                == ('COMPUTATION', claim, 'C', 'L1', '', f'canon/CANON.md::{claim}')
+            )
+            location = 'probes/' + probe
+            evidence_id = 'EV-' + claim
+            bundle = v114_probe_digest(probe)
+            ev, event = evidence[claim], history[claim]
+            provenance = (
+                provenance and bundle is not None and row['evidence'] == location
+                and (ev['evidence_id'], ev['evidence_kind'], ev['location'], ev['sha256'],
+                     ev['hash_mode'], ev['architecture_requirement'])
+                == (evidence_id, 'PUBLIC_PROBE', location, bundle,
+                    'bundle-manifest-sha256-v1', 'two-architecture')
+                and (event['event_id'], event['event_sequence'], event['event_date'], event['release'],
+                     event['event_type'], event['previous_status'], event['new_status'],
+                     event['scope_sha256'], event['evidence_id'], event['evidence_location'],
+                     event['evidence_sha256'])
+                == ('CANON115-DECLARE-' + claim, '1', '2026-11-21', 'canon-v115', 'DECLARE', '-', 'C',
+                    v112_scope_hash(row), evidence_id, location, bundle)
+            )
+        boundary = (
+            all(current['canon/' + name] == prior['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'DEPENDENCIES.tsv', 'GATES.tsv',
+            ))
+            and not any(path.is_symlink() for path in REPRODUCE.iterdir())
+            and v117_previous_reproduction_dirs()
+            == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS
+        )
+        renewed, double = V115_PROBES
+        renewed_ok = provenance and v115_h3_renewed(renewed, statements[renewed])
+        double_ok = provenance and v115_h3_double(double, statements[double])
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [
+        (tag, description, ok) for (tag, description), ok in
+        zip(V115_CHECKS, (True, members, provenance, boundary, renewed_ok, double_ok))
+    ]
+
+
+# Byte-pinned inputs for the v114 release and their minimal inverse edits.
+V114_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1560551,
+                    'current_sha256': 'd920b1dfbda526f24336d97bfd9dfe33aa77923a4c33f0dca19c0dc38516d21e',
+                    'prior_bytes': 1555510,
+                    'prior_sha256': '47114cb616069242cff36bb499e5fe9b11266a92c744ba3f15a9085c11956b34',
+                    'restore': [(0, 1, '# TWIST-J Public Canon v113\n'),
+                                (2,
+                                 3,
+                                 '**Release identity.** Public Canon v113. Normative authority and '
+                                 'activation\n'),
+                                (17379, 17426, ''),
+                                (24920, 24960, '')]},
+ 'canon/CHANGELOG.md': {'current_bytes': 223727,
+                        'current_sha256': '52f8d25ddd1f3e9599dd28387d456394c7865aabe38b9ae344952c41dc80972d',
+                        'prior_bytes': 223146,
+                        'prior_sha256': '4823c6bf14f312796dfe6e14e4eb974fc15e5ad47157acaf21d168a942a06903',
+                        'restore': [(1, 15, ''),
+                                    (18, 18, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                                    (20, 20, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'canon/CORE.md': {'current_bytes': 17207,
+                   'current_sha256': 'b9ba9855e98b360cddaa11a3cc4dff7c0d10c2a6e1d9562991da8c2e7e8cb3c8',
+                   'prior_bytes': 17207,
+                   'prior_sha256': 'a43ad24109dfa4331a03945963295de801e934a003cd1ee9c61dda560b77783e',
+                   'restore': [(2,
+                                3,
+                                '**Release identity:** Public Canon v113. Authority and activation '
+                                'are declared\n'),
+                               (12,
+                                13,
+                                'Public Canon v113 also declares a discrete architecture.\n')]},
+ 'canon/CORE_SELECTION.tsv': {'current_bytes': 349,
+                              'current_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'prior_bytes': 349,
+                              'prior_sha256': '2ffc8234faea17b2ca6f9e96648515b68bc083bafb95434f0e4723ad3e8c2361',
+                              'restore': []},
+ 'canon/DEPENDENCIES.tsv': {'current_bytes': 207257,
+                            'current_sha256': 'f1a692670236ad92e2e8cd80e9903ab19c8a7037da4c5ce6e3f3e230a3c3e957',
+                            'prior_bytes': 207257,
+                            'prior_sha256': 'f1a692670236ad92e2e8cd80e9903ab19c8a7037da4c5ce6e3f3e230a3c3e957',
+                            'restore': []},
+ 'canon/EVIDENCE.tsv': {'current_bytes': 126271,
+                        'current_sha256': '51eb70dc5cde88cf2c46e8d9052db39373b68424d08921445dbf1a24d0582e4c',
+                        'prior_bytes': 125685,
+                        'prior_sha256': '8d48c5001462a4b760d6554c2912a6c1ea20841997ba1a0b4ed713c8bd933e28',
+                        'restore': [(628, 631, '')]},
+ 'canon/FRONTIER.md': {'current_bytes': 25630,
+                       'current_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'prior_bytes': 25630,
+                       'prior_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'restore': []},
+ 'canon/FRONTIER_PROGRAMS.tsv': {'current_bytes': 1444,
+                                 'current_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'prior_bytes': 1444,
+                                 'prior_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'restore': []},
+ 'canon/GATES.tsv': {'current_bytes': 13927,
+                     'current_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'prior_bytes': 13927,
+                     'prior_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'restore': []},
+ 'canon/HISTORY.tsv': {'current_bytes': 542925,
+                       'current_sha256': '1e0050ef6150340b3f564605c552310e366d97ab0dbba20065dd3a4f92c2d871',
+                       'prior_bytes': 541837,
+                       'prior_sha256': 'dfb91b7fe0b6b7110ee835d6a03d5275fab03fc4ea5ce4fc7f6dfb3f859ada3d',
+                       'restore': [(1179, 1182, '')]},
+ 'canon/LEDGER.md': {'current_bytes': 5531,
+                     'current_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'prior_bytes': 5531,
+                     'prior_sha256': 'da299b1b2bb4b6d038c278b729ddeda385e8a7b02a114f6dcfa6f096d2cd737c',
+                     'restore': []},
+ 'canon/NORMATIVE.tsv': {'current_bytes': 81232,
+                         'current_sha256': 'db77566e7330a6517fb7865af93db7bfb80052b56bdf463fcf59f6d0b1497e08',
+                         'prior_bytes': 80936,
+                         'prior_sha256': '54ea622a7151c32c2e3e38e29b65e8924182101699967e79d66c28f63e2109c5',
+                         'restore': [(693, 696, '')]},
+ 'canon/REGISTRY.tsv': {'current_bytes': 612606,
+                        'current_sha256': '2bf58e05aa53405ebf7e54bc58f4cfc98cf9eb01f7a771dc4514111a3302f6a5',
+                        'prior_bytes': 610346,
+                        'prior_sha256': 'de46ab121b5425ea020caa36fed935e8f163b4567c67e625c142102a17ca186d',
+                        'restore': [(628, 631, '')]},
+ 'canon/SHA256SUMS': {'current_bytes': 415,
+                      'current_sha256': '1fa3c585cdad25e4de168688c8c40719e0ab3fb757b62ce7825cd5e051c652ef',
+                      'prior_bytes': 415,
+                      'prior_sha256': '126baac8a8b53f7b58866e3456412a254df7ac8f1a6d5b967f61e8684055f5d6',
+                      'restore': [(0,
+                                   2,
+                                   '47114cb616069242cff36bb499e5fe9b11266a92c744ba3f15a9085c11956b34  '
+                                   'canon/CANON.md\n'
+                                   'a43ad24109dfa4331a03945963295de801e934a003cd1ee9c61dda560b77783e  '
+                                   'canon/CORE.md\n'),
+                                  (3,
+                                   5,
+                                   'de46ab121b5425ea020caa36fed935e8f163b4567c67e625c142102a17ca186d  '
+                                   'canon/REGISTRY.tsv\n'
+                                   '4823c6bf14f312796dfe6e14e4eb974fc15e5ad47157acaf21d168a942a06903  '
+                                   'canon/CHANGELOG.md\n')]},
+ 'canon/STATUS_COUNTS.tsv': {'current_bytes': 244,
+                             'current_sha256': 'e76d374eba8b687c0ee50e0667c6ee2ca3686117259d2189c00c28d847a5ed34',
+                             'prior_bytes': 244,
+                             'prior_sha256': '3ebcbb81f506eb43d2ce49552b6303c60aa7684949509825abeeb78062d6e321',
+                             'restore': [(1, 2, 'claims\t627\n'),
+                                         (3, 4, 'status_T\t478\n'),
+                                         (5, 6, 'status_C\t43\n'),
+                                         (14, 15, 'evidence_two-architecture\t386\n')]},
+ 'tools/test_architecture_map_report.py': {'current_bytes': 54481,
+                                           'current_sha256': '818d285a99bfbc065cf34a91321a628d4c3432efd3735bd6f19d5da29a9e7482',
+                                           'prior_bytes': 54488,
+                                           'prior_sha256': '6211eed1a7c5047c1ba144f3d9711000c52ed7f0e12961b2ad4efb3401914b6a',
+                                           'restore': [(377,
+                                                        379,
+                                                        '        # v113 adds the incidence-support '
+                                                        'dictionary and closes the cone owner.\n'
+                                                        '        '
+                                                        'self.assertEqual(self.report.claims, '
+                                                        '627)\n'),
+                                                       (381,
+                                                        382,
+                                                        '            {"C": 43, "D": 62, "F": 19, '
+                                                        '"H": 2, "O": 23, "T": 478},\n'),
+                                                       (389,
+                                                        390,
+                                                        '                "two-architecture": '
+                                                        '386,\n'),
+                                                       (399,
+                                                        400,
+                                                        '        '
+                                                        'self.assertEqual(len(self.report.dependency_terminals), '
+                                                        '85)\n')]}}
+V114_CLAIMS = {
+    'D3-FLUX-VARIANCE-BOUND': (
+        'T', 'THEOREM', '9. The photon and the electron', 'P-D3-ZWORK-VAR-BOUND-1'),
+    'H3-SECOND-WORD-WRITE': ('C', 'COMPUTATION', '2. Time, space, and the decoder', 'P-H3-SECOND-WRITE-1'),
+    'H3-WORD-BRANCH-CHOICE': ('C', 'COMPUTATION', '2. Time, space, and the decoder', 'P-H3-THIRD-CELL-1'),
+}
+V114_CHECKS = (
+    ('V114-PRIOR-BYTES',
+     'the pinned reverse fold reconstructs exact v113 Canon and metadata inputs before all 245 historical guards'),
+    ('V114-CLAIM-LEDGERS',
+     'one finite-volume equilibrium theorem and two finite H3 computations enter at their exact scopes without changing any prior row'),
+    ('V114-EVIDENCE',
+     'all three declarations bind their exact two-architecture public probe bundles and scope hashes'),
+    ('V114-BOUNDARY',
+     'the frontier, dependency and gate ledgers are byte-identical to v113 and the exact 43-directory reproduction inventory is preserved'),
+    ('V114-H3-EMISSION',
+     'the pinned 181 B emission is O and supplies neither of the two natural encounters'),
+)
+
+
+@lru_cache(maxsize=1)
+def v114_current_inputs():
+    """Validate the complete current v114 input and its exact v113 inverse."""
+    latest = v115_current_inputs()
+    if latest is None:
+        return None
+    current, previous = {}, {}
+    try:
+        for relative, contract in V114_INPUT_PATCH.items():
+            content = latest[1][relative]
+            if (len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            prior = v111_restore_bytes(content, contract)
+            if prior is None:
+                return None
+            current[relative], previous[relative] = content, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v114_previous_bytes(path):
+    """Give v113 consumers the reconstructed release inputs only."""
+    inputs = v114_current_inputs()
+    if inputs is None:
+        return None
+    return inputs[1].get(path.relative_to(ROOT).as_posix())
+
+
+def v114_probe_digest(probe_name):
+    relative = 'probes/' + probe_name
+    probe = ROOT / relative
+    if probe.is_symlink() or not probe.is_dir():
+        return None
+    paths = [
+        path for path in probe.rglob('*')
+        if '__pycache__' not in path.parts and path.suffix != '.pyc'
+        and 'RUNS' not in path.relative_to(probe).parts
+    ]
+    if any(path.is_symlink() for path in paths):
+        return None
+    files = {path.relative_to(ROOT).as_posix(): path for path in paths if path.is_file()}
+    if not {f'{relative}/{name}' for name in
+            ('PREREG.md', 'verify.py', 'EXPECTED.txt', 'RUN.md', 'RESULT.md')} <= files.keys():
+        return None
+    manifest = ''.join(
+        f'{hashlib.sha256(files[name].read_bytes()).hexdigest()}  {name}\n'
+        for name in sorted(files)
+    )
+    return hashlib.sha256(manifest.encode('utf-8')).hexdigest()
+
+
+def v114_h3_emission(canon, scope):
+    statement = 'The 181 B write also emits O. It supplies neither of these encounters.'
+    _, _, chapter = canon.partition('### H3-WORD-BRANCH-CHOICE [C]\n')
+    section = chapter.partition('\n## ')[0]
+    if statement not in ' '.join(section.split()) or statement not in scope:
+        return False
+
+    second = ROOT / 'probes/P-H3-SECOND-WRITE-1/EXPECTED.txt'
+    cuts = []
+    for line in second.read_text(encoding='utf-8').splitlines():
+        row = json.loads(line)
+        value = row['value']
+        if row['section'] == 'snapshot' and value['rank'] == 43:
+            key = (value['tick'], value['event'])
+            if key in ((159, 'first_write'), (181, 'exact_work')):
+                worker = value['worker']
+                cuts.append((key, worker['tag'], worker['post_B']))
+    output_o = [[0, 1, 0, 1], [0, -1, 0, -1], [1, 2, 0, 3], [-1, 0, 0, -1]]
+    if sorted(cuts) != [((159, 'first_write'), 2, output_o),
+                        ((181, 'exact_work'), 2, output_o)]:
+        return False
+
+    third = ROOT / 'probes/P-H3-THIRD-CELL-1/EXPECTED.txt'
+    natural, = (row['value'] for row in map(json.loads, third.read_text(encoding='utf-8').splitlines())
+                if row['section'] == 'natural')
+    encounters = natural['paired_witnesses']['28/31/matter/two_active_tags']
+    return sorted((cut['rank'], cut['write'][0], cut['read'][0], cut['writer_C_B'][1][:2])
+                  for cut in encounters) == [
+        (43, 134, 135, output_o[:2]),
+        (43, 669, 671, [[1, 1, 0, 2], [-1, -1, 0, -2]]),
+    ]
+
+
+def v114_current_checks():
+    failed = [(tag, description, False) for tag, description in V114_CHECKS]
+    inputs = v114_current_inputs()
+    if inputs is None:
+        return failed
+    current, prior = inputs
+    ids = V114_CLAIMS.keys()
+
+    def split_rows(name, key):
+        relative = 'canon/' + name
+        rows = v87_table_bytes(current[relative])
+        additions = [row for row in rows if row[key] in ids]
+        unchanged = [row for row in rows if row[key] not in ids]
+        members = v112_rows_by_id(additions, key)
+        exact = (
+            len(additions) == len(ids)
+            and members.keys() == ids
+            and unchanged == v87_table_bytes(prior[relative])
+        )
+        return rows, members, exact
+
+    try:
+        registry, claims, exact_claims = split_rows('REGISTRY.tsv', 'claim_id')
+        _, normative, exact_normative = split_rows('NORMATIVE.tsv', 'item_id')
+        _, evidence, exact_evidence = split_rows('EVIDENCE.tsv', 'claim_id')
+        _, history, exact_history = split_rows('HISTORY.tsv', 'claim_id')
+        partition = {status: 0 for status in ('T', 'D', 'C', 'H', 'O', 'F')}
+        for row in registry:
+            partition[row['status']] += 1
+        members = (
+            exact_claims and exact_normative and len(registry) == 630
+            and partition == {'T': 479, 'D': 62, 'C': 45, 'H': 2, 'O': 23, 'F': 19}
+        )
+        provenance = exact_evidence and exact_history
+        canon = current['canon/CANON.md'].decode('utf-8')
+        for claim, (status, kind, section, probe) in V114_CLAIMS.items():
+            row, definition = claims[claim], normative[claim]
+            heading = f'### {claim} [{status}]\n'
+            section_index = canon.rfind('\n## ', 0, canon.index(heading))
+            canon_section = canon[section_index + 4:].splitlines()[0]
+            members = (
+                members and row['status'] == status and canon.count(heading) == 1
+                and row['canon_section'] == canon_section
+                and canon_section == section
+                and (definition['item_type'], definition['claim_id'],
+                     definition['status'], definition['layer'], definition['gate_ids'],
+                     definition['statement_source'])
+                == (kind, claim, status, 'L1', '', f'canon/CANON.md::{claim}')
+            )
+            location = 'probes/' + probe
+            evidence_id = 'EV-' + claim
+            bundle = v114_probe_digest(probe)
+            scope = v112_scope_hash(row)
+            ev, event = evidence[claim], history[claim]
+            provenance = (
+                provenance and bundle is not None and row['evidence'] == location
+                and (ev['evidence_id'], ev['evidence_kind'], ev['location'], ev['sha256'],
+                     ev['hash_mode'], ev['architecture_requirement'])
+                == (evidence_id, 'PUBLIC_PROBE', location, bundle,
+                    'bundle-manifest-sha256-v1', 'two-architecture')
+                and (event['event_id'], event['event_sequence'], event['event_date'],
+                     event['release'], event['event_type'], event['previous_status'],
+                     event['new_status'], event['scope_sha256'], event['evidence_id'],
+                     event['evidence_location'], event['evidence_sha256'])
+                == ('CANON114-DECLARE-' + claim, '1', '2026-11-21', 'canon-v114',
+                    'DECLARE', '-', status, scope, evidence_id, location, bundle)
+            )
+        boundary = (
+            all(current['canon/' + name] == prior['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'DEPENDENCIES.tsv', 'GATES.tsv',
+            ))
+            and not any(path.is_symlink() for path in REPRODUCE.iterdir())
+            and v117_previous_reproduction_dirs()
+            == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS
+        )
+        h3_emission = provenance and v114_h3_emission(canon, claims['H3-WORD-BRANCH-CHOICE']['scope'])
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [
+        (tag, description, ok)
+        for (tag, description), ok in zip(V114_CHECKS, (True, members, provenance, boundary, h3_emission))
+    ]
+
+
+# The release assembly binds this adapter to the reviewed v113 fold and probe.
+V113_INPUT_PATCH = {'canon/CANON.md': {'current_bytes': 1555510,
+                    'current_sha256': '47114cb616069242cff36bb499e5fe9b11266a92c744ba3f15a9085c11956b34',
+                    'prior_bytes': 1554930,
+                    'prior_sha256': '246c76843fca21da8a4e7e16c3324d674690cd12c38b26d7fcd96cf094217534',
+                    'restore': [(0,
+                                 3,
+                                 '# TWIST-J Public Canon v112\n'
+                                 '\n'
+                                 '**Release identity.** Public Canon v112. Normative authority and '
+                                 'activation\n'),
+                                (23831,
+                                 23884,
+                                 '### Photon successor roots\n'
+                                 '\n'
+                                 'The preceding theorems do not repair or reopen '
+                                 '`PHOTON-KAPPA-LEMMA [F]` or\n'
+                                 '`PHOTON-WINDOW-PROOF [F]`. They delimit two separate successor '
+                                 'roots.\n'
+                                 '\n'
+                                 '`PHOTON-CONE-CONVERGENCE [O]` is now narrowed to the unresolved '
+                                 'global\n'
+                                 'carrier problem. The complete owner-adopted tuple\n'
+                                 '`PHOTON-SPATIAL-TEMPORAL-TRANSFER [D]`, supported by\n'
+                                 '`PHOTON-TEMPORAL-CHARACTERISTIC [T]`, yields the exact L5 '
+                                 'characteristic\n'
+                                 '\n'
+                                 '```text\n'
+                                 'K_op = {(omega,k) : det C(omega,k)=0},\n'
+                                 '```\n'
+                                 '\n'
+                                 'on the selected `D3` quotient. The L2-to-L5 '
+                                 'temporal-characteristic gate is\n'
+                                 'closed positively as a dictionary lift. '
+                                 '`PHOTON-HERM2-TANGENT-GERM [T]`\n'
+                                 'also proves that the rescaled characteristic has the standard '
+                                 'Hermitian\n'
+                                 'Minkowski determinant as its exact quadratic germ, with an '
+                                 'effective bounded-\n'
+                                 'set modulus. That local/scaling comparison is closed mathematics '
+                                 'and is not\n'
+                                 'owned by an open gate.\n'
+                                 '\n'
+                                 'Globally, `PHOTON-HERM2-SEPARATED-GLOBAL-OBSTRUCTION [T]` proves '
+                                 'that the\n'
+                                 'natural single-chart separated inversion-equivariant '
+                                 'vector-square-root\n'
+                                 'class is empty. The remaining obligation first requires a '
+                                 'separately frozen\n'
+                                 'complete admissible L4 class `A_global` of pairs '
+                                 '`(X_quad,K_quad)`, with\n'
+                                 '`K_quad` a null subset of its carrier `X_quad`; the class may '
+                                 'include\n'
+                                 'multichart or twisted-bundle, frequency-mixing, higher-rank or '
+                                 'otherwise\n'
+                                 'differently typed constructions. It then asks whether there '
+                                 'exist\n'
+                                 '`(X_quad,K_quad) in A_global` and an admissible total map\n'
+                                 '\n'
+                                 '```text\n'
+                                 'iota : X_quad -> carrier(K_op)\n'
+                                 '```\n'
+                                 '\n'
+                                 'with `iota(K_quad)=K_op` as exact equality of global null sets. '
+                                 'This is\n'
+                                 '`GATE-L4-L5-PHOTON-GLOBAL-CARRIER`, still `OPEN_LIFT`. Failure '
+                                 'of the frozen\n'
+                                 'separated class does not decide that broader class. '
+                                 '`CENTRAL-LIFT-PHASE`\n'
+                                 'supplies only L4 quadratic-support action, not a positive or '
+                                 'causal Herm2\n'
+                                 'cone. Here convergence means agreement of two typed routes, not '
+                                 'a continuum\n'
+                                 'limit. The two registered temporal branches are unit-modulus '
+                                 'phases; they are\n'
+                                 'not a contraction/expansion pair in transfer-amplitude sense. A '
+                                 'broader\n'
+                                 'contraction/expansion, matter/light or visible/invisible '
+                                 'interpretation is\n'
+                                 'neither assumed nor refuted by this closure.\n'),
+                                (23895,
+                                 23896,
+                                 'Both successor roots are `ROOT / STOP / FORMAL`. Neither adopts '
+                                 'a roughening\n'
+                                 'slogan, an uncited Froehlich-Spencer import, Lorentz invariance, '
+                                 'a continuum\n'
+                                 'propagator, polarization, apparatus, physical readout or a '
+                                 'physical photon.\n')]},
+ 'canon/CHANGELOG.md': {'current_bytes': 223146,
+                        'current_sha256': '4823c6bf14f312796dfe6e14e4eb974fc15e5ad47157acaf21d168a942a06903',
+                        'prior_bytes': 222577,
+                        'prior_sha256': '7fc1910fb4f4443ca7f4b63b23484d521aa899beb9e6ff8b09417f0126ce056b',
+                        'restore': [(2, 3, '## Public Canon v112\n'),
+                                    (5,
+                                     6,
+                                     'Registry snapshot: 626 claims; 0 T-LOCK, 478 T, 60 D, 43 C, '
+                                     '2 H, 24 O, 19 F; 26 live H/O.\n'),
+                                    (8, 20, '')]},
+ 'canon/CORE.md': {'current_bytes': 17207,
+                   'current_sha256': 'a43ad24109dfa4331a03945963295de801e934a003cd1ee9c61dda560b77783e',
+                   'prior_bytes': 17207,
+                   'prior_sha256': '803270bf8af518966554924b2c0ecaa5e3e61fb5c596957927b4c72fe7fb2731',
+                   'restore': [(2,
+                                3,
+                                '**Release identity:** Public Canon v112. Authority and activation '
+                                'are declared\n'),
+                               (12,
+                                13,
+                                'Public Canon v112 also declares a discrete architecture.\n')]},
+ 'canon/DEPENDENCIES.tsv': {'current_bytes': 207257,
+                            'current_sha256': 'f1a692670236ad92e2e8cd80e9903ab19c8a7037da4c5ce6e3f3e230a3c3e957',
+                            'prior_bytes': 206968,
+                            'prior_sha256': 'd1a6bf3bb775a97d26a3df0378156aed5139ff3f2e1081835c48584df91ba6b1',
+                            'restore': [(714,
+                                         719,
+                                         'PHOTON-CONE-CONVERGENCE\tDEF-ACTION-LAYERS\tREQUIRES\t'
+                                         'the remaining global-carrier obligation is exactly a '
+                                         'typed MULTI comparison from a separately frozen L4 '
+                                         'carrier class to the canonical L5 characteristic\n'
+                                         'PHOTON-CONE-CONVERGENCE\tCENTRAL-LIFT-PHASE\tBOUNDED_BY\t'
+                                         'the registered L4 normalized Hermitian support action '
+                                         'constrains one source route but explicitly supplies no '
+                                         'complete admissible global carrier class or total cone '
+                                         'map\n'),
+                                        (730,
+                                         732,
+                                         'PHOTON-CONE-CONVERGENCE\t'
+                                         'PHOTON-SPATIAL-TEMPORAL-TRANSFER\tREQUIRES\tthe '
+                                         'positively closed dictionary lift fixes the selected '
+                                         'T_D3 carrier and normalized symbol consumed by the '
+                                         'remaining global comparison\n'
+                                         'PHOTON-CONE-CONVERGENCE\tPHOTON-TEMPORAL-CHARACTERISTIC\t'
+                                         'REQUIRES\tthe remaining L4-to-L5 global comparison '
+                                         'consumes the exact canonical K_op proved on the selected '
+                                         'tuple\n'),
+                                        (744,
+                                         746,
+                                         'PHOTON-CONE-CONVERGENCE\tPHOTON-HERM2-TANGENT-GERM\t'
+                                         'REQUIRES\tthe exact local Hermitian tangent germ is a '
+                                         'fixed consumed endpoint and is no longer part of the '
+                                         'remaining global debt\n'
+                                         'PHOTON-CONE-CONVERGENCE\t'
+                                         'PHOTON-HERM2-SEPARATED-GLOBAL-OBSTRUCTION\tBOUNDED_BY\t'
+                                         'the natural separated inversion-equivariant single-chart '
+                                         'vector class is empty while broader multichart, twisted, '
+                                         'frequency-mixing and higher-rank classes remain '
+                                         'unclassified\n')]},
+ 'canon/EVIDENCE.tsv': {'current_bytes': 125685,
+                        'current_sha256': '8d48c5001462a4b760d6554c2912a6c1ea20841997ba1a0b4ed713c8bd933e28',
+                        'prior_bytes': 125419,
+                        'prior_sha256': 'd434072f2d0a7f7730d083d6d2a37d3975fe5b103b1d0858258f4c8c242b6128',
+                        'restore': [(391,
+                                     393,
+                                     'PHOTON-CONE-CONVERGENCE\tEV-PHOTON-CONE-CONVERGENCE\t'
+                                     'INLINE_CANON\tinline\t'
+                                     '5c97f9bed2b084b792ed3f83e75507dd0bf9880d8191c7ff0e53712cdd9db245\t'
+                                     'registry-scope-sha256-v1\tnone\n')]},
+ 'canon/FRONTIER.md': {'current_bytes': 25630,
+                       'current_sha256': '2720c8032a31a4a0c3a704b00ca462f6e5faad6696958c0e4e03e3b7b74658cd',
+                       'prior_bytes': 27712,
+                       'prior_sha256': 'd32f4a06f8f7a3d9a5b8351fd2119ce90c8828450e781b779b5a4655d43cc8ea',
+                       'restore': [(92,
+                                    92,
+                                    '- PHOTON-CONE-CONVERGENCE [O]: the remaining open MULTI '
+                                    'global-carrier decision after '
+                                    'PHOTON-SPATIAL-TEMPORAL-TRANSFER [D] and '
+                                    'PHOTON-TEMPORAL-CHARACTERISTIC [T] fix K_op on the selected '
+                                    'T_D3 carrier, PHOTON-HERM2-TANGENT-GERM [T] closes exact '
+                                    'local quadratic-germ agreement with the standard Hermitian '
+                                    'determinant, and PHOTON-HERM2-SEPARATED-GLOBAL-OBSTRUCTION '
+                                    '[T] proves empty the natural total single-chart class '
+                                    'p:T_D3->R^3 with p(-k)=-p(k) and |p(k)|^2=s(k): the '
+                                    'unresolved route first requires a separately frozen complete '
+                                    'broader admissible L4 class A_global of pairs '
+                                    '(X_quad,K_quad), where K_quad is a null subset of its carrier '
+                                    'X_quad and the class may include multichart or '
+                                    'twisted-bundle, frequency-mixing, higher-rank or otherwise '
+                                    'differently typed constructions; it then asks whether '
+                                    'A_global is nonempty and there exist (X_quad,K_quad) in '
+                                    'A_global and an admissible total typed map '
+                                    'iota:X_quad->carrier(K_op) with iota(K_quad)=K_op as exact '
+                                    'equality of global null sets; CENTRAL-LIFT-PHASE supplies '
+                                    'only L4 quadratic-support action and no complete global '
+                                    'carrier class; convergence means typed route agreement, not a '
+                                    'continuum limit, and no Lorentz invariance, phase, '
+                                    'propagator, polarization, apparatus, readout or '
+                                    'physical-photon conclusion is adopted\n'
+                                    '  Queue: ROOT; STOP; FORMAL.\n'
+                                    '  Decision: STOP until A_global and its admissible-map '
+                                    'contract are frozen independently and '
+                                    'GATE-L4-L5-PHOTON-GLOBAL-CARRIER passes; closes AGREE only '
+                                    'when the complete class is nonempty and some (X_quad,K_quad) '
+                                    'in A_global together with an admissible total typed '
+                                    'iota:X_quad->carrier(K_op) proves exact global null-set '
+                                    'equality; closes DIFFER only when the same complete nonempty '
+                                    'class and admissible-map contract are fixed and, for every '
+                                    '(X_quad,K_quad) in A_global and every admissible total typed '
+                                    'iota:X_quad->carrier(K_op), an exact witness proves that '
+                                    'equality fails; the closed tangent germ and empty separated '
+                                    'inversion-equivariant single-chart subclass neither close nor '
+                                    'falsify this broader gate, and failure of a provisional '
+                                    'carrier while completeness remains open is STOP\n'),
+                                   (105, 106, 'Live total: 26.\n')]},
+ 'canon/FRONTIER_PROGRAMS.tsv': {'current_bytes': 1444,
+                                 'current_sha256': '53fa7ded98facb495ed676f0ec6b20cd488150afdbf8734f3f436fead0ee0de7',
+                                 'prior_bytes': 1502,
+                                 'prior_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                                 'restore': [(14,
+                                              14,
+                                              'PHOTON-CONE-CONVERGENCE\tPHOTON_CONTINUUM\tROOT\t'
+                                              'STOP\tFORMAL\n')]},
+ 'canon/GATES.tsv': {'current_bytes': 13927,
+                     'current_sha256': '207c999f2e70538949fbdf434a8be2fb6ccf0d6190ed8cc2f0e4d1fd623562f2',
+                     'prior_bytes': 13957,
+                     'prior_sha256': '57132309a6215bb1855d428cb779920c0f09855e4cbd16a8f6c4e02a1b242550',
+                     'restore': [(13,
+                                  15,
+                                  'GATE-L4-L5-PHOTON-GLOBAL-CARRIER\tPHOTON-CONE-CONVERGENCE\tL4\t'
+                                  'L5\tOPEN_LIFT\tcloses AGREE only when a separately frozen '
+                                  'complete broader admissible global L4 class A_global of pairs '
+                                  '(X_quad,K_quad), with K_quad a null subset of X_quad, is '
+                                  'nonempty and some (X_quad,K_quad) in A_global together with an '
+                                  'admissible total typed map iota:X_quad->carrier(K_op) proves '
+                                  'iota(K_quad)=K_op as exact equality of global null sets; closes '
+                                  'DIFFER only after that same complete nonempty class and '
+                                  'admissible-map contract are independently fixed and, for every '
+                                  '(X_quad,K_quad) in A_global and every admissible total typed '
+                                  'iota:X_quad->carrier(K_op), an exact witness proves that '
+                                  'equality fails; otherwise STOP, and the closed tangent germ '
+                                  'plus emptiness of the separated inversion-equivariant '
+                                  'single-chart vector class neither closes nor falsifies this '
+                                  'broader gate\n')]},
+ 'canon/HISTORY.tsv': {'current_bytes': 541837,
+                       'current_sha256': 'dfb91b7fe0b6b7110ee835d6a03d5275fab03fc4ea5ce4fc7f6dfb3f859ada3d',
+                       'prior_bytes': 540945,
+                       'prior_sha256': 'cc10a762ce7d6c910058dfb9f1e65d142935147e4d2e6fe2ac6f855f1e6b23c1',
+                       'restore': [(1177, 1179, '')]},
+ 'canon/NORMATIVE.tsv': {'current_bytes': 80936,
+                         'current_sha256': '54ea622a7151c32c2e3e38e29b65e8924182101699967e79d66c28f63e2109c5',
+                         'prior_bytes': 80790,
+                         'prior_sha256': '8728c326194f48f6e070383c869ab8f3e866849f9eb85357d78899d87c0a44fa',
+                         'restore': [(440,
+                                      442,
+                                      'PHOTON-CONE-CONVERGENCE\tOBLIGATION\t'
+                                      'PHOTON-CONE-CONVERGENCE\tO\tMULTI\t'
+                                      'GATE-L4-L5-PHOTON-GLOBAL-CARRIER\tcanon/CANON.md::9. The '
+                                      'photon and the electron\n')]},
+ 'canon/REGISTRY.tsv': {'current_bytes': 610346,
+                        'current_sha256': 'de46ab121b5425ea020caa36fed935e8f163b4567c67e625c142102a17ca186d',
+                        'prior_bytes': 609543,
+                        'prior_sha256': 'ad6c7df7fdecac7b747e20d1754ca4a0882b055bb4cac94e6932d4ab1ff419c9',
+                        'restore': [(399,
+                                     401,
+                                     'PHOTON-CONE-CONVERGENCE\tO\tthe remaining open MULTI '
+                                     'global-carrier decision after '
+                                     'PHOTON-SPATIAL-TEMPORAL-TRANSFER [D] and '
+                                     'PHOTON-TEMPORAL-CHARACTERISTIC [T] fix K_op on the selected '
+                                     'T_D3 carrier, PHOTON-HERM2-TANGENT-GERM [T] closes exact '
+                                     'local quadratic-germ agreement with the standard Hermitian '
+                                     'determinant, and PHOTON-HERM2-SEPARATED-GLOBAL-OBSTRUCTION '
+                                     '[T] proves empty the natural total single-chart class '
+                                     'p:T_D3->R^3 with p(-k)=-p(k) and |p(k)|^2=s(k): the '
+                                     'unresolved route first requires a separately frozen complete '
+                                     'broader admissible L4 class A_global of pairs '
+                                     '(X_quad,K_quad), where K_quad is a null subset of its '
+                                     'carrier X_quad and the class may include multichart or '
+                                     'twisted-bundle, frequency-mixing, higher-rank or otherwise '
+                                     'differently typed constructions; it then asks whether '
+                                     'A_global is nonempty and there exist (X_quad,K_quad) in '
+                                     'A_global and an admissible total typed map '
+                                     'iota:X_quad->carrier(K_op) with iota(K_quad)=K_op as exact '
+                                     'equality of global null sets; CENTRAL-LIFT-PHASE supplies '
+                                     'only L4 quadratic-support action and no complete global '
+                                     'carrier class; convergence means typed route agreement, not '
+                                     'a continuum limit, and no Lorentz invariance, phase, '
+                                     'propagator, polarization, apparatus, readout or '
+                                     'physical-photon conclusion is adopted\t9. The photon and the '
+                                     'electron\tinline\tSTOP until A_global and its admissible-map '
+                                     'contract are frozen independently and '
+                                     'GATE-L4-L5-PHOTON-GLOBAL-CARRIER passes; closes AGREE only '
+                                     'when the complete class is nonempty and some (X_quad,K_quad) '
+                                     'in A_global together with an admissible total typed '
+                                     'iota:X_quad->carrier(K_op) proves exact global null-set '
+                                     'equality; closes DIFFER only when the same complete nonempty '
+                                     'class and admissible-map contract are fixed and, for every '
+                                     '(X_quad,K_quad) in A_global and every admissible total typed '
+                                     'iota:X_quad->carrier(K_op), an exact witness proves that '
+                                     'equality fails; the closed tangent germ and empty separated '
+                                     'inversion-equivariant single-chart subclass neither close '
+                                     'nor falsify this broader gate, and failure of a provisional '
+                                     'carrier while completeness remains open is STOP\n')]},
+ 'canon/STATUS_COUNTS.tsv': {'current_bytes': 244,
+                             'current_sha256': '3ebcbb81f506eb43d2ce49552b6303c60aa7684949509825abeeb78062d6e321',
+                             'prior_bytes': 244,
+                             'prior_sha256': '3c32622df5adf1fe866b6029daa3c199e8c3ff7683ace58349ebf192c2ddf2af',
+                             'restore': [(1, 2, 'claims\t626\n'),
+                                         (4, 5, 'status_D\t60\n'),
+                                         (7, 8, 'status_O\t24\n'),
+                                         (9, 10, 'live_H_O\t26\n'),
+                                         (11, 12, 'evidence_none\t202\n'),
+                                         (14, 15, 'evidence_two-architecture\t384\n')]},
+ 'tools/test_architecture_map_report.py': {'current_bytes': 54488,
+                                           'current_sha256': '6211eed1a7c5047c1ba144f3d9711000c52ed7f0e12961b2ad4efb3401914b6a',
+                                           'prior_bytes': 54579,
+                                           'prior_sha256': 'ab935346436bc0226e6da258f2afed3e89c08fd2109a689cc89145f792fccc3a',
+                                           'restore': [(377,
+                                                        379,
+                                                        '        # v112 adds three inline '
+                                                        'theorems, one dictionary and one finite C '
+                                                        'claim.\n'
+                                                        '        # All 621 prior claim statuses '
+                                                        'stay unchanged; ENC4 narrows one residual '
+                                                        'domain.\n'
+                                                        '        '
+                                                        'self.assertEqual(self.report.claims, '
+                                                        '626)\n'),
+                                                       (381,
+                                                        382,
+                                                        '            {"C": 43, "D": 60, "F": 19, '
+                                                        '"H": 2, "O": 24, "T": 478},\n'),
+                                                       (386, 387, '                "none": 202,\n'),
+                                                       (389,
+                                                        390,
+                                                        '                "two-architecture": '
+                                                        '384,\n')]}}
+V113_PROBE = 'probes/P-PHOTON-INCIDENCE-GLOBAL-CARRIER-1'
+V113_INCIDENT_SUPPORT = 'PHOTON-INCIDENCE-SUPPORT'
+V113_CONE = 'PHOTON-CONE-CONVERGENCE'
+V113_GATES = {
+    'GATE-L2-L4-PHOTON-INCIDENCE-SUPPORT': (V113_INCIDENT_SUPPORT, 'L2', 'L4'),
+    'GATE-L4-L5-PHOTON-GLOBAL-CARRIER': (V113_CONE, 'L4', 'L5'),
+}
+V113_CHECKS = (
+    ('V113-PRIOR-BYTES',
+     'the pinned reverse fold reconstructs the exact v112 Canon and tooling before all 241 historical guards'),
+    ('V113-PHOTON-DICTIONARIES',
+     'the L2-to-L4 incidence selection and L4-to-L5 global null-set agreement close only as mathematical dictionaries'),
+    ('V113-PHOTON-EVIDENCE',
+     'both dictionary rows and lifecycle events bind the same complete two-architecture public probe bundle'),
+    ('V113-FRONTIER',
+     'the cone owner leaves the live Frontier; the other 25 H/O rows and scheduler entries remain unchanged'),
+)
+
+
+@lru_cache(maxsize=14)
+def v113_previous_bytes(path):
+    """Return the original v112 input through a hash-pinned reverse fold."""
+    content = v114_previous_bytes(path)
+    if content is None:
+        return None
+    relative = path.relative_to(ROOT).as_posix()
+    contract = V113_INPUT_PATCH.get(relative)
+    if contract is None:
+        return content
+    if (len(content) != contract['current_bytes']
+            or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+        return None
+    return v111_restore_bytes(content, contract)
+
+
+def v113_current_checks():
+    failed = [(tag, description, False) for tag, description in V113_CHECKS]
+    if not V113_INPUT_PATCH or not V113_PROBE:
+        return failed
+    prior_snapshot = v112_current_snapshot()
+    if prior_snapshot is None:
+        return failed
+    try:
+        names = (
+            'REGISTRY.tsv', 'NORMATIVE.tsv', 'GATES.tsv', 'DEPENDENCIES.tsv',
+            'EVIDENCE.tsv', 'HISTORY.tsv', 'FRONTIER_PROGRAMS.tsv',
+        )
+        current = {
+            name: v87_table_bytes(v114_previous_bytes(ROOT / 'canon' / name))
+            for name in names
+        }
+        prior = {
+            name: v87_table_bytes(prior_snapshot['canon']['canon/' + name])
+            for name in names
+        }
+        probe = ROOT / V113_PROBE
+        probe_files = sorted(
+            (path for path in probe.rglob('*') if path.is_file()
+             and '__pycache__' not in path.parts and path.suffix != '.pyc'
+             and 'RUNS' not in path.relative_to(probe).parts),
+            key=lambda path: path.relative_to(ROOT).as_posix(),
+        )
+        if not set(('PREREG.md', 'verify.py', 'EXPECTED.txt', 'RUN.md', 'RESULT.md')) <= {
+            path.relative_to(probe).as_posix() for path in probe_files
+        }:
+            return failed
+        manifest = ''.join(
+            f"{hashlib.sha256(path.read_bytes()).hexdigest()}  "
+            f"{path.relative_to(ROOT).as_posix()}\n"
+            for path in probe_files
+        )
+        digest = hashlib.sha256(manifest.encode('utf-8')).hexdigest()
+        index = v112_rows_by_id(current['REGISTRY.tsv'], 'claim_id')
+        normative = v112_rows_by_id(current['NORMATIVE.tsv'], 'item_id')
+        gates = v112_rows_by_id(current['GATES.tsv'], 'gate_id')
+        evidence = v112_rows_by_id(current['EVIDENCE.tsv'], 'claim_id')
+        history = current['HISTORY.tsv']
+        ids = {V113_INCIDENT_SUPPORT, V113_CONE}
+        targets = set(V113_GATES)
+
+        def unaffected(table, key, affected):
+            before = [row for row in prior[table] if row[key] not in affected]
+            after = [row for row in current[table] if row[key] not in affected]
+            return after == before
+
+        routes = (
+            unaffected('REGISTRY.tsv', 'claim_id', ids)
+            and unaffected('NORMATIVE.tsv', 'item_id', ids)
+            and unaffected('GATES.tsv', 'gate_id', targets)
+            and unaffected('DEPENDENCIES.tsv', 'item_id', ids)
+            and all(
+                (gates[gate]['owner_item_id'], gates[gate]['from_layer'],
+                 gates[gate]['to_layer'], gates[gate]['gate_kind'])
+                == (owner, source, target, 'DICTIONARY_LIFT')
+                and (normative[owner]['item_type'], normative[owner]['status'],
+                     normative[owner]['layer'], normative[owner]['gate_ids'])
+                == ('DICTIONARY', 'D', target, gate)
+                and index[owner]['status'] == 'D'
+                for gate, (owner, source, target) in V113_GATES.items()
+            )
+        )
+        required_edges = {
+            (V113_INCIDENT_SUPPORT, 'FCC-WEIGHTED-SHELL-SYMBOL'),
+            (V113_CONE, V113_INCIDENT_SUPPORT),
+            (V113_CONE, 'PHOTON-TEMPORAL-CHARACTERISTIC'),
+        }
+        routes = routes and required_edges <= {
+            (row['item_id'], row['depends_on'])
+            for row in current['DEPENDENCIES.tsv'] if row['relation'] == 'REQUIRES'
+        }
+
+        earlier_events = {
+            row['event_id']: row for row in prior['HISTORY.tsv']
+        }
+        new_events = [row for row in history if row['event_id'] not in earlier_events]
+        provenance = (
+            [row for row in history if row['event_id'] in earlier_events]
+            == prior['HISTORY.tsv']
+            and len(new_events) == 2
+            and {row['claim_id'] for row in new_events} == ids
+            and unaffected('EVIDENCE.tsv', 'claim_id', ids)
+        )
+        for row in new_events:
+            claim = row['claim_id']
+            if claim not in ids:
+                provenance = False
+                continue
+            transition = ('STATUS_CHANGE', '4', 'O') if claim == V113_CONE else (
+                'DECLARE', '1', '-'
+            )
+            location = evidence[claim]['location']
+            provenance = (
+                provenance
+                and (row['event_type'], row['event_sequence'], row['previous_status'])
+                == transition
+                and (row['new_status'], row['release']) == ('D', 'canon-v113')
+                and location in {V113_PROBE, f'{V113_PROBE}/RESULT.md'}
+                and index[claim]['evidence'] == location
+                and (evidence[claim]['evidence_kind'], evidence[claim]['sha256'],
+                     evidence[claim]['hash_mode'], evidence[claim]['architecture_requirement'])
+                == ('PUBLIC_PROBE', digest, 'bundle-manifest-sha256-v1', 'two-architecture')
+                and (row['scope_sha256'], row['evidence_id'],
+                     row['evidence_location'], row['evidence_sha256'])
+                == (v112_scope_hash(index[claim]), evidence[claim]['evidence_id'],
+                    location, digest)
+            )
+
+        live = {claim for claim, row in index.items() if row['status'] in {'H', 'O'}}
+        programs = current['FRONTIER_PROGRAMS.tsv']
+        partition = {status: 0 for status in ('T', 'D', 'C', 'H', 'O', 'F')}
+        for row in index.values():
+            partition[row['status']] += 1
+        frontier = (
+            partition == {'T': 478, 'D': 62, 'C': 43, 'H': 2, 'O': 23, 'F': 19}
+            and len(index) == len(current['REGISTRY.tsv']) == 627
+            and len(live) == len(programs) == 25
+            and {row['claim_id'] for row in programs} == live
+            and not live & ids
+            and programs == [
+                row for row in prior['FRONTIER_PROGRAMS.tsv'] if row['claim_id'] != V113_CONE
+            ]
+        )
+    except (OSError, KeyError, ValueError):
+        return failed
+    return [
+        (tag, description, ok)
+        for (tag, description), ok in zip(V113_CHECKS, (True, routes, provenance, frontier))
+    ]
+
+
+# Exact v112 custody and reversible v111 input reconstruction.
+# This structural adapter reads bytes only and executes no scientific verifier.
+@lru_cache(maxsize=1)
+def v112_current_snapshot():
+    canon, tooling, sources = {}, {}, {}
+    try:
+        for relative, contract in V112_INPUT_PATCH.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = v113_previous_bytes(path)
+            if content is None:
+                return None
+            if (len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            target = canon if path.parent == ROOT / 'canon' else tooling
+            target[relative] = content
+        if any(path.is_symlink() for path in REPRODUCE.iterdir()):
+            return None
+        inventory = v117_previous_reproduction_dirs()
+        if inventory != frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS:
+            return None
+        for directory, expected in V112_SOURCE_INVENTORIES.items():
+            base = ROOT / directory
+            if not base.is_dir() or base.is_symlink():
+                return None
+            actual = set()
+            for path in base.rglob('*'):
+                if path.is_symlink():
+                    return None
+                if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc':
+                    actual.add(path.relative_to(ROOT).as_posix())
+            if actual != set(expected):
+                return None
+        for relative, contract in V112_SOURCE_FILES.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = path.read_bytes()
+            blob = hashlib.sha1(b'blob ' + str(len(content)).encode('ascii')
+                                + b'\0' + content).hexdigest()
+            if (len(content) != contract['bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['sha256']
+                    or blob != contract['git_blob']):
+                return None
+            sources[relative] = content
+    except OSError:
+        return None
+    return {'canon': canon, 'tooling': tooling, 'sources': sources, 'reproductions': inventory}
+
+
+@lru_cache(maxsize=14)
+def v112_previous_bytes(path):
+    """Reconstruct an exact historical input only from the complete validated v112 snapshot."""
+    if path.parent != ROOT / 'canon':
+        return None
+    relative = path.relative_to(ROOT).as_posix()
+    if relative not in V112_INPUT_PATCH:
+        return None
+    snapshot = v112_current_snapshot()
+    if snapshot is None:
+        return None
+    return v111_restore_bytes(snapshot['canon'][relative], V112_INPUT_PATCH[relative])
+
+
+def v112_previous_source_bytes(relative):
+    """Provide only the named historical tooling input."""
+    if relative != V112_METADATA_TEST:
+        return None
+    snapshot = v112_current_snapshot()
+    if snapshot is None:
+        return None
+    return v111_restore_bytes(snapshot['tooling'][relative], V112_INPUT_PATCH[relative])
+
+
+def v112_previous_reproduction_dirs():
+    snapshot = v112_current_snapshot()
+    if snapshot is None:
+        return None
+    return snapshot['reproductions'] - V112_ADDED_REPRODUCTIONS
+
+
+def v112_rows_by_id(rows, key):
+    return {row[key]: row for row in rows}
+
+
+def v112_exact_delta(name, old_rows, rows, keys):
+    """Verify ordered retention, explicitly listed replacements, and exact appended rows."""
+    replacements = {
+        tuple(row[key] for key in keys): row for row in V112_TABLE_REPLACEMENTS.get(name, ())
+    }
+    old_ids = {tuple(row[key] for key in keys) for row in old_rows}
+    expected = [
+        replacements.get(tuple(row[key] for key in keys), row) for row in old_rows
+    ]
+    return replacements.keys() <= old_ids and rows == expected + V112_TABLE_ADDITIONS.get(name, [])
+
+
+def v112_scope_hash(row):
+    return hashlib.sha256(row['scope'].encode('utf-8')).hexdigest()
+
+
+def v112_exact_section(canon, contract):
+    start, end, digest = contract
+    if canon.count(start) != 1 or canon.count(end) != 1:
+        return False
+    first = canon.index(start)
+    last = canon.index(end)
+    return first < last and hashlib.sha256(canon[first:last]).hexdigest() == digest
+
+
+def v112_current_checks():
+    failed = [(tag, description, False) for tag, description in V112_CHECKS]
+    snapshot = v112_current_snapshot()
+    if snapshot is None:
+        return failed
+    prior_bytes = {
+        name: v112_previous_bytes(ROOT / 'canon' / name) for name in V111_INPUT_PATCH
+    }
+    tool_before = v112_previous_source_bytes(V112_METADATA_TEST)
+    if tool_before is None or any(content is None for content in prior_bytes.values()):
+        return failed
+    exact_prior = (
+        len(prior_bytes) == 13
+        and all(len(content) == V111_INPUT_PATCH[name]['current_bytes']
+                and hashlib.sha256(content).hexdigest() == V111_INPUT_PATCH[name]['current_sha256']
+                for name, content in prior_bytes.items())
+        and len(tool_before) == V111_TOOL_PATCH[V112_METADATA_TEST]['current_bytes']
+        and hashlib.sha256(tool_before).hexdigest()
+            == V111_TOOL_PATCH[V112_METADATA_TEST]['current_sha256'])
+    try:
+        names = tuple(name for name in prior_bytes if name.endswith('.tsv'))
+        prior = {name: v87_table_bytes(prior_bytes[name]) for name in names}
+        current = {
+            name: v87_table_bytes(snapshot['canon']['canon/' + name]) for name in names
+        }
+        old_index = v112_rows_by_id(prior['REGISTRY.tsv'], 'claim_id')
+        index = v112_rows_by_id(current['REGISTRY.tsv'], 'claim_id')
+        normative = v112_rows_by_id(current['NORMATIVE.tsv'], 'item_id')
+        evidence = v112_rows_by_id(current['EVIDENCE.tsv'], 'claim_id')
+        new_ids = set(V112_NEW_STATUSES)
+        scope_ids = V112_SCOPE_CHANGES
+        changed = new_ids | scope_ids
+
+        claims = (
+            len(old_index) == len(prior['REGISTRY.tsv']) == 621
+            and len(index) == len(current['REGISTRY.tsv']) == 626
+            and len(new_ids) == 5 and len(scope_ids) == 2
+            and not new_ids & old_index.keys()
+            and set(index) == set(old_index) | new_ids
+            and all(index[claim]['status'] == row['status'] for claim, row in old_index.items())
+            and sum(row['status'] == 'F' for row in old_index.values()) == 19
+            and {claim for claim in old_index
+                 if index[claim]['scope'] != old_index[claim]['scope']} == scope_ids
+            and v112_exact_delta('REGISTRY.tsv', prior['REGISTRY.tsv'],
+                                current['REGISTRY.tsv'], ('claim_id',))
+            and v112_exact_delta('NORMATIVE.tsv', prior['NORMATIVE.tsv'],
+                                current['NORMATIVE.tsv'], ('item_id',))
+            and all(index[claim]['status'] == status and normative[claim]['status'] == status
+                    and normative[claim]['item_type']
+                        == V112_STATUS_ITEM_TYPES[status]
+                    for claim, status in V112_NEW_STATUSES.items()))
+        history = current['HISTORY.tsv'][len(prior['HISTORY.tsv']):]
+        declarations = (
+            v112_exact_delta('HISTORY.tsv', prior['HISTORY.tsv'],
+                            current['HISTORY.tsv'], ('event_id',))
+            and len(history) == 7 and {row['claim_id'] for row in history} == changed
+            and all(
+                row['release'] == 'canon-v112'
+                and row['event_type'] == ('SCOPE_CHANGE' if claim in scope_ids else 'DECLARE')
+                and row['previous_status'] == ('O' if claim in scope_ids else '-')
+                and row['new_status'] == index[claim]['status']
+                and row['scope_sha256'] == v112_scope_hash(index[claim])
+                and row['evidence_id'] == evidence[claim]['evidence_id']
+                and row['evidence_location'] == evidence[claim]['location']
+                and row['evidence_sha256'] == evidence[claim]['sha256']
+                for row in history for claim in (row['claim_id'],)))
+        added_edges = current['DEPENDENCIES.tsv'][len(prior['DEPENDENCIES.tsv']):]
+        exact_dependencies = (
+            v112_exact_delta('DEPENDENCIES.tsv', prior['DEPENDENCIES.tsv'],
+                            current['DEPENDENCIES.tsv'], ('item_id', 'depends_on', 'relation'))
+            and all(
+                row['item_id'] in changed and row['depends_on'] in normative
+                and (row['relation'] != 'REQUIRES'
+                     or normative[row['item_id']]['status'] != 'T'
+                     or normative[row['depends_on']]['status'] in {'T', 'T-LOCK'}
+                     or normative[row['depends_on']]['item_type'] in {'AXIOM', 'DEFINITION'})
+                for row in added_edges))
+        old_live = {claim: row for claim, row in old_index.items() if row['status'] in {'H', 'O'}}
+        live = {claim: row for claim, row in index.items() if row['status'] in {'H', 'O'}}
+        roots = [row['claim_id'] for row in current['FRONTIER_PROGRAMS.tsv']
+                 if row['queue_role'] == 'ROOT']
+        counts = {status: sum(row['status'] == status for row in index.values())
+                  for status in {row['status'] for row in index.values()}}
+        metrics = {row['metric']: row['value'] for row in current['STATUS_COUNTS.tsv']}
+        gates = v112_rows_by_id(current['GATES.tsv'], 'gate_id')
+        exact_boundary = (
+            len(live) == 26 and live.keys() == old_live.keys()
+            and {claim for claim in live if live[claim] != old_live[claim]} == scope_ids
+            and len(roots) == len(set(roots)) == 10
+            and current['FRONTIER_PROGRAMS.tsv'] == prior['FRONTIER_PROGRAMS.tsv']
+            and v112_exact_delta('GATES.tsv', prior['GATES.tsv'], current['GATES.tsv'], ('gate_id',))
+            and gates['GATE-L5-L6-METRO-NORMALIZATION']['gate_kind'] == 'OPEN_LIFT'
+            and gates['GATE-L5-L6-METRO-NORMALIZATION']['owner_item_id'] == 'METRO-ADMISSIBILITY-DIM'
+            and gates['GATE-L5-L6-METRO-ENC4-NORMALIZATION']['gate_kind'] == 'DICTIONARY_LIFT'
+            and gates['GATE-L5-L6-METRO-ENC4-NORMALIZATION']['owner_item_id']
+                == 'METRO-ENC4-NORMALIZATION'
+            and counts == V112_STATUS_PARTITION and metrics == V112_METRICS)
+
+        canon = snapshot['canon']['canon/CANON.md']
+        exact_proofs = (
+            set(V112_PROOF_SECTIONS) == new_ids
+            and all(v112_exact_section(canon, contract) for contract in V112_PROOF_SECTIONS.values()))
+
+        h3_prefix = 'reproduce/h3-referenced-record/'
+        h3_paths = sorted(path for path in V112_SOURCE_INVENTORIES[h3_prefix[:-1]]
+                          if not path.startswith(h3_prefix + 'RUNS/'))
+        bundle_manifest = ''.join(
+            hashlib.sha256(snapshot['sources'][path]).hexdigest() + '  ' + path + '\n'
+            for path in h3_paths)
+        h3_evidence = evidence['H3-FINITE-REFERENCED-RECORD']
+        exact_evidence = (
+            v112_exact_delta('EVIDENCE.tsv', prior['EVIDENCE.tsv'],
+                            current['EVIDENCE.tsv'], ('claim_id',))
+            and set(h3_paths) == {h3_prefix + name for name in ('EXPECTED.txt', 'README.md', 'verify.py')}
+            and h3_evidence['evidence_kind'] == 'REPRODUCTION'
+            and h3_evidence['location'] == h3_prefix[:-1]
+            and h3_evidence['hash_mode'] == 'bundle-manifest-sha256-v1'
+            and h3_evidence['architecture_requirement'] == 'two-architecture'
+            and h3_evidence['sha256'] == hashlib.sha256(bundle_manifest.encode('utf-8')).hexdigest()
+            and all(evidence[claim]['evidence_kind'] == 'INLINE_CANON'
+                    and evidence[claim]['location'] == 'inline'
+                    and evidence[claim]['architecture_requirement'] == 'none'
+                    and evidence[claim]['hash_mode'] == 'registry-scope-sha256-v1'
+                    and evidence[claim]['sha256'] == v112_scope_hash(index[claim])
+                    for claim in changed - {'H3-FINITE-REFERENCED-RECORD'}))
+
+        frontier_owners = {
+            row['item_id'] for row in current['NORMATIVE.tsv']
+            if row['statement_source'] == 'canon/CANON.md::18. The frontier'
+        }
+        section = canon[canon.index(V112_FRONTIER_SECTION[0]):canon.index(V112_FRONTIER_SECTION[1])]
+        presentation = (
+            current['CORE_SELECTION.tsv'] == V112_CORE_SELECTION
+            and len(V112_CORE_SELECTION) == 12
+            and all(row['claim_id'] in index for row in current['CORE_SELECTION.tsv'])
+            and v112_exact_section(canon, V112_FRONTIER_SECTION)
+            and len(frontier_owners) == 12
+            and all(owner.encode('ascii') in section for owner in frontier_owners)
+            and 'TRIVIAL-RAPIDITY-EVALUATION-BRIDGE' in frontier_owners)
+        exact_sources = (
+            set(snapshot['sources']) == set(V112_SOURCE_FILES)
+            and set(V112_SOURCE_FILES) == V112_STANDALONE_SOURCES | set().union(
+                *V112_SOURCE_INVENTORIES.values())
+            and all(len(contract['source_commit']) == 40
+                    and set(contract['source_commit']) <= set('0123456789abcdef')
+                    for contract in V112_SOURCE_FILES.values()))
+        exact_inventory = (
+            len(snapshot['reproductions']) == 43
+            and v112_previous_reproduction_dirs() == frozenset(V111_REPRODUCTIONS)
+            and set(V112_SOURCE_INVENTORIES[h3_prefix[:-1]]) == set(h3_paths) | {
+                h3_prefix + 'RUNS/aarch64.md', h3_prefix + 'RUNS/x86_64.md'})
+    except (KeyError, TypeError, ValueError, IndexError):
+        return failed
+    outcomes = (exact_prior, claims and declarations, exact_dependencies, exact_boundary,
+                exact_proofs, exact_evidence, presentation, exact_sources, exact_inventory)
+    return [(tag, description, bool(ok)) for (tag, description), ok in zip(V112_CHECKS, outcomes)]
+
+
+# Exact current custody and reversible v110 input reconstruction.
+# This structural adapter reads bytes only and executes no scientific verifier.
+
+@lru_cache(maxsize=1)
+def v111_current_snapshot():
+    data, sources, tooling = {}, {}, {}
+    try:
+        for name, contract in V111_INPUT_PATCH.items():
+            path = ROOT / 'canon' / name
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = v112_previous_bytes(path)
+            if (content is None or len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            data[name] = content
+        for relative, contract in V111_TOOL_PATCH.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = v112_previous_source_bytes(relative)
+            if (content is None or len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            tooling[relative] = content
+        if any(path.is_symlink() for path in REPRODUCE.iterdir()):
+            return None
+        inventory = v112_previous_reproduction_dirs()
+        if inventory != frozenset(V111_REPRODUCTIONS):
+            return None
+        for relative, contract in V111_SOURCE_FILES.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = path.read_bytes()
+            blob = hashlib.sha1(b'blob ' + str(len(content)).encode('ascii')
+                               + b'\0' + content).hexdigest()
+            if (len(content) != contract['bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['sha256']
+                    or blob != contract['git_blob']):
+                return None
+            sources[relative] = content
+        for directory, expected in V111_SOURCE_INVENTORIES.items():
+            base = ROOT / directory
+            if not base.is_dir() or base.is_symlink():
+                return None
+            actual = set()
+            for path in base.rglob('*'):
+                if path.is_symlink():
+                    return None
+                if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc':
+                    actual.add(path.relative_to(ROOT).as_posix())
+            if actual != set(expected):
+                return None
+    except OSError:
+        return None
+    return {'canon': data, 'reproductions': inventory, 'sources': sources, 'tooling': tooling}
+
+
+def v111_restore_bytes(content, contract):
+    lines = content.decode('utf-8').splitlines(keepends=True)
+    for first, last, original in reversed(contract['restore']):
+        if not 0 <= first <= last <= len(lines):
+            return None
+        lines[first:last] = original.splitlines(keepends=True)
+    previous = ''.join(lines).encode('utf-8')
+    if (len(previous) != contract['prior_bytes']
+            or hashlib.sha256(previous).hexdigest() != contract['prior_sha256']):
+        return None
+    return previous
+
+
+@lru_cache(maxsize=13)
+def v111_previous_bytes(path):
+    """Reconstruct v110 only from the complete validated v111 snapshot."""
+    if path.parent != ROOT / 'canon' or path.name not in V111_INPUT_PATCH:
+        return None
+    snapshot = v111_current_snapshot()
+    if snapshot is None:
+        return None
+    return v111_restore_bytes(snapshot['canon'][path.name], V111_INPUT_PATCH[path.name])
+
+
+def v111_previous_source_bytes(relative):
+    """Project only the named metadata test; other historical sources stay literal."""
+    if relative in V111_TOOL_PATCH:
+        snapshot = v111_current_snapshot()
+        if snapshot is None:
+            return None
+        return v111_restore_bytes(snapshot['tooling'][relative], V111_TOOL_PATCH[relative])
+    path = ROOT / relative
+    if not path.is_file() or path.is_symlink():
+        return None
+    return path.read_bytes()
+
+
+def v111_previous_reproduction_dirs():
+    snapshot = v111_current_snapshot()
+    return (set(snapshot['reproductions']) - {'plenum-full-chain-record'}
+            if snapshot is not None else set())
+
+
+def v111_current_checks():
+    failed = [(tag, description, False) for tag, description in V111_CHECKS]
+    snapshot = v111_current_snapshot()
+    if snapshot is None:
+        return failed
+    prior_bytes = {name: v111_previous_bytes(ROOT / 'canon' / name)
+                   for name in V111_INPUT_PATCH}
+    if any(value is None for value in prior_bytes.values()):
+        return failed
+    try:
+        names = tuple(name for name in V111_INPUT_PATCH if name.endswith('.tsv'))
+        prior = {name: v87_table_bytes(prior_bytes[name]) for name in names}
+        current = {name: v87_table_bytes(snapshot['canon'][name]) for name in names}
+        old_index = {row['claim_id']: row for row in prior['REGISTRY.tsv']}
+        index = {row['claim_id']: row for row in current['REGISTRY.tsv']}
+        normative = {row['item_id']: row for row in current['NORMATIVE.tsv']}
+        evidence = {row['claim_id']: row for row in current['EVIDENCE.tsv']}
+        new_ids = set(V111_NEW_STATUSES)
+        exact_prior = (
+            len(prior_bytes) == 13 and set(prior_bytes) == set(V111_INPUT_PATCH)
+            and all(len(prior_bytes[name]) == contract['prior_bytes']
+                    and hashlib.sha256(prior_bytes[name]).hexdigest() == contract['prior_sha256']
+                    for name, contract in V111_INPUT_PATCH.items())
+            and all(contract['prior_bytes'] == V110_INPUT_PATCH[name]['current_bytes']
+                    and contract['prior_sha256'] == V110_INPUT_PATCH[name]['current_sha256']
+                    for name, contract in V111_INPUT_PATCH.items())
+            and v111_previous_source_bytes('tools/test_architecture_map_report.py') is not None)
+        exact_claims = (
+            len(prior['REGISTRY.tsv']) == len(old_index) == 612
+            and len(current['REGISTRY.tsv']) == len(index) == 621 and len(new_ids) == 9
+            and set(index) == set(old_index) | new_ids
+            and all(index.get(claim) == row for claim, row in old_index.items())
+            and all(index.get(claim) == row for claim, row in V111_CLAIM_ROWS.items())
+            and all(normative.get(claim) == row for claim, row in V111_NORMATIVE_ROWS.items())
+            and all(index[claim]['status'] == status
+                    and normative[claim]['item_type'] == ('THEOREM' if status == 'T' else 'COMPUTATION')
+                    and normative[claim]['status'] == status
+                    and normative[claim]['layer'] == 'L1'
+                    and normative[claim]['gate_ids'] == ''
+                    for claim, status in V111_NEW_STATUSES.items()))
+        for filename, key in (('REGISTRY.tsv', 'claim_id'), ('NORMATIVE.tsv', 'item_id'),
+                              ('EVIDENCE.tsv', 'claim_id')):
+            exact_claims = exact_claims and (
+                [row for row in current[filename] if row[key] not in new_ids] == prior[filename]
+                and len(current[filename]) == len(prior[filename]) + 9)
+        history = current['HISTORY.tsv'][len(prior['HISTORY.tsv']):]
+        exact_history = (
+            current['HISTORY.tsv'][:len(prior['HISTORY.tsv'])] == prior['HISTORY.tsv']
+            and history == V111_HISTORY_EVENTS and len(history) == 9
+            and {row['claim_id'] for row in history} == new_ids
+            and all(row['event_sequence'] == '1' and row['event_type'] == 'DECLARE'
+                    and row['previous_status'] == '-'
+                    and row['new_status'] == V111_NEW_STATUSES[row['claim_id']]
+                    and row['release'] == 'canon-v111'
+                    and row['scope_sha256'] == hashlib.sha256(
+                        index[row['claim_id']]['scope'].encode('utf-8')).hexdigest()
+                    and row['evidence_id'] == evidence[row['claim_id']]['evidence_id']
+                    and row['evidence_location'] == evidence[row['claim_id']]['location']
+                    and row['evidence_sha256'] == evidence[row['claim_id']]['sha256']
+                    for row in history))
+        added = current['DEPENDENCIES.tsv'][len(prior['DEPENDENCIES.tsv']):]
+        exact_dependencies = (
+            current['DEPENDENCIES.tsv'][:len(prior['DEPENDENCIES.tsv'])] == prior['DEPENDENCIES.tsv']
+            and added == V111_DEPENDENCY_ROWS
+            and all(row['item_id'] in new_ids and row['depends_on'] in normative
+                    and (row['relation'] != 'REQUIRES'
+                         or V111_NEW_STATUSES[row['item_id']] != 'T'
+                         or normative[row['depends_on']]['status'] in {'T', 'T-LOCK'}
+                         or normative[row['depends_on']]['item_type'] in {'AXIOM', 'DEFINITION'})
+                    for row in added))
+        old_live = {claim: row for claim, row in old_index.items() if row['status'] in {'H', 'O'}}
+        live = {claim: row for claim, row in index.items() if row['status'] in {'H', 'O'}}
+        counts = {status: sum(row['status'] == status for row in index.values())
+                  for status in {row['status'] for row in index.values()}}
+        metrics = {row['metric']: row['value'] for row in current['STATUS_COUNTS.tsv']}
+        exact_boundary = (
+            len(live) == 26 and live == old_live
+            and snapshot['canon']['GATES.tsv'] == prior_bytes['GATES.tsv']
+            and snapshot['canon']['FRONTIER_PROGRAMS.tsv'] == prior_bytes['FRONTIER_PROGRAMS.tsv']
+            and snapshot['canon']['FRONTIER.md'] == prior_bytes['FRONTIER.md']
+            and current['CORE_SELECTION.tsv'] == prior['CORE_SELECTION.tsv'] + V111_CORE_ADDITIONS
+            and counts == V111_STATUS_PARTITION and metrics == V111_METRICS
+            and normative['QUADRATIC-MEMORY-NATIVE-CONTACT']['status'] == 'O'
+            and normative['QDD-INSTRUMENT-APPARATUS']['status'] == 'O')
+        canon = snapshot['canon']['CANON.md'].decode('utf-8')
+        exact_proofs = set(V111_PROOF_CONTRACTS) == new_ids
+        for claim, contract in V111_PROOF_CONTRACTS.items():
+            first = canon.find(contract['begin'])
+            if first < 0 or canon.count(contract['begin']) != 1:
+                exact_proofs = False
+                continue
+            block = canon[first:first + contract['characters']]
+            exact_proofs = exact_proofs and (
+                len(block.encode('utf-8')) == contract['bytes']
+                and hashlib.sha256(block.encode('utf-8')).hexdigest() == contract['sha256']
+                and block.count(contract['claim_marker']) == 1)
+        directory = 'reproduce/plenum-full-chain-record'
+        prefix = directory + '/'
+        bundle_paths = sorted(path for path in snapshot['sources']
+                              if path.startswith(prefix)
+                              and 'RUNS' not in path.split('/')
+                              and '__pycache__' not in path.split('/')
+                              and not path.endswith('.pyc'))
+        manifest = ''.join(hashlib.sha256(snapshot['sources'][path]).hexdigest()
+                           + '  ' + path + '\n' for path in bundle_paths)
+        bundle_hash = hashlib.sha256(manifest.encode('utf-8')).hexdigest()
+        computations = {claim for claim, status in V111_NEW_STATUSES.items() if status == 'C'}
+        exact_evidence = (
+            len(bundle_paths) == 8 and len(computations) == 2
+            and set(bundle_paths) == {prefix + name for name in (
+                'EXPECTED.txt', 'PROOF.md', 'PROVENANCE.md', 'README.md',
+                'RESULT.md', 'RUN.md', 'certificate.json', 'verify.py')}
+            and all(evidence.get(claim) == row for claim, row in V111_EVIDENCE_ROWS.items())
+            and all(evidence[claim]['evidence_kind'] == 'REPRODUCTION'
+                    and evidence[claim]['location'] == directory
+                    and evidence[claim]['architecture_requirement'] == 'two-architecture'
+                    and evidence[claim]['hash_mode'] == 'bundle-manifest-sha256-v1'
+                    and evidence[claim]['sha256'] == bundle_hash for claim in computations)
+            and all(evidence[claim]['evidence_kind'] == 'INLINE_CANON'
+                    and evidence[claim]['location'] == 'inline'
+                    and evidence[claim]['architecture_requirement'] == 'none'
+                    and evidence[claim]['hash_mode'] == 'registry-scope-sha256-v1'
+                    and evidence[claim]['sha256'] == hashlib.sha256(
+                        index[claim]['scope'].encode('utf-8')).hexdigest()
+                    for claim, status in V111_NEW_STATUSES.items() if status == 'T'))
+        exact_sources = (
+            len(snapshot['sources']) == len(V111_SOURCE_FILES) == 37
+            and set(snapshot['sources']) == set(V111_SOURCE_FILES)
+            and set(V111_SOURCE_COMMITS) == set(V111_SOURCE_INVENTORIES)
+            and set(snapshot['sources']) == set().union(*(
+                set(paths) for paths in V111_SOURCE_INVENTORIES.values()))
+            and all(len(commit) == 40 and set(commit) <= set('0123456789abcdef')
+                    for commit in V111_SOURCE_COMMITS.values()))
+        exact_inventory = (
+            len(snapshot['reproductions']) == 41
+            and snapshot['reproductions'] == frozenset(V110_REPRODUCTIONS) | {'plenum-full-chain-record'}
+            and frozenset(v111_previous_reproduction_dirs()) == frozenset(V110_REPRODUCTIONS)
+            and set(V111_SOURCE_INVENTORIES[directory]) == set(bundle_paths) | {
+                prefix + 'RUNS/aarch64.md', prefix + 'RUNS/x86_64.md'})
+    except (KeyError, TypeError, ValueError, IndexError):
+        return failed
+    outcomes = (exact_prior, exact_claims and exact_history, exact_dependencies,
+                exact_boundary, exact_proofs, exact_evidence, exact_sources, exact_inventory)
+    return [(tag, description, bool(ok)) for (tag, description), ok in zip(V111_CHECKS, outcomes)]
+
+V110_PRIOR_COMMIT = 'e6dfc3de9659139d654000954733c084b8a6b86b'
+
+V110_INPUT_PATCH = {'REGISTRY.tsv': {'current_sha256': '0f9d03185ae0885af59359d06e5e84997779cae5fcf0ee474bdedf67c5c32e20',
+                  'current_bytes': 595503,
+                  'prior_sha256': '3563bd31edcbf22d0bf04ac7cd08b6687c040e8e8ae88ce9e2ca5238810d7bde',
+                  'prior_bytes': 591272,
+                  'restore': [(610, 613, '')]},
+ 'NORMATIVE.tsv': {'current_sha256': '28c8b486a9d2c7ca2930e883617479cf05519da8a07b6feaf5d6109539af91ed',
+                   'current_bytes': 78967,
+                   'prior_sha256': 'e22ec0f61c03a07861ec485bcfc3d92acf6d0ea8351e3507328c8aa4af67af6e',
+                   'prior_bytes': 78472,
+                   'restore': [(675, 678, '')]},
+ 'DEPENDENCIES.tsv': {'current_sha256': '508284fafb6299a7524e5de3e464c8497917534ac1bcad755f115f6fe90a4bb1',
+                      'current_bytes': 202823,
+                      'prior_sha256': '23e7d199bacc93194103c622d118972d7b8e90d1b070a8ae3cef8c7c1ba7b248',
+                      'prior_bytes': 200739,
+                      'restore': [(1212, 1222, '')]},
+ 'EVIDENCE.tsv': {'current_sha256': 'd9f364841fc13642c2ca4903e5ef261319f0210756d2ba3031602bf51dd0f24c',
+                  'current_bytes': 122746,
+                  'prior_sha256': '9a9aba09e832e43743be5ddf5624a5896d2ed6a0a0788afd54f35bf0b8e7a02a',
+                  'prior_bytes': 122122,
+                  'restore': [(610, 613, '')]},
+ 'HISTORY.tsv': {'current_sha256': '9b70607eda399cd4a45d903679693e5ab7bc34155aff3bf0616db091b382a42b',
+                 'current_bytes': 534051,
+                 'prior_sha256': '29a707a3e6f4a19787d46185391cce8d2bcd722bc09f69d432a5ea246c4eea8e',
+                 'prior_bytes': 532368,
+                 'restore': [(1158, 1161, '')]},
+ 'GATES.tsv': {'current_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'current_bytes': 13324,
+               'prior_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'prior_bytes': 13324,
+               'restore': []},
+ 'FRONTIER_PROGRAMS.tsv': {'current_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'current_bytes': 1502,
+                           'prior_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'prior_bytes': 1502,
+                           'restore': []},
+ 'CORE_SELECTION.tsv': {'current_sha256': '63abc00f5fe61484f3fc3eb168c094cab9b06c8ef4a10c13fdca706e756105e0',
+                        'current_bytes': 1566,
+                        'prior_sha256': '23e89cace7b70f98f6bc5ae747135654958db2e5f43579d2d2edf7a8de355002',
+                        'prior_bytes': 1422,
+                        'restore': [(53, 56, '')]},
+ 'CANON.md': {'current_sha256': '38ea0291af871a084a65fe1e4017fa7b0de2546a4430c489190c7baf6dd6a578',
+              'current_bytes': 1482168,
+              'prior_sha256': '035408ec79219cc72a7d3613cf1568154cca185137d2a2daa43b896aae0c6383',
+              'prior_bytes': 1464066,
+              'restore': [(0, 1, '# TWIST-J Public Canon v109\n'),
+                          (2,
+                           3,
+                           '**Release identity.** Public Canon v109. Normative authority and '
+                           'activation\n'),
+                          (15166, 15553, '')]},
+ 'CORE.md': {'current_sha256': 'a95d55ff497e2001d2c7d3d1de6a80131765264914fce67ecf6d613b1813a6c9',
+             'current_bytes': 55281,
+             'prior_sha256': '0fc8b996b5b900aaad7a4166faf33fab8df6d79d12ba6cb26b8fb8d2b85fc186',
+             'prior_bytes': 51239,
+             'restore': [(2,
+                          3,
+                          '**Release identity:** Public Canon v109. Normative authority and '
+                          'activation\n'),
+                         (18,
+                          19,
+                          'Public Canon v109 also declares a discrete architecture. It does not\n'),
+                         (78, 92, ''),
+                         (539, 542, '')]},
+ 'FRONTIER.md': {'current_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'current_bytes': 27382,
+                 'prior_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'prior_bytes': 27382,
+                 'restore': []},
+ 'CHANGELOG.md': {'current_sha256': '1aae5fbc7e0010ac068715d891a58ff42722fbfa2d33db3a0de40a095da88a91',
+                  'current_bytes': 220080,
+                  'prior_sha256': '9048c6cf2e7a1d217e7524b04ff7b2890713192ff2be6973901dd6e43c2c6313',
+                  'prior_bytes': 218003,
+                  'restore': [(1, 39, ''),
+                              (42, 42, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                              (44, 44, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'STATUS_COUNTS.tsv': {'current_sha256': '4cc4f2836dd334028542ddd880eb4759a6e9b8caaa1e909c4eb0c4e25a7c049c',
+                       'current_bytes': 244,
+                       'prior_sha256': '50728b2f38ab2354e41000933ea40938b76cd1b2d58d2f72fffb253910acf31b',
+                       'prior_bytes': 244,
+                       'restore': [(1, 2, 'claims\t609\n'),
+                                   (3, 4, 'status_T\t465\n'),
+                                   (10, 12, 'reproductions\t38\nevidence_none\t188\n')]}}
+
+V110_CLAIM_ROWS = {'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION': {'claim_id': 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+                                                    'status': 'T',
+                                                    'scope': 'at L1, for every finite m, affine '
+                                                             'all-integer preparation A+tD in O^m '
+                                                             'with arbitrary finite common stock '
+                                                             'included, and finite fixed word of '
+                                                             'total integral contacts and '
+                                                             'whole-slot SWAPs, the integer domain '
+                                                             'admits a finite partition into '
+                                                             'dyadic cylinders on each of which '
+                                                             'the full output is affine in its '
+                                                             'integer parameter; any designated '
+                                                             'output coordinate whose positive '
+                                                             'half-trace account is bounded for '
+                                                             'all t is constant on each cylinder '
+                                                             'and hence dyadic-periodic; therefore '
+                                                             'no such word produces the exact '
+                                                             'output rho^(t+c)J for every integer '
+                                                             't, for any fixed integer c, even '
+                                                             'with unrestricted retained remainder '
+                                                             'coordinates; this excludes the '
+                                                             'stated all-integer finite-word class '
+                                                             'only and neither obstructs the '
+                                                             'five-height compiler nor classifies '
+                                                             'its success at other individual '
+                                                             'integers, nonlinear input '
+                                                             'preparation or unbounded programs',
+                                                    'canon_section': '2. Time, space, and the '
+                                                                     'decoder',
+                                                    'evidence': 'inline',
+                                                    'falsifier': 'fires on failure of the finite '
+                                                                 'dyadic affine partition for an '
+                                                                 'admitted finite word or on an '
+                                                                 'exact all-integer five-periodic '
+                                                                 'nonconstant clock output in the '
+                                                                 'stated affine-input class; a '
+                                                                 'finite-height witness or failure '
+                                                                 'of a bounded search does not '
+                                                                 'falsify or prove the all-integer '
+                                                                 'statement'},
+ 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER': {'claim_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+                                           'status': 'T',
+                                           'scope': 'at L1 on the supplied integral contact '
+                                                    'carrier O^15, O=Z[j], rho=j^2, lambda=1-j, '
+                                                    'B=1-rho and J=1+rho, one explicit fixed '
+                                                    '95-contact word with seven common stock '
+                                                    'coordinates Z takes (G_t,J,-J,Z) to '
+                                                    '(G_t,rho^(t+2)J,-rho^(t+2)J,Z) for every t in '
+                                                    '{-2,-1,0,1,2}, where '
+                                                    'G_t=(lambda+tB,lambda-tB,0,0,1+j-2j^3,2); '
+                                                    'every non-clock coordinate returns exactly, '
+                                                    'the common stock has Q=80, Hermitian account '
+                                                    '33+14phi and sum (-4,-10,-6,-10), and the '
+                                                    'literal 380-contact inverse restores the '
+                                                    'entire initial state; all primitive sum, '
+                                                    'Hermitian, positive half-trace and '
+                                                    'labelled-residue invariants hold; the '
+                                                    'preparation, seven stock values and schedule '
+                                                    'are supplied, no word or stock minimum or '
+                                                    'classification of success at other individual '
+                                                    'integers is asserted, and no autonomous '
+                                                    'control, native-U realization or physical '
+                                                    'interpretation follows',
+                                           'canon_section': '2. Time, space, and the decoder',
+                                           'evidence': 'inline',
+                                           'falsifier': 'fires on any of the five admitted heights '
+                                                        'violating the displayed full endpoint, '
+                                                        'common stock, exact stock accounts, '
+                                                        'complete inverse or a primitive '
+                                                        'invariant, or on failure of a separator, '
+                                                        'singleton-marker or controlled-writer '
+                                                        'identity used in the proof; other '
+                                                        'individual heights, minimum resources, '
+                                                        'autonomous execution and physical '
+                                                        'preparation are outside scope'},
+ 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS': {'claim_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+                                                       'status': 'T',
+                                                       'scope': 'at L1 for every k>=1 fixed before '
+                                                                'choosing inputs, one supplied '
+                                                                'contact/SWAP program on 39+25k '
+                                                                'slots processes all 10^k '
+                                                                'sequences (n_i,t_i) in ({0,1} '
+                                                                'times {-2,-1,0,1,2})^k, with '
+                                                                'independently supplied Y_(n_i) '
+                                                                'and prepared height pairs, '
+                                                                'through the same source, '
+                                                                'translated clock and read core; '
+                                                                'each A U_i A^-1 cycle restores '
+                                                                'the complete translator and work '
+                                                                'core, keeps two fresh-target '
+                                                                'archive records and parks every '
+                                                                'earlier raw input through five '
+                                                                'fixed reload swaps; the 2k '
+                                                                'current archive banks alone '
+                                                                'decode the ordered input tuple '
+                                                                'and every completed archive is '
+                                                                'untouched during the remaining '
+                                                                'forward program; common '
+                                                                'auxiliaries number 39+20k with '
+                                                                'account 177+60k, the total '
+                                                                'account is 177+78k+10 sum_i '
+                                                                't_i^2, '
+                                                                'H=70+37phi+k(30+18phi)+(4+2phi)sum_i '
+                                                                't_i^2 and '
+                                                                'sum=(1+4k,-9-2k,-6,-12); forward '
+                                                                'counts are 27345k contacts and '
+                                                                '5(k-1) swaps, and the unreduced '
+                                                                'inverse has 109380k contacts and '
+                                                                'the same swaps and restores all '
+                                                                'initial coordinates while '
+                                                                'removing the records; the result '
+                                                                'is finite-k induction with '
+                                                                'supplied prepared inputs and '
+                                                                'growing archives, not input '
+                                                                'synthesis, arbitrary post-start '
+                                                                'loading, occupied-archive '
+                                                                'regeneration, unlimited history '
+                                                                'on one finite carrier, autonomous '
+                                                                'scheduling, contact-only swap '
+                                                                'compilation, native-U realization '
+                                                                'or physical interpretation',
+                                                       'canon_section': '2. Time, space, and the '
+                                                                        'decoder',
+                                                       'evidence': 'inline',
+                                                       'falsifier': 'fires on an admitted finite '
+                                                                    'input sequence violating the '
+                                                                    'complete cycle or endpoint, '
+                                                                    'common auxiliary preparation, '
+                                                                    'actual raw-input parking, '
+                                                                    'restored-core and '
+                                                                    'fresh-archive induction '
+                                                                    'premises, archive-only '
+                                                                    'decoding or forward '
+                                                                    'retention, resource formulas '
+                                                                    'or complete literal inverse; '
+                                                                    'finite executed cases audit '
+                                                                    'their declared instances and '
+                                                                    'are not the all-k proof'}}
+
+V110_NORMATIVE_ROWS = {'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER': {'item_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+                                           'item_type': 'THEOREM',
+                                           'claim_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+                                           'status': 'T',
+                                           'layer': 'L1',
+                                           'gate_ids': '',
+                                           'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER'},
+ 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS': {'item_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+                                                       'item_type': 'THEOREM',
+                                                       'claim_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+                                                       'status': 'T',
+                                                       'layer': 'L1',
+                                                       'gate_ids': '',
+                                                       'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS'},
+ 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION': {'item_id': 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+                                                    'item_type': 'THEOREM',
+                                                    'claim_id': 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+                                                    'status': 'T',
+                                                    'layer': 'L1',
+                                                    'gate_ids': '',
+                                                    'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION'}}
+
+V110_EVIDENCE_ROWS = {'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER': {'claim_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+                                           'evidence_id': 'EV-RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+                                           'evidence_kind': 'INLINE_CANON',
+                                           'location': 'inline',
+                                           'sha256': 'b182c9b012681c7272a0163a89bcfee8aa9e1f59f773840f4bd8ea1d99bb95f3',
+                                           'hash_mode': 'registry-scope-sha256-v1',
+                                           'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS': {'claim_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+                                                       'evidence_id': 'EV-RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+                                                       'evidence_kind': 'INLINE_CANON',
+                                                       'location': 'inline',
+                                                       'sha256': '3d7960514a661146501cc24699ad6b3f3eaca0c183db832e01c8a4eb7405e13d',
+                                                       'hash_mode': 'registry-scope-sha256-v1',
+                                                       'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION': {'claim_id': 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+                                                    'evidence_id': 'EV-RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+                                                    'evidence_kind': 'INLINE_CANON',
+                                                    'location': 'inline',
+                                                    'sha256': '22edb5224c2ee5090a49afe6d129efc9b62dbb43849529a58534878406c6e810',
+                                                    'hash_mode': 'registry-scope-sha256-v1',
+                                                    'architecture_requirement': 'none'}}
+
+V110_HISTORY_EVENTS = [{'event_id': 'CANON110-DECLARE-RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+  'event_sequence': '1',
+  'event_date': '2026-11-08',
+  'release': 'canon-v110',
+  'claim_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': 'b182c9b012681c7272a0163a89bcfee8aa9e1f59f773840f4bd8ea1d99bb95f3',
+  'evidence_id': 'EV-RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+  'evidence_location': 'inline',
+  'evidence_sha256': 'b182c9b012681c7272a0163a89bcfee8aa9e1f59f773840f4bd8ea1d99bb95f3',
+  'rationale': 'Adopt the independently reviewed exact L1 proof, retaining the supplied '
+               'preparation and operations, finite-domain and finite-resource premises, and the '
+               'stated all-integer boundary; supplementary execution is not the universal proof.'},
+ {'event_id': 'CANON110-DECLARE-RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+  'event_sequence': '1',
+  'event_date': '2026-11-08',
+  'release': 'canon-v110',
+  'claim_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '3d7960514a661146501cc24699ad6b3f3eaca0c183db832e01c8a4eb7405e13d',
+  'evidence_id': 'EV-RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+  'evidence_location': 'inline',
+  'evidence_sha256': '3d7960514a661146501cc24699ad6b3f3eaca0c183db832e01c8a4eb7405e13d',
+  'rationale': 'Adopt the independently reviewed exact L1 proof, retaining the supplied '
+               'preparation and operations, finite-domain and finite-resource premises, and the '
+               'stated all-integer boundary; supplementary execution is not the universal proof.'},
+ {'event_id': 'CANON110-DECLARE-RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+  'event_sequence': '1',
+  'event_date': '2026-11-08',
+  'release': 'canon-v110',
+  'claim_id': 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '22edb5224c2ee5090a49afe6d129efc9b62dbb43849529a58534878406c6e810',
+  'evidence_id': 'EV-RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+  'evidence_location': 'inline',
+  'evidence_sha256': '22edb5224c2ee5090a49afe6d129efc9b62dbb43849529a58534878406c6e810',
+  'rationale': 'Adopt the independently reviewed exact L1 proof, retaining the supplied '
+               'preparation and operations, finite-domain and finite-resource premises, and the '
+               'stated all-integer boundary; supplementary execution is not the universal proof.'}]
+
+V110_DEPENDENCY_ROWS = [{'item_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The total contact, parity guard, inverse and complete arithmetic invariants define '
+           'every primitive of the fixed compiler'},
+ {'item_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+  'depends_on': 'J-UNIT',
+  'relation': 'REQUIRES',
+  'basis': 'The integral inverse of J makes all four common singleton-marker references elements '
+           'of O'},
+ {'item_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+  'depends_on': 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+  'relation': 'BOUNDED_BY',
+  'basis': 'The finite five-height interface does not extend to a five-periodic clock on the '
+           'entire affine integer family'},
+ {'item_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+  'depends_on': 'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY',
+  'relation': 'BOUNDED_BY',
+  'basis': 'The designated clock seed supplies its required residues and every fixed contact '
+           'preserves the full labelled residue vector'},
+ {'item_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+  'depends_on': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER',
+  'relation': 'REQUIRES',
+  'basis': 'The common height compiler reaches the exact prepared clock and its inverse restores '
+           'the actual translator state after the read core returns'},
+ {'item_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+  'depends_on': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+  'relation': 'REQUIRES',
+  'basis': 'The registered write-copy-uncompute cycle restores the complete read core while '
+           'copying its two actual records to fresh retained archives'},
+ {'item_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'Every occupied forward and inverse checkpoint obeys the same total contact law and '
+           'complete invariants'},
+ {'item_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+  'depends_on': 'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY',
+  'relation': 'BOUNDED_BY',
+  'basis': 'Restoring the reusable core requires separately prepared fresh archives and does not '
+           'regenerate retained occupied records'},
+ {'item_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS',
+  'depends_on': 'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY',
+  'relation': 'BOUNDED_BY',
+  'basis': 'The entire schedule is input independent and every reload swaps corresponding '
+           'equal-residue inputs'},
+ {'item_id': 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The exact parity admission rule and positive definite arithmetic account imply finite '
+           'dyadic affine branches and constant bounded outputs'}]
+
+V110_CORE_ADDITIONS = [{'rank': '53', 'claim_id': 'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER'},
+ {'rank': '54', 'claim_id': 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS'},
+ {'rank': '55', 'claim_id': 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION'}]
+
+V110_STATUS_PARTITION = {'C': 40, 'D': 59, 'F': 19, 'H': 2, 'O': 24, 'T': 468}
+
+V110_METRICS = {'claims': '612',
+ 'status_T-LOCK': '0',
+ 'status_T': '468',
+ 'status_D': '59',
+ 'status_C': '40',
+ 'status_H': '2',
+ 'status_O': '24',
+ 'status_F': '19',
+ 'live_H_O': '26',
+ 'reproductions': '40',
+ 'evidence_none': '191',
+ 'evidence_one-architecture': '9',
+ 'evidence_recorded-audit': '31',
+ 'evidence_two-architecture': '381'}
+
+V110_REPRODUCTIONS = ('C-FIELD-J-CONTENT-TRANSPORT-N',
+ 'C-FIELD-J-CONTENT-TRANSPORT-REVIEW-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-REVIEW-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-REVIEW-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-REVIEW-N',
+ 'C-FORWARD-ONLY-CAPTURE-FILTER-N',
+ 'C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N',
+ 'PHOTON-Z5-EXACT-HEATBATH-KERNEL',
+ 'alpha-exact-lemma',
+ 'alpha-value',
+ 'born-faces',
+ 'born-quartet',
+ 'census',
+ 'color-ladder',
+ 'cosmology-register',
+ 'coupling-metrology',
+ 'dirac-ladder',
+ 'force-born-dictionary',
+ 'foundations-places',
+ 'gravity-chain',
+ 'hyperplane-codec',
+ 'kernel',
+ 'kernel-connectivity',
+ 'mass-ladder',
+ 'maxwell',
+ 'native-quadratic-obstructions',
+ 'observer-boost',
+ 'pentit-p5-closure',
+ 'photon-electron',
+ 'qdd-route-a',
+ 'quadratic-memory-l5',
+ 'relative-contact',
+ 's3-height-phase',
+ 'scalar-hermitian-norm',
+ 'status-separation',
+ 'u_raw_residue_port',
+ 'weinberg')
+
+V110_SOURCE_COMMITS = {'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/COMPARE-OUTPUT.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/COMPARISON.json': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/PREREG.md': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/README.md': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RESULT.md': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-ASSEMBLY-STDERR.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-ASSEMBLY.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-AUDIT-STDERR.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-AUDIT.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-REVIEW-STDERR.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-REVIEW.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-SEARCH-STDERR.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-SEARCH.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-VERIFY-STDERR.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-VERIFY.txt': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/SHA256SUMS': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/compare_after_run.py': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/review.py': 'c6134c0dff24b04e2597cb1d660bf375add5222c',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/FOLD-PLAN.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/PREREG.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/RESULT.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/RUN-AARCH64.json': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/RUN-X86_64.json': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/SHA256SUMS': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/SOURCES.json': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/replay.py': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/ASSEMBLY_EXPECTED.txt': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/AUDIT_EXPECTED.txt': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/EXPECTED.txt': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/PREREG.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/PROOF.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/README.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/RESULT.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/REVIEW.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/RUN.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/SHA256SUMS': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/assembly.py': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/audit.py': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/verify.py': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONTRACT.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/EXPECTED.txt': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/PREREG.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/PROOF.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/README.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/RESULT.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/REVIEW.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/RUN.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/SHA256SUMS': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/SOURCES.md': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/search.py': 'cd219d9cd61e73d623d5a8c7c8b548719edac621',
+ 'probes/P-RELATIVE-CONTACT-VARIABLE-ARRIVAL-1/WORD535.txt': 'e6dfc3de9659139d654000954733c084b8a6b86b',
+ 'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/EXPECTED.txt': '68c57f1e5d1dbd17abeec941ef1d9e01bd9f8d4d',
+ 'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/README.md': '68c57f1e5d1dbd17abeec941ef1d9e01bd9f8d4d',
+ 'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/RUN.md': '68c57f1e5d1dbd17abeec941ef1d9e01bd9f8d4d',
+ 'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/verify.py': '68c57f1e5d1dbd17abeec941ef1d9e01bd9f8d4d'}
+
+V110_SOURCE_FILES = {'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/COMPARE-OUTPUT.txt': {'bytes': 1625,
+                                                                     'sha256': 'c2e9fe2de2e44341b9ba30e7af9fd302337a9043e3e739b67f50386db2dee25d',
+                                                                     'git_blob': '9751db61468e99fa3623d7485f0ab4aff2ed08d4'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/COMPARISON.json': {'bytes': 10250,
+                                                                  'sha256': '540da19da75c68951114f6257c4ee20d1fc097f31a38e6a8526e22ae4bf56c47',
+                                                                  'git_blob': '5f37dc8037c962303eb95b144fae8ff0c9b03b91'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/PREREG.md': {'bytes': 16875,
+                                                            'sha256': '266a80bb99fb2d4f3349ee50077bc6e9bd80abfddfd1fbd2c8d26afed9f1b245',
+                                                            'git_blob': '2fa530c3fc223f55e119b7e08e6de224e99c92bb'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/README.md': {'bytes': 4970,
+                                                            'sha256': '91431ffa4268fa739e8637c8bfb23af2861cf34f403be666d86bfd16a6274a00',
+                                                            'git_blob': '451974c5d74646b28c06b0f3e6cae0dc05584ef6'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RESULT.md': {'bytes': 8975,
+                                                            'sha256': '71387e4bfbc14040a8478f0a1c2f231e28638c93ec2cfa13ccab1c7c93efab1a',
+                                                            'git_blob': '18258046ed2fac745634b258e7ea81c564e8d281'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-ASSEMBLY-STDERR.txt': {'bytes': 0,
+                                                                          'sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+                                                                          'git_blob': 'e69de29bb2d1d6434b8b29ae775ad8c2e48c5391'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-ASSEMBLY.txt': {'bytes': 2906,
+                                                                   'sha256': 'fcc72a214caf784942ffdc5a0ed1c05b48c69c8a1558148d6987382c7b9ae74f',
+                                                                   'git_blob': '0dc1ca9b882ec173e301bd9549132ae69e57fb2e'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-AUDIT-STDERR.txt': {'bytes': 0,
+                                                                       'sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+                                                                       'git_blob': 'e69de29bb2d1d6434b8b29ae775ad8c2e48c5391'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-AUDIT.txt': {'bytes': 3707,
+                                                                'sha256': '163342bdcd442a962d2281fd9406cb50dc946ebf0fa7e8d0e526b23446a2e9db',
+                                                                'git_blob': '39f988003f79ac9464c9fc1769ab80e0e510d142'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-REVIEW-STDERR.txt': {'bytes': 0,
+                                                                        'sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+                                                                        'git_blob': 'e69de29bb2d1d6434b8b29ae775ad8c2e48c5391'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-REVIEW.txt': {'bytes': 2328,
+                                                                 'sha256': '5e246b69c69bb3ef643873ec90ff499c110a323d50417164abdef8301f930237',
+                                                                 'git_blob': '42f7009794679c494ca2ebb31a0c781c1e76f36b'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-SEARCH-STDERR.txt': {'bytes': 0,
+                                                                        'sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+                                                                        'git_blob': 'e69de29bb2d1d6434b8b29ae775ad8c2e48c5391'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-SEARCH.txt': {'bytes': 449,
+                                                                 'sha256': 'b7dcf988c9a6bbcdc900e0fd60f6f8c8c7e8f3720316e118441d276d91c4378a',
+                                                                 'git_blob': '58feb8ff1ce7570f1f2f9bc7d24aded28f744842'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-VERIFY-STDERR.txt': {'bytes': 0,
+                                                                        'sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+                                                                        'git_blob': 'e69de29bb2d1d6434b8b29ae775ad8c2e48c5391'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-VERIFY.txt': {'bytes': 4165,
+                                                                 'sha256': '724329795a84ff5f00a908a72ab31ab9ccf8be486def5e58c43a09fcc64c2203',
+                                                                 'git_blob': 'c3c9fcaea600770c34124faf832fd77e814bcbb2'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/SHA256SUMS': {'bytes': 1405,
+                                                             'sha256': 'c10cb15e38e7fdf0a71400681b4ce21903a9ef21795d1ae82587f7b3f2763d07',
+                                                             'git_blob': '2dc879f4223e2feebd3c8fb3dcf54e86c9cc6646'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/compare_after_run.py': {'bytes': 8541,
+                                                                       'sha256': '4c8ae2f46f3eba109880c8262beb500eb072088ac2014706f6e740f35488db2d',
+                                                                       'git_blob': '291848d4a150eb005203ca7046beaaaa203583d6'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/review.py': {'bytes': 34395,
+                                                            'sha256': 'c196e23ef7fb969b1b3704f9de4e5f195df321d82af694748d7e10ee407b9cbf',
+                                                            'git_blob': 'ed52007ba55667302ae3aa13197d7cc1e35daea3'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/FOLD-PLAN.md': {'bytes': 4057,
+                                                                            'sha256': '0f796bf849959a5c4db4096a5b8cdb293dd83378047836602acf78e0aeab4132',
+                                                                            'git_blob': '617e811138378e0d48fa37d1200a74cb065b8af0'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/PREREG.md': {'bytes': 4493,
+                                                                         'sha256': '39eb09f9d33a027d2142be3910719e098915057c2947727c89ab03e20a7c70b9',
+                                                                         'git_blob': 'a7dd00f2182fe3c2f5526317abc0c6d2c1f0e071'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/RESULT.md': {'bytes': 4073,
+                                                                         'sha256': 'fd072bd9a8fb1c6a33486c88a950bc40504b98428818451ce75d46f35452b8da',
+                                                                         'git_blob': 'd88a0d5472b72d938c9d4aac26a0b78a0f4630f7'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/RUN-AARCH64.json': {'bytes': 2643,
+                                                                                'sha256': 'e130b5581162ba7df8aec69c36dd32edbaf788f3752cfaadd24e89516f2377d2',
+                                                                                'git_blob': '24cb6fbe3c0b94dc3dbdc4b3588b2c652fb0cbee'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/RUN-X86_64.json': {'bytes': 2613,
+                                                                               'sha256': '2ddc43859bac201a67288159af92cfe86bb2cf05c9fa9e639c1b578574545bb5',
+                                                                               'git_blob': 'e57f2b7ca5d4dd93117a7a3844f3f27fe9da3342'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/SHA256SUMS': {'bytes': 551,
+                                                                          'sha256': 'd5e87a82cc189bdb96e10570b296ec241121b13f1e1915d7e3e11b47593ac587',
+                                                                          'git_blob': '6db8f782e9ab954951242c393e80563d891e5c90'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/SOURCES.json': {'bytes': 6263,
+                                                                            'sha256': '405a12d47365211154916eda5ccb46477cd28af07ac83aa1c9a63b780b7492b6',
+                                                                            'git_blob': 'db4718555f8d69453c19051b9237b89411b173dd'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/replay.py': {'bytes': 5997,
+                                                                         'sha256': 'b6877295108fe908f534298a2e619bedf256be8c2a45c72a4f56b6ca23465f90',
+                                                                         'git_blob': '6d6548d2ed9e7a51d887173372484d16eb95cce1'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/ASSEMBLY_EXPECTED.txt': {'bytes': 2906,
+                                                                              'sha256': 'fcc72a214caf784942ffdc5a0ed1c05b48c69c8a1558148d6987382c7b9ae74f',
+                                                                              'git_blob': '0dc1ca9b882ec173e301bd9549132ae69e57fb2e'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/AUDIT_EXPECTED.txt': {'bytes': 3707,
+                                                                           'sha256': '163342bdcd442a962d2281fd9406cb50dc946ebf0fa7e8d0e526b23446a2e9db',
+                                                                           'git_blob': '39f988003f79ac9464c9fc1769ab80e0e510d142'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/EXPECTED.txt': {'bytes': 4165,
+                                                                     'sha256': '724329795a84ff5f00a908a72ab31ab9ccf8be486def5e58c43a09fcc64c2203',
+                                                                     'git_blob': 'c3c9fcaea600770c34124faf832fd77e814bcbb2'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/PREREG.md': {'bytes': 6450,
+                                                                  'sha256': 'e8b942f8ee946790c67afbddca4e199b6a483574a9e70f92065cce29ba5bb711',
+                                                                  'git_blob': 'e3b9ab5ad731101241fe5f85215dc6927e8e4984'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/PROOF.md': {'bytes': 11271,
+                                                                 'sha256': 'fd420815dc1d23ae991aa15b929ffcc24067987be7600f09dc32b18e900fa864',
+                                                                 'git_blob': '0bab7fde55c14d60b01debe8db0ad01b8000604b'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/README.md': {'bytes': 2022,
+                                                                  'sha256': 'd8de1936969f47dc1cf5850c4e821f2917ff77e149cdd5cb55ddf3e2521a759e',
+                                                                  'git_blob': '6ea0465512cc1f2ee2c44aadfb3084229413ab28'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/RESULT.md': {'bytes': 3667,
+                                                                  'sha256': '96137dae337194484a5c08bc0db64fb906da6f18c27bf4ee73981925382d6e7c',
+                                                                  'git_blob': '7dbd216e9f098443b914c9913221db88da7645fd'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/REVIEW.md': {'bytes': 3175,
+                                                                  'sha256': '52fbeb70a7088abb62a6570c1ee34fbc60252bf4a557c1fdff69648035996890',
+                                                                  'git_blob': '6b07aa0d695c0128bf237f75b8e20c0555e9e2b1'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/RUN.md': {'bytes': 3001,
+                                                               'sha256': 'daefc52c93a49a86377e1dad6237481a9be9b2410ad6eced10e0d49269f5a648',
+                                                               'git_blob': 'f23c04230a4bc6292a96c3edb618470e5b8790c2'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/SHA256SUMS': {'bytes': 933,
+                                                                   'sha256': '8b6a802fbdf3fd6edf04d3f71e67f975cdc098bf3bee7a632d7711d3637f564d',
+                                                                   'git_blob': '2a1b5f8c4ff499559ccafb2ddc174c97a6a41639'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/assembly.py': {'bytes': 8898,
+                                                                    'sha256': '0d0743ec8ffba6e0a122beb812492cfa43521c5790d3691d2e80e45e94d192a1',
+                                                                    'git_blob': 'aca53351519176565e169f81fdbfb467e7238d37'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/audit.py': {'bytes': 10404,
+                                                                 'sha256': 'b362fb0e6094ca67a02469bb53b8508ea966484352f511eb98c01ca2795d5fc9',
+                                                                 'git_blob': 'ebfeb5c48dbd875fce749a4c0482505e085563df'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/verify.py': {'bytes': 8725,
+                                                                  'sha256': '356e0c8320fab781b1587f763e759a5356b66630d4a370e152cb92f92ec4345c',
+                                                                  'git_blob': '0da8abad93fbc8fc2dc8f173c7cbe945c9b96f5e'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONTRACT.md': {'bytes': 6190,
+                                                     'sha256': '30fcaeda5aec220da17bc940536e145fd50e158d81fe1061e7f5793afc644b8e',
+                                                     'git_blob': '43429381a70529830175e069c91100704106ec9f'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/EXPECTED.txt': {'bytes': 449,
+                                                      'sha256': 'b7dcf988c9a6bbcdc900e0fd60f6f8c8c7e8f3720316e118441d276d91c4378a',
+                                                      'git_blob': '58feb8ff1ce7570f1f2f9bc7d24aded28f744842'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/PREREG.md': {'bytes': 4824,
+                                                   'sha256': 'be03155bee10df6d4ba61e2a2980a8ac21cb6e6b3e40b2eb8f43ee6c42ac464a',
+                                                   'git_blob': 'a955a3d76541a2703990daf081a1dad9a09b861c'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/PROOF.md': {'bytes': 7715,
+                                                  'sha256': '6e73a7a90af0df9cb633c9656a48471a3423445d5f3ceae59a1fa0b07a6090ae',
+                                                  'git_blob': '6df1114074dc9e81b72d70973ebdb51efd4d2224'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/README.md': {'bytes': 1132,
+                                                   'sha256': 'ddded85c2a4ddb8a2bc3d4af85d93b2f84435273b978e4cf5955c6fc2649330f',
+                                                   'git_blob': '1adeb14c2e0c89eaec5ac76072c0a3356cd4423e'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/RESULT.md': {'bytes': 2738,
+                                                   'sha256': '760980e6d72a92e5f8b3230baa50b10865456b302148d11e754455b951fb6363',
+                                                   'git_blob': '56e6b9c3306451635057fc898651ec1f702cd1ff'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/REVIEW.md': {'bytes': 1836,
+                                                   'sha256': '992a02fff4f746e9bee02b9b1981d09ab4a556215c3960e4e58a09e9cee0a377',
+                                                   'git_blob': 'e452578eb05fab91efb4427032c6478bf425d813'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/RUN.md': {'bytes': 2345,
+                                                'sha256': '57de4e8e9d460b9d46e9c56613bf3041051368144ad97de4bdc22e58bdd127c7',
+                                                'git_blob': '31f95f7a65dbb126326e7e520bd6210f84ca8db8'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/SHA256SUMS': {'bytes': 762,
+                                                    'sha256': 'a143bfd65ce5703f582dac1772dcb95a1a66c536e456fd7d3656067c249beffc',
+                                                    'git_blob': '5689b0916e76df4cfc497d6b35beb977d7d76af3'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/SOURCES.md': {'bytes': 1763,
+                                                    'sha256': 'c13e16d3d5c6e6ca9a27421bb01fe40673021eab364deeb1e52f461f5551a763',
+                                                    'git_blob': 'f888949dfe84352399b6a63c5615dddd8e20e8dc'},
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/search.py': {'bytes': 7110,
+                                                   'sha256': '04a1cc8a90a5f5cc18c6c80bcf71b475b01e9a734ef455cd0574bdcb77638f4c',
+                                                   'git_blob': '8c9739a497ca09ff24bac86b45205f6e9708c115'},
+ 'probes/P-RELATIVE-CONTACT-VARIABLE-ARRIVAL-1/WORD535.txt': {'bytes': 4877,
+                                                              'sha256': 'ca6bdd7a9b43e329cbc3630f26e32125b1d16a9872b9563e57733f5c408c916b',
+                                                              'git_blob': '444d45f28b41fa40f8e4246989ce191d8a937692'},
+ 'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/EXPECTED.txt': {'bytes': 558,
+                                                            'sha256': '97b92dc97a91c3227e2ab8851530fd071c39f0059e5eef217c60c7e0009b7969',
+                                                            'git_blob': 'ba7c37cbac56ebf787e245474a2e631f9a8ec2eb'},
+ 'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/README.md': {'bytes': 752,
+                                                         'sha256': 'f7bd62fd916723f254da1c87cf5367bf51849b36f9049e9c2ceed2cdeca9ae55',
+                                                         'git_blob': '19fbed489b057a9de8b94755c889290d86567c1b'},
+ 'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/RUN.md': {'bytes': 1097,
+                                                      'sha256': '64ab6943ba0c06d1c1105ee24d6ffb6377dab230c7832d976baea04ba49b2996',
+                                                      'git_blob': 'b08fd12b71195d57d8811c2c3a8b1e8201e509d7'},
+ 'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/verify.py': {'bytes': 10764,
+                                                         'sha256': 'd37bd5ecfac85fd05329ef83f745775c72764536f20661ed481511d45ac18617',
+                                                         'git_blob': 'f1d9bcedfaab1719b99a8377f55ff859410a48ec'},
+ 'notes/canon/V110-SYNTHESIS/FAILURE-1.md': {'bytes': 2601,
+                                             'sha256': '28cbdff7a67803286aa20b8238a4bbf16c274a3246411de54afefde76358e7ad',
+                                             'git_blob': 'ec9496d01dde6033405f8769996fc04311895b06'},
+ 'notes/canon/V110-SYNTHESIS/FAILURE-2.md': {'bytes': 2862,
+                                             'sha256': '4bb163a91eb520ba4f24cae3ac46a0b1c7d144838b2cd239d0914867ff71e6ff',
+                                             'git_blob': '7d676ac059f15d60431ee262aa352aadea2c5b52'},
+ 'notes/canon/V110-SYNTHESIS/README.md': {'bytes': 6564,
+                                          'sha256': '2e1bc367651eb9faa17434d6bfa483df84fa03232b7c63f2db6f1019c19c3385',
+                                          'git_blob': 'da0f197043eba715ae953e71f3850422387a0e02'},
+ 'notes/canon/V110-SYNTHESIS/REVIEW_DISPOSITION.md': {'bytes': 4916,
+                                                      'sha256': '7572677c5aab69299695e9ba564203019c5af1ce73bd815289ec57c0c9eb6e8e',
+                                                      'git_blob': 'f172a946f823528601a63250dc3599b8665c2742'},
+ 'notes/canon/V110-SYNTHESIS/SOURCES.tsv': {'bytes': 11635,
+                                            'sha256': '594fd0ef0ac08d321f0cc46aee0b4bcc5e37e2f6df2e7a3b3048966918d113db',
+                                            'git_blob': 'd4d54a0df5c9300c3bc154b2820593c5a1a2a6eb'},
+ 'reproduce/s3-height-phase/EXPECTED.txt': {'bytes': 256,
+                                            'sha256': 'f0441b7af0985fa211f9ef65f8e3b7c590fa6892fe57994963bd7e4467ea4563',
+                                            'git_blob': 'd8d890c5592685aa6ff2d7d55bd15a2941868d9f'},
+ 'reproduce/s3-height-phase/README.md': {'bytes': 6968,
+                                         'sha256': '8bdbe1018cfd976901d12eaa70f5ba7a522cb093ee4f8a2fcc51e390ca79d250',
+                                         'git_blob': '3809385522ad30736e3609e3f71f60998904ca1d'},
+ 'reproduce/s3-height-phase/verify.py': {'bytes': 4448,
+                                         'sha256': 'edfd5d8fba19efbe3ae9b46b3b893187925055f8cd66abfa0e3a4d5f7e1cb182',
+                                         'git_blob': 'e28e7418ee077fdf1405f6fc9973d015ba4eb407'},
+ 'tools/test_architecture_map_report.py': {'bytes': 54489,
+                                             'sha256': '898158fe628a9d36ba5d4c135672feecfa186b94fb11cc6845da85a06b4c738a',
+                                             'git_blob': 'da1a593ad929b07c6bfab6d722877d833a7f7ea0'}}
+
+V110_SOURCE_INVENTORIES = {'notes/C-S3-HEIGHT-PHASE-INTERFACE-N': ('notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/FOLD-PLAN.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/PREREG.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/RESULT.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/RUN-AARCH64.json',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/RUN-X86_64.json',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/SHA256SUMS',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/SOURCES.json',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/ARCHITECTURE-REPLAY-4/replay.py',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/ASSEMBLY_EXPECTED.txt',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/AUDIT_EXPECTED.txt',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/EXPECTED.txt',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/PREREG.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/PROOF.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/README.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/RESULT.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/REVIEW.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/RUN.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/SHA256SUMS',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/assembly.py',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/audit.py',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONSTRUCTIVE-3/verify.py',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/CONTRACT.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/EXPECTED.txt',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/PREREG.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/PROOF.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/README.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/RESULT.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/REVIEW.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/RUN.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/SHA256SUMS',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/SOURCES.md',
+                                         'notes/C-S3-HEIGHT-PHASE-INTERFACE-N/search.py'),
+ 'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1': ('notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/COMPARE-OUTPUT.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/COMPARISON.json',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/PREREG.md',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/README.md',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RESULT.md',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-ASSEMBLY-STDERR.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-ASSEMBLY.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-AUDIT-STDERR.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-AUDIT.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-REVIEW-STDERR.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-REVIEW.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-SEARCH-STDERR.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-SEARCH.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-VERIFY-STDERR.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/RUN-VERIFY.txt',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/SHA256SUMS',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/compare_after_run.py',
+                                                  'notes/C-S3-HEIGHT-PHASE-INTERFACE-N-REVIEW-1/review.py'),
+ 'notes/canon/V110-SYNTHESIS': ('notes/canon/V110-SYNTHESIS/FAILURE-1.md',
+                                'notes/canon/V110-SYNTHESIS/FAILURE-2.md',
+                                'notes/canon/V110-SYNTHESIS/README.md',
+                                'notes/canon/V110-SYNTHESIS/REVIEW_DISPOSITION.md',
+                                'notes/canon/V110-SYNTHESIS/SOURCES.tsv'),
+ 'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N': ('reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/EXPECTED.txt',
+                                            'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/README.md',
+                                            'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/RUN.md',
+                                            'reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N/verify.py'),
+ 'reproduce/s3-height-phase': ('reproduce/s3-height-phase/EXPECTED.txt',
+                               'reproduce/s3-height-phase/README.md',
+                               'reproduce/s3-height-phase/verify.py')}
+
+V110_PROOF_CONTRACTS = {'RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER': {'begin': '### A finite height input compiled to a '
+                                                    'retained clock phase\n',
+                                           'characters': 6896,
+                                           'bytes': 6896,
+                                           'sha256': 'a0e2109ec5497e649b64ab277f345bef45456a1df98858eff00b4ea983eb42e9',
+                                           'claim_marker': '**RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER '
+                                                           '[T].**'},
+ 'RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS': {'begin': '### A finite apparatus accepting '
+                                                                'prepared height inputs\n',
+                                                       'characters': 7779,
+                                                       'bytes': 7779,
+                                                       'sha256': 'e614d6dfec43d92c3f524f527e364c8f1c11b7db5652c97f296317221a225dde',
+                                                       'claim_marker': '**RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS '
+                                                                       '[T].**'},
+ 'RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION': {'begin': '### The all-integer boundary of a '
+                                                             'finite phase compiler\n',
+                                                    'characters': 3427,
+                                                    'bytes': 3427,
+                                                    'sha256': 'f505933ca91b92f02b550d13e065d308f563bcd1f9e8b438a475c797cf1fd420',
+                                                    'claim_marker': '**RELATIVE-CONTACT-AFFINE-FIVE-PHASE-OBSTRUCTION '
+                                                                    '[T].**'}}
+
+V110_CHECKS = [['V110-PRIOR-BYTES',
+  'thirteen exact v110 inputs reconstruct public v109 before all 216 unchanged historical guards'],
+ ['V110-CLAIM-LEDGERS',
+  'three L1 theorems have exact declarations while all 609 prior claim rows and their scopes '
+  'remain unchanged'],
+ ['V110-DEPENDENCIES',
+  'only the three new claims add exact premise edges; no theorem requires an open or computational '
+  'premise'],
+ ['V110-OPEN-BOUNDARY',
+  'all 26 live owners, every gate and the Frontier retain their exact boundaries; the registry has '
+  '612 claims'],
+ ['V110-PROOF-SCOPE',
+  'byte-pinned height-to-phase, finite funded composition and dyadic obstruction proofs retain '
+  'their prepared-input and fixed-program hypotheses'],
+ ['V110-EVIDENCE',
+  'the three theorems use inline scope-hashed proofs; finite audit outputs do not replace the '
+  'all-finite-horizon or all-integer arguments'],
+ ['V110-SOURCE-CUSTODY',
+  'the admitted source and review files retain exact bytes and disclosed provenance; authoring '
+  'checks are not an additional independent review'],
+ ['V110-REPRO-INVENTORY',
+  'the 40-directory inventory binds the existing forward-filter and new s3-height-phase '
+  'supplements without claim promotion; this structural audit executes no scientific verifier']]
+
+# Exact current custody and reversible v109 input reconstruction.
+# This adapter reads bytes only and never imports or executes a scientific verifier.
+
+@lru_cache(maxsize=1)
+def v110_current_snapshot():
+    data, sources = {}, {}
+    try:
+        for name, contract in V110_INPUT_PATCH.items():
+            path = ROOT / 'canon' / name
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = v111_previous_bytes(path)
+            if (content is None or len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            data[name] = content
+        if any(path.is_symlink() for path in REPRODUCE.iterdir()):
+            return None
+        inventory = frozenset(v111_previous_reproduction_dirs())
+        if inventory != frozenset(V110_REPRODUCTIONS):
+            return None
+        for relative, contract in V110_SOURCE_FILES.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = v111_previous_source_bytes(relative)
+            if content is None:
+                return None
+            blob = hashlib.sha1(b'blob ' + str(len(content)).encode('ascii')
+                               + b'\0' + content).hexdigest()
+            if (len(content) != contract['bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['sha256']
+                    or blob != contract['git_blob']):
+                return None
+            sources[relative] = content
+        for directory, expected in V110_SOURCE_INVENTORIES.items():
+            base = ROOT / directory
+            if not base.is_dir() or base.is_symlink():
+                return None
+            actual = set()
+            for path in base.rglob('*'):
+                if path.is_symlink():
+                    return None
+                if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc':
+                    actual.add(path.relative_to(ROOT).as_posix())
+            if actual != set(expected):
+                return None
+    except OSError:
+        return None
+    return {'canon': data, 'reproductions': inventory, 'sources': sources}
+
+
+@lru_cache(maxsize=13)
+def v110_previous_bytes(path):
+    """Reconstruct exact public v109 only from validated current v110 bytes."""
+    if path.parent != ROOT / 'canon' or path.name not in V110_INPUT_PATCH:
+        return None
+    snapshot = v110_current_snapshot()
+    if snapshot is None:
+        return None
+    contract = V110_INPUT_PATCH[path.name]
+    lines = snapshot['canon'][path.name].decode('utf-8').splitlines(keepends=True)
+    for first, last, original in reversed(contract['restore']):
+        if not 0 <= first <= last <= len(lines):
+            return None
+        lines[first:last] = original.splitlines(keepends=True)
+    previous = ''.join(lines).encode('utf-8')
+    if (len(previous) != contract['prior_bytes']
+            or hashlib.sha256(previous).hexdigest() != contract['prior_sha256']):
+        return None
+    return previous
+
+
+def v110_previous_reproduction_dirs():
+    snapshot = v110_current_snapshot()
+    return (set(snapshot['reproductions']) - {'C-FORWARD-ONLY-CAPTURE-FILTER-N', 's3-height-phase'}
+            if snapshot is not None else set())
+
+
+def v110_current_checks():
+    failed = [(tag, description, False) for tag, description in V110_CHECKS]
+    snapshot = v110_current_snapshot()
+    if snapshot is None:
+        return failed
+    prior_bytes = {name: v110_previous_bytes(ROOT / 'canon' / name)
+                   for name in V110_INPUT_PATCH}
+    if any(value is None for value in prior_bytes.values()):
+        return failed
+    try:
+        names = tuple(name for name in V110_INPUT_PATCH if name.endswith('.tsv'))
+        prior = {name: v87_table_bytes(prior_bytes[name]) for name in names}
+        current = {name: v87_table_bytes(snapshot['canon'][name]) for name in names}
+        old_index = {row['claim_id']: row for row in prior['REGISTRY.tsv']}
+        index = {row['claim_id']: row for row in current['REGISTRY.tsv']}
+        normative = {row['item_id']: row for row in current['NORMATIVE.tsv']}
+        evidence = {row['claim_id']: row for row in current['EVIDENCE.tsv']}
+        new_ids = set(V110_CLAIM_ROWS)
+        exact_prior = (
+            len(prior_bytes) == 13 and set(prior_bytes) == set(V109_INPUT_PATCH)
+            and all(len(prior_bytes[name]) == contract['prior_bytes']
+                    and hashlib.sha256(prior_bytes[name]).hexdigest() == contract['prior_sha256']
+                    for name, contract in V110_INPUT_PATCH.items())
+            and all(contract['prior_bytes'] == V109_INPUT_PATCH[name]['current_bytes']
+                    and contract['prior_sha256'] == V109_INPUT_PATCH[name]['current_sha256']
+                    for name, contract in V110_INPUT_PATCH.items()))
+        exact_claims = (
+            len(prior['REGISTRY.tsv']) == len(old_index) == 609
+            and len(current['REGISTRY.tsv']) == len(index) == 612 and len(new_ids) == 3
+            and set(index) == set(old_index) | new_ids
+            and all(index.get(claim) == row for claim, row in old_index.items())
+            and all(index.get(claim) == row for claim, row in V110_CLAIM_ROWS.items())
+            and all(normative.get(claim) == row for claim, row in V110_NORMATIVE_ROWS.items())
+            and all(index[claim]['status'] == normative[claim]['status'] == 'T'
+                    and normative[claim]['item_type'] == 'THEOREM'
+                    and normative[claim]['layer'] == 'L1'
+                    and normative[claim]['gate_ids'] == '' for claim in new_ids))
+        for filename, key in (('REGISTRY.tsv', 'claim_id'), ('NORMATIVE.tsv', 'item_id'),
+                              ('EVIDENCE.tsv', 'claim_id')):
+            exact_claims = exact_claims and (
+                [row for row in current[filename] if row[key] not in new_ids] == prior[filename]
+                and len(current[filename]) == len(prior[filename]) + 3)
+        history = current['HISTORY.tsv'][len(prior['HISTORY.tsv']):]
+        exact_history = (
+            current['HISTORY.tsv'][:len(prior['HISTORY.tsv'])] == prior['HISTORY.tsv']
+            and history == V110_HISTORY_EVENTS and len(history) == 3
+            and {row['claim_id'] for row in history} == new_ids
+            and all(row['event_sequence'] == '1' and row['event_type'] == 'DECLARE'
+                    and row['previous_status'] == '-' and row['new_status'] == 'T'
+                    and row['release'] == 'canon-v110'
+                    and row['scope_sha256'] == hashlib.sha256(
+                        index[row['claim_id']]['scope'].encode('utf-8')).hexdigest()
+                    and row['evidence_id'] == evidence[row['claim_id']]['evidence_id']
+                    and row['evidence_location'] == evidence[row['claim_id']]['location']
+                    and row['evidence_sha256'] == evidence[row['claim_id']]['sha256']
+                    for row in history))
+        added = current['DEPENDENCIES.tsv'][len(prior['DEPENDENCIES.tsv']):]
+        exact_dependencies = (
+            current['DEPENDENCIES.tsv'][:len(prior['DEPENDENCIES.tsv'])] == prior['DEPENDENCIES.tsv']
+            and added == V110_DEPENDENCY_ROWS
+            and all(row['item_id'] in new_ids and row['depends_on'] in normative
+                    and (row['relation'] != 'REQUIRES'
+                         or normative[row['depends_on']]['status'] in {'T', 'T-LOCK'}
+                         or normative[row['depends_on']]['item_type'] in {'AXIOM', 'DEFINITION'})
+                    for row in added))
+        old_live = {claim: row for claim, row in old_index.items() if row['status'] in {'H', 'O'}}
+        live = {claim: row for claim, row in index.items() if row['status'] in {'H', 'O'}}
+        counts = {status: sum(row['status'] == status for row in index.values())
+                  for status in {row['status'] for row in index.values()}}
+        metrics = {row['metric']: row['value'] for row in current['STATUS_COUNTS.tsv']}
+        exact_boundary = (
+            len(live) == 26 and live == old_live
+            and snapshot['canon']['GATES.tsv'] == prior_bytes['GATES.tsv']
+            and snapshot['canon']['FRONTIER_PROGRAMS.tsv'] == prior_bytes['FRONTIER_PROGRAMS.tsv']
+            and snapshot['canon']['FRONTIER.md'] == prior_bytes['FRONTIER.md']
+            and current['CORE_SELECTION.tsv'] == prior['CORE_SELECTION.tsv'] + V110_CORE_ADDITIONS
+            and counts == V110_STATUS_PARTITION and metrics == V110_METRICS
+            and normative['QUADRATIC-MEMORY-NATIVE-CONTACT']['status'] == 'O'
+            and normative['QDD-INSTRUMENT-APPARATUS']['status'] == 'O')
+        canon = snapshot['canon']['CANON.md'].decode('utf-8')
+        exact_proofs = set(V110_PROOF_CONTRACTS) == new_ids
+        for claim, contract in V110_PROOF_CONTRACTS.items():
+            first = canon.find(contract['begin'])
+            if first < 0 or canon.count(contract['begin']) != 1:
+                exact_proofs = False
+                continue
+            block = canon[first:first + contract['characters']]
+            exact_proofs = exact_proofs and (
+                len(block.encode('utf-8')) == contract['bytes']
+                and hashlib.sha256(block.encode('utf-8')).hexdigest() == contract['sha256']
+                and block.count(contract['claim_marker']) == 1)
+        exact_evidence = (
+            all(evidence.get(claim) == row for claim, row in V110_EVIDENCE_ROWS.items())
+            and all(evidence[claim]['evidence_kind'] == 'INLINE_CANON'
+                    and evidence[claim]['location'] == 'inline'
+                    and evidence[claim]['architecture_requirement'] == 'none'
+                    and evidence[claim]['hash_mode'] == 'registry-scope-sha256-v1'
+                    and evidence[claim]['sha256'] == hashlib.sha256(
+                        index[claim]['scope'].encode('utf-8')).hexdigest()
+                    for claim in new_ids))
+        exact_sources = (
+            len(snapshot['sources']) == len(V110_SOURCE_FILES)
+            and set(snapshot['sources']) == set(V110_SOURCE_FILES)
+            and all(len(commit) == 40 and set(commit) <= set('0123456789abcdef')
+                    for commit in V110_SOURCE_COMMITS.values())
+            and all(relative in snapshot['sources'] for relative in V110_SOURCE_COMMITS))
+        wrapper_prefix = 'reproduce/s3-height-phase/'
+        wrapper_paths = {wrapper_prefix + name for name in ('verify.py', 'EXPECTED.txt', 'README.md')}
+        exact_inventory = (
+            len(snapshot['reproductions']) == 40
+            and snapshot['reproductions'] == frozenset(V109_REPRODUCTIONS) | {'C-FORWARD-ONLY-CAPTURE-FILTER-N', 's3-height-phase'}
+            and frozenset(v110_previous_reproduction_dirs()) == frozenset(V109_REPRODUCTIONS)
+            and wrapper_paths <= set(snapshot['sources'])
+            and set(V110_SOURCE_INVENTORIES['reproduce/s3-height-phase']) == wrapper_paths
+            and len(V110_SOURCE_INVENTORIES['reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N']) == 4
+            and all(path in snapshot['sources'] for path in
+                    V110_SOURCE_INVENTORIES['reproduce/C-FORWARD-ONLY-CAPTURE-FILTER-N']))
+    except (KeyError, TypeError, ValueError, IndexError):
+        return failed
+    outcomes = (exact_prior, exact_claims and exact_history, exact_dependencies,
+                exact_boundary, exact_proofs, exact_evidence, exact_sources, exact_inventory)
+    return [(tag, description, bool(ok)) for (tag, description), ok in zip(V110_CHECKS, outcomes)]
+
+
+V109_PRIOR_COMMIT = '17de90b58f814238e151aac77badde6654b52627'
+
+V109_NEW_STATUSES = {'RELATIVE-CONTACT-POSITIONAL-BANK-COPY': 'T',
+ 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION': 'T',
+ 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE': 'T',
+ 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER': 'T',
+ 'J-MARKED-CARRY-MIRROR': 'T',
+ 'J-FIXED-INPUT-CARRY-PRECISION': 'T',
+ 'U-CARRY-MIRROR-FINITE-CIRCUIT': 'C'}
+
+V109_COMPUTATION = 'U-CARRY-MIRROR-FINITE-CIRCUIT'
+
+V109_PROBE_DIRECTORY = 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1'
+
+V109_INPUT_PATCH = {'REGISTRY.tsv': {'current_sha256': '3563bd31edcbf22d0bf04ac7cd08b6687c040e8e8ae88ce9e2ca5238810d7bde',
+                  'current_bytes': 591272,
+                  'prior_sha256': 'f342a26d61a5f5e8855b8fb97d3c74f1da01ce337808e34420a2d98fecf60af4',
+                  'prior_bytes': 581455,
+                  'restore': [(603, 610, '')]},
+ 'NORMATIVE.tsv': {'current_sha256': 'e22ec0f61c03a07861ec485bcfc3d92acf6d0ea8351e3507328c8aa4af67af6e',
+                   'current_bytes': 78472,
+                   'prior_sha256': '0f5370887190fb4b837ad90409b88d4ca04edbee4d1db9c9f924758fa620efd8',
+                   'prior_bytes': 77541,
+                   'restore': [(668, 675, '')]},
+ 'DEPENDENCIES.tsv': {'current_sha256': '23e7d199bacc93194103c622d118972d7b8e90d1b070a8ae3cef8c7c1ba7b248',
+                      'current_bytes': 200739,
+                      'prior_sha256': '49810a8a124e7a7dd5c6ff1fcee38fe30be256fb4d9cfc2c7e4fcb458428ada7',
+                      'prior_bytes': 197935,
+                      'restore': [(1199, 1212, '')]},
+ 'EVIDENCE.tsv': {'current_sha256': '9a9aba09e832e43743be5ddf5624a5896d2ed6a0a0788afd54f35bf0b8e7a02a',
+                  'current_bytes': 122122,
+                  'prior_sha256': '2a5cbd8882c5fe2bf07399069e1adb9416e53223438dc8d4d6b132c5cdd7ed23',
+                  'prior_bytes': 120762,
+                  'restore': [(603, 610, '')]},
+ 'HISTORY.tsv': {'current_sha256': '29a707a3e6f4a19787d46185391cce8d2bcd722bc09f69d432a5ea246c4eea8e',
+                 'current_bytes': 532368,
+                 'prior_sha256': '9c3b172b71233257bcd8856a9936e4b16fb44252dc568c50988c283471a4165f',
+                 'prior_bytes': 529133,
+                 'restore': [(1151, 1158, '')]},
+ 'GATES.tsv': {'current_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'current_bytes': 13324,
+               'prior_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'prior_bytes': 13324,
+               'restore': []},
+ 'FRONTIER_PROGRAMS.tsv': {'current_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'current_bytes': 1502,
+                           'prior_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'prior_bytes': 1502,
+                           'restore': []},
+ 'CORE_SELECTION.tsv': {'current_sha256': '23e89cace7b70f98f6bc5ae747135654958db2e5f43579d2d2edf7a8de355002',
+                        'current_bytes': 1422,
+                        'prior_sha256': '5095c24d2697a67c49f65fe9472533f80ed540055d3f2ba6128e21ecbb2c1a27',
+                        'prior_bytes': 1347,
+                        'restore': [(51, 53, '')]},
+ 'CANON.md': {'current_sha256': '035408ec79219cc72a7d3613cf1568154cca185137d2a2daa43b896aae0c6383',
+              'current_bytes': 1464066,
+              'prior_sha256': 'c2c4a1ef4ad8859b4b9e9e92022bdd3528c641a3e426df66dc4ade640a5b862a',
+              'prior_bytes': 1423877,
+              'restore': [(0, 1, '# TWIST-J Public Canon v108\n'),
+                          (2,
+                           3,
+                           '**Release identity.** Public Canon v108. Normative authority and '
+                           'activation\n'),
+                          (26, 36, ''),
+                          (52,
+                           53,
+                           'only. Public Canon v108 also declares the discrete architecture used '
+                           'to read\n'),
+                          (65,
+                           66,
+                           'seed of the two algebraic projections. Public Canon v108 does not '
+                           'claim\n'),
+                          (14722, 15561, '')]},
+ 'CORE.md': {'current_sha256': '0fc8b996b5b900aaad7a4166faf33fab8df6d79d12ba6cb26b8fb8d2b85fc186',
+             'current_bytes': 51239,
+             'prior_sha256': '11fea7fe9e7e101a11506c1944e491fc1135921c01b5e035c85ccb90af859a88',
+             'prior_bytes': 47701,
+             'restore': [(2,
+                          3,
+                          '**Release identity:** Public Canon v108. Normative authority and '
+                          'activation\n'),
+                         (18,
+                          19,
+                          'Public Canon v108 also declares a discrete architecture. It does not\n'),
+                         (70, 87, ''),
+                         (523, 525, '')]},
+ 'FRONTIER.md': {'current_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'current_bytes': 27382,
+                 'prior_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'prior_bytes': 27382,
+                 'restore': []},
+ 'CHANGELOG.md': {'current_sha256': '9048c6cf2e7a1d217e7524b04ff7b2890713192ff2be6973901dd6e43c2c6313',
+                  'current_bytes': 218003,
+                  'prior_sha256': '7d62f01c9ba683496bd9f6c992237db0d157c8ed0c439b1dc1b2026311eff789',
+                  'prior_bytes': 216138,
+                  'restore': [(1, 35, ''),
+                              (38, 38, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                              (40, 40, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'STATUS_COUNTS.tsv': {'current_sha256': '50728b2f38ab2354e41000933ea40938b76cd1b2d58d2f72fffb253910acf31b',
+                       'current_bytes': 244,
+                       'prior_sha256': '7b4ae47a7a7de4e178af1dc86a40df8a1677bb7ef7bca1168a8f7c413c0cc26e',
+                       'prior_bytes': 244,
+                       'restore': [(1, 2, 'claims\t602\n'),
+                                   (3, 4, 'status_T\t459\n'),
+                                   (5, 6, 'status_C\t39\n'),
+                                   (11, 12, 'evidence_none\t182\n'),
+                                   (14, 15, 'evidence_two-architecture\t380\n')]}}
+
+V109_REPRODUCTIONS = ('C-FIELD-J-CONTENT-TRANSPORT-N',
+ 'C-FIELD-J-CONTENT-TRANSPORT-REVIEW-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-REVIEW-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-REVIEW-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-REVIEW-N',
+ 'C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N',
+ 'PHOTON-Z5-EXACT-HEATBATH-KERNEL',
+ 'alpha-exact-lemma',
+ 'alpha-value',
+ 'born-faces',
+ 'born-quartet',
+ 'census',
+ 'color-ladder',
+ 'cosmology-register',
+ 'coupling-metrology',
+ 'dirac-ladder',
+ 'force-born-dictionary',
+ 'foundations-places',
+ 'gravity-chain',
+ 'hyperplane-codec',
+ 'kernel',
+ 'kernel-connectivity',
+ 'mass-ladder',
+ 'maxwell',
+ 'native-quadratic-obstructions',
+ 'observer-boost',
+ 'pentit-p5-closure',
+ 'photon-electron',
+ 'qdd-route-a',
+ 'quadratic-memory-l5',
+ 'relative-contact',
+ 'scalar-hermitian-norm',
+ 'status-separation',
+ 'u_raw_residue_port',
+ 'weinberg')
+
+V109_SOURCE_COMMITS = {'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1': 'd6a5f77169d1027a22959c41aa5a45a783643a3e',
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1': 'c9bd0bc5ac97ad034be399e6619695c7fc2c4a61',
+ 'notes/canon/V109-WORKBANK-REVIEW': 'e3e4779887bad3babf7b8df4924b31a007b71ce1',
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1': 'c9ab9cfdab202e677053c289bc94c46ff548af9b',
+ 'notes/C-WORKBANK-REUSE-INDEPENDENT-REVIEW-N': '1ceabeb19e0421b219bfbfef992837cdb2a8e4fc',
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N': '1fd761201ca07cedc1cd554b8f2191b3489e713b'}
+
+V109_SOURCE_COUNTS = {'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1': 10,
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1': 10,
+ 'notes/canon/V109-WORKBANK-REVIEW': 3,
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1': 9,
+ 'notes/C-WORKBANK-REUSE-INDEPENDENT-REVIEW-N': 7,
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N': 9}
+
+V109_SOURCE_FILES = {'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/EXPECTED.txt': {'bytes': 2083,
+                                                             'sha256': '78d928c9303732b501bfab0b52c159c2fed4fcb0857c24cac59341aad3ec36e3',
+                                                             'git_blob': '6c7f30886c7841cc8c7e4c15f3d0dc09046739e2'},
+ 'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/PREREG.md': {'bytes': 9821,
+                                                          'sha256': 'edd43e722ca7c407a904a6d9cc2c70fcc215c10830b0fa8de92a8f59fc9687e7',
+                                                          'git_blob': '441dc0e89e3a47b942ee1fe103cf783ca0ee224d'},
+ 'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/PROOF.md': {'bytes': 25373,
+                                                         'sha256': '7345b699f2f6f3dc2059318d0a526d15c32b05b72b3f36c6ffdae2b6ffc4c8f8',
+                                                         'git_blob': 'ddc88765f1f009ce78a12839757db2a9b52b50b8'},
+ 'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/PROVENANCE.md': {'bytes': 3337,
+                                                              'sha256': '65788bd17f31b98285e4d519e4a5a3d463d1caa80c6eb4cd9234aa939cda6bf8',
+                                                              'git_blob': '3a172c1bd467523027654e2a9f9af2c28a1f4397'},
+ 'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/README.md': {'bytes': 3494,
+                                                          'sha256': '5363b41d734fb842a27d5818d8289d727fc02c36c0e8fb6ea34e0010144643ec',
+                                                          'git_blob': 'cc196e78fad73d76d56468eace959425972853bd'},
+ 'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/RESULT.md': {'bytes': 5150,
+                                                          'sha256': '83ed0c36057be5e8efb2543787ac9019b861ae5d224a077be08e273af039e3a8',
+                                                          'git_blob': 'ea7ec223bcf8e8f33a84832aa8659bbc139d88de'},
+ 'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/RUN.md': {'bytes': 2474,
+                                                       'sha256': 'ff003305097004fd7a6d3e685ff2709939402309ffd6d36a0f3da1eb62c96c86',
+                                                       'git_blob': 'd2b084ce5fd2a5cc2b575672f6a781b4f30dc5d3'},
+ 'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/SOURCES.tsv': {'bytes': 1906,
+                                                            'sha256': '27c5dea66524af0316ed66b94edd7f28dc7f97d824bc1a02651f2bb7a44e5fd7',
+                                                            'git_blob': 'ec047c3489debfc2e8602e0776c31ca194109ac1'},
+ 'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/WORD535.txt': {'bytes': 4877,
+                                                            'sha256': 'ca6bdd7a9b43e329cbc3630f26e32125b1d16a9872b9563e57733f5c408c916b',
+                                                            'git_blob': '444d45f28b41fa40f8e4246989ce191d8a937692'},
+ 'probes/P-RELATIVE-CONTACT-WORKBANK-REUSE-1/verify.py': {'bytes': 30973,
+                                                          'sha256': '645ac0808feedcfd111cd54b80e1496202be36a142b5c317236496b8dda93bfb',
+                                                          'git_blob': '92146273941170f66a60e40cde0b85c82cde410b'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/EXPECTED.txt': {'bytes': 2479,
+                                                          'sha256': '085d8c3dd70a9443e560440f9a4b1d70c9e66bec50b57dfdc7724ae120f8ad50',
+                                                          'git_blob': 'f9d3894849a9aee2870c8c58089095108af66d95'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/PREREG.md': {'bytes': 8566,
+                                                       'sha256': '6a2b90f07b4967d0e4eaf09c28a9628b0eae247b6acdf986c26d74f5c2b65a08',
+                                                       'git_blob': '0617c0725c54fd7000d653319e0b994e240f7072'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/PROOF.md': {'bytes': 16963,
+                                                      'sha256': '13998852f685c474e0ec775ac2e4cd41f102c2c93412ee2ef0a77beeece28fd5',
+                                                      'git_blob': '07726350bd2734d2577509128eb366a09ce51f48'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/PROVENANCE.md': {'bytes': 5710,
+                                                           'sha256': '6882788bc1c108dfa8fe90f55fc6b93a91cc098a1d4f09153cb0d676a999c71f',
+                                                           'git_blob': '870b824a9c4b7c36d9cd8a5a48bed95e30cbee31'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/RESULT.md': {'bytes': 5299,
+                                                       'sha256': 'bca6054036c4d9836198a2fd0fedfa59926c417d580ec1aa8b5f432b1548f25e',
+                                                       'git_blob': '2c9238519ff168a5fbd4520a6d51541f620d0483'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/RUN.md': {'bytes': 2746,
+                                                    'sha256': '02e2baec1d9ee62743e7ce18bfa8fa798960dde54308d3f5ffe4036678687a68',
+                                                    'git_blob': '29f501dec0f609159dfb5abd47ce4a84f1255854'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/RUNTIME_SOURCES.json': {'bytes': 270,
+                                                                  'sha256': '8238c256e9ef089ea79d9349cfa413facbf3d751cd74982dc95f53406bf40ea8',
+                                                                  'git_blob': '2db39bb370cbac40a3cd3b018534f6ea54997db0'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/arithmetic_compiler.py': {'bytes': 13728,
+                                                                    'sha256': '0e3668a7e664f572e6c6c34c49bf454e8d931e6dd05b8f2ebaf3c1b0cd761027',
+                                                                    'git_blob': 'dab2f3b49aa0e7e3beec9310aecc86e1c0a58bef'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/compiled_audit.py': {'bytes': 17474,
+                                                               'sha256': '1b32ea0f8b38518495e59028ad8d5867ac5a36a87da78b5924726278c56926fd',
+                                                               'git_blob': 'c3c648901bd27e8f819f6dbce9ce0fb3a40eff86'},
+ 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/verify.py': {'bytes': 15954,
+                                                       'sha256': 'd9968f83bf2827f0849e65b65cb00876571d4ea3f262214c65a5362dab5d8fa5',
+                                                       'git_blob': '3f591b88c5d649f9f666db2e4862b57db6676491'},
+ 'notes/canon/V109-WORKBANK-REVIEW/CLAIMS.md': {'bytes': 6372,
+                                                'sha256': '1dacd38182f7ce707f80c9f0cae89027698f3fc84240625c156155491d1f7fee',
+                                                'git_blob': '6ea19f61f8414c3bb7ff63a16b7ee564c022dfb3'},
+ 'notes/canon/V109-WORKBANK-REVIEW/README.md': {'bytes': 6838,
+                                                'sha256': '7ef2d7385b877380fce27a82b5b0866f3c747b9dbda9ef1e3202b1736c54e140',
+                                                'git_blob': 'eaef6755129fd8dd221b7a2f69baa6ce4f5f2a38'},
+ 'notes/canon/V109-WORKBANK-REVIEW/REVIEW_1882_DISPOSITION.md': {'bytes': 10212,
+                                                                 'sha256': 'e12f806210b6f5e17535f7f43de9cd4e12c0b35bfa2ec39605af1014230b4bb0',
+                                                                 'git_blob': '78b3e45314c5933801b64b8d487b2355df2d2fb3'},
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1/COMPARISON.json': {'bytes': 14300,
+                                                                      'sha256': 'c58f08f9cd6d179e0ef3ed4d86dfa5b7cbd47cced7b0bd758b23ac4f3442ddad',
+                                                                      'git_blob': 'db632f96199dc2cfa28631492770f2d8d18400ba'},
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1/PREREG.md': {'bytes': 15092,
+                                                                'sha256': '4e0ff6ccd685649dfd56bf3ab4e6292e14f6501c60d892fd74ae9bb48e30da33',
+                                                                'git_blob': '5f5fd177d8f8e9c8d4efc14467c50696f99cef46'},
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1/README.md': {'bytes': 3469,
+                                                                'sha256': '0d8bb9ba6031ea315e58ed54dc7130f5491789a27aa1766ad3fea4b523a84ff9',
+                                                                'git_blob': '54cd0bc64f99388207f38efc6c725b19885e43ba'},
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1/RESULT.md': {'bytes': 7415,
+                                                                'sha256': '6834c1f3f372a307c0e85b9707ff181140466443ff791893fed07229a0c44bf6',
+                                                                'git_blob': '9747bcef9aa2af42ef593e4e11b5e1e0557120db'},
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1/RUN-REVIEW-STDERR.txt': {'bytes': 0,
+                                                                            'sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+                                                                            'git_blob': 'e69de29bb2d1d6434b8b29ae775ad8c2e48c5391'},
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1/RUN-REVIEW.txt': {'bytes': 1690,
+                                                                     'sha256': 'cd39721409a5542045459af4f2dedcbee5b84c201cf0b5a5ed771a041156d3de',
+                                                                     'git_blob': 'b115d7f7108f3c95a70930eab5d413f03eb0d661'},
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1/SHA256SUMS': {'bytes': 555,
+                                                                 'sha256': 'd4251c8e8f8ad4f43f818dd0d9c720c1d0549d82330196a5db210762ad9c3164',
+                                                                 'git_blob': 'b42f87babf9e3e16fa34e9c5b943f38583dfb10c'},
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1/mathreview/MATHEMATICAL-REVIEW.md': {'bytes': 44303,
+                                                                                        'sha256': '3fbb38594502a88863bb83fffc5ac2f31b969174552097db46b5e9ef30d904c3',
+                                                                                        'git_blob': '7dbe4e36f893aaaa719dcdd2302569f83efae09f'},
+ 'notes/C-RELATIVE-CONTACT-WORKBANK-REUSE-REVIEW-1/review.py': {'bytes': 39558,
+                                                                'sha256': 'faef109eb9499d6df9673e7946350f9a38b9fc65ec529a977d8241583ca95ffb',
+                                                                'git_blob': 'b0681656106161a3e699762e42bb382bfce3e2a8'},
+ 'notes/C-WORKBANK-REUSE-INDEPENDENT-REVIEW-N/COMPARE-OUTPUT.txt': {'bytes': 450,
+                                                                    'sha256': 'ea62f5c7500c0fcb789dd34dbb2017bc347e843735057858384b4d0fbf89acaf',
+                                                                    'git_blob': '8480d6db78e6c9fcabc030b64a6752e98c080e32'},
+ 'notes/C-WORKBANK-REUSE-INDEPENDENT-REVIEW-N/README.md': {'bytes': 7251,
+                                                           'sha256': '9cf6dfd1b97bd22b1f2ce8abbe771b515b9e0fa71e17b344767f80958b0551a6',
+                                                           'git_blob': 'e65e747182979a27a955ecf6f796bef1ec7e88f4'},
+ 'notes/C-WORKBANK-REUSE-INDEPENDENT-REVIEW-N/REVIEW-OUTPUT.txt': {'bytes': 3335,
+                                                                   'sha256': '89dd7c026fb149245c86ab115dafbd7a7683a992638782eae4d3e970ff856112',
+                                                                   'git_blob': '36fb2a80c07a923e20467012b5f159d116d15e4e'},
+ 'notes/C-WORKBANK-REUSE-INDEPENDENT-REVIEW-N/REVIEW.md': {'bytes': 12465,
+                                                           'sha256': 'e89df72c9ecb4203311c38ec3e2d58034da11a49ae179b0b2f9a579e94d61813',
+                                                           'git_blob': '80e8b668c7a4e4bbfa67d3e70ecd64a1c6e9c5d7'},
+ 'notes/C-WORKBANK-REUSE-INDEPENDENT-REVIEW-N/SHA256SUMS': {'bytes': 484,
+                                                            'sha256': 'e10b4656201866697d59cbaf3375bd15cb6b4f38d97818a7467e246438537497',
+                                                            'git_blob': '315a6f3b0b5d2aa0aa3105dd62a2a0b283f78da7'},
+ 'notes/C-WORKBANK-REUSE-INDEPENDENT-REVIEW-N/compare_after_run.py': {'bytes': 3171,
+                                                                      'sha256': '0ff1abadacd8d473b76fe18323ba345b7d4eea7bc059aea11257303c75556e24',
+                                                                      'git_blob': '94f6c2035db633653cbf3f70d381d6765006d7a1'},
+ 'notes/C-WORKBANK-REUSE-INDEPENDENT-REVIEW-N/review.py': {'bytes': 31583,
+                                                           'sha256': 'e30ad600d4c12c1b8acae98befac7d81f441e872732309cb9b8472c7327e5ee3',
+                                                           'git_blob': '50814390735c623b1f3a999f18bac6d2a003b812'},
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N/CI-AUDIT.md': {'bytes': 4502,
+                                                               'sha256': '21264ab6e947ad8ede629b9dbf3b24efd4b192085526928fbc917f61a40141ec',
+                                                               'git_blob': 'ef1c6247690c271107c03f0015a4e21f120675d1'},
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N/EXPECTED.txt': {'bytes': 7022,
+                                                                'sha256': '42176dd02ca6c268084812ddc6ecef1d9e4b8e6d778c82e84950680cf23b0407',
+                                                                'git_blob': '438bc6aaacb1ac91e23d0e582012deca7ccf5b85'},
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N/MATHEMATICAL-REVIEW.md': {'bytes': 16878,
+                                                                          'sha256': '9bc56c55651dd0bc0d62aa4cb6440366ef4eac3aa9ffee36995ec8927bee9cbc',
+                                                                          'git_blob': '636ca252de170ff6f039102af2f800d89a1f6533'},
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N/PREREG.md': {'bytes': 9849,
+                                                             'sha256': '56d189b77bafc912bc80cfe04ce2d800fa2007489361958222d4e0f73ba91448',
+                                                             'git_blob': 'b4c7b714869375bd4eb62062229e8678e38ebe93'},
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N/README.md': {'bytes': 2945,
+                                                             'sha256': '20ec1e154e83704fea7fe87cddb36362e066c183c97501b3b175ac396f9c5a3a',
+                                                             'git_blob': 'a5fe1f17c94e85700a5d6abe16eae4601d7b3e6f'},
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N/RESULT.md': {'bytes': 5854,
+                                                             'sha256': '5d957672659dacf520152bbca4457f8baffeca7c8f534328b8a019b3967c4540',
+                                                             'git_blob': 'fbfcb1974b42c677d45fc0511627cd1dd3517a20'},
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N/RUN.md': {'bytes': 2802,
+                                                          'sha256': '9ac4bbf18f3f5877fe33927e102dbe4107bd2c161eb623782306f71a6000553c',
+                                                          'git_blob': '873ff4a23250717af4f95ec3f6b0a93a46865faa'},
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N/SHA256SUMS': {'bytes': 623,
+                                                              'sha256': 'a86c8e7d335c976521f343cdae6f26224bd2eec8889635daf0d87b65044438a8',
+                                                              'git_blob': '81955de03e60ba3d360345ba74325a9217eafe98'},
+ 'notes/C-NATIVE-RECEIVER-CARRY-MIRROR-REVIEW-N/review.py': {'bytes': 55881,
+                                                             'sha256': 'd7fa6b7e49c18da08283bac915a76a3c41c11c2ed2aa5df163c078734ceb5fc3',
+                                                             'git_blob': '233e87d1fbcd13e2fd79c10b70488b7f841c8847'}}
+
+V109_CLAIM_ROWS = {'RELATIVE-CONTACT-POSITIONAL-BANK-COPY': {'claim_id': 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+                                           'status': 'T',
+                                           'scope': 'at L1 on O=Z[j], rho=j^2 and b=1+rho^2, the '
+                                                    'supplied total integral relative contact '
+                                                    'admits one fixed 60-contact word on two '
+                                                    'disjoint ten-slot positional banks taking '
+                                                    '(M[p],M_empty) to (M[p],M[p]) for every p in '
+                                                    'Z/5; the source is restored at each '
+                                                    '12-contact module boundary, exactly 41 '
+                                                    'contacts are admitted, the complete two-bank '
+                                                    'account is 60 and sum zero, and the literal '
+                                                    '240-contact inverse restores the complete '
+                                                    'state; the target must be fresh, source '
+                                                    'constancy inside a module and arbitrary '
+                                                    'occupied-target writes are not asserted, and '
+                                                    'neither minimum length nor physical copying '
+                                                    'is claimed',
+                                           'canon_section': '2. Time, space, and the decoder',
+                                           'evidence': 'inline',
+                                           'falsifier': 'fires on a failure of a displayed local '
+                                                        'phase row or parity decision, an edge '
+                                                        'embedding, source restoration at a module '
+                                                        'boundary, the complete copy identity, the '
+                                                        'count of 41 admissions, an account '
+                                                        'identity or the exact inverse on the '
+                                                        'stated family; occupied targets and '
+                                                        'stronger copying contracts are outside '
+                                                        'the positive assertion'},
+ 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION': {'claim_id': 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION',
+                                                  'status': 'T',
+                                                  'scope': 'at L1 for any nonzero b in O=Z[j] with '
+                                                           'rho=j^2, no fixed word of the supplied '
+                                                           'total relative contacts on four places '
+                                                           'satisfies both G(E)=E and G(A)=T for '
+                                                           'E=(-b,b,-b,b), A=(-rho*b,rho*b,-b,b) '
+                                                           'and T=rho*E; guard-preserving global '
+                                                           'rho equivariance and bijectivity give '
+                                                           'the obstruction; the carrier has no '
+                                                           'additional changing reference, and a '
+                                                           'different output code or the '
+                                                           'twenty-place positional-bank copier is '
+                                                           'outside the obstruction',
+                                                  'canon_section': '2. Time, space, and the '
+                                                                   'decoder',
+                                                  'evidence': 'inline',
+                                                  'falsifier': 'fires on failure of '
+                                                               'complete-contact equivariance or '
+                                                               'bijectivity, or on a fixed contact '
+                                                               'word meeting both displayed '
+                                                               'endpoint conditions with b nonzero '
+                                                               'on the same four-place carrier; a '
+                                                               'larger carrier or different output '
+                                                               'code is outside scope'},
+ 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE': {'claim_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+                                            'status': 'T',
+                                            'scope': 'at L1, for every k>=1 fixed in advance, one '
+                                                     'supplied contact/SWAP word P_k on 26+25k '
+                                                     'slots accepts all 10^k tuples from ({0,1} '
+                                                     'times Z/5)^k with one common preparation of '
+                                                     'the 26+20k auxiliary slots; each cycle '
+                                                     'writes two records, copies them to fresh '
+                                                     'archive banks and reverses the complete '
+                                                     '31-slot work core, restoring the same '
+                                                     'work-bank addresses and the current prepared '
+                                                     'source and clock; fixed swaps load prequeued '
+                                                     'inputs and retain all actual earlier inputs, '
+                                                     'the 2k archive banks alone decode the '
+                                                     'ordered input tuple, and each completed '
+                                                     'archive is untouched through the remainder '
+                                                     'of the forward P_k; total account is 68+74k, '
+                                                     'auxiliary account 68+60k and ring sum '
+                                                     '2(k+1); P_k has 26870k contacts and 5(k-1) '
+                                                     'swaps, and its unreduced inverse has 107480k '
+                                                     'contacts and 5(k-1) swaps and restores every '
+                                                     'initial coordinate while removing the '
+                                                     'records; B five-valued marked banks alone '
+                                                     'require 5^B>=10^k, so 2k is a construction '
+                                                     'upper bound and not a storage minimum; no '
+                                                     'one finite carrier retaining unlimited '
+                                                     'history, occupied-archive regeneration, '
+                                                     'post-start external loading, autonomous '
+                                                     'schedule, contact-only swap compilation, '
+                                                     'native-U realization or physical '
+                                                     'interpretation follows',
+                                            'canon_section': '2. Time, space, and the decoder',
+                                            'evidence': 'inline',
+                                            'falsifier': 'fires on an admitted finite input tuple '
+                                                         'violating the complete cycle or final '
+                                                         'endpoint, common initial preparation, '
+                                                         'actual input parking, ready-core and '
+                                                         'fresh-target induction premises, forward '
+                                                         'archive retention, resource accounts, '
+                                                         'current-archive decoding or complete '
+                                                         'inverse; the exhaustive k=3 replay '
+                                                         'corroborates that finite instance and is '
+                                                         'not the universal finite-k proof'},
+ 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER': {'claim_id': 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+                                        'status': 'T',
+                                        'scope': 'At L1 on unchanged origin-zero native U with '
+                                                 'every four-piston P and common receiver (0,1), '
+                                                 'restricted to s=sum(P)+1!=0: the 500 '
+                                                 'preparations form four classes of 125 and the '
+                                                 'actual first receiver gives s=q+r+2, uniquely '
+                                                 'among affine scalar maps of that receiver; the '
+                                                 'five first receiver pairs are distinct, the '
+                                                 'excluded s=0 sheet is sent to 3, and omitting +2 '
+                                                 'gives 500 wrong marks despite 125 incidental '
+                                                 'character agreements. The closed current-trace '
+                                                 'maps tau0=(0,4,0,4,4) and tau1=(2,1,1,3,1) have '
+                                                 'rank two on the admitted sheets, so no nonempty '
+                                                 'common binary clock word makes that port equal '
+                                                 's->2s. This is a fixed first-tick transfer and a '
+                                                 'current-trace obstruction, not a restriction on '
+                                                 'full-receiver or history decoding, a persistent '
+                                                 'reader, a derived write or physical measurement.',
+                                        'canon_section': '2. Time, space, and the decoder',
+                                        'evidence': 'inline',
+                                        'falsifier': 'An admitted native first step with another '
+                                                     'receiver or affine transfer value, another '
+                                                     'affine scalar map on the same four rows, a '
+                                                     'failure of the exact multiplicities or '
+                                                     'offset control, failure of trace closure or '
+                                                     'either displayed trace map, or a nonempty '
+                                                     'common clock word with four distinct '
+                                                     'current-trace values on the admitted sheets; '
+                                                     'changing the ready state, observed port or '
+                                                     'reading class changes the contract.'},
+ 'J-MARKED-CARRY-MIRROR': {'claim_id': 'J-MARKED-CARRY-MIRROR',
+                           'status': 'T',
+                           'scope': 'At L1 for O=Z[j], lambda=1-j and J=1+j^2, the two-digit '
+                                    'quotient maps F(lo,hi)=(2lo,3lo+2hi) and '
+                                    'I(lo,hi)=(3lo,3lo+3hi) are inverse. With '
+                                    'S(q,r,h,k)=(q+r+2,r,h,k), F_hat acting on (q,h), M=F_hat o S '
+                                    'and right-first composition, L=M^-1 o SWAP(h,k) o M equals '
+                                    '(q,r,b+3k,3b+2h), b=q+r+2, and is an involution on all 625 '
+                                    'states. Blank h,k retain residues h=b,k=3b and restore the '
+                                    'complete primary post-tick checkpoint. In either counting or '
+                                    'balanced digit section, marked integral carries satisfy '
+                                    'C_pair=-J^-1 C exactly, with residue identities v=3*res(b), '
+                                    'w=res(b) and res(a)=2*res(b) in F5; for nonzero '
+                                    'representatives chi(v)=-chi(b),chi(w)=chi(b),chi(a)=-chi(b), '
+                                    'all using chi(2)=-1. Agreement of the declared -chi carry '
+                                    'reader and native q-reader is conventional. A supplied second '
+                                    'common-ready native device fed by the actual a has the '
+                                    'displayed full first-tick output and character chi(a). '
+                                    'Same-input inversion has the same first carry residue; '
+                                    'inversion of the full forward pair erases its carry. The '
+                                    'wiring, archive and second origin are supplied, with no '
+                                    'native inverse or retained-record resource regeneration.',
+                           'canon_section': '2. Time, space, and the decoder',
+                           'evidence': 'inline',
+                           'falsifier': 'An exact failure of the unit or quotient identities, the '
+                                        'complete occupied-register formula or involution, the '
+                                        'paired integral identity in either declared digit '
+                                        'section, the character relations for an admitted nonzero '
+                                        'representative, the two inverse controls, or the complete '
+                                        'second-device table under its specified preparation and '
+                                        'live SUM; a different sign convention or unit does not '
+                                        'refute the stated convention-free character identities.'},
+ 'J-FIXED-INPUT-CARRY-PRECISION': {'claim_id': 'J-FIXED-INPUT-CARRY-PRECISION',
+                                   'status': 'T',
+                                   'scope': 'At L1 compare J and J^-1 at a common tick with zero '
+                                            'initial carry and the same nonzero input '
+                                            'representative b from D={0,1,2,3,4} or '
+                                            'D={-2,-1,0,1,2}, each with its own output '
+                                            'representative in that same D. Their first integral '
+                                            'carries have identical residue v=3b but next '
+                                            'coefficients u=b and u=-b, independently of the '
+                                            'integer lift used to read u. Hence one fixed reader '
+                                            'of the carry modulo lambda^2 distinguishes the two '
+                                            'multipliers by u/v=2 or 3 without an input letter, '
+                                            'output letter, operation label or clock direction; '
+                                            'modulo lambda no reader at the common tick '
+                                            'distinguishes them for a fixed b. This minimum is '
+                                            'restricted to ideal-power precision of the carry-only '
+                                            "observation; the device's own output-letter and "
+                                            'first-carry pair already distinguishes the two '
+                                            'multipliers in F5 by v/a=4 or 1 without the input '
+                                            'letter. For b=0 both carries vanish. Under the '
+                                            'carry-only observation contract, reading the next '
+                                            'coefficient requires the product modulo lambda^3 or '
+                                            'the integral carry and is not supplied by the '
+                                            'two-digit compiled circuit; arbitrary non-integer '
+                                            'sources, occupied initial carry and physical time '
+                                            'direction are outside scope.',
+                                   'canon_section': '2. Time, space, and the decoder',
+                                   'evidence': 'inline',
+                                   'falsifier': 'An admitted representative or specified digit '
+                                                'section violating the exact carry expansions, the '
+                                                'common residue, lift independence or slopes 2 and '
+                                                '3; a residue-only reader distinguishing the two '
+                                                'operations at the same admitted input and tick; '
+                                                'or nonzero carry at b=0 under the stated '
+                                                'zero-representative sections. Access to '
+                                                'source/output letters or a changed initial carry '
+                                                'changes the observation contract.'},
+ 'U-CARRY-MIRROR-FINITE-CIRCUIT': {'claim_id': 'U-CARRY-MIRROR-FINITE-CIRCUIT',
+                                   'status': 'C',
+                                   'scope': 'At L1 the hash-bound discrete compiler witness in '
+                                            'P-NATIVE-RECEIVER-CARRY-MIRROR-1 expands into 40348 '
+                                            'SUM/EQ/MUL/SHIFT/REFLECT/SCALE primitives on 50 '
+                                            'compiler cells, including 48 clean work cells; its '
+                                            'literal reversed and primitive-inverted word realizes '
+                                            'I on every two-digit input. The finite audit checks '
+                                            'all 25 inputs in each direction, an untouched archive '
+                                            'sentinel and five marked mirrors with complete undo. '
+                                            'On the declared 62-cell carrier, only four primary '
+                                            'pistons vary and 58 other initial cells are common; '
+                                            'all 500 admitted s!=0 preparations execute the actual '
+                                            'primary origin tick, live receiver shear, forward '
+                                            'word, secondary SUM and origin tick, carry/archive '
+                                            'swap, literal inverse word and inverse shear. '
+                                            'Complete endpoints restore the primary post-tick '
+                                            'checkpoint, retain high=s and archive=3s and the full '
+                                            'secondary output at a=2s, and restore all 48 work '
+                                            'cells at both multiplier boundaries. Each input uses '
+                                            '80705 primitives and two supplied native ticks, with '
+                                            'four boundary classes of 125. The 62 count excludes '
+                                            'the supplied origins and program control; no pulse '
+                                            'execution, circuit minimum, extra carry coefficient, '
+                                            'native global inverse, autonomous controller, '
+                                            'contact-bank bridge or archive regeneration is '
+                                            'established.',
+                                   'canon_section': '2. Time, space, and the decoder',
+                                   'evidence': 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/RESULT.md',
+                                   'falsifier': 'A byte-different replay of the unchanged accepted '
+                                                'verifier, a wrong primitive inventory, a compiler '
+                                                'input failing F or its literal inverse I with '
+                                                'clean workspace and untouched complement, a '
+                                                'failed complete marked undo, or any of the 500 '
+                                                'admitted full 62-cell executions violating an '
+                                                'actual checkpoint, workspace boundary, retained '
+                                                'carry, complete secondary output or fixed gate '
+                                                'count. A source-custody mismatch stops '
+                                                'validation; a changed compiler revision, gate '
+                                                'alphabet, input family or initialization is a '
+                                                'different finite witness.'}}
+
+V109_NORMATIVE_ROWS = {'RELATIVE-CONTACT-POSITIONAL-BANK-COPY': {'item_id': 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+                                           'item_type': 'THEOREM',
+                                           'claim_id': 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+                                           'status': 'T',
+                                           'layer': 'L1',
+                                           'gate_ids': '',
+                                           'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-POSITIONAL-BANK-COPY'},
+ 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION': {'item_id': 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION',
+                                                  'item_type': 'THEOREM',
+                                                  'claim_id': 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION',
+                                                  'status': 'T',
+                                                  'layer': 'L1',
+                                                  'gate_ids': '',
+                                                  'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION'},
+ 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE': {'item_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+                                            'item_type': 'THEOREM',
+                                            'claim_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+                                            'status': 'T',
+                                            'layer': 'L1',
+                                            'gate_ids': '',
+                                            'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-FINITE-WORKBANK-REUSE'},
+ 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER': {'item_id': 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+                                        'item_type': 'THEOREM',
+                                        'claim_id': 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+                                        'status': 'T',
+                                        'layer': 'L1',
+                                        'gate_ids': '',
+                                        'statement_source': 'canon/CANON.md::U-FIRST-TICK-AFFINE-TRACE-TRANSFER'},
+ 'J-MARKED-CARRY-MIRROR': {'item_id': 'J-MARKED-CARRY-MIRROR',
+                           'item_type': 'THEOREM',
+                           'claim_id': 'J-MARKED-CARRY-MIRROR',
+                           'status': 'T',
+                           'layer': 'L1',
+                           'gate_ids': '',
+                           'statement_source': 'canon/CANON.md::J-MARKED-CARRY-MIRROR'},
+ 'J-FIXED-INPUT-CARRY-PRECISION': {'item_id': 'J-FIXED-INPUT-CARRY-PRECISION',
+                                   'item_type': 'THEOREM',
+                                   'claim_id': 'J-FIXED-INPUT-CARRY-PRECISION',
+                                   'status': 'T',
+                                   'layer': 'L1',
+                                   'gate_ids': '',
+                                   'statement_source': 'canon/CANON.md::J-FIXED-INPUT-CARRY-PRECISION'},
+ 'U-CARRY-MIRROR-FINITE-CIRCUIT': {'item_id': 'U-CARRY-MIRROR-FINITE-CIRCUIT',
+                                   'item_type': 'COMPUTATION',
+                                   'claim_id': 'U-CARRY-MIRROR-FINITE-CIRCUIT',
+                                   'status': 'C',
+                                   'layer': 'L1',
+                                   'gate_ids': '',
+                                   'statement_source': 'canon/CANON.md::U-CARRY-MIRROR-FINITE-CIRCUIT'}}
+
+V109_EVIDENCE_ROWS = {'RELATIVE-CONTACT-POSITIONAL-BANK-COPY': {'claim_id': 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+                                           'evidence_id': 'EV-RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+                                           'evidence_kind': 'INLINE_CANON',
+                                           'location': 'inline',
+                                           'sha256': '1c4b6d0b712cdcac1876ab8d05b7508ffab73ff9738747be0f5348ada8f815fb',
+                                           'hash_mode': 'registry-scope-sha256-v1',
+                                           'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION': {'claim_id': 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION',
+                                                  'evidence_id': 'EV-RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION',
+                                                  'evidence_kind': 'INLINE_CANON',
+                                                  'location': 'inline',
+                                                  'sha256': '1b9ffabfa4f016bbbc820a421e0240593a6a1e8cdb0b8a16e68e965efe1faf4c',
+                                                  'hash_mode': 'registry-scope-sha256-v1',
+                                                  'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE': {'claim_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+                                            'evidence_id': 'EV-RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+                                            'evidence_kind': 'INLINE_CANON',
+                                            'location': 'inline',
+                                            'sha256': 'ef7f84cf9d59cbd9fccbf87de306b06be21194809c702a85e2e5d9c609c94d99',
+                                            'hash_mode': 'registry-scope-sha256-v1',
+                                            'architecture_requirement': 'none'},
+ 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER': {'claim_id': 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+                                        'evidence_id': 'EV-U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+                                        'evidence_kind': 'INLINE_CANON',
+                                        'location': 'inline',
+                                        'sha256': 'bc1581785aba917af1ce3ca93aaec9960134f86663ce89cff08cdd2988a8892d',
+                                        'hash_mode': 'registry-scope-sha256-v1',
+                                        'architecture_requirement': 'none'},
+ 'J-MARKED-CARRY-MIRROR': {'claim_id': 'J-MARKED-CARRY-MIRROR',
+                           'evidence_id': 'EV-J-MARKED-CARRY-MIRROR',
+                           'evidence_kind': 'INLINE_CANON',
+                           'location': 'inline',
+                           'sha256': 'ea9d98706f941718a28af38c50060847d4d3694edee18f35f3ec1725e2312207',
+                           'hash_mode': 'registry-scope-sha256-v1',
+                           'architecture_requirement': 'none'},
+ 'J-FIXED-INPUT-CARRY-PRECISION': {'claim_id': 'J-FIXED-INPUT-CARRY-PRECISION',
+                                   'evidence_id': 'EV-J-FIXED-INPUT-CARRY-PRECISION',
+                                   'evidence_kind': 'INLINE_CANON',
+                                   'location': 'inline',
+                                   'sha256': '4fb162778ca28c8228c32bc7943c9babd06f209ad6a20c5767cc8ed72be16228',
+                                   'hash_mode': 'registry-scope-sha256-v1',
+                                   'architecture_requirement': 'none'},
+ 'U-CARRY-MIRROR-FINITE-CIRCUIT': {'claim_id': 'U-CARRY-MIRROR-FINITE-CIRCUIT',
+                                   'evidence_id': 'EV-U-CARRY-MIRROR-FINITE-CIRCUIT',
+                                   'evidence_kind': 'PUBLIC_PROBE',
+                                   'location': 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/RESULT.md',
+                                   'sha256': '843e4a03c8765d732c09588f869bd70e6e2a9108c1576229055d7a4ddc326040',
+                                   'hash_mode': 'bundle-manifest-sha256-v1',
+                                   'architecture_requirement': 'two-architecture'}}
+
+V109_HISTORY_EVENTS = [{'event_id': 'CANON109-DECLARE-RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v109',
+  'claim_id': 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '1c4b6d0b712cdcac1876ab8d05b7508ffab73ff9738747be0f5348ada8f815fb',
+  'evidence_id': 'EV-RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+  'evidence_location': 'inline',
+  'evidence_sha256': '1c4b6d0b712cdcac1876ab8d05b7508ffab73ff9738747be0f5348ada8f815fb',
+  'rationale': 'Adopt the exact independently reviewed conditional L1 proof, preserving the '
+               'declared carrier, ready family, supplied operations and finite-resource '
+               'boundaries.'},
+ {'event_id': 'CANON109-DECLARE-RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v109',
+  'claim_id': 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '1b9ffabfa4f016bbbc820a421e0240593a6a1e8cdb0b8a16e68e965efe1faf4c',
+  'evidence_id': 'EV-RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION',
+  'evidence_location': 'inline',
+  'evidence_sha256': '1b9ffabfa4f016bbbc820a421e0240593a6a1e8cdb0b8a16e68e965efe1faf4c',
+  'rationale': 'Adopt the exact independently reviewed conditional L1 proof, preserving the '
+               'declared carrier, ready family, supplied operations and finite-resource '
+               'boundaries.'},
+ {'event_id': 'CANON109-DECLARE-RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v109',
+  'claim_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': 'ef7f84cf9d59cbd9fccbf87de306b06be21194809c702a85e2e5d9c609c94d99',
+  'evidence_id': 'EV-RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+  'evidence_location': 'inline',
+  'evidence_sha256': 'ef7f84cf9d59cbd9fccbf87de306b06be21194809c702a85e2e5d9c609c94d99',
+  'rationale': 'Adopt the exact independently reviewed conditional L1 proof, preserving the '
+               'declared carrier, ready family, supplied operations and finite-resource '
+               'boundaries.'},
+ {'event_id': 'CANON109-DECLARE-U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v109',
+  'claim_id': 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': 'bc1581785aba917af1ce3ca93aaec9960134f86663ce89cff08cdd2988a8892d',
+  'evidence_id': 'EV-U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+  'evidence_location': 'inline',
+  'evidence_sha256': 'bc1581785aba917af1ce3ca93aaec9960134f86663ce89cff08cdd2988a8892d',
+  'rationale': 'Adopt the exact independently reviewed conditional L1 proof, preserving the '
+               'declared carrier, ready family, supplied operations and finite-resource '
+               'boundaries.'},
+ {'event_id': 'CANON109-DECLARE-J-MARKED-CARRY-MIRROR',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v109',
+  'claim_id': 'J-MARKED-CARRY-MIRROR',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': 'ea9d98706f941718a28af38c50060847d4d3694edee18f35f3ec1725e2312207',
+  'evidence_id': 'EV-J-MARKED-CARRY-MIRROR',
+  'evidence_location': 'inline',
+  'evidence_sha256': 'ea9d98706f941718a28af38c50060847d4d3694edee18f35f3ec1725e2312207',
+  'rationale': 'Adopt the exact independently reviewed conditional L1 proof, preserving the '
+               'declared carrier, ready family, supplied operations and finite-resource '
+               'boundaries.'},
+ {'event_id': 'CANON109-DECLARE-J-FIXED-INPUT-CARRY-PRECISION',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v109',
+  'claim_id': 'J-FIXED-INPUT-CARRY-PRECISION',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '4fb162778ca28c8228c32bc7943c9babd06f209ad6a20c5767cc8ed72be16228',
+  'evidence_id': 'EV-J-FIXED-INPUT-CARRY-PRECISION',
+  'evidence_location': 'inline',
+  'evidence_sha256': '4fb162778ca28c8228c32bc7943c9babd06f209ad6a20c5767cc8ed72be16228',
+  'rationale': 'Adopt the exact independently reviewed conditional L1 proof, preserving the '
+               'declared carrier, ready family, supplied operations and finite-resource '
+               'boundaries.'},
+ {'event_id': 'CANON109-DECLARE-U-CARRY-MIRROR-FINITE-CIRCUIT',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v109',
+  'claim_id': 'U-CARRY-MIRROR-FINITE-CIRCUIT',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'C',
+  'scope_sha256': '6afabee9200a991256e7bc9c0de4dda8af27dc7beb353bf77e1dcb869d535fe9',
+  'evidence_id': 'EV-U-CARRY-MIRROR-FINITE-CIRCUIT',
+  'evidence_location': 'probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1/RESULT.md',
+  'evidence_sha256': '843e4a03c8765d732c09588f869bd70e6e2a9108c1576229055d7a4ddc326040',
+  'rationale': 'Retain the exact public two-architecture compiled finite witness as C; its '
+               'supplied interconnection, origins, clean workspace and 500-input domain remain '
+               'explicit.'}]
+
+V109_DEPENDENCY_ROWS = [{'item_id': 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The complete parity-guarded contact, global inverse and exact Hermitian, trace, sum '
+           'and labelled-residue invariants support the local copying identities'},
+ {'item_id': 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'Global contact bijectivity and guard-preserving rho equivariance imply the four-place '
+           'literal-copy contradiction'},
+ {'item_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+  'depends_on': 'RELATIVE-CONTACT-POSITIONAL-BANK-COPY',
+  'relation': 'REQUIRES',
+  'basis': 'Each actual work record is copied to a fresh archive while the complete source bank is '
+           'restored before uncomputing the work core'},
+ {'item_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+  'depends_on': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'relation': 'REQUIRES',
+  'basis': 'The canonical 535-contact read word supplies the proved complete ten-step 31-slot '
+           'input and output identity on the ten-input family'},
+ {'item_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The complete inverse and conservation laws apply to every contact in the fixed mixed '
+           'word and to its actual occupied checkpoints'},
+ {'item_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+  'depends_on': 'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY',
+  'relation': 'BOUNDED_BY',
+  'basis': 'Work-bank restoration retains records only by using separately funded fresh archives; '
+           'no complete resource reset with retained output or unlimited finite-stock reuse is '
+           'inferred'},
+ {'item_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE',
+  'depends_on': 'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY',
+  'relation': 'BOUNDED_BY',
+  'basis': 'The fixed contact and slot-permutation schedule has no input-dependent address choice '
+           'and its reloads exchange equal corresponding residues on the stated prepared family'},
+ {'item_id': 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+  'depends_on': 'DEF-AUTONOMOUS-STATE',
+  'relation': 'REQUIRES',
+  'basis': 'The unchanged native origin-zero update, declared generators and selector determine '
+           'the actual first receiver and the closed current-trace maps.'},
+ {'item_id': 'J-MARKED-CARRY-MIRROR',
+  'depends_on': 'J-UNIT',
+  'relation': 'REQUIRES',
+  'basis': 'The exact cyclotomic unit J and its inverse define the quotient multipliers and '
+           'integral carry identities.'},
+ {'item_id': 'J-MARKED-CARRY-MIRROR',
+  'depends_on': 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+  'relation': 'REQUIRES',
+  'basis': 'The first receiver supplies b through its fixed affine transfer, and the same native '
+           'first-step table supplies the second-device character after the declared live write.'},
+ {'item_id': 'J-FIXED-INPUT-CARRY-PRECISION',
+  'depends_on': 'J-UNIT',
+  'relation': 'REQUIRES',
+  'basis': 'The exact J and J-inverse expansions at lambda determine the first two carry '
+           'coefficients in the specified integer digit sections.'},
+ {'item_id': 'U-CARRY-MIRROR-FINITE-CIRCUIT',
+  'depends_on': 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER',
+  'relation': 'REQUIRES',
+  'basis': 'The common-ready primary native step supplies the actual low digit from its current '
+           'receiver on the complete admitted 500-input family.'},
+ {'item_id': 'U-CARRY-MIRROR-FINITE-CIRCUIT',
+  'depends_on': 'J-MARKED-CARRY-MIRROR',
+  'relation': 'REQUIRES',
+  'basis': 'The reversible register circuit and separately initialized second native device '
+           'specify the complete mathematical endpoints compared with the actual compiled word.'}]
+
+V109_CORE_ADDITIONS = [{'rank': '51', 'claim_id': 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE'},
+ {'rank': '52', 'claim_id': 'U-CARRY-MIRROR-FINITE-CIRCUIT'}]
+
+V109_STATUS_PARTITION = {'T': 465, 'C': 40, 'D': 59, 'F': 19, 'H': 2, 'O': 24}
+
+V109_METRICS = {'claims': '609',
+ 'status_T-LOCK': '0',
+ 'status_T': '465',
+ 'status_D': '59',
+ 'status_C': '40',
+ 'status_H': '2',
+ 'status_O': '24',
+ 'status_F': '19',
+ 'live_H_O': '26',
+ 'reproductions': '38',
+ 'evidence_none': '188',
+ 'evidence_one-architecture': '9',
+ 'evidence_recorded-audit': '31',
+ 'evidence_two-architecture': '381'}
+
+V109_PROOF_CONTRACTS = {'RELATIVE-CONTACT-POSITIONAL-BANK-COPY': {'begin': '### Copying a positional bank into a fresh '
+                                                    'bank\n',
+                                           'characters': 6902,
+                                           'bytes': 6902,
+                                           'sha256': '2e2d7b3935216a1ef042c4fdc75e6f6548bd61b34ea16b2eff9c91f71c4af170',
+                                           'claim_marker': '**RELATIVE-CONTACT-POSITIONAL-BANK-COPY '
+                                                           '[T].**'},
+ 'RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION': {'begin': '### A four-place obstruction to '
+                                                           'literal copying\n',
+                                                  'characters': 2038,
+                                                  'bytes': 2038,
+                                                  'sha256': 'dc3e8c0a6dc3c0a4a7253ab2ab7ba031b845090c261589dbc32524f942ffc491',
+                                                  'claim_marker': '**RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION '
+                                                                  '[T].**'},
+ 'RELATIVE-CONTACT-FINITE-WORKBANK-REUSE': {'begin': '### Finite reuse of one work core with '
+                                                     'retained archives\n',
+                                            'characters': 12900,
+                                            'bytes': 12900,
+                                            'sha256': 'c97045e931230a8430ce35b127f7c76143c7a16ab3666af0cce59ed5d34dc6fc',
+                                            'claim_marker': '**RELATIVE-CONTACT-FINITE-WORKBANK-REUSE '
+                                                            '[T].**'},
+ 'U-FIRST-TICK-AFFINE-TRACE-TRANSFER': {'begin': '### First-tick transfer and the current trace '
+                                                 'boundary\n',
+                                        'characters': 3526,
+                                        'bytes': 3526,
+                                        'sha256': '368735db863aab7fe028434284971a25096c78f809c4f3a4bea8f37054f90cdd',
+                                        'claim_marker': '**U-FIRST-TICK-AFFINE-TRACE-TRANSFER '
+                                                        '[T].**'},
+ 'J-MARKED-CARRY-MIRROR': {'begin': '### Marked carry pairing and a reversible register circuit\n',
+                           'characters': 5561,
+                           'bytes': 5561,
+                           'sha256': 'e27844db92abf5b388d424d063284451aea73c61b74a98df4fc57a1a3905e360',
+                           'claim_marker': '**J-MARKED-CARRY-MIRROR [T].**'},
+ 'J-FIXED-INPUT-CARRY-PRECISION': {'begin': '### The next carry coefficient distinguishes the '
+                                            'fixed multipliers\n',
+                                   'characters': 3283,
+                                   'bytes': 3283,
+                                   'sha256': '540ae9e2ecb2f268ad98e6867a83cb01d478900bba9ae6383c507c3fa863f00e',
+                                   'claim_marker': '**J-FIXED-INPUT-CARRY-PRECISION [T].**'},
+ 'U-CARRY-MIRROR-FINITE-CIRCUIT': {'begin': '### Finite compiled receiver and carry circuit\n',
+                                   'characters': 5595,
+                                   'bytes': 5595,
+                                   'sha256': 'c6d2b8d8ae8169e9aa32e435264019fdd0422c21629ce6cce7d4bb92eb053240',
+                                   'claim_marker': '**U-CARRY-MIRROR-FINITE-CIRCUIT [C].**'}}
+
+V109_CHECKS = (('V109-PRIOR-BYTES',
+  'thirteen exact v109 inputs reconstruct public v108 before all 208 unchanged historical guards'),
+ ('V109-CLAIM-LEDGERS',
+  'six L1 theorems and one finite L1 computation have exact declarations while all 602 prior claim '
+  'rows remain unchanged'),
+ ('V109-DEPENDENCIES',
+  'only the seven new claims add exact premise edges; old dependencies are unchanged and no '
+  'theorem consumes an open or computational premise'),
+ ('V109-OPEN-BOUNDARY',
+  'all 26 live owners, every gate and the Frontier retain their exact boundaries; the registry has '
+  '609 claims'),
+ ('V109-PROOF-SCOPE',
+  'byte-pinned copy, finite funded workbank reuse and native carry proofs preserve their separate '
+  'supplied laws and restricted readers'),
+ ('V109-EVIDENCE',
+  'six theorems retain inline scope-hashed evidence and the finite carry circuit uses its complete '
+  'two-architecture public probe'),
+ ('V109-SOURCE-CUSTODY',
+  'the accepted source and review inventories retain exact bytes, SHA-256 and Git blob identities '
+  'at their declared immutable commits'),
+ ('V109-REPRO-INVENTORY',
+  'the validated 38-directory reproduction inventory is unchanged; this structural audit executes '
+  'no scientific verifier'))
+
+# Exact v109 current custody and reversible v108 input reconstruction.
+# This structural adapter neither imports nor executes a scientific verifier.
+
+@lru_cache(maxsize=1)
+def v109_current_snapshot():
+    data, sources = {}, {}
+    try:
+        for name, contract in V109_INPUT_PATCH.items():
+            path = ROOT / 'canon' / name
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = v110_previous_bytes(path)
+            if (content is None or len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            data[name] = content
+        if any(path.is_symlink() for path in REPRODUCE.iterdir()):
+            return None
+        inventory = frozenset(v110_previous_reproduction_dirs())
+        if inventory != frozenset(V109_REPRODUCTIONS):
+            return None
+        for relative, contract in V109_SOURCE_FILES.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = path.read_bytes()
+            blob = hashlib.sha1(b'blob ' + str(len(content)).encode('ascii')
+                               + b'\0' + content).hexdigest()
+            if (len(content) != contract['bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['sha256']
+                    or blob != contract['git_blob']):
+                return None
+            sources[relative] = content
+        actual = set()
+        for directory in V109_SOURCE_COMMITS:
+            base = ROOT / directory
+            if not base.is_dir() or base.is_symlink():
+                return None
+            for path in base.rglob('*'):
+                if path.is_symlink():
+                    return None
+                if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc':
+                    actual.add(path.relative_to(ROOT).as_posix())
+        if actual != set(V109_SOURCE_FILES):
+            return None
+    except OSError:
+        return None
+    return {'canon': data, 'reproductions': inventory, 'sources': sources}
+
+
+@lru_cache(maxsize=13)
+def v109_previous_bytes(path):
+    """Reconstruct exact public v108 only from validated current v109 bytes."""
+    if path.parent != ROOT / 'canon' or path.name not in V109_INPUT_PATCH:
+        return None
+    snapshot = v109_current_snapshot()
+    if snapshot is None:
+        return None
+    contract = V109_INPUT_PATCH[path.name]
+    lines = snapshot['canon'][path.name].decode('utf-8').splitlines(keepends=True)
+    for first, last, original in reversed(contract['restore']):
+        if not 0 <= first <= last <= len(lines):
+            return None
+        lines[first:last] = original.splitlines(keepends=True)
+    previous = ''.join(lines).encode('utf-8')
+    if (len(previous) != contract['prior_bytes']
+            or hashlib.sha256(previous).hexdigest() != contract['prior_sha256']):
+        return None
+    return previous
+
+
+def v109_previous_reproduction_dirs():
+    snapshot = v109_current_snapshot()
+    return set(snapshot['reproductions']) if snapshot is not None else set()
+
+
+def v109_current_checks():
+    failed = [(tag, description, False) for tag, description in V109_CHECKS]
+    snapshot = v109_current_snapshot()
+    if snapshot is None:
+        return failed
+    prior_bytes = {name: v109_previous_bytes(ROOT / 'canon' / name)
+                   for name in V109_INPUT_PATCH}
+    if any(value is None for value in prior_bytes.values()):
+        return failed
+    try:
+        names = tuple(name for name in V109_INPUT_PATCH if name.endswith('.tsv'))
+        prior = {name: v87_table_bytes(prior_bytes[name]) for name in names}
+        current = {name: v87_table_bytes(snapshot['canon'][name]) for name in names}
+        old_index = {row['claim_id']: row for row in prior['REGISTRY.tsv']}
+        index = {row['claim_id']: row for row in current['REGISTRY.tsv']}
+        normative = {row['item_id']: row for row in current['NORMATIVE.tsv']}
+        evidence = {row['claim_id']: row for row in current['EVIDENCE.tsv']}
+        new_ids = set(V109_NEW_STATUSES)
+        exact_prior = (
+            len(prior_bytes) == 13 and set(prior_bytes) == set(V109_INPUT_PATCH)
+            and all(len(prior_bytes[name]) == contract['prior_bytes']
+                    and hashlib.sha256(prior_bytes[name]).hexdigest() == contract['prior_sha256']
+                    for name, contract in V109_INPUT_PATCH.items()))
+        exact_claims = (
+            len(prior['REGISTRY.tsv']) == len(old_index) == 602
+            and len(current['REGISTRY.tsv']) == len(index) == 609 and len(new_ids) == 7
+            and set(index) == set(old_index) | new_ids
+            and all(index.get(claim) == row for claim, row in old_index.items())
+            and all(index.get(claim) == row for claim, row in V109_CLAIM_ROWS.items())
+            and all(normative.get(claim) == row for claim, row in V109_NORMATIVE_ROWS.items())
+            and all(index[claim]['status'] == status
+                    and normative[claim]['item_type'] == ('THEOREM' if status == 'T' else 'COMPUTATION')
+                    and normative[claim]['status'] == status
+                    and normative[claim]['layer'] == 'L1'
+                    and normative[claim]['gate_ids'] == ''
+                    for claim, status in V109_NEW_STATUSES.items()))
+        for filename, key in (('REGISTRY.tsv', 'claim_id'), ('NORMATIVE.tsv', 'item_id'),
+                              ('EVIDENCE.tsv', 'claim_id')):
+            exact_claims = exact_claims and (
+                [row for row in current[filename] if row[key] not in new_ids] == prior[filename]
+                and len(current[filename]) == len(prior[filename]) + 7)
+        history = current['HISTORY.tsv'][len(prior['HISTORY.tsv']):]
+        exact_history = (
+            current['HISTORY.tsv'][:len(prior['HISTORY.tsv'])] == prior['HISTORY.tsv']
+            and history == V109_HISTORY_EVENTS and len(history) == 7
+            and {row['claim_id'] for row in history} == new_ids
+            and all(row['event_sequence'] == '1' and row['event_type'] == 'DECLARE'
+                    and row['previous_status'] == '-'
+                    and row['new_status'] == V109_NEW_STATUSES[row['claim_id']]
+                    and row['release'] == 'canon-v109'
+                    and row['scope_sha256'] == hashlib.sha256(
+                        index[row['claim_id']]['scope'].encode('utf-8')).hexdigest()
+                    and row['evidence_id'] == evidence[row['claim_id']]['evidence_id']
+                    and row['evidence_location'] == evidence[row['claim_id']]['location']
+                    and row['evidence_sha256'] == evidence[row['claim_id']]['sha256']
+                    for row in history))
+        added = current['DEPENDENCIES.tsv'][len(prior['DEPENDENCIES.tsv']):]
+        exact_dependencies = (
+            current['DEPENDENCIES.tsv'][:len(prior['DEPENDENCIES.tsv'])] == prior['DEPENDENCIES.tsv']
+            and added == V109_DEPENDENCY_ROWS
+            and all(row['item_id'] in new_ids and row['depends_on'] in normative
+                    and (row['relation'] != 'REQUIRES'
+                         or V109_NEW_STATUSES[row['item_id']] != 'T'
+                         or normative[row['depends_on']]['status'] in {'T', 'T-LOCK'}
+                         or normative[row['depends_on']]['item_type'] in {'AXIOM', 'DEFINITION'})
+                    for row in added))
+        old_live = {claim: row for claim, row in old_index.items() if row['status'] in {'H', 'O'}}
+        live = {claim: row for claim, row in index.items() if row['status'] in {'H', 'O'}}
+        counts = {status: sum(row['status'] == status for row in index.values())
+                  for status in {row['status'] for row in index.values()}}
+        metrics = {row['metric']: row['value'] for row in current['STATUS_COUNTS.tsv']}
+        exact_boundary = (
+            len(live) == 26 and live == old_live
+            and snapshot['canon']['GATES.tsv'] == prior_bytes['GATES.tsv']
+            and snapshot['canon']['FRONTIER_PROGRAMS.tsv'] == prior_bytes['FRONTIER_PROGRAMS.tsv']
+            and snapshot['canon']['FRONTIER.md'] == prior_bytes['FRONTIER.md']
+            and current['CORE_SELECTION.tsv'] == prior['CORE_SELECTION.tsv'] + V109_CORE_ADDITIONS
+            and counts == V109_STATUS_PARTITION and metrics == V109_METRICS
+            and normative['QUADRATIC-MEMORY-NATIVE-CONTACT']['status'] == 'O'
+            and normative['QDD-INSTRUMENT-APPARATUS']['status'] == 'O')
+        canon = snapshot['canon']['CANON.md'].decode('utf-8')
+        exact_proofs = set(V109_PROOF_CONTRACTS) == new_ids
+        for claim, contract in V109_PROOF_CONTRACTS.items():
+            first = canon.find(contract['begin'])
+            if first < 0 or canon.count(contract['begin']) != 1:
+                exact_proofs = False
+                continue
+            block = canon[first:first + contract['characters']]
+            exact_proofs = exact_proofs and (
+                len(block.encode('utf-8')) == contract['bytes']
+                and hashlib.sha256(block.encode('utf-8')).hexdigest() == contract['sha256']
+                and block.count(contract['claim_marker']) == 1)
+        prefix = V109_PROBE_DIRECTORY + '/'
+        manifest = ''.join(hashlib.sha256(snapshot['sources'][path]).hexdigest() + '  ' + path + '\n'
+                           for path in sorted(snapshot['sources'])
+                           if path.startswith(prefix)
+                           and 'RUNS' not in path.split('/') and '__pycache__' not in path.split('/')
+                           and not path.endswith('.pyc'))
+        probe_hash = hashlib.sha256(manifest.encode('utf-8')).hexdigest()
+        computation = V109_COMPUTATION
+        exact_evidence = (
+            all(evidence.get(claim) == row for claim, row in V109_EVIDENCE_ROWS.items())
+            and evidence[computation]['evidence_kind'] == 'PUBLIC_PROBE'
+            and evidence[computation]['location'] == V109_PROBE_DIRECTORY + '/RESULT.md'
+            and evidence[computation]['architecture_requirement'] == 'two-architecture'
+            and evidence[computation]['hash_mode'] == 'bundle-manifest-sha256-v1'
+            and evidence[computation]['sha256'] == probe_hash
+            and all(evidence[claim]['evidence_kind'] == 'INLINE_CANON'
+                    and evidence[claim]['location'] == 'inline'
+                    and evidence[claim]['architecture_requirement'] == 'none'
+                    and evidence[claim]['hash_mode'] == 'registry-scope-sha256-v1'
+                    and evidence[claim]['sha256'] == hashlib.sha256(
+                        index[claim]['scope'].encode('utf-8')).hexdigest()
+                    for claim, status in V109_NEW_STATUSES.items() if status == 'T'))
+        source_counts = {directory: sum(path.startswith(directory + '/') for path in snapshot['sources'])
+                         for directory in V109_SOURCE_COMMITS}
+        exact_sources = (source_counts == V109_SOURCE_COUNTS
+                         and len(snapshot['sources']) == sum(V109_SOURCE_COUNTS.values())
+                         and set(snapshot['sources']) == set(V109_SOURCE_FILES))
+        exact_inventory = (len(snapshot['reproductions']) == 38
+                           and snapshot['reproductions'] == frozenset(V108_REPRODUCTIONS)
+                           and frozenset(v109_previous_reproduction_dirs()) == snapshot['reproductions'])
+    except (KeyError, TypeError, ValueError, IndexError):
+        return failed
+    outcomes = (exact_prior, exact_claims and exact_history, exact_dependencies,
+                exact_boundary, exact_proofs, exact_evidence, exact_sources, exact_inventory)
+    return [(tag, description, bool(ok)) for (tag, description), ok in zip(V109_CHECKS, outcomes)]
+
+
+V108_PRIOR_COMMIT = '0c33e2b281e39127c269ef5dd7f5b529a62e9e65'
+
+V108_CLOSED_OWNER = 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN'
+
+V108_NEW_CLAIMS = ('RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+ 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+ 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+ 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY')
+
+V108_PROBE_DIRECTORY = 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1'
+
+V108_INPUT_PATCH = {'REGISTRY.tsv': {'current_sha256': 'f342a26d61a5f5e8855b8fb97d3c74f1da01ce337808e34420a2d98fecf60af4',
+                  'current_bytes': 581455,
+                  'prior_sha256': '28c8eaebf11f1ea471584330bce7de0707b7882db581f1b753cae08ff9d9f231',
+                  'prior_bytes': 577687,
+                  'restore': [(598,
+                               603,
+                               'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\tO\tat L1 decide whether '
+                               'one completely specified carrier and common law can combine '
+                               'preparation, input-sensitive response, retained distinguishable '
+                               'recording and funded renewal for a predeclared family of at least '
+                               'two inputs and a declared reuse horizon; the common initial '
+                               'resources, operation alphabet or complete controller, loading '
+                               'interface, output equality, retention window and final disposition '
+                               'of every changing bank and archive must be fixed together; the '
+                               'target must respect the proved residue and capacity boundaries of '
+                               'any adopted contact alphabet; separate known-input words and an '
+                               'apparatus on another prepared carrier do not supply this '
+                               'composition, and no physical realization or cross-layer transfer '
+                               'is asserted\t2. Time, space, and the decoder\tinline\tSTOP until '
+                               'one compatible carrier, input family, common law or complete '
+                               'reversible controller, common preparation, record equality, '
+                               'retention window, funded renewal and reuse horizon are fixed; '
+                               'closes positively by one complete same-carrier construction and '
+                               'proof meeting every frozen field for all admitted inputs and '
+                               'occupied continuations; closes negatively only after a complete '
+                               'independently specified nonempty admissible class is proved unable '
+                               'to meet that contract; a failed candidate, impossible '
+                               'distance-increasing target or reset that retains output while '
+                               'restoring all resources is not a negative decision for the wider '
+                               'obligation\n')]},
+ 'NORMATIVE.tsv': {'current_sha256': '0f5370887190fb4b837ad90409b88d4ca04edbee4d1db9c9f924758fa620efd8',
+                   'current_bytes': 77541,
+                   'prior_sha256': '25caed120da1d6259e440ebf1d28cf17aba5a406a7b5947ef34f6439af563a55',
+                   'prior_bytes': 76935,
+                   'restore': [(663,
+                                668,
+                                'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\tOBLIGATION\t'
+                                'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\tO\tL1\t\t'
+                                'canon/CANON.md::RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\n')]},
+ 'DEPENDENCIES.tsv': {'current_sha256': '49810a8a124e7a7dd5c6ff1fcee38fe30be256fb4d9cfc2c7e4fcb458428ada7',
+                      'current_bytes': 197935,
+                      'prior_sha256': 'e0c9c6b3457cc029671877474def13b481d8c9b97a267183a81da5912275776a',
+                      'prior_bytes': 196961,
+                      'restore': [(1191,
+                                   1199,
+                                   'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\t'
+                                   'RELATIVE-CONTACT-INTEGRAL-LAW\tREQUIRES\tany candidate '
+                                   'adopting this contact must use its complete admitted and '
+                                   'refused branches on a specified common carrier\n'
+                                   'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\t'
+                                   'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM\tBOUNDED_BY\tknown-input '
+                                   'four-slot minima constrain their own preparation scope and do '
+                                   'not supply a common varied-input loader\n'
+                                   'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\t'
+                                   'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY\tBOUNDED_BY\tretained '
+                                   'outputs require counted changing resources and exclude '
+                                   'all-resource reset under the stated hypotheses\n'
+                                   'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\t'
+                                   'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY\tBOUNDED_BY\ta '
+                                   'fixed-word candidate must respect residue-distance '
+                                   'preservation; any additional controller requires its own '
+                                   'complete state contract\n')]},
+ 'EVIDENCE.tsv': {'current_sha256': '2a5cbd8882c5fe2bf07399069e1adb9416e53223438dc8d4d6b132c5cdd7ed23',
+                  'current_bytes': 120762,
+                  'prior_sha256': 'ef32cb8b722f9a348c3aeb999b74c80ac941bdf964f6c57fbfe16c9fe2ef24ac',
+                  'prior_bytes': 119901,
+                  'restore': [(598,
+                               603,
+                               'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\t'
+                               'EV-RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\tINLINE_CANON\tinline\t'
+                               '3027d19a0f0b478884f0a6f10303163041a09dbb20f145c46900ec01fb7c9b25\t'
+                               'registry-scope-sha256-v1\tnone\n')]},
+ 'HISTORY.tsv': {'current_sha256': '9c3b172b71233257bcd8856a9936e4b16fb44252dc568c50988c283471a4165f',
+                 'current_bytes': 529133,
+                 'prior_sha256': 'e3aeca82da37524b950a9312a523a622f685236de09d620e85ac474a615b42b8',
+                 'prior_bytes': 526694,
+                 'restore': [(1146, 1151, '')]},
+ 'GATES.tsv': {'current_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'current_bytes': 13324,
+               'prior_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'prior_bytes': 13324,
+               'restore': []},
+ 'FRONTIER_PROGRAMS.tsv': {'current_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'current_bytes': 1502,
+                           'prior_sha256': 'bddb1d3a77f2b34a44ed3a646a6be66da76ad2119672a53fc4c6cc4a41f5b4a9',
+                           'prior_bytes': 1575,
+                           'restore': [(23,
+                                        23,
+                                        'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN\tDECODER_CORE\t'
+                                        'FOLLOWUP\tSTOP\tFORMAL\n')]},
+ 'CORE_SELECTION.tsv': {'current_sha256': '5095c24d2697a67c49f65fe9472533f80ed540055d3f2ba6128e21ecbb2c1a27',
+                        'current_bytes': 1347,
+                        'prior_sha256': 'c100a982d0bce49b9d1cff1188d644690d5d34c29ffde3103dca19f98721455a',
+                        'prior_bytes': 1263,
+                        'restore': [(49, 51, '')]},
+ 'CANON.md': {'current_sha256': 'c2c4a1ef4ad8859b4b9e9e92022bdd3528c641a3e426df66dc4ade640a5b862a',
+              'current_bytes': 1423877,
+              'prior_sha256': '40d78dc4f5108acd8dbee642471a2b8c0eed5403cedaaa62ce8d890ee4d182dc',
+              'prior_bytes': 1388109,
+              'restore': [(0, 1, '# TWIST-J Public Canon v107\n'),
+                          (2,
+                           3,
+                           '**Release identity.** Public Canon v107. Normative authority and '
+                           'activation\n'),
+                          (20,
+                           25,
+                           'remain explicit; a common varied-input apparatus is an open L1 '
+                           'obligation.\n'),
+                          (42,
+                           43,
+                           'only. Public Canon v107 also declares the discrete architecture used '
+                           'to read\n'),
+                          (55,
+                           56,
+                           'seed of the two algebraic projections. Public Canon v107 does not '
+                           'claim\n'),
+                          (13869,
+                           13874,
+                           'These results do not compose the preparation words with a phase '
+                           'response\n'
+                           'or occupied-record apparatus. They supply no autonomous controller, '
+                           'common\n'
+                           'unknown-input instrument, native-U implementation, physical event, '
+                           'measured\n'
+                           'energy scale or cross-layer lift. Those claims require their own '
+                           'compatible\n'
+                           'carrier, interfaces and evidence.\n'),
+                          (13875, 13876, '### A common varied-input apparatus remains open\n'),
+                          (13877,
+                           13882,
+                           '**RELATIVE-CONTACT-COMMON-APPARATUS-OPEN [O].** at L1 decide whether '
+                           'one completely specified carrier and common law can combine '
+                           'preparation, input-sensitive response, retained distinguishable '
+                           'recording and funded renewal for a predeclared family of at least two '
+                           'inputs and a declared reuse horizon; the common initial resources, '
+                           'operation alphabet or complete controller, loading interface, output '
+                           'equality, retention window and final disposition of every changing '
+                           'bank and archive must be fixed together; the target must respect the '
+                           'proved residue and capacity boundaries of any adopted contact '
+                           'alphabet; separate known-input words and an apparatus on another '
+                           'prepared carrier do not supply this composition, and no physical '
+                           'realization or cross-layer transfer is asserted\n'),
+                          (13883,
+                           13884,
+                           'A future contract must declare the complete input family and the same '
+                           'common\n'
+                           'ready preparation before comparing outputs. It must specify how each '
+                           'input is\n'
+                           'loaded, one complete reversible evolution including any controller, '
+                           'which\n'
+                           'record distinguishes the inputs, its exact equality and retention '
+                           'interval,\n'
+                           'and how the reusable part becomes ready for the next admitted input. '
+                           'Every\n'
+                           'resource that changes, including the retained record and any spent '
+                           'source,\n'
+                           'belongs to the account at the declared reuse horizon. A changing '
+                           'funded\n'
+                           'reservoir is permitted only when its preparation and final state are '
+                           'explicit;\n'
+                           'a cyclic reusable core does not imply that all resources reset.\n'),
+                          (13885,
+                           13909,
+                           'For the contact/permutation alphabet, the fixed-word residue-distance '
+                           'invariant\n'
+                           'and retained-bank capacity theorem constrain that contract. They do '
+                           'not require\n'
+                           'a distance-increasing target or the already excluded reset with '
+                           'retained data\n'
+                           'and no changing resources. A controller with additional state or an '
+                           'extended\n'
+                           'alphabet must be declared and justified on its own carrier.\n'),
+                          (13910,
+                           13922,
+                           'STOP until one compatible carrier, input family, common law or '
+                           'complete reversible controller, common preparation, record equality, '
+                           'retention window, funded renewal and reuse horizon are fixed; closes '
+                           'positively by one complete same-carrier construction and proof meeting '
+                           'every frozen field for all admitted inputs and occupied continuations; '
+                           'closes negatively only after a complete independently specified '
+                           'nonempty admissible class is proved unable to meet that contract; a '
+                           'failed candidate, impossible distance-increasing target or reset that '
+                           'retains output while restoring all resources is not a negative '
+                           'decision for the wider obligation\n'),
+                          (13923,
+                           14712,
+                           'This owner adds a specific L1 composition question. It does not '
+                           'replace or\n'
+                           'close QDD-INSTRUMENT-APPARATUS [O], QUADRATIC-MEMORY-NATIVE-CONTACT '
+                           '[O] or\n'
+                           'any other existing physical, native or occurrence obligation. The '
+                           'optional\n'
+                           'Gram and finite-window archive proposals remain outside these four '
+                           'theorems.\n')]},
+ 'CORE.md': {'current_sha256': '11fea7fe9e7e101a11506c1944e491fc1135921c01b5e035c85ccb90af859a88',
+             'current_bytes': 47701,
+             'prior_sha256': '22c22b2c2845f6b42c8a32adeb16e14d727b31238df879c3b81b5622df2e247c',
+             'prior_bytes': 44927,
+             'restore': [(2,
+                          3,
+                          '**Release identity:** Public Canon v107. Normative authority and '
+                          'activation\n'),
+                         (18,
+                          19,
+                          'Public Canon v107 also declares a discrete architecture. It does not\n'),
+                         (62,
+                          79,
+                          'One fixed word preserves input residue distance. A common varied-input\n'
+                          'preparation, response, record and funded renewal contract remains open\n'
+                          'under RELATIVE-CONTACT-COMMON-APPARATUS-OPEN [O]. These are '
+                          'conditional\n'
+                          'L1 statements, without a native-U or measured-energy identification.\n'),
+                         (504, 506, '')]},
+ 'FRONTIER.md': {'current_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'current_bytes': 27382,
+                 'prior_sha256': '0ecfb01cdd2c7778ac47bd37adb6d8bc07d0aa00347bd0355bd9985a038f8311',
+                 'prior_bytes': 28842,
+                 'restore': [(44,
+                              44,
+                              '- RELATIVE-CONTACT-COMMON-APPARATUS-OPEN [O]: at L1 decide whether '
+                              'one completely specified carrier and common law can combine '
+                              'preparation, input-sensitive response, retained distinguishable '
+                              'recording and funded renewal for a predeclared family of at least '
+                              'two inputs and a declared reuse horizon; the common initial '
+                              'resources, operation alphabet or complete controller, loading '
+                              'interface, output equality, retention window and final disposition '
+                              'of every changing bank and archive must be fixed together; the '
+                              'target must respect the proved residue and capacity boundaries of '
+                              'any adopted contact alphabet; separate known-input words and an '
+                              'apparatus on another prepared carrier do not supply this '
+                              'composition, and no physical realization or cross-layer transfer is '
+                              'asserted\n'
+                              '  Queue: FOLLOWUP; STOP; FORMAL.\n'
+                              '  Decision: STOP until one compatible carrier, input family, common '
+                              'law or complete reversible controller, common preparation, record '
+                              'equality, retention window, funded renewal and reuse horizon are '
+                              'fixed; closes positively by one complete same-carrier construction '
+                              'and proof meeting every frozen field for all admitted inputs and '
+                              'occupied continuations; closes negatively only after a complete '
+                              'independently specified nonempty admissible class is proved unable '
+                              'to meet that contract; a failed candidate, impossible '
+                              'distance-increasing target or reset that retains output while '
+                              'restoring all resources is not a negative decision for the wider '
+                              'obligation\n'),
+                             (108, 109, 'Live total: 27.\n')]},
+ 'CHANGELOG.md': {'current_sha256': '7d62f01c9ba683496bd9f6c992237db0d157c8ed0c439b1dc1b2026311eff789',
+                  'current_bytes': 216138,
+                  'prior_sha256': 'f733b45470a2ca5bacd1d2e75ec2534f2f962053c34bafaeab5350272e4fd2f5',
+                  'prior_bytes': 214496,
+                  'restore': [(1, 31, ''),
+                              (34, 34, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                              (36, 36, '<!-- END GENERATED CURRENT COUNTS -->\n')]},
+ 'STATUS_COUNTS.tsv': {'current_sha256': '7b4ae47a7a7de4e178af1dc86a40df8a1677bb7ef7bca1168a8f7c413c0cc26e',
+                       'current_bytes': 244,
+                       'prior_sha256': '5a354a6b3141995aec753b637fbaafa6d910be6f41118ab3a648a0b0aea2ab5a',
+                       'prior_bytes': 244,
+                       'restore': [(1, 2, 'claims\t598\n'),
+                                   (3, 4, 'status_T\t454\n'),
+                                   (7, 8, 'status_O\t25\n'),
+                                   (9, 10, 'live_H_O\t27\n'),
+                                   (11, 12, 'evidence_none\t179\n'),
+                                   (14, 15, 'evidence_two-architecture\t379\n')]}}
+
+V108_REPRODUCTIONS = ('C-FIELD-J-CONTENT-TRANSPORT-N',
+ 'C-FIELD-J-CONTENT-TRANSPORT-REVIEW-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-REVIEW-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-REVIEW-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-REVIEW-N',
+ 'C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N',
+ 'PHOTON-Z5-EXACT-HEATBATH-KERNEL',
+ 'alpha-exact-lemma',
+ 'alpha-value',
+ 'born-faces',
+ 'born-quartet',
+ 'census',
+ 'color-ladder',
+ 'cosmology-register',
+ 'coupling-metrology',
+ 'dirac-ladder',
+ 'force-born-dictionary',
+ 'foundations-places',
+ 'gravity-chain',
+ 'hyperplane-codec',
+ 'kernel',
+ 'kernel-connectivity',
+ 'mass-ladder',
+ 'maxwell',
+ 'native-quadratic-obstructions',
+ 'observer-boost',
+ 'pentit-p5-closure',
+ 'photon-electron',
+ 'qdd-route-a',
+ 'quadratic-memory-l5',
+ 'relative-contact',
+ 'scalar-hermitian-norm',
+ 'status-separation',
+ 'u_raw_residue_port',
+ 'weinberg')
+
+V108_SOURCE_COMMITS = {'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1': '26731e2bd7f1394b4d274528525e6d78cbe6bbf9',
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N': '1b59c1962a1af847dba71a3991e510a96252b37e',
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N': 'a915b2c912660f19c3f3c6d16678589757bdb418'}
+
+V108_SOURCE_COUNTS = {'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1': 11,
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N': 15,
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N': 16}
+
+V108_SOURCE_FILES = {'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/CONTRACT.md': {'bytes': 13555,
+                                                                'sha256': '874aa49ce91dcc234ad50b4f218e1078544c72925f3da9e43d012b188f9a86ba',
+                                                                'git_blob': 'b5abff0ddbd98064208c64e4f607835961dccc47'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/EXPECTED.txt': {'bytes': 2807,
+                                                                 'sha256': '40a71401c28406605aea666a40fec5f773505d3a5b56b82897cdc09ad4c1952c',
+                                                                 'git_blob': 'a044e7cd4db5138e949a8c3a7ab8a5b3b544d7aa'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/PREREG.md': {'bytes': 9684,
+                                                              'sha256': 'c91d56f439294489011ddba235248d508a02c480a6db9d8382fdbb95198a3cee',
+                                                              'git_blob': 'c5501ad5ca5150b0e8791e955957d0a57861783f'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/PROOF.md': {'bytes': 13049,
+                                                             'sha256': 'b9bdfce2b21eec6f11bb3c0f8a09469919fc7122356876bf30b4edcf59b30ef2',
+                                                             'git_blob': 'e1d8a5775fc7dd06c4883abc90759f73482a1250'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/PROVENANCE.md': {'bytes': 2357,
+                                                                  'sha256': '9015092e6a0b77304c9ed176cf799908008fe8c272675c79ac357868a09b3b30',
+                                                                  'git_blob': '6fd5c2f7f6fef2254574c3b68822a68728d4720d'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/RESULT.md': {'bytes': 3950,
+                                                              'sha256': '72d3fbad47afb2d70592a8a2af3f8d8461ee9e35d8953534bbd5ed13c0018e01',
+                                                              'git_blob': 'b2a98e1561cb22326c79c00992425a7899d1be9b'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/RUN.md': {'bytes': 2542,
+                                                           'sha256': 'bbbbd9b55427009779c4bd5688b43296c2aa852ac5b048db2c88cd17e666b768',
+                                                           'git_blob': '4f08fb0f9cb5ee053e7974d526bd2107edc888a3'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/SOURCE-MAP.md': {'bytes': 2634,
+                                                                  'sha256': '4eec327b22fcfefd9c4c6827bfc0938d591287be26e9c39e2ca4f7bb66493357',
+                                                                  'git_blob': 'c05b0446a590f83062c3098dcb9a67ba90a9b437'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/SOURCES.tsv': {'bytes': 3411,
+                                                                'sha256': '958e743330be3d48de779ffc59a2cb09a2a1295d4789a0efaea9e46c80dad154',
+                                                                'git_blob': 'ae27dccfa3150c419e090ff6b949ce53eb8b1d49'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/WORD535.txt': {'bytes': 4877,
+                                                                'sha256': 'ca6bdd7a9b43e329cbc3630f26e32125b1d16a9872b9563e57733f5c408c916b',
+                                                                'git_blob': '444d45f28b41fa40f8e4246989ce191d8a937692'},
+ 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/verify.py': {'bytes': 23140,
+                                                              'sha256': 'fbee888930ac613c517c2ec0b4312c5b7b9860d1e1f21be21e9d12ba03cf0884',
+                                                              'git_blob': 'ea3010504195258f27e0650ac28cda78730f8a41'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/CI-AUDIT.md': {'bytes': 5975,
+                                                             'sha256': 'dbd808f26260c4f8445065307156b5a004cf589d9eb27951cc7e52084ce5c05f',
+                                                             'git_blob': '4c795b211e5d2f6748386c8c7f87e666f84da20d'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/COMPARISON.json': {'bytes': 2374,
+                                                                 'sha256': 'a1aaed683f38926d8bc9688375aefda9ea21f0dcaef4abde45091529383b93a5',
+                                                                 'git_blob': 'f2d817dda3d5b87e0e2962c450d0fc7cca9d8eba'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/EXPECTED.txt': {'bytes': 1906,
+                                                              'sha256': 'f98d6735fd07808fe3446fa7ca33ded877fa928537fb44bf672a3b3a6b443cb0',
+                                                              'git_blob': '32e1c09966c381e3e1c4dde3fbd376c92aae4f8c'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/IMPLEMENTATION-REVIEW.md': {'bytes': 11637,
+                                                                          'sha256': 'ff384fef3ebae3bfdb96f18320f652175bc75d535c98b4a5b3273b457da4d4c1',
+                                                                          'git_blob': '45f49337ced770bde8995aa6c075050843910b6f'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/MATHEMATICAL-REVIEW.md': {'bytes': 17029,
+                                                                        'sha256': '7b4feded3e4c72da75397e5ca06c401e5470d63fdb359197eb08da688b27d3aa',
+                                                                        'git_blob': 'ed987ad3ad2abe61a09a4de17481ffb81aa5479e'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/PREREG.md': {'bytes': 7644,
+                                                           'sha256': 'fcbdd315cb889a9e30aaccf62ff142cd634370e094b2090a7232103f3ea2ac90',
+                                                           'git_blob': 'd4b3fb3f3379cac90be7888cc71727fb45aa9d1c'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/PROMO-C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N.md': {'bytes': 1041,
+                                                                                                'sha256': 'de161ac7c7c2614d3d11ad3450d7462168f76d6b45677ba584f5601fed1d056a',
+                                                                                                'git_blob': 'dfd3b00e11b0a9540c67777e7f682a38ce097574'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/README.md': {'bytes': 3808,
+                                                           'sha256': 'c1f205d6955b91cd1969077054879b934d409f100833f492efc2b016c03f627f',
+                                                           'git_blob': 'd5d37afab758c3e7401764249387bf93030df48f'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/RESULT.md': {'bytes': 3747,
+                                                           'sha256': '75724c6b0798a05b9dfa65011a50c01510d7982bfe38a18b7fd35bb11a82bc37',
+                                                           'git_blob': '8e2e633608db8afef7e968f7955b7da61e838ddf'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/REVIEW-SCOPE.md': {'bytes': 9568,
+                                                                 'sha256': '0e9a48d6d5c41dc2def54a911c45e8a3aa8e1e6673d2b99d6c98ebb71b75f482',
+                                                                 'git_blob': '99f9c8d834b8a7dba2ac029006794feb680b33d8'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/RUN.md': {'bytes': 2485,
+                                                        'sha256': '014795385c4c8e695db967dc2508aeccd07107e907e3bf0f4c6cedae06142770',
+                                                        'git_blob': '62cea6d6400e3d9e34a9cd44116ff42e99b1f512'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/SHA256SUMS': {'bytes': 1160,
+                                                            'sha256': '11ab7e3bc34b031f181ec1ac7a13adab6a7277195e2a6f64c66d8c640571a899',
+                                                            'git_blob': '9c4f3eaaabf837fe2e857c34fb633dc7c65823ef'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/compare_after_run.py': {'bytes': 8854,
+                                                                      'sha256': '41783e2d50406f7be3c40be6dbb03e82ef0aa5bc66c74bdb1cf49dfdddd5a7f4',
+                                                                      'git_blob': '395ff03f5b125ec1b007c53e1cfc9bf77f87e849'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/review.py': {'bytes': 20509,
+                                                           'sha256': 'e615346185100da3aa68bc5d6432ac5781752ce16311a97cac71378586de1eb8',
+                                                           'git_blob': '10d4bf69fb25002ef8ee4c2d25603250a6496e13'},
+ 'notes/C-COMMON-APPARATUS-TWO-INPUT-REVIEW-N/run_review.json': {'bytes': 581,
+                                                                 'sha256': '96df5a3af075ea3ef78877097dc768f3b6d12245a5226929439920551930ef3b',
+                                                                 'git_blob': 'aaa06a563a4bf47dae9daef3570b428f96d09ed5'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/EXPECTED-classification.txt': {'bytes': 2260,
+                                                                                  'sha256': '74aee98fad8ba623ebf5aa59e7d767971e8f603e3397764773e30a46c8a93252',
+                                                                                  'git_blob': 'a03d398f2e6f7dc613932be3fe047f9ba26db7ef'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/EXPECTED-phase.txt': {'bytes': 310,
+                                                                         'sha256': '5a48598f1e1d66faa19770ad98dd351f8584d87f748c8af7245e6c1dcdf75095',
+                                                                         'git_blob': '8bf40b5e4f4e0f35d07105c6da87911c5ca3aed8'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/EXPECTED-shell.txt': {'bytes': 13784,
+                                                                         'sha256': '66c938b723a7531204e37bc27cb1d24d6e56c45293dbe10dc383b6754287d035',
+                                                                         'git_blob': 'afec3763eb27c5a38f47cbf05117c32c252b6433'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/EXPECTED.txt': {'bytes': 291,
+                                                                   'sha256': 'a34acdc1ab708af51968a4370d53dd0cff1a5c4e58b046c8825aee2fe3f3dad7',
+                                                                   'git_blob': '7218d9385955aba7fe13cdc1ca738f7c8de96d60'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/PREREG.md': {'bytes': 5514,
+                                                                'sha256': '5ec32a7b08b8eb25f52f86a1e2c3b946601b1ad51cb2750c914d3a5b6bc703c3',
+                                                                'git_blob': '9653c931d75596d91ad54ffdf5c7f03bf57074e1'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/PROMO-C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N.md': {'bytes': 2735,
+                                                                                                          'sha256': '997937ba44025313eb1bb71797d830efce811141836e0233a90eb5676df6b66f',
+                                                                                                          'git_blob': 'db2e0bbb5190795a3784a253672f5c58c9cc8374'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/PROOF.md': {'bytes': 20720,
+                                                               'sha256': 'e6fd7b586556573b0bcdcfa1f93d34e7b4775507419dd21d3336d0580f1559a4',
+                                                               'git_blob': 'c0a2d4b032053c3c08ad6d4e62d25a95dcf70227'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/README.md': {'bytes': 4988,
+                                                                'sha256': '42fe4a9cc56014e49ca79865f36292c30ee8f30ce75542f2796ddd02830a2c60',
+                                                                'git_blob': '2cd082977345df720944cc2a1798b38d90a8364e'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/REVIEW-ACCEPTANCE.md': {'bytes': 4468,
+                                                                           'sha256': '05fb2acf9818368eef3f281759225d75a3493e084c1c3e3282950b9df7083ed7',
+                                                                           'git_blob': '9746d3b2cbc2e25f6a8b29617ff91f9de421710a'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/RUN.md': {'bytes': 2811,
+                                                             'sha256': 'ec60454cfc191b701bac658a26daa8aa2ac421fc40c1151f58778c8bea792ae3',
+                                                             'git_blob': '13ed17722fbb031078766ade4753fcdb2f5f0817'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/SHA256SUMS': {'bytes': 1256,
+                                                                 'sha256': '7d9f28093dcb6d370fc9cf8c9aee23622e0c544a95454c2708e0a2976e6c7ca9',
+                                                                 'git_blob': 'b989abcc854e1e505c49bb0705935dab942e4a78'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/SOURCES.md': {'bytes': 5208,
+                                                                 'sha256': 'e67b751bdce6a6c1782dc4f696ae5096d0144413eef37dab36507ac54261fb14',
+                                                                 'git_blob': 'a7de54b093d34f5d764df04f3454bce8c7656d2f'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/verify.py': {'bytes': 6116,
+                                                                'sha256': '4d0ca4b4237c3fd633a5bffc522870ba99ca8bccf73931f7effd46288793930e',
+                                                                'git_blob': '1de2807c88e4d189ab14f968dbe72543ce608aa6'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/verify_classification.py': {'bytes': 8271,
+                                                                               'sha256': 'd6e1dd491f596a1706a9e76c2f7c64b1ddc6a178a3a5e8b483bf76c5d33745f5',
+                                                                               'git_blob': '03fdefe1e198c379c4fb735ad06f9e04aee1915c'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/verify_phase.py': {'bytes': 6277,
+                                                                      'sha256': 'd9796092866e3915a55e6522eabb2dd8ff0f96f31e95d5a70c19a87549ba1b2f',
+                                                                      'git_blob': '9fd79896ceb7d330c151ac5032ead8e5b51a139d'},
+ 'notes/C-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION-N/verify_shell.py': {'bytes': 14065,
+                                                                      'sha256': '8115b641d021b2a12fc3203136c3b9e04a9d496528db32760b249b321458a70c',
+                                                                      'git_blob': 'a8067fcd65021211738707f75b7ffe0c66aecc7e'}}
+
+V108_CLAIM_ROWS = {'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN': {'claim_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+                                            'status': 'T',
+                                            'scope': 'at L1 the supplied total relative contact '
+                                                     'and five declared whole-slot transpositions '
+                                                     'admit one complete fixed program on O^56, '
+                                                     'with O=Z[j], that processes every ordered '
+                                                     'pair from the ten-input prepared family '
+                                                     '{0,1} times Z/5 through the same read core; '
+                                                     'the 46 designated auxiliary coordinates have '
+                                                     'one common initial state of positive '
+                                                     'half-trace account 128 and the complete '
+                                                     'account is 156; the current four archive '
+                                                     'banks distinguish all 100 input pairs, the '
+                                                     'first archives retain their addresses and '
+                                                     'values throughout reload and the second '
+                                                     'experiment, the shared controls become ready '
+                                                     'with initially funded fresh second banks, '
+                                                     'and every spent input and bank remains in '
+                                                     'the exact final state; the construction '
+                                                     'positively decides the common-apparatus '
+                                                     'existence question at the declared '
+                                                     'two-experiment horizon, with within-stage '
+                                                     'retention at complete read and step '
+                                                     'boundaries, and asserts no raw-input '
+                                                     'synthesis, arbitrary external post-start '
+                                                     'loading, contact-only implementation of the '
+                                                     'transpositions, regeneration of used memory, '
+                                                     'unbounded reuse, resource minimum, native-U '
+                                                     'realization or physical interpretation',
+                                            'canon_section': '2. Time, space, and the decoder',
+                                            'evidence': 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/RESULT.md',
+                                            'falsifier': 'fires on an admitted input pair whose '
+                                                         'displayed fixed primitive word violates '
+                                                         'any full read, step, reload or endpoint '
+                                                         'identity, the common preparation or '
+                                                         'complete accounting, the stated '
+                                                         'retention window, the current four-bank '
+                                                         'decoding or injectivity, the exact '
+                                                         'inverse, or a local identity used in the '
+                                                         'construction proof; a different input '
+                                                         'family, occupied selected-bank '
+                                                         'overwrite, third experiment, stronger '
+                                                         'alphabet or physical requirement is '
+                                                         'outside this finite positive decision'},
+ 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION': {'claim_id': 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+                                            'status': 'T',
+                                            'scope': 'at L1 on O^3, O=Z[j], rho=j^2, with the '
+                                                     'supplied total integral relative contact and '
+                                                     'fixed tick F(x)=C23(C12(x)) acting left '
+                                                     'first, every trajectory is a cycle; doubling '
+                                                     'has first even return time 1+4r and changes '
+                                                     'least period/refusal totals by '
+                                                     '(P,R)->(P+4R,4R); the simultaneous-parity '
+                                                     'section is reached within at most eight '
+                                                     'ticks unless the complete primitive one- or '
+                                                     'five-cycle is recognized, and eight is '
+                                                     'sharp; with finite maximal common difference '
+                                                     'depth d and A_d=(4^(d+1)-1)/3, every '
+                                                     'nondiagonal cycle has exactly one primitive '
+                                                     'type with '
+                                                     '(P,R)=(A_d,4^d),(2A_d-1,2*4^d),or(5A_d,5*4^d), '
+                                                     'all attained; the fully diagonal case has '
+                                                     '(P,R,M)=(1,0,0) and infinite depth; the '
+                                                     'schedule and arithmetic carrier are supplied',
+                                            'canon_section': '2. Time, space, and the decoder',
+                                            'evidence': 'inline',
+                                            'falsifier': 'fires on an admitted triple violating '
+                                                         'the first-return time, exact refusal '
+                                                         'total, least-period lift, complete '
+                                                         'primitive classification or sharp '
+                                                         'eight-tick bound, or on failure of a '
+                                                         'displayed attaining family; different '
+                                                         'schedules, contact completions and '
+                                                         'physical realizations are outside scope'},
+ 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS': {'claim_id': 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+                                            'status': 'T',
+                                            'scope': 'at L1 in the declared three-slot contact '
+                                                     'rhythm, the relative account '
+                                                     'M=Q(a-b)+Q(b-c)+Q(a-c)=3E-Q(S) has sharp '
+                                                     'class-I and class-II minimum 4^(d+1) and '
+                                                     'class-III minimum 12*4^d at maximal depth d, '
+                                                     'attained by the displayed doubled '
+                                                     'preparations; every nondiagonal cycle '
+                                                     'including nondiagonal fixed states satisfies '
+                                                     '3P<=2M-5, whereas the fully diagonal class '
+                                                     'is excluded; these are state-account minima, '
+                                                     'not minimum contact-preparation costs or a '
+                                                     'physical frequency-energy law',
+                                            'canon_section': '2. Time, space, and the decoder',
+                                            'evidence': 'inline',
+                                            'falsifier': 'fires on a nondiagonal cycle below its '
+                                                         'asserted class/depth account minimum, '
+                                                         'above the common period bound, or on '
+                                                         'failure of a stated attaining '
+                                                         'preparation; fully diagonal states and '
+                                                         'differently defined preparation costs '
+                                                         'are outside the inequality'},
+ 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE': {'claim_id': 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+                                            'status': 'T',
+                                            'scope': 'at L1 in the declared three-slot contact '
+                                                     'rhythm, deepest phases occur once per least '
+                                                     'cycle in primitive classes I and II and five '
+                                                     'times at equal spacing A_d in class III, '
+                                                     'whose complete least period is 5A_d; the '
+                                                     'explicit states X and Y have equal '
+                                                     'E=180,S=6(1-j),M=360, zero local residues '
+                                                     'modulo 1-j and identical infinite depth '
+                                                     'history with depth one exactly at multiples '
+                                                     'of five, but least periods five and '
+                                                     'twenty-five; those specified observations do '
+                                                     'not determine full-state period, while local '
+                                                     'slot accounts and coefficient residues '
+                                                     'modulo 5 are not asserted equal',
+                                            'canon_section': '2. Time, space, and the decoder',
+                                            'evidence': 'inline',
+                                            'falsifier': 'fires on failure of the deepest-phase '
+                                                         'count or spacing within the classified '
+                                                         'family, or on a failure of any stated '
+                                                         'X/Y equality or period inequality; '
+                                                         'arbitrary richer readings are outside '
+                                                         'this restricted observational '
+                                                         'obstruction'},
+ 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY': {'claim_id': 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY',
+                                                   'status': 'T',
+                                                   'scope': 'at L1 for triples over O=Z[j] with '
+                                                            'fixed ring sum S and relative account '
+                                                            'M, reduction of all twelve marked '
+                                                            'coefficients modulo a positive '
+                                                            'integer m is injective whenever '
+                                                            '3m^2>M; reduction of the two adjacent '
+                                                            'differences is also injective under '
+                                                            'the additional condition gcd(3,m)=1; '
+                                                            'the bound is sufficient and asserts '
+                                                            'no universal necessity, minimum '
+                                                            'modulus or physical implementation of '
+                                                            'the reader',
+                                                   'canon_section': '2. Time, space, and the '
+                                                                    'decoder',
+                                                   'evidence': 'inline',
+                                                   'falsifier': 'fires on two distinct triples '
+                                                                'with the same S and M and 3m^2>M '
+                                                                'colliding in all twelve '
+                                                                'coefficient residues, or in both '
+                                                                'difference residues when '
+                                                                'gcd(3,m)=1; failure outside these '
+                                                                'sufficient hypotheses does not '
+                                                                'falsify the claim'}}
+
+V108_NORMATIVE_ROWS = {'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN': {'item_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+                                            'item_type': 'THEOREM',
+                                            'claim_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+                                            'status': 'T',
+                                            'layer': 'L1',
+                                            'gate_ids': '',
+                                            'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-COMMON-APPARATUS-OPEN'},
+ 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION': {'item_id': 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+                                            'item_type': 'THEOREM',
+                                            'claim_id': 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+                                            'status': 'T',
+                                            'layer': 'L1',
+                                            'gate_ids': '',
+                                            'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-RHYTHM-CLASSIFICATION'},
+ 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS': {'item_id': 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+                                            'item_type': 'THEOREM',
+                                            'claim_id': 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+                                            'status': 'T',
+                                            'layer': 'L1',
+                                            'gate_ids': '',
+                                            'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS'},
+ 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE': {'item_id': 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+                                            'item_type': 'THEOREM',
+                                            'claim_id': 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+                                            'status': 'T',
+                                            'layer': 'L1',
+                                            'gate_ids': '',
+                                            'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE'},
+ 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY': {'item_id': 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY',
+                                                   'item_type': 'THEOREM',
+                                                   'claim_id': 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY',
+                                                   'status': 'T',
+                                                   'layer': 'L1',
+                                                   'gate_ids': '',
+                                                   'statement_source': 'canon/CANON.md::RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY'}}
+
+V108_EVIDENCE_ROWS = {'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN': {'claim_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+                                            'evidence_id': 'EV-RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+                                            'evidence_kind': 'PUBLIC_PROBE',
+                                            'location': 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/RESULT.md',
+                                            'sha256': 'a2eadd1bb454aa8d58317d99cf26bfde3347c8099fee621ea0c4f9bdf84265cc',
+                                            'hash_mode': 'bundle-manifest-sha256-v1',
+                                            'architecture_requirement': 'two-architecture'},
+ 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION': {'claim_id': 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+                                            'evidence_id': 'EV-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+                                            'evidence_kind': 'INLINE_CANON',
+                                            'location': 'inline',
+                                            'sha256': 'ad6ba4b930f2850b84da0b2ae5db03839acd951553dac6c6d2f7dfe043cda4b4',
+                                            'hash_mode': 'registry-scope-sha256-v1',
+                                            'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS': {'claim_id': 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+                                            'evidence_id': 'EV-RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+                                            'evidence_kind': 'INLINE_CANON',
+                                            'location': 'inline',
+                                            'sha256': 'fcdbecfe397e6bedc351594550bea1c35505399de87701b77513393c83899a92',
+                                            'hash_mode': 'registry-scope-sha256-v1',
+                                            'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE': {'claim_id': 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+                                            'evidence_id': 'EV-RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+                                            'evidence_kind': 'INLINE_CANON',
+                                            'location': 'inline',
+                                            'sha256': '0c040f0b5905508bff0b895dee3c85f9838ce153380e13209903ec0f5068d634',
+                                            'hash_mode': 'registry-scope-sha256-v1',
+                                            'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY': {'claim_id': 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY',
+                                                   'evidence_id': 'EV-RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY',
+                                                   'evidence_kind': 'INLINE_CANON',
+                                                   'location': 'inline',
+                                                   'sha256': 'a7762a4fa6be6af870077121a651d71866110706ab695cdc40d708815c2f8243',
+                                                   'hash_mode': 'registry-scope-sha256-v1',
+                                                   'architecture_requirement': 'none'}}
+
+V108_HISTORY_EVENTS = [{'event_id': 'CANON108-STATUS-CHANGE-RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'event_sequence': '2',
+  'event_date': '2026-11-03',
+  'release': 'canon-v108',
+  'claim_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'event_type': 'STATUS_CHANGE',
+  'previous_status': 'O',
+  'new_status': 'T',
+  'scope_sha256': '253408d9e3e5b693f564d955ae17649ff46464c1bb37f47f34def46f98aa61cf',
+  'evidence_id': 'EV-RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'evidence_location': 'probes/P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1/RESULT.md',
+  'evidence_sha256': 'a2eadd1bb454aa8d58317d99cf26bfde3347c8099fee621ea0c4f9bdf84265cc',
+  'rationale': 'Close the existing finite existential L1 owner by the complete two-experiment '
+               'construction and accepted independent review; preserve supplied prepared inputs, '
+               'swaps, funded stock and the finite retention contract.'},
+ {'event_id': 'CANON108-DECLARE-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v108',
+  'claim_id': 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': 'ad6ba4b930f2850b84da0b2ae5db03839acd951553dac6c6d2f7dfe043cda4b4',
+  'evidence_id': 'EV-RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+  'evidence_location': 'inline',
+  'evidence_sha256': 'ad6ba4b930f2850b84da0b2ae5db03839acd951553dac6c6d2f7dfe043cda4b4',
+  'rationale': 'Adopt the independently reviewed general L1 proof for the declared contact rhythm; '
+               'finite shell censuses and physical realization are not premises.'},
+ {'event_id': 'CANON108-DECLARE-RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v108',
+  'claim_id': 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': 'fcdbecfe397e6bedc351594550bea1c35505399de87701b77513393c83899a92',
+  'evidence_id': 'EV-RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+  'evidence_location': 'inline',
+  'evidence_sha256': 'fcdbecfe397e6bedc351594550bea1c35505399de87701b77513393c83899a92',
+  'rationale': 'Adopt the independently reviewed general L1 proof for the declared contact rhythm; '
+               'finite shell censuses and physical realization are not premises.'},
+ {'event_id': 'CANON108-DECLARE-RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v108',
+  'claim_id': 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': '0c040f0b5905508bff0b895dee3c85f9838ce153380e13209903ec0f5068d634',
+  'evidence_id': 'EV-RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+  'evidence_location': 'inline',
+  'evidence_sha256': '0c040f0b5905508bff0b895dee3c85f9838ce153380e13209903ec0f5068d634',
+  'rationale': 'Adopt the independently reviewed general L1 proof for the declared contact rhythm; '
+               'finite shell censuses and physical realization are not premises.'},
+ {'event_id': 'CANON108-DECLARE-RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY',
+  'event_sequence': '1',
+  'event_date': '2026-11-03',
+  'release': 'canon-v108',
+  'claim_id': 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY',
+  'event_type': 'DECLARE',
+  'previous_status': '-',
+  'new_status': 'T',
+  'scope_sha256': 'a7762a4fa6be6af870077121a651d71866110706ab695cdc40d708815c2f8243',
+  'evidence_id': 'EV-RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY',
+  'evidence_location': 'inline',
+  'evidence_sha256': 'a7762a4fa6be6af870077121a651d71866110706ab695cdc40d708815c2f8243',
+  'rationale': 'Adopt the independently reviewed general L1 proof for the declared contact rhythm; '
+               'finite shell censuses and physical realization are not premises.'}]
+
+V108_DEPENDENCY_ROWS = [{'item_id': 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'the complete admitted/refused contact, exact inverse and conserved positive trace '
+           'account define the fixed three-slot dynamics'},
+ {'item_id': 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS',
+  'depends_on': 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+  'relation': 'REQUIRES',
+  'basis': 'first-return descent and complete primitive types identify maximal depth and the '
+           'corresponding least periods'},
+ {'item_id': 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE',
+  'depends_on': 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION',
+  'relation': 'REQUIRES',
+  'basis': 'the least-period lift and primitive-cycle classification determine deepest-phase '
+           'counts and hidden fivefold spacing'},
+ {'item_id': 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'the marked cyclotomic carrier and positive exact half-trace account supply the norm '
+           'and sum identities used in the collision bound'}]
+
+V108_OWNER_DEPENDENCY_ROWS = [{'item_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'depends_on': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+  'relation': 'REQUIRES',
+  'basis': 'The common fixed word uses the complete admitted and refused contact branches, exact '
+           'inverse and conservation identities on the declared carrier'},
+ {'item_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'depends_on': 'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM',
+  'relation': 'BOUNDED_BY',
+  'basis': 'Known-input four-slot preparation minima retain their own contract; this different '
+           '56-slot prepared-input witness asserts no new minimum and does not reinterpret those '
+           'minima'},
+ {'item_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'depends_on': 'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY',
+  'relation': 'BOUNDED_BY',
+  'basis': 'Funded forward reuse retains records and explicitly keeps spent sources and four used '
+           'banks; it does not restore every resource while retaining the output'},
+ {'item_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'depends_on': 'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY',
+  'relation': 'BOUNDED_BY',
+  'basis': 'One fixed contact/permutation word acts on all 100 preparations; its five swaps '
+           'exchange equal residues, so the declared common residue vector is preserved'}]
+
+V108_DEPENDENCY_EDGES = (('RELATIVE-CONTACT-RHYTHM-CLASSIFICATION', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'REQUIRES'),
+ ('RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS', 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION', 'REQUIRES'),
+ ('RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE', 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION', 'REQUIRES'),
+ ('RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'REQUIRES'))
+
+V108_CORE_ADDITIONS = [{'rank': '49', 'claim_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN'},
+ {'rank': '50', 'claim_id': 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION'}]
+
+V108_STATUS_PARTITION = {'O': 24, 'F': 19, 'H': 2, 'C': 39, 'D': 59, 'T': 459}
+
+V108_METRICS = {'claims': '602',
+ 'status_T-LOCK': '0',
+ 'status_T': '459',
+ 'status_D': '59',
+ 'status_C': '39',
+ 'status_H': '2',
+ 'status_O': '24',
+ 'status_F': '19',
+ 'live_H_O': '26',
+ 'reproductions': '38',
+ 'evidence_none': '182',
+ 'evidence_one-architecture': '9',
+ 'evidence_recorded-audit': '31',
+ 'evidence_two-architecture': '380'}
+
+V108_PROOF_CONTRACTS = {'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN': {'begin': '### A common finite apparatus with an '
+                                                     'independently variable second input\n',
+                                            'characters': 19533,
+                                            'bytes': 19533,
+                                            'sha256': '9a5fa7453c8160817f9cf9c9cc0e865911ca55bccd617cf5fdfd0855b6c4569a',
+                                            'claim_marker': '**RELATIVE-CONTACT-COMMON-APPARATUS-OPEN '
+                                                            '[T].**'},
+ 'RELATIVE-CONTACT-RHYTHM-CLASSIFICATION': {'begin': '### Exact rhythms of the declared three-slot '
+                                                     'contact\n',
+                                            'characters': 19056,
+                                            'bytes': 19056,
+                                            'sha256': '318b219a23e849a1ec884820720d33c7864ca2210be5b45607653b37e098e2a9',
+                                            'claim_marker': '**RELATIVE-CONTACT-RHYTHM-CLASSIFICATION '
+                                                            '[T].**'},
+ 'RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS': {'begin': '### Exact rhythms of the declared three-slot '
+                                                     'contact\n',
+                                            'characters': 19056,
+                                            'bytes': 19056,
+                                            'sha256': '318b219a23e849a1ec884820720d33c7864ca2210be5b45607653b37e098e2a9',
+                                            'claim_marker': '**RELATIVE-CONTACT-RHYTHM-ACCOUNT-BOUNDS '
+                                                            '[T].**'},
+ 'RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE': {'begin': '### Exact rhythms of the declared three-slot '
+                                                     'contact\n',
+                                            'characters': 19056,
+                                            'bytes': 19056,
+                                            'sha256': '318b219a23e849a1ec884820720d33c7864ca2210be5b45607653b37e098e2a9',
+                                            'claim_marker': '**RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE '
+                                                            '[T].**'},
+ 'RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY': {'begin': '### Exact rhythms of the declared '
+                                                            'three-slot contact\n',
+                                                   'characters': 19056,
+                                                   'bytes': 19056,
+                                                   'sha256': '318b219a23e849a1ec884820720d33c7864ca2210be5b45607653b37e098e2a9',
+                                                   'claim_marker': '**RELATIVE-CONTACT-COEFFICIENT-READ-INJECTIVITY '
+                                                                   '[T].**'}}
+
+V108_CHECKS = (('V108-PRIOR-BYTES',
+  'thirteen exact v108 inputs reconstruct public v107 before all 200 unchanged historical guards'),
+ ('V108-CLAIM-LEDGERS',
+  'four rhythm theorems and the stable apparatus owner have exact ledgers, four declarations and '
+  'one O-to-T transition'),
+ ('V108-DEPENDENCIES',
+  'four rhythm premise edges and four exact owner basis updates preserve the prior edge graph and '
+  'keep open owners outside theorem premises'),
+ ('V108-OWNER-BOUNDARY',
+  'only the finite L1 apparatus owner closes; all 597 other prior claims, 26 remaining live owners '
+  'and all gates retain their exact boundaries'),
+ ('V108-PROOF-SCOPE',
+  'complete byte-pinned rhythm and two-input apparatus proofs retain supplied laws, finite stock, '
+  'marked coefficients and physical limits'),
+ ('V108-EVIDENCE',
+  'the apparatus uses its complete two-architecture public probe while four general rhythm '
+  'theorems retain inline proof evidence'),
+ ('V108-SOURCE-CUSTODY',
+  'all 42 accepted probe, independent-review and rhythm source files retain exact bytes, SHA-256 '
+  'and Git blob identities'),
+ ('V108-REPRO-INVENTORY',
+  'the validated 38-directory reproduction inventory is unchanged; this structural audit executes '
+  'no scientific verifier'))
+
+# Exact v108 current custody and reversible v107 input reconstruction.
+# No scientific verifier is imported or executed; no historical fallback exists.
+
+@lru_cache(maxsize=1)
+def v108_current_snapshot():
+    data, sources = {}, {}
+    try:
+        for name, contract in V108_INPUT_PATCH.items():
+            content = v109_previous_bytes(ROOT / 'canon' / name)
+            if content is None:
+                return None
+            if (len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            data[name] = content
+        if any(path.is_symlink() for path in REPRODUCE.iterdir()):
+            return None
+        inventory = frozenset(v109_previous_reproduction_dirs())
+        if inventory != frozenset(V108_REPRODUCTIONS):
+            return None
+        for relative, contract in V108_SOURCE_FILES.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = path.read_bytes()
+            blob = hashlib.sha1(b'blob ' + str(len(content)).encode('ascii')
+                               + b'\0' + content).hexdigest()
+            if (len(content) != contract['bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['sha256']
+                    or blob != contract['git_blob']):
+                return None
+            sources[relative] = content
+        actual_source_files = set()
+        for directory in V108_SOURCE_COMMITS:
+            for path in (ROOT / directory).rglob('*'):
+                if path.is_symlink():
+                    return None
+                if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc':
+                    actual_source_files.add(path.relative_to(ROOT).as_posix())
+        if actual_source_files != set(V108_SOURCE_FILES):
+            return None
+    except OSError:
+        return None
+    return {'canon': data, 'reproductions': inventory, 'sources': sources}
+
+
+@lru_cache(maxsize=13)
+def v108_previous_bytes(path):
+    """Reconstruct exact v107 from the fully validated current v108 inputs."""
+    if path.parent != ROOT / 'canon' or path.name not in V108_INPUT_PATCH:
+        return None
+    snapshot = v108_current_snapshot()
+    if snapshot is None:
+        return None
+    contract = V108_INPUT_PATCH[path.name]
+    lines = snapshot['canon'][path.name].decode('utf-8').splitlines(keepends=True)
+    for first, last, original in reversed(contract['restore']):
+        if not 0 <= first <= last <= len(lines):
+            return None
+        lines[first:last] = original.splitlines(keepends=True)
+    previous = ''.join(lines).encode('utf-8')
+    if (len(previous) != contract['prior_bytes']
+            or hashlib.sha256(previous).hexdigest() != contract['prior_sha256']):
+        return None
+    return previous
+
+
+def v108_previous_reproduction_dirs():
+    snapshot = v108_current_snapshot()
+    return set(snapshot['reproductions']) if snapshot is not None else set()
+
+
+def v108_current_checks():
+    failed = [(tag, description, False) for tag, description in V108_CHECKS]
+    snapshot = v108_current_snapshot()
+    if snapshot is None:
+        return failed
+    prior_bytes = {name: v108_previous_bytes(ROOT / 'canon' / name)
+                   for name in V108_INPUT_PATCH}
+    if any(value is None for value in prior_bytes.values()):
+        return failed
+    try:
+        names = tuple(name for name in V108_INPUT_PATCH if name.endswith('.tsv'))
+        prior = {name: v87_table_bytes(prior_bytes[name]) for name in names}
+        current = {name: v87_table_bytes(snapshot['canon'][name]) for name in names}
+        old_index = {row['claim_id']: row for row in prior['REGISTRY.tsv']}
+        index = {row['claim_id']: row for row in current['REGISTRY.tsv']}
+        normative = {row['item_id']: row for row in current['NORMATIVE.tsv']}
+        evidence = {row['claim_id']: row for row in current['EVIDENCE.tsv']}
+        owner, new_ids = V108_CLOSED_OWNER, set(V108_NEW_CLAIMS)
+        changed_ids = new_ids | {owner}
+        exact_prior = (
+            set(prior_bytes) == set(V108_INPUT_PATCH)
+            and all(len(prior_bytes[name]) == contract['prior_bytes']
+                    and hashlib.sha256(prior_bytes[name]).hexdigest() == contract['prior_sha256']
+                    for name, contract in V108_INPUT_PATCH.items()))
+        exact_claims = (
+            len(old_index) == 598 and len(index) == 602 and len(new_ids) == 4
+            and set(index) == set(old_index) | new_ids
+            and old_index[owner]['status'] == 'O'
+            and all(index.get(claim) == row for claim, row in V108_CLAIM_ROWS.items())
+            and all(index.get(claim) == row for claim, row in old_index.items() if claim != owner)
+            and all(normative.get(claim) == row for claim, row in V108_NORMATIVE_ROWS.items())
+            and all(normative[claim]['item_type'] == 'THEOREM'
+                    and normative[claim]['status'] == 'T'
+                    and normative[claim]['layer'] == 'L1'
+                    and normative[claim]['gate_ids'] == ''
+                    for claim in changed_ids))
+        for filename, key in (('NORMATIVE.tsv', 'item_id'), ('EVIDENCE.tsv', 'claim_id')):
+            exact_claims = exact_claims and (
+                [row for row in current[filename] if row[key] not in changed_ids]
+                == [row for row in prior[filename] if row[key] != owner])
+        history = current['HISTORY.tsv'][len(prior['HISTORY.tsv']):]
+        exact_history = (
+            current['HISTORY.tsv'][:len(prior['HISTORY.tsv'])] == prior['HISTORY.tsv']
+            and history == V108_HISTORY_EVENTS and len(history) == 5
+            and {row['claim_id'] for row in history} == changed_ids
+            and all(row['event_sequence'] == ('2' if row['claim_id'] == owner else '1')
+                    and row['event_type'] == ('STATUS_CHANGE' if row['claim_id'] == owner else 'DECLARE')
+                    and row['previous_status'] == ('O' if row['claim_id'] == owner else '-')
+                    and row['new_status'] == 'T' and row['release'] == 'canon-v108'
+                    and row['scope_sha256'] == hashlib.sha256(
+                        index[row['claim_id']]['scope'].encode('utf-8')).hexdigest()
+                    and row['evidence_id'] == evidence[row['claim_id']]['evidence_id']
+                    and row['evidence_location'] == evidence[row['claim_id']]['location']
+                    and row['evidence_sha256'] == evidence[row['claim_id']]['sha256']
+                    for row in history))
+        added_dependencies = current['DEPENDENCIES.tsv'][len(prior['DEPENDENCIES.tsv']):]
+        dependency_prefix = current['DEPENDENCIES.tsv'][:len(prior['DEPENDENCIES.tsv'])]
+        owner_dependencies = [row for row in dependency_prefix if row['item_id'] == owner]
+        exact_dependencies = (
+            [row for row in dependency_prefix if row['item_id'] != owner]
+                == [row for row in prior['DEPENDENCIES.tsv'] if row['item_id'] != owner]
+            and owner_dependencies == V108_OWNER_DEPENDENCY_ROWS
+            and [(row['item_id'], row['depends_on'], row['relation']) for row in owner_dependencies]
+                == [(row['item_id'], row['depends_on'], row['relation'])
+                    for row in prior['DEPENDENCIES.tsv'] if row['item_id'] == owner]
+            and added_dependencies == V108_DEPENDENCY_ROWS
+            and {(row['item_id'], row['depends_on'], row['relation']) for row in added_dependencies}
+                == set(V108_DEPENDENCY_EDGES)
+            and all(row['relation'] != 'REQUIRES'
+                    or normative[row['depends_on']]['status'] in {'T', 'T-LOCK'}
+                    or normative[row['depends_on']]['item_type'] in {'AXIOM', 'DEFINITION'}
+                    for row in added_dependencies))
+        old_live = {claim: row for claim, row in old_index.items() if row['status'] in {'H', 'O'}}
+        live = {claim: row for claim, row in index.items() if row['status'] in {'H', 'O'}}
+        counts = {status: sum(row['status'] == status for row in index.values())
+                  for status in {row['status'] for row in index.values()}}
+        metrics = {row['metric']: row['value'] for row in current['STATUS_COUNTS.tsv']}
+        exact_owner_boundary = (
+            len(old_live) == 27 and len(live) == 26
+            and set(live) == set(old_live) - {owner}
+            and all(index.get(claim) == row for claim, row in old_live.items() if claim != owner)
+            and current['GATES.tsv'] == prior['GATES.tsv']
+            and current['FRONTIER_PROGRAMS.tsv']
+                == [row for row in prior['FRONTIER_PROGRAMS.tsv'] if row['claim_id'] != owner]
+            and current['CORE_SELECTION.tsv']
+                == prior['CORE_SELECTION.tsv'] + V108_CORE_ADDITIONS
+            and counts == V108_STATUS_PARTITION and metrics == V108_METRICS
+            and normative['QUADRATIC-MEMORY-NATIVE-CONTACT']['status'] == 'O'
+            and normative['QDD-INSTRUMENT-APPARATUS']['status'] == 'O')
+        canon = snapshot['canon']['CANON.md'].decode('utf-8')
+        exact_proofs = set(V108_PROOF_CONTRACTS) == changed_ids
+        for claim, contract in V108_PROOF_CONTRACTS.items():
+            first = canon.find(contract['begin'])
+            if first < 0 or canon.count(contract['begin']) != 1:
+                exact_proofs = False
+                continue
+            block = canon[first:first + contract['characters']]
+            exact_proofs = exact_proofs and (
+                len(block.encode('utf-8')) == contract['bytes']
+                and hashlib.sha256(block.encode('utf-8')).hexdigest() == contract['sha256']
+                and block.count(contract['claim_marker']) == 1)
+        probe_prefix = V108_PROBE_DIRECTORY + '/'
+        probe_manifest = ''.join(
+            hashlib.sha256(snapshot['sources'][relative]).hexdigest() + '  ' + relative + '\n'
+            for relative in sorted(snapshot['sources']) if relative.startswith(probe_prefix))
+        probe_hash = hashlib.sha256(probe_manifest.encode('utf-8')).hexdigest()
+        exact_evidence = (
+            all(evidence.get(claim) == row for claim, row in V108_EVIDENCE_ROWS.items())
+            and evidence[owner]['evidence_kind'] == 'PUBLIC_PROBE'
+            and evidence[owner]['location'] == V108_PROBE_DIRECTORY + '/RESULT.md'
+            and evidence[owner]['architecture_requirement'] == 'two-architecture'
+            and evidence[owner]['hash_mode'] == 'bundle-manifest-sha256-v1'
+            and evidence[owner]['sha256'] == probe_hash
+            and all(evidence[claim]['evidence_kind'] == 'INLINE_CANON'
+                    and evidence[claim]['location'] == 'inline'
+                    and evidence[claim]['architecture_requirement'] == 'none'
+                    and evidence[claim]['hash_mode'] == 'registry-scope-sha256-v1'
+                    and evidence[claim]['sha256'] == hashlib.sha256(
+                        index[claim]['scope'].encode('utf-8')).hexdigest()
+                    for claim in new_ids))
+        source_counts = {directory: sum(relative.startswith(directory + '/')
+                                        for relative in snapshot['sources'])
+                         for directory in V108_SOURCE_COMMITS}
+        exact_sources = (len(snapshot['sources']) == 42 and source_counts == V108_SOURCE_COUNTS
+                         and len(V108_SOURCE_COMMITS) == 3
+                         and set(snapshot['sources']) == set(V108_SOURCE_FILES))
+        exact_inventory = (len(snapshot['reproductions']) == 38
+                           and snapshot['reproductions'] == frozenset(V107_REPRODUCTIONS)
+                           and frozenset(v108_previous_reproduction_dirs()) == snapshot['reproductions'])
+    except (KeyError, TypeError, ValueError, IndexError):
+        return failed
+    outcomes = (exact_prior, exact_claims and exact_history, exact_dependencies,
+                exact_owner_boundary, exact_proofs, exact_evidence, exact_sources, exact_inventory)
+    return [(tag, description, bool(ok)) for (tag, description), ok in zip(V108_CHECKS, outcomes)]
+
+
+# Exact v107 release accounting and reversible public v106 reconstruction.
+# Structural custody only: no scientific verifier is executed or imported.
+# No source is fetched and no prior bytes are accepted as a runtime fallback.
+V107_PRIOR_COMMIT = 'a193e389fb1ddb0bdc89165b015c95a17eb1e425'
+
+V107_ACCEPTED_SOURCE_COMMIT = '95454af39bfaa932963939d613c584415b56a653'
+
+V107_INPUT_PATCH = {'REGISTRY.tsv': {'current_sha256': '28c8eaebf11f1ea471584330bce7de0707b7882db581f1b753cae08ff9d9f231',
+                  'current_bytes': 577687,
+                  'prior_sha256': '705423faa1c7b8676d90362d6c5c5cb56f0b58ab21db65155c0054239a965e68',
+                  'prior_bytes': 572480,
+                  'restore': ((594, 599, ''),)},
+ 'NORMATIVE.tsv': {'current_sha256': '25caed120da1d6259e440ebf1d28cf17aba5a406a7b5947ef34f6439af563a55',
+                   'current_bytes': 76935,
+                   'prior_sha256': 'c338c9aa68ac6991b589e8c54803e8534144911a1a05b1faddbd2fe39c2acc14',
+                   'prior_bytes': 76215,
+                   'restore': ((659, 664, ''),)},
+ 'DEPENDENCIES.tsv': {'current_sha256': 'e0c9c6b3457cc029671877474def13b481d8c9b97a267183a81da5912275776a',
+                      'current_bytes': 196961,
+                      'prior_sha256': 'f2998ddc9e83abdd4605e0b3afcfd72b05da6850f44807111baea2257db06627',
+                      'prior_bytes': 195209,
+                      'restore': ((1186, 1195, ''),)},
+ 'EVIDENCE.tsv': {'current_sha256': 'ef32cb8b722f9a348c3aeb999b74c80ac941bdf964f6c57fbfe16c9fe2ef24ac',
+                  'current_bytes': 119901,
+                  'prior_sha256': 'b4328a9997dc5f6310ae6c363f541f5e4c66cd171362642c4d94eebe88c58687',
+                  'prior_bytes': 118871,
+                  'restore': ((594, 599, ''),)},
+ 'HISTORY.tsv': {'current_sha256': 'e3aeca82da37524b950a9312a523a622f685236de09d620e85ac474a615b42b8',
+                 'current_bytes': 526694,
+                 'prior_sha256': 'e2a8ae185e8feb676770e23bd8901ce88a9e4a3f1a357fb3f85d7cb8a56e6c2d',
+                 'prior_bytes': 523934,
+                 'restore': ((1141, 1146, ''),)},
+ 'GATES.tsv': {'current_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'current_bytes': 13324,
+               'prior_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'prior_bytes': 13324,
+               'restore': ()},
+ 'FRONTIER_PROGRAMS.tsv': {'current_sha256': 'bddb1d3a77f2b34a44ed3a646a6be66da76ad2119672a53fc4c6cc4a41f5b4a9',
+                           'current_bytes': 1575,
+                           'prior_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'prior_bytes': 1502,
+                           'restore': ((23, 24, ''),)},
+ 'CORE_SELECTION.tsv': {'current_sha256': 'c100a982d0bce49b9d1cff1188d644690d5d34c29ffde3103dca19f98721455a',
+                        'current_bytes': 1263,
+                        'prior_sha256': '07a5b984e79256b52acb3241b773bb5e3af63c0ef3cd0418204531beb37fb5cd',
+                        'prior_bytes': 1182,
+                        'restore': ((47, 49, ''),)},
+ 'CANON.md': {'current_sha256': '40d78dc4f5108acd8dbee642471a2b8c0eed5403cedaaa62ce8d890ee4d182dc',
+              'current_bytes': 1388109,
+              'prior_sha256': '52302c640033dd15d4a7a075cad16fa48b1473b7396d1f7413536a9ec45422e7',
+              'prior_bytes': 1370107,
+              'restore': ((0, 1, '# TWIST-J Public Canon v106\n'),
+                          (2,
+                           3,
+                           '**Release identity.** Public Canon v106. Normative authority and '
+                           'activation\n'),
+                          (14, 21, ''),
+                          (38,
+                           39,
+                           'only. Public Canon v106 also declares the discrete architecture used '
+                           'to read\n'),
+                          (51,
+                           52,
+                           'seed of the two algebraic projections. Public Canon v106 does not '
+                           'claim\n'),
+                          (13507, 13897, ''))},
+ 'CORE.md': {'current_sha256': '22c22b2c2845f6b42c8a32adeb16e14d727b31238df879c3b81b5622df2e247c',
+             'current_bytes': 44927,
+             'prior_sha256': 'a16583a85e3bece4117df6cfed13c1717fe79ffe56935f10ca9f371243371834',
+             'prior_bytes': 42836,
+             'restore': ((2,
+                          3,
+                          '**Release identity:** Public Canon v106. Normative authority and '
+                          'activation\n'),
+                         (18,
+                          19,
+                          'Public Canon v106 also declares a discrete architecture. It does not\n'),
+                         (51, 66, ''),
+                         (489, 491, ''))},
+ 'FRONTIER.md': {'current_sha256': '0ecfb01cdd2c7778ac47bd37adb6d8bc07d0aa00347bd0355bd9985a038f8311',
+                 'current_bytes': 28842,
+                 'prior_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'prior_bytes': 27382,
+                 'restore': ((44, 47, ''), (111, 112, 'Live total: 26.\n'))},
+ 'CHANGELOG.md': {'current_sha256': 'f733b45470a2ca5bacd1d2e75ec2534f2f962053c34bafaeab5350272e4fd2f5',
+                  'current_bytes': 214496,
+                  'prior_sha256': 'afa67468600fcb3d7a5c95f32848f17de8305d905b30081f65b498c5df048552',
+                  'prior_bytes': 212925,
+                  'restore': ((1, 30, ''),
+                              (33, 33, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                              (35, 35, '<!-- END GENERATED CURRENT COUNTS -->\n'))},
+ 'STATUS_COUNTS.tsv': {'current_sha256': '5a354a6b3141995aec753b637fbaafa6d910be6f41118ab3a648a0b0aea2ab5a',
+                       'current_bytes': 244,
+                       'prior_sha256': '97d572ffac76e77af9972a121aac1461d36a1465a5d667c6e05c79c0187f6faa',
+                       'prior_bytes': 244,
+                       'restore': ((1, 2, 'claims\t593\n'),
+                                   (3, 4, 'status_T\t450\n'),
+                                   (7, 8, 'status_O\t24\n'),
+                                   (9, 12, 'live_H_O\t26\nreproductions\t37\nevidence_none\t175\n'),
+                                   (14, 15, 'evidence_two-architecture\t378\n'))}}
+
+V107_ADDITIONS = {'REGISTRY.tsv': {'rows': 5,
+                  'sha256': 'd1c8cdb6b335d94d86cb6cc20414b58c9d390b528eaa3dd5c904a523b00120b8'},
+ 'NORMATIVE.tsv': {'rows': 5,
+                   'sha256': 'f9cfc037a6d59433e2e585eb8114eb87ce4aa0978d8bf81902e9aa643af13fe5'},
+ 'DEPENDENCIES.tsv': {'rows': 9,
+                      'sha256': '7d158f8f4eafd308b985f88af72811050f0fdd1f0b518da5c11a95c4237a0d95'},
+ 'EVIDENCE.tsv': {'rows': 5,
+                  'sha256': '56c0f437f80b8a27d00d4e8dcb914c51ed1925492b98a86911a40db8310bd15f'},
+ 'HISTORY.tsv': {'rows': 5,
+                 'sha256': 'd517a7384e958b790048083310303f60cfd2174ba613f968320ad9f3a053502a'},
+ 'CORE_SELECTION.tsv': {'rows': 2,
+                        'sha256': '25a8c53c5613bb1a194b56604f9be3f49e42baa8d01e56e2625e78e7cef642d0'}}
+
+V107_CLAIM_STATUS = {'RELATIVE-CONTACT-INTEGRAL-LAW': 'T',
+ 'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM': 'T',
+ 'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY': 'T',
+ 'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY': 'T',
+ 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN': 'O'}
+
+V107_DEPENDENCY_EDGES = (('RELATIVE-CONTACT-INTEGRAL-LAW', 'J-UNIT', 'REQUIRES'),
+ ('RELATIVE-CONTACT-FOUR-SLOT-MINIMUM', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'REQUIRES'),
+ ('RELATIVE-CONTACT-RETAINED-BANK-CAPACITY', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'REQUIRES'),
+ ('RELATIVE-CONTACT-RETAINED-BANK-CAPACITY', 'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM', 'REQUIRES'),
+ ('RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'REQUIRES'),
+ ('RELATIVE-CONTACT-COMMON-APPARATUS-OPEN', 'RELATIVE-CONTACT-INTEGRAL-LAW', 'REQUIRES'),
+ ('RELATIVE-CONTACT-COMMON-APPARATUS-OPEN', 'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM', 'BOUNDED_BY'),
+ ('RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY',
+  'BOUNDED_BY'),
+ ('RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY',
+  'BOUNDED_BY'))
+
+V107_PROGRAM_ADDITIONS = [{'claim_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+  'program_id': 'DECODER_CORE',
+  'queue_role': 'FOLLOWUP',
+  'work_state': 'STOP',
+  'work_mode': 'FORMAL'}]
+
+V107_PROOF_CONTRACTS = {'RELATIVE-CONTACT-INTEGRAL-LAW': {'begin': '### Integral relative contact on the declared '
+                                            'Cartesian carrier\n',
+                                   'claim_marker': '**RELATIVE-CONTACT-INTEGRAL-LAW [T].**',
+                                   'characters': 4138,
+                                   'bytes': 4138,
+                                   'sha256': 'd9985108d5ef30707d1fd63e853b9aa8b944239c9ec497cc0d4606be37bf7d3f',
+                                   'required_clauses': ('Identity refusal is an additional choice; '
+                                                        'it is not derived from the requirement of '
+                                                        'reversibility.',
+                                                        'Conservation of the account permits loss '
+                                                        'of a particular preparation capability; '
+                                                        'no energy dissipation follows.',
+                                                        'The proof is analytical.')},
+ 'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM': {'begin': '### Four-slot known-input minima\n',
+                                        'claim_marker': '**RELATIVE-CONTACT-FOUR-SLOT-MINIMUM '
+                                                        '[T].**',
+                                        'characters': 5858,
+                                        'bytes': 5858,
+                                        'sha256': '3417e8d67d57b711114ab5f15faa6ef1c1ca11e5f7a19538aa51a8a12efa0bdd',
+                                        'required_clauses': ('The complete carrier has exactly 26 '
+                                                             'slots: 22 data slots and four '
+                                                             'auxiliary slots.',
+                                                             'Every intermediate state includes '
+                                                             'all 26 slots.',
+                                                             'not a shortest-word theorem or a '
+                                                             'common encoder for unknown inputs.',
+                                                             'No Galois representatives or missing '
+                                                             'historical bank list are required.')},
+ 'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY': {'begin': '### Retained outputs require changing '
+                                                      'auxiliary resources\n',
+                                             'claim_marker': '**RELATIVE-CONTACT-RETAINED-BANK-CAPACITY '
+                                                             '[T].**',
+                                             'characters': 2276,
+                                             'bytes': 2276,
+                                             'sha256': 'cfbfee3c133ee8ccff453c0d435d2c3c0f3e139a4a64b3738f61b3a76299c074',
+                                             'required_clauses': ('L_aux >= 4N, E_aux(initial) >= '
+                                                                  '12N.',
+                                                                  'No claim that 27N is the '
+                                                                  'positive many-output minimum is '
+                                                                  'made.',
+                                                                  'no uncounted external state '
+                                                                  'exchanges residues.',
+                                                                  'No energetic dissipation '
+                                                                  'follows.')},
+ 'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY': {'begin': '### One fixed program preserves input '
+                                                           'residue distance\n',
+                                                  'claim_marker': '**RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY '
+                                                                  '[T].**',
+                                                  'characters': 2009,
+                                                  'bytes': 2009,
+                                                  'sha256': '54a5d972b6b083bc60684f661df9317451548c6462902483e856463a65502c9b',
+                                                  'required_clauses': ('one fixed finite word',
+                                                                       'Its contact admission may '
+                                                                       'depend on the current '
+                                                                       'input',
+                                                                       'The conclusion is a '
+                                                                       'necessary condition, not a '
+                                                                       'classification of all '
+                                                                       'possible encoders.',
+                                                                       'state-dependent '
+                                                                       'permutation controller has '
+                                                                       'a different contract')},
+ 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN': {'begin': '### A common varied-input apparatus remains '
+                                                     'open\n',
+                                            'claim_marker': '**RELATIVE-CONTACT-COMMON-APPARATUS-OPEN '
+                                                            '[O].**',
+                                            'characters': 2819,
+                                            'bytes': 2819,
+                                            'sha256': '8a4ca651cb7776703a575afeddf3be9d8269dcd9bfd20ab90824652107ecaeed',
+                                            'required_clauses': ('STOP until one compatible '
+                                                                 'carrier',
+                                                                 'This owner adds a specific L1 '
+                                                                 'composition question.',
+                                                                 'does not replace or close '
+                                                                 'QDD-INSTRUMENT-APPARATUS [O]',
+                                                                 'Gram and finite-window archive '
+                                                                 'proposals remain outside these '
+                                                                 'four theorems.')}}
+
+V107_EVIDENCE_CONTRACTS = {'RELATIVE-CONTACT-INTEGRAL-LAW': {'claim_id': 'RELATIVE-CONTACT-INTEGRAL-LAW',
+                                   'evidence_id': 'EV-RELATIVE-CONTACT-INTEGRAL-LAW',
+                                   'evidence_kind': 'INLINE_CANON',
+                                   'location': 'inline',
+                                   'sha256': 'ff263fe4ac91b2efbfc9f94069194c85b44cfa148cf37f13d475afa294f361a9',
+                                   'hash_mode': 'registry-scope-sha256-v1',
+                                   'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM': {'claim_id': 'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM',
+                                        'evidence_id': 'EV-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM',
+                                        'evidence_kind': 'PUBLIC_PROBE',
+                                        'location': 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/RESULT.md',
+                                        'sha256': 'dbb248559f5a43c14756c53adad2da52338ea618f31913aa094e1a7d30188b65',
+                                        'hash_mode': 'bundle-manifest-sha256-v1',
+                                        'architecture_requirement': 'two-architecture'},
+ 'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY': {'claim_id': 'RELATIVE-CONTACT-RETAINED-BANK-CAPACITY',
+                                             'evidence_id': 'EV-RELATIVE-CONTACT-RETAINED-BANK-CAPACITY',
+                                             'evidence_kind': 'INLINE_CANON',
+                                             'location': 'inline',
+                                             'sha256': '1e4ece6790790bb898bc25793530c5e5208851765498e0cf63eb7e1171fb0009',
+                                             'hash_mode': 'registry-scope-sha256-v1',
+                                             'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY': {'claim_id': 'RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY',
+                                                  'evidence_id': 'EV-RELATIVE-CONTACT-FIXED-WORD-RESIDUE-BOUNDARY',
+                                                  'evidence_kind': 'INLINE_CANON',
+                                                  'location': 'inline',
+                                                  'sha256': '77f4bc0ebe0e1e58785239db79a93adfc8294a9625e4ed23ba679ce4b82aaaa9',
+                                                  'hash_mode': 'registry-scope-sha256-v1',
+                                                  'architecture_requirement': 'none'},
+ 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN': {'claim_id': 'RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+                                            'evidence_id': 'EV-RELATIVE-CONTACT-COMMON-APPARATUS-OPEN',
+                                            'evidence_kind': 'INLINE_CANON',
+                                            'location': 'inline',
+                                            'sha256': '3027d19a0f0b478884f0a6f10303163041a09dbb20f145c46900ec01fb7c9b25',
+                                            'hash_mode': 'registry-scope-sha256-v1',
+                                            'architecture_requirement': 'none'}}
+
+V107_SOURCE_FILES = {'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/BREAK_EXPECTED.txt': {'bytes': 1628,
+                                                                'sha256': '66a8d32d76aff04e579daecd9f4d7fa30dc65a7ba5df0ceb7d731144afdc8032',
+                                                                'git_blob': '766a673673bc9865ead8dfa91b8fc2a84a02f2a2'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/EXPECTED.txt': {'bytes': 681,
+                                                          'sha256': '79db6a2aa751b0362b5609e2293d33279510f59f7cbe5a51f5ac9ce0a09f1c12',
+                                                          'git_blob': 'fe0a790994f9c076e51de3ff11504848df6bacb6'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/PREPARATION.md': {'bytes': 4586,
+                                                            'sha256': '75c5c587471bae9d6b7a88fb0df7ba6187660db55cbefa10f312c384c01bd03e',
+                                                            'git_blob': 'e12bc2d84c85a1f06d75ce5b51a0e04ca92922c9'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/PREREG.md': {'bytes': 12016,
+                                                       'sha256': '067115f7b1df57cf8475eceb3bbca7d4eb2b97ec940b6a2fe4798c5b520074a2',
+                                                       'git_blob': '710a1d6c694531d4dea5d47742ae99b90d777df9'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/PROMO-C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N.md': {'bytes': 2440,
+                                                                                        'sha256': 'b38cd391a163de6ebb2e51b21d48084d22e9663c5094312d8deff918d8590e2d',
+                                                                                        'git_blob': 'd835e9f8a722ad64091eb2d7e4381f7b81ce496c'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/PROOF.md': {'bytes': 28214,
+                                                      'sha256': 'd9ec7a7f7a8e22a3acbedd7e015a64506025ce9e2ff22e3b34ff7a31c03dc320',
+                                                      'git_blob': '14e426ae0bfefc25ae045a052192b91ce02c4181'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/README.md': {'bytes': 4996,
+                                                       'sha256': '5f9c582cee15244db6409296994ac4e7ce0a10b4270956f8ab8d2ffe1caf8c60',
+                                                       'git_blob': '138673c2d69e3b6938dc2c040c9b8d44294cf0a0'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/REFERENCES.md': {'bytes': 5934,
+                                                           'sha256': '35867f754e32e7321e87d515d99ced65649baee77e83f005307b8da7e1453af8',
+                                                           'git_blob': '4cac353eb12122e00acaeda4755fe97edd2a5666'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/RESULT.md': {'bytes': 6394,
+                                                       'sha256': '3cb5930965d6f70e004fdbca12a8a7721ec80b8728c3a9f2dc93eec818e643b4',
+                                                       'git_blob': 'fde55dc86ace4acd8f3875ca9caf40832d9ca40b'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/RUN.md': {'bytes': 4725,
+                                                    'sha256': '6855252f29a28e5e4df96ea7dd49a611d6b4d98a4da6f098bb9b61e8854a76fb',
+                                                    'git_blob': 'e0e76b3691c539ea49baa3d49c411d6115b7e8be'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/SHA256SUMS': {'bytes': 961,
+                                                        'sha256': '36d3c2a92828628c1fe861784b6c78fadad369d3c6d7fc6010dfd3d3589851d3',
+                                                        'git_blob': 'e3de4225074142d6b07f6713e5cd2aeaf57a716d'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/break.py': {'bytes': 37545,
+                                                      'sha256': 'a4f86eef9e3440c368f82a560bcad2bf762ac953c55d0fbf045a4b56cb987b42',
+                                                      'git_blob': 'd7aaaf5fcd8ff5445fb5a6e5e58812e24ceed6af'},
+ 'notes/C-INTEGRAL-GRAM-CONTACT-ARCHIVE-N/verify.py': {'bytes': 23514,
+                                                       'sha256': '71f0cd9f73cf6a1ae0cded830e575e043d8f70b9b065be806f7617929dd8e3e3',
+                                                       'git_blob': 'eaad94118e3e280d4a232a3dafa6846081a1292e'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/CHECKS.md': {'bytes': 1334,
+                                                     'sha256': 'fb82ceb7a200f4406e331c24480931b306f9ae7241e25e3a4276c23a662b60ea',
+                                                     'git_blob': '465aba0eeb3a91568fd5355602afb9fab04dc4ae'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/EXPECTED.txt': {'bytes': 776,
+                                                        'sha256': '89e49565965d9d417cebefd6eb7b36bea864788e8356bbad8901043f1ad66890',
+                                                        'git_blob': 'a39e3d586a1be1d782e7836335671bd69d15de7b'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/PREREG.md': {'bytes': 7961,
+                                                     'sha256': 'c26a0a31cd5d298654b17bfda1646662b041c5a4746040ed23de3ac9de0f7973',
+                                                     'git_blob': 'f06e5c42017527259fe65c4049f7ac5d20213445'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/PROMO-C-J-INTEGRAL-RELATIVE-CONTACT-N.md': {'bytes': 2350,
+                                                                                    'sha256': '82279e509407a6c4f43617f9baf975122bcf84263d732a3b158fdb100cc82ec2',
+                                                                                    'git_blob': '765731da9f56f79177dffb946b41c833b1367724'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/PROOF.md': {'bytes': 13214,
+                                                    'sha256': 'd48d4ce13c77f75cdf76dd8e7466b67f2bee1039fe395f34aac166b56ee0947b',
+                                                    'git_blob': 'aa408c9d5a7657d61e4c997d0386d4cc471ec794'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/README.md': {'bytes': 2728,
+                                                     'sha256': '0b1a19d40b1af455ef25782802ac11fd921509f5d06cbbc9320cc4dbffa36501',
+                                                     'git_blob': 'fa6b2b23e5c4b9f0018c41efb8f45f9e1ea7a87e'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/REPLAY-x86_64.md': {'bytes': 1771,
+                                                            'sha256': '0082e582fc72d2feb50c30d1cf072437b6f7efe996297c33205c2149afbaeed0',
+                                                            'git_blob': '5f2c755cdc70096363fb83d88d249f851c79756a'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/RESULT.md': {'bytes': 3907,
+                                                     'sha256': '171b4e0a76a962868030057d81b183acb457c19c2dcfefc7e0f748e856ddadac',
+                                                     'git_blob': '54373035d26608a12fbde60706cb854b3f645f4b'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/RUN.md': {'bytes': 1281,
+                                                  'sha256': '5d73fef6981ae902b52d1a93bcc8fa6d014866ce63f203d11bc6cf7dfaa82cb5',
+                                                  'git_blob': '2d248eba0c723508a90d93b095319cee5acac4d4'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/SOURCES.tsv': {'bytes': 1422,
+                                                       'sha256': 'b12b9a2fb6ec162d67a21d00b48c4900f88af91b0f30f3c10da04eb46566ef6e',
+                                                       'git_blob': '00e23b0b62dc3f40a97f6f28adf7bf833685a977'},
+ 'notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/verify.py': {'bytes': 8702,
+                                                     'sha256': '0089529bd6f4a9488cbc74197a55912453fc48a1967859bce87c3986cea4951e',
+                                                     'git_blob': '2f93f671c5cf079f42df44dcb384c79bce1aa435'},
+ 'notes/canon/C-RELATIVE-CONTACT-FOUR-SLOT-PRICE-N/PREREG.md': {'bytes': 2934,
+                                                                'sha256': 'd4b0674e8b79ae53c14e4314817f2b9e2baf51dc7167016a353e9279ec775623',
+                                                                'git_blob': '76bbf2821635250d1336b7d0b21ef52c70d1afc1'},
+ 'notes/canon/C-RELATIVE-CONTACT-FOUR-SLOT-PRICE-N/PROPOSAL.md': {'bytes': 11926,
+                                                                  'sha256': 'b45156841c9c538f5262f88241a08d0935b513d85a790c16709d33177c5835cd',
+                                                                  'git_blob': '6954df9288b44ed0397bca32954902f3bac6e7b5'},
+ 'notes/canon/C-RELATIVE-CONTACT-FOUR-SLOT-PRICE-N/README.md': {'bytes': 4660,
+                                                                'sha256': '03c00862bc9226a6e83f32cfa720c83dd719d6e40d79b589884b8e7c34688890',
+                                                                'git_blob': 'f00128f91c247fa639411ae804ecff450ce8f3d7'},
+ 'notes/canon/C-RELATIVE-CONTACT-FOUR-SLOT-PRICE-N/verify.py': {'bytes': 5096,
+                                                                'sha256': '21eb41e3e8709f534224635acc2dbc58e8fb032d8b9fdaf0177b014b7122746b',
+                                                                'git_blob': '60985d55c07ec9d9f68b245571c101689e00bed2'},
+ 'notes/canon/V107-CONTACT-SYNTHESIS/ATTACHMENT_DISPOSITION.md': {'bytes': 2862,
+                                                                  'sha256': '031df21cd75e862ecc92f5f117f5df2ab44675ce7ba3e57db8d3b7ee681f8447',
+                                                                  'git_blob': '8aba2d6195df292cbe9ead90c200c0134b3e1051'},
+ 'notes/canon/V107-CONTACT-SYNTHESIS/CONTACT_AND_GRAM.md': {'bytes': 15258,
+                                                            'sha256': '7ab5500fb837006541c7c4049c3efa82c8b1ea29e9d900087d2506a29c2b5a69',
+                                                            'git_blob': '4ea4240b760ff176814de82317dd816793171189'},
+ 'notes/canon/V107-CONTACT-SYNTHESIS/PREPARATION_AND_RENEWAL.md': {'bytes': 17534,
+                                                                   'sha256': '8ef74ba6ac6425eda27ab2a4a7fe1b9a5b8a8857dfc2bfcbc47ff7e8ee7e9db6',
+                                                                   'git_blob': '3464ca77f27ebba19c774551f397298a7994db7d'},
+ 'notes/canon/V107-CONTACT-SYNTHESIS/README.md': {'bytes': 4088,
+                                                  'sha256': '9d9d5459158e44a8ac965c50caeee59cb8884f5d61550e0a9f69403d232b404c',
+                                                  'git_blob': '2528b5d77a9d106fcbad16e5f0a53154f9dbc90f'},
+ 'notes/canon/V107-CONTACT-SYNTHESIS/RELEASE_PLAN.md': {'bytes': 17000,
+                                                        'sha256': '2bba1abf2c25ce02db0f6e12aabab100d03f943d9594d386a89441ce0f7689fd',
+                                                        'git_blob': '025d6a142e71748ac3817c57a70c0c16653c2927'},
+ 'notes/canon/V107-CONTACT-SYNTHESIS/REVIEW.md': {'bytes': 4656,
+                                                  'sha256': '4d2c523e9def69db0923fb6c4eea616eb97ab1809ed965de38533396249a4e74',
+                                                  'git_blob': '072998a7e17fea5427d04d35c1bb67d343621065'},
+ 'notes/canon/V107-CONTACT-SYNTHESIS/SOURCES.tsv': {'bytes': 7438,
+                                                    'sha256': '8b14bfc465e4a3539a70fabaaaa0b4631cc13d235ad9bf047d8b6f26981778b2',
+                                                    'git_blob': '974d1f8bcb3e57b02d1f933e37748883e89059ee'},
+ 'notes/canon/V107-CONTACT-SYNTHESIS/VALIDATION.md': {'bytes': 7840,
+                                                      'sha256': 'e794ea4df38eeac95d77a861d387aa56316bc497b56959023bef6449cb1f6e5f',
+                                                      'git_blob': '6896de604ee5d81805ebf67df4bcdc6c4eb3d2cb'},
+ 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/EXPECTED.txt': {'bytes': 1755,
+                                                                'sha256': '95ee2135ecb491ab7f0702d603ea94013d00beb28e70668a3c418c0f21478178',
+                                                                'git_blob': 'c4159d21e46e62058aebf8fea0c53597108de749'},
+ 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/PREREG.md': {'bytes': 5531,
+                                                             'sha256': '5baf144b63300113fdc83d0142ea5ae9f8792a97806e3af576f1cfc859b253e8',
+                                                             'git_blob': '607dc8e51c73f003194841e017992fb8ad7d5d9c'},
+ 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/PROOF.md': {'bytes': 7054,
+                                                            'sha256': '5952f685ced119c57b7e4ed57cf6acee4ddb46272e3efd4e42c0aaf06a3c5fff',
+                                                            'git_blob': '9500b536b14e7586416abd1314f02d300f80703d'},
+ 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/README.md': {'bytes': 3803,
+                                                             'sha256': 'd85b81faa00a5b1835f1919c23480675aeaf3f78d824c546078bba9acb4e90e2',
+                                                             'git_blob': 'cac97c4f14756407a1543caf601e97b97762d8a6'},
+ 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/RESULT.md': {'bytes': 2822,
+                                                             'sha256': 'c2624b1b8def2a5963dbf8ef8db360fc35e5aaf834ac0d54ce9c7454cb2319c4',
+                                                             'git_blob': '56daa035c54b40d1b8a98b9291e68568a56826d2'},
+ 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/RUN.md': {'bytes': 1825,
+                                                          'sha256': '7f117198c5393bb783bca25889883f5c57f0ae453e9a3df9c580f9e7486c78c0',
+                                                          'git_blob': 'b76d8fb42d734f06ab84757e352c5dc15c1e7eb5'},
+ 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/verify.py': {'bytes': 9251,
+                                                             'sha256': '461b29dc6d3282a00fcccfd0cc194b198f856b688f78841658c93e49ecccac8f',
+                                                             'git_blob': 'b0858a9906cf34efe810b1a160b185e18f391ae4'}}
+
+V107_REPRODUCTION_FILES = {'reproduce/relative-contact/verify.py': {'bytes': 8702,
+                                          'sha256': '0089529bd6f4a9488cbc74197a55912453fc48a1967859bce87c3986cea4951e',
+                                          'git_blob': '2f93f671c5cf079f42df44dcb384c79bce1aa435'},
+ 'reproduce/relative-contact/EXPECTED.txt': {'bytes': 776,
+                                             'sha256': '89e49565965d9d417cebefd6eb7b36bea864788e8356bbad8901043f1ad66890',
+                                             'git_blob': 'a39e3d586a1be1d782e7836335671bd69d15de7b'},
+ 'reproduce/relative-contact/README.md': {'bytes': 2958,
+                                          'sha256': '7f2278588e682536767daa7ad8647a8ef005950f61751fd52d59bf0d2c3878d3',
+                                          'git_blob': '56b10c75c6161e1c7a82775dc7904f1c949a8b20'}}
+
+V107_REPRODUCTIONS = ('C-FIELD-J-CONTENT-TRANSPORT-N',
+ 'C-FIELD-J-CONTENT-TRANSPORT-REVIEW-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-REVIEW-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-REVIEW-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-REVIEW-N',
+ 'C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N',
+ 'PHOTON-Z5-EXACT-HEATBATH-KERNEL',
+ 'alpha-exact-lemma',
+ 'alpha-value',
+ 'born-faces',
+ 'born-quartet',
+ 'census',
+ 'color-ladder',
+ 'cosmology-register',
+ 'coupling-metrology',
+ 'dirac-ladder',
+ 'force-born-dictionary',
+ 'foundations-places',
+ 'gravity-chain',
+ 'hyperplane-codec',
+ 'kernel',
+ 'kernel-connectivity',
+ 'mass-ladder',
+ 'maxwell',
+ 'native-quadratic-obstructions',
+ 'observer-boost',
+ 'pentit-p5-closure',
+ 'photon-electron',
+ 'qdd-route-a',
+ 'quadratic-memory-l5',
+ 'relative-contact',
+ 'scalar-hermitian-norm',
+ 'status-separation',
+ 'u_raw_residue_port',
+ 'weinberg')
+
+V107_NEW_REPRODUCTIONS = ('relative-contact',)
+
+V107_STATUS_PARTITION = {'T': 454, 'C': 39, 'F': 19, 'O': 25, 'D': 59, 'H': 2}
+
+V107_METRICS = {'claims': '598',
+ 'status_T-LOCK': '0',
+ 'status_T': '454',
+ 'status_D': '59',
+ 'status_C': '39',
+ 'status_H': '2',
+ 'status_O': '25',
+ 'status_F': '19',
+ 'live_H_O': '27',
+ 'reproductions': '38',
+ 'evidence_none': '179',
+ 'evidence_one-architecture': '9',
+ 'evidence_recorded-audit': '31',
+ 'evidence_two-architecture': '379'}
+
+V107_CHECKS = (('V107-PRIOR-BYTES',
+  'thirteen exact v107 inputs reconstruct public v106 before all 192 unchanged historical guards'),
+ ('V107-CLAIM-LEDGERS',
+  'four scoped L1 theorems and one open common-apparatus owner have exact append-only ledgers and '
+  'declarations'),
+ ('V107-DEPENDENCIES',
+  'exact new premise and boundary edges preserve every earlier dependency without making an open '
+  'owner a theorem premise'),
+ ('V107-OWNER-BOUNDARY',
+  'all 593 prior claims and 26 live owners retain exact scopes; one counted open owner adds no '
+  'physical closure or gate'),
+ ('V107-PROOF-SCOPE',
+  'complete byte-pinned proofs retain exactly four auxiliary slots, initial trace accounts, '
+  'retained-output and fixed-word limits'),
+ ('V107-EVIDENCE',
+  'the complete minimum probe retains its two-architecture evidence while three proof-carried '
+  'theorems and the open owner use inline scope hashes'),
+ ('V107-SOURCE-CUSTODY',
+  'all 43 accepted source files and the unchanged minimum probe retain exact bytes, hashes and Git '
+  'blob identities'),
+ ('V107-REPRO-INVENTORY',
+  'one exact three-file contact audit extends the validated reproduction inventory from 37 to 38 '
+  'without executing a scientific verifier'))
+
+
+@lru_cache(maxsize=1)
+def v107_current_snapshot():
+    """Validate all current inputs before exposing any historical bytes."""
+    data = {}
+    try:
+        for name, contract in V107_INPUT_PATCH.items():
+            content = v108_previous_bytes(ROOT / 'canon' / name)
+            if content is None:
+                return None
+            if (len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            data[name] = content
+        inventory = frozenset(v108_previous_reproduction_dirs())
+        if inventory != frozenset(V107_REPRODUCTIONS):
+            return None
+        if inventory - frozenset(V107_NEW_REPRODUCTIONS) != frozenset(V106_REPRODUCTIONS):
+            return None
+        for relative, contract in V107_SOURCE_FILES.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = path.read_bytes()
+            blob = hashlib.sha1(b'blob ' + str(len(content)).encode('ascii')
+                               + b'\0' + content).hexdigest()
+            if (len(content) != contract['bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['sha256']
+                    or blob != contract['git_blob']):
+                return None
+        for relative, contract in V107_REPRODUCTION_FILES.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = path.read_bytes()
+            blob = hashlib.sha1(b'blob ' + str(len(content)).encode('ascii')
+                               + b'\0' + content).hexdigest()
+            if (len(content) != contract['bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['sha256']
+                    or blob != contract['git_blob']):
+                return None
+        actual_reproduction_files = {
+            path.relative_to(ROOT).as_posix()
+            for path in (REPRODUCE / 'relative-contact').rglob('*')
+            if path.is_file()
+        }
+        if actual_reproduction_files != set(V107_REPRODUCTION_FILES):
+            return None
+    except OSError:
+        return None
+    return {'canon': data, 'reproductions': inventory}
+
+
+@lru_cache(maxsize=13)
+def v107_previous_bytes(path):
+    """Reconstruct exact public v106 only from the validated v107 view."""
+    if path.parent != ROOT / 'canon' or path.name not in V107_INPUT_PATCH:
+        return None
+    snapshot = v107_current_snapshot()
+    if snapshot is None:
+        return None
+    contract = V107_INPUT_PATCH[path.name]
+    lines = snapshot['canon'][path.name].decode('utf-8').splitlines(keepends=True)
+    for first, last, original in reversed(contract['restore']):
+        if not 0 <= first <= last <= len(lines):
+            return None
+        lines[first:last] = original.splitlines(keepends=True)
+    previous = ''.join(lines).encode('utf-8')
+    if (len(previous) != contract['prior_bytes']
+            or hashlib.sha256(previous).hexdigest() != contract['prior_sha256']):
+        return None
+    return previous
+
+
+def v107_previous_reproduction_dirs():
+    """Remove only the declared new audit from the validated actual set."""
+    snapshot = v107_current_snapshot()
+    return (set(snapshot['reproductions']) - set(V107_NEW_REPRODUCTIONS)
+            if snapshot is not None else set())
+
+
+def v107_current_checks():
+    snapshot = v107_current_snapshot()
+    if snapshot is None:
+        return [(tag, description, False) for tag, description in V107_CHECKS]
+    prior_bytes = {name: v107_previous_bytes(ROOT / 'canon' / name)
+                   for name in V107_INPUT_PATCH}
+    if any(value is None for value in prior_bytes.values()):
+        return [(tag, description, False) for tag, description in V107_CHECKS]
+    names = tuple(name for name in V107_INPUT_PATCH if name.endswith('.tsv'))
+    prior = {name: v87_table_bytes(prior_bytes[name]) for name in names}
+    current = {name: v87_table_bytes(snapshot['canon'][name]) for name in names}
+    old_index = {row['claim_id']: row for row in prior['REGISTRY.tsv']}
+    index = {row['claim_id']: row for row in current['REGISTRY.tsv']}
+    normative = {row['item_id']: row for row in current['NORMATIVE.tsv']}
+    evidence = {row['claim_id']: row for row in current['EVIDENCE.tsv']}
+    additions = {name: current[name][len(prior[name]):] for name in V107_ADDITIONS}
+    exact_additions = all(
+        current[name][:len(prior[name])] == prior[name]
+        and len(additions[name]) == contract['rows']
+        and v104_rows_sha256(additions[name]) == contract['sha256']
+        for name, contract in V107_ADDITIONS.items())
+    claims = set(V107_CLAIM_STATUS)
+    theorem_ids = {claim for claim, status in V107_CLAIM_STATUS.items() if status == 'T'}
+    open_ids = {claim for claim, status in V107_CLAIM_STATUS.items() if status == 'O'}
+    exact_claims = (
+        len(theorem_ids) == 4 and len(open_ids) == 1
+        and all(
+            index.get(claim, {}).get('status') == status
+            and normative.get(claim, {}).get('item_type')
+                == ('THEOREM' if status == 'T' else 'OBLIGATION')
+            and normative.get(claim, {}).get('claim_id') == claim
+            and normative.get(claim, {}).get('status') == status
+            and normative.get(claim, {}).get('layer') == 'L1'
+            and normative.get(claim, {}).get('gate_ids') == ''
+            and normative.get(claim, {}).get('statement_source') == 'canon/CANON.md::' + claim
+            for claim, status in V107_CLAIM_STATUS.items()))
+    declared = additions['HISTORY.tsv']
+    exact_declarations = (
+        len(declared) == len(claims)
+        and {row['claim_id'] for row in declared} == claims
+        and all(row['event_sequence'] == '1'
+                and row['event_type'] == 'DECLARE'
+                and row['previous_status'] == '-'
+                and row['new_status'] == V107_CLAIM_STATUS[row['claim_id']]
+                and row['release'] == 'canon-v107'
+                and row['scope_sha256'] == hashlib.sha256(
+                    index[row['claim_id']]['scope'].encode('utf-8')).hexdigest()
+                and row['evidence_id'] == evidence[row['claim_id']]['evidence_id']
+                and row['evidence_sha256'] == evidence[row['claim_id']]['sha256']
+                and row['evidence_location'] == evidence[row['claim_id']]['location']
+                for row in declared))
+    counts = {status: sum(row['status'] == status for row in index.values())
+              for status in {row['status'] for row in index.values()}}
+    metrics = {row['metric']: row['value'] for row in current['STATUS_COUNTS.tsv']}
+    dependencies = additions['DEPENDENCIES.tsv']
+    exact_dependencies = (
+        exact_additions
+        and all(row['item_id'] in claims and row['depends_on'] in normative
+                for row in dependencies)
+        and {(row['item_id'], row['depends_on'], row['relation']) for row in dependencies}
+            == set(V107_DEPENDENCY_EDGES)
+        and all(row['relation'] == 'BOUNDED_BY'
+                for row in dependencies
+                if row['item_id'] in theorem_ids
+                and row['depends_on'] in index
+                and index[row['depends_on']]['status'] in {'H', 'O'}))
+    old_live = {claim: row for claim, row in old_index.items() if row['status'] in {'H', 'O'}}
+    live = {claim: row for claim, row in index.items() if row['status'] in {'H', 'O'}}
+    exact_owner_boundary = (
+        len(old_index) == 593 and len(old_live) == 26 and len(live) == 27
+        and set(live) == set(old_live) | open_ids
+        and all(index.get(claim) == row for claim, row in old_index.items())
+        and current['GATES.tsv'] == prior['GATES.tsv']
+        and [row for row in current['FRONTIER_PROGRAMS.tsv']
+             if row['claim_id'] not in open_ids] == prior['FRONTIER_PROGRAMS.tsv']
+        and [row for row in current['FRONTIER_PROGRAMS.tsv']
+             if row['claim_id'] in open_ids] == V107_PROGRAM_ADDITIONS
+        and all(row['claim_id'] in open_ids and row['work_state'] == 'STOP'
+                and row['work_mode'] == 'FORMAL'
+                for row in V107_PROGRAM_ADDITIONS)
+        and current['CORE_SELECTION.tsv'] == prior['CORE_SELECTION.tsv']
+            + additions['CORE_SELECTION.tsv'])
+    canon = snapshot['canon']['CANON.md'].decode('utf-8')
+    exact_proofs = True
+    for claim, contract in V107_PROOF_CONTRACTS.items():
+        first = canon.find(contract['begin'])
+        if first < 0 or canon.count(contract['begin']) != 1:
+            exact_proofs = False
+            continue
+        block = canon[first:first + contract['characters']].encode('utf-8')
+        normalized = ' '.join(block.decode('utf-8').split())
+        exact_proofs = exact_proofs and (
+            len(block) == contract['bytes']
+            and hashlib.sha256(block).hexdigest() == contract['sha256']
+            and block.decode('utf-8').count(contract['claim_marker']) == 1
+            and all(clause in normalized for clause in contract['required_clauses']))
+    exact_proofs = exact_proofs and set(V107_PROOF_CONTRACTS) == claims
+    minimum = 'RELATIVE-CONTACT-FOUR-SLOT-MINIMUM'
+    exact_evidence = (
+        set(V107_EVIDENCE_CONTRACTS) == claims
+        and all(evidence.get(claim) == contract
+                and index[claim]['evidence'] == contract['location']
+                for claim, contract in V107_EVIDENCE_CONTRACTS.items())
+        and evidence[minimum]['evidence_kind'] == 'PUBLIC_PROBE'
+        and evidence[minimum]['location']
+            == 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/RESULT.md'
+        and evidence[minimum]['architecture_requirement'] == 'two-architecture'
+        and all(evidence[claim]['evidence_kind'] == 'INLINE_CANON'
+                and evidence[claim]['location'] == 'inline'
+                and evidence[claim]['hash_mode'] == 'registry-scope-sha256-v1'
+                and evidence[claim]['architecture_requirement'] == 'none'
+                and evidence[claim]['sha256'] == hashlib.sha256(
+                    index[claim]['scope'].encode('utf-8')).hexdigest()
+                for claim in claims - {minimum}))
+    probe_prefix = 'probes/P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1/'
+    probe_files = {
+        path.relative_to(ROOT).as_posix()
+        for path in (ROOT / probe_prefix).rglob('*')
+        if path.is_file() and '__pycache__' not in path.parts and path.suffix != '.pyc'
+    }
+    expected_probe_files = {path for path in V107_SOURCE_FILES if path.startswith(probe_prefix)}
+    probe_manifest = ''.join(
+        V107_SOURCE_FILES[path]['sha256'] + '  ' + path + '\n'
+        for path in sorted(expected_probe_files))
+    exact_source_custody = (
+        len(V107_SOURCE_FILES) == 43
+        and len(V107_ACCEPTED_SOURCE_COMMIT) == 40
+        and len(expected_probe_files) == 7
+        and probe_files == expected_probe_files
+        and hashlib.sha256(probe_manifest.encode('utf-8')).hexdigest()
+            == evidence[minimum]['sha256'])
+    results = (
+        len(V107_INPUT_PATCH) == 13 and set(V107_INPUT_PATCH) == set(V106_INPUT_PATCH)
+        and all(contract['prior_bytes'] == V106_INPUT_PATCH[name]['current_bytes']
+                and contract['prior_sha256'] == V106_INPUT_PATCH[name]['current_sha256']
+                for name, contract in V107_INPUT_PATCH.items()),
+        exact_additions and exact_claims and exact_declarations
+        and len(index) == 598 and set(index) == set(old_index) | claims
+        and counts == V107_STATUS_PARTITION and metrics == V107_METRICS,
+        exact_dependencies,
+        exact_additions and exact_owner_boundary,
+        exact_proofs and exact_dependencies and exact_owner_boundary,
+        exact_evidence and exact_declarations,
+        exact_source_custody,
+        snapshot['reproductions'] == frozenset(V107_REPRODUCTIONS)
+        and v107_previous_reproduction_dirs() == set(V106_REPRODUCTIONS)
+        and V107_NEW_REPRODUCTIONS == ('relative-contact',)
+        and set(V107_NEW_REPRODUCTIONS).isdisjoint(V106_REPRODUCTIONS)
+        and set(V107_REPRODUCTION_FILES) == {
+            'reproduce/relative-contact/' + name
+            for name in ('verify.py', 'EXPECTED.txt', 'README.md')},
+    )
+    return [(tag, description, ok) for (tag, description), ok in zip(V107_CHECKS, results)]
+
+
+# Exact v106 release accounting and reversible public v105 reconstruction.
+# Structural custody only. No scientific verifier is executed or imported.
+# The current and prior inputs are pinned; only the explicit inverse edits
+# below may reconstruct v105. The reconstruction never falls back to disk.
+V106_PRIOR_COMMIT = '892a0b11089d34e241e1eb76d2c03247022d18e6'
+
+V106_INPUT_PATCH = {'REGISTRY.tsv': {'current_sha256': '705423faa1c7b8676d90362d6c5c5cb56f0b58ab21db65155c0054239a965e68',
+                  'current_bytes': 572480,
+                  'prior_sha256': '460db26185e18ef684ebd9db2e2dd4163a18830a5b362489dc41eeb2526e82af',
+                  'prior_bytes': 560217,
+                  'restore': ((578, 594, ''),)},
+ 'NORMATIVE.tsv': {'current_sha256': 'c338c9aa68ac6991b589e8c54803e8534144911a1a05b1faddbd2fe39c2acc14',
+                   'current_bytes': 76215,
+                   'prior_sha256': 'e51c8475e3d6c23659ea7950f7c8230de862a9a27ed93ae4415e87be723c0523',
+                   'prior_bytes': 74087,
+                   'restore': ((642, 659, ''),)},
+ 'DEPENDENCIES.tsv': {'current_sha256': 'f2998ddc9e83abdd4605e0b3afcfd72b05da6850f44807111baea2257db06627',
+                      'current_bytes': 195209,
+                      'prior_sha256': '934098c7200d523742ef8a11a17675154fb57b6a237e36fe5676f7905c650641',
+                      'prior_bytes': 190485,
+                      'restore': ((1161, 1186, ''),)},
+ 'EVIDENCE.tsv': {'current_sha256': 'b4328a9997dc5f6310ae6c363f541f5e4c66cd171362642c4d94eebe88c58687',
+                  'current_bytes': 118871,
+                  'prior_sha256': 'e7223862470764513b1f84da75c875137d7ac4adc0f17ecdae35649707aad184',
+                  'prior_bytes': 115937,
+                  'restore': ((578, 594, ''),)},
+ 'HISTORY.tsv': {'current_sha256': 'e2a8ae185e8feb676770e23bd8901ce88a9e4a3f1a357fb3f85d7cb8a56e6c2d',
+                 'current_bytes': 523934,
+                 'prior_sha256': '32d2a6153a70586e365e6407246dbd684b9b36261feb9aef4ef9f6530729684b',
+                 'prior_bytes': 514301,
+                 'restore': ((1125, 1141, ''),)},
+ 'GATES.tsv': {'current_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'current_bytes': 13324,
+               'prior_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'prior_bytes': 13324,
+               'restore': ()},
+ 'FRONTIER_PROGRAMS.tsv': {'current_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'current_bytes': 1502,
+                           'prior_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'prior_bytes': 1502,
+                           'restore': ()},
+ 'CORE_SELECTION.tsv': {'current_sha256': '07a5b984e79256b52acb3241b773bb5e3af63c0ef3cd0418204531beb37fb5cd',
+                        'current_bytes': 1182,
+                        'prior_sha256': 'f46e16de790ca7658eb44133b9fefe0dba311b44d24dcee6e3f01184c801d355',
+                        'prior_bytes': 1044,
+                        'restore': ((43, 47, ''),)},
+ 'CANON.md': {'current_sha256': '52302c640033dd15d4a7a075cad16fa48b1473b7396d1f7413536a9ec45422e7',
+              'current_bytes': 1370107,
+              'prior_sha256': '73894f331dac3226fe30c86f1ccd893bc2761b0220557e0bfb374d049aa2fa31',
+              'prior_bytes': 1295029,
+              'restore': ((0, 1, '# TWIST-J Public Canon v105\n'),
+                          (2,
+                           3,
+                           '**Release identity.** Public Canon v105. Normative authority and '
+                           'activation\n'),
+                          (31,
+                           32,
+                           'only. Public Canon v105 also declares the discrete architecture used '
+                           'to read\n'),
+                          (44,
+                           45,
+                           'seed of the two algebraic projections. Public Canon v105 does not '
+                           'claim\n'),
+                          (15453, 15725, ''),
+                          (27044, 27520, ''),
+                          (28950, 29795, ''))},
+ 'CORE.md': {'current_sha256': 'a16583a85e3bece4117df6cfed13c1717fe79ffe56935f10ca9f371243371834',
+             'current_bytes': 42836,
+             'prior_sha256': '5318823839f7f42c61cc5245166493b3cd9b641b849e288a12ec300ee60d1e9e',
+             'prior_bytes': 38193,
+             'restore': ((2,
+                          3,
+                          '**Release identity:** Public Canon v105. Normative authority and '
+                          'activation\n'),
+                         (18,
+                          19,
+                          'Public Canon v105 also declares a discrete architecture. It does not\n'),
+                         (335, 371, ''),
+                         (470, 474, ''))},
+ 'FRONTIER.md': {'current_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'current_bytes': 27382,
+                 'prior_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'prior_bytes': 27382,
+                 'restore': ()},
+ 'CHANGELOG.md': {'current_sha256': 'afa67468600fcb3d7a5c95f32848f17de8305d905b30081f65b498c5df048552',
+                  'current_bytes': 212925,
+                  'prior_sha256': '171fb023be7507fc07e5f503d96006d56196874a328cbf5b24aa8ec940349ff7',
+                  'prior_bytes': 211143,
+                  'restore': ((1, 34, ''),
+                              (37, 37, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                              (39, 39, '<!-- END GENERATED CURRENT COUNTS -->\n'))},
+ 'STATUS_COUNTS.tsv': {'current_sha256': '97d572ffac76e77af9972a121aac1461d36a1465a5d667c6e05c79c0187f6faa',
+                       'current_bytes': 244,
+                       'prior_sha256': '7dd73ffdcdf98568843fe55d1fdfe74de21eb740231f650d599074b9fc4f4b35',
+                       'prior_bytes': 244,
+                       'restore': ((1, 2, 'claims\t577\n'),
+                                   (3, 4, 'status_T\t434\n'),
+                                   (11, 12, 'evidence_none\t159\n'))}}
+
+V106_ADDITIONS = {'REGISTRY.tsv': {'rows': 16,
+                  'sha256': '497a0ad09ec6035803b31633caf6494e1e23b2ed6a3cc5cc3e9b9c6d0cf8fccd'},
+ 'NORMATIVE.tsv': {'rows': 17,
+                   'sha256': '28ce94acfa23d910eda7296f7653042551726f1e4d52a49ad6ee9923aab3c84d'},
+ 'DEPENDENCIES.tsv': {'rows': 25,
+                      'sha256': '6dc680d5d3ac3a332eb9caeabb49827882ef4f1d8822eb50b860b51d9c0a8c70'},
+ 'EVIDENCE.tsv': {'rows': 16,
+                  'sha256': '6ffa0a923a069c02491c583b4e4ff28aff7a14c8dfa6ae1421327289b83e60ae'},
+ 'HISTORY.tsv': {'rows': 16,
+                 'sha256': '5f79df153267542cea01204322c33f29bf86e9f8027afc337064c880e8154dc7'},
+ 'CORE_SELECTION.tsv': {'rows': 4,
+                        'sha256': '4881ddeb8b1cfdd3cd9217e30106a78523d17efdfb8ae42aec8cc293e17f450b'}}
+
+V106_CLAIMS = ('GOLDEN-CLIFFORD-COIN-IDENTITY',
+ 'COHERENT-W-SPATIAL-CLIFFORD-PROPAGATION',
+ 'COHERENT-W-LOCALIZED-RING-CLOSURE',
+ 'COHERENT-W-LOCAL-NATIVE-NETWORK',
+ 'COHERENT-W-NATIVE-FROBENIUS-PROPAGATION',
+ 'COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR',
+ 'INTEGER-W-SPECTRAL-ENERGY-PULLBACK',
+ 'ACTIVE-ISOSPECTRAL-RECORD',
+ 'THERMAL-ORIGINAL-PORT-APPARATUS',
+ 'COMPACT-ACTIVE-RECORD-APPARATUS',
+ 'FINITE-COHERENT-BATTERY-DRIFT',
+ 'OCCUPIED-RECORD-EXPORT-REUSE',
+ 'LOCAL-THERMAL-TWO-ATTEMPT',
+ 'DIRAC-CONTACT-COMPLETE-ACCOUNT',
+ 'DIRAC-CONTACT-SOURCE-COHERENCE',
+ 'U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS')
+
+V106_DEFINITIONS = ('DEF-COHERENT-INTEGER-W',)
+
+V106_DEPENDENCY_EDGES = (('GOLDEN-CLIFFORD-COIN-IDENTITY', 'DEF-COHERENT-INTEGER-W', 'REQUIRES'),
+ ('COHERENT-W-SPATIAL-CLIFFORD-PROPAGATION', 'DEF-COHERENT-INTEGER-W', 'REQUIRES'),
+ ('COHERENT-W-LOCALIZED-RING-CLOSURE', 'DEF-COHERENT-INTEGER-W', 'REQUIRES'),
+ ('COHERENT-W-LOCAL-NATIVE-NETWORK', 'DEF-COHERENT-INTEGER-W', 'REQUIRES'),
+ ('COHERENT-W-NATIVE-FROBENIUS-PROPAGATION', 'DEF-COHERENT-INTEGER-W', 'REQUIRES'),
+ ('COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR', 'DEF-COHERENT-INTEGER-W', 'REQUIRES'),
+ ('INTEGER-W-SPECTRAL-ENERGY-PULLBACK', 'DEF-COHERENT-INTEGER-W', 'REQUIRES'),
+ ('COHERENT-W-SPATIAL-CLIFFORD-PROPAGATION', 'GOLDEN-CLIFFORD-COIN-IDENTITY', 'REQUIRES'),
+ ('COHERENT-W-LOCALIZED-RING-CLOSURE', 'GOLDEN-CLIFFORD-COIN-IDENTITY', 'REQUIRES'),
+ ('COHERENT-W-LOCAL-NATIVE-NETWORK', 'U-NATIVE-CHART-AND-QDD-READBACK', 'REQUIRES'),
+ ('COHERENT-W-NATIVE-FROBENIUS-PROPAGATION', 'COHERENT-W-LOCAL-NATIVE-NETWORK', 'REQUIRES'),
+ ('COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR', 'GOLDEN-CLIFFORD-COIN-IDENTITY', 'REQUIRES'),
+ ('COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR', 'COHERENT-W-LOCALIZED-RING-CLOSURE', 'REQUIRES'),
+ ('COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR', 'COHERENT-W-LOCAL-NATIVE-NETWORK', 'REQUIRES'),
+ ('INTEGER-W-SPECTRAL-ENERGY-PULLBACK', 'COHERENT-W-LOCALIZED-RING-CLOSURE', 'REQUIRES'),
+ ('INTEGER-W-SPECTRAL-ENERGY-PULLBACK', 'COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR', 'REQUIRES'),
+ ('INTEGER-W-SPECTRAL-ENERGY-PULLBACK', 'CONTACT-W-SPECTRAL-READING', 'REQUIRES'),
+ ('ACTIVE-ISOSPECTRAL-RECORD', 'HOMOGENEOUS-CAPTURE-CURRENT-RECORD', 'REQUIRES'),
+ ('THERMAL-ORIGINAL-PORT-APPARATUS', 'ACTIVE-ISOSPECTRAL-RECORD', 'REQUIRES'),
+ ('COMPACT-ACTIVE-RECORD-APPARATUS', 'ACTIVE-ISOSPECTRAL-RECORD', 'REQUIRES'),
+ ('LOCAL-THERMAL-TWO-ATTEMPT', 'OCCUPIED-RECORD-EXPORT-REUSE', 'REQUIRES'),
+ ('DIRAC-CONTACT-SOURCE-COHERENCE', 'DIRAC-CONTACT-COMPLETE-ACCOUNT', 'REQUIRES'),
+ ('U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS', 'DEF-ARCHITECTURE', 'REQUIRES'),
+ ('U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS', 'DEF-KERNEL-GENERATORS', 'REQUIRES'),
+ ('U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS', 'TT-NATIVE-FOUR-WORD-LAW', 'REQUIRES'))
+
+V106_PROOF_CONTRACTS = {'coherent-integer-propagation': {'begin': '### DEF-COHERENT-INTEGER-W\n',
+                                  'end': '<!-- END COHERENT-INTEGER-W -->\n',
+                                  'claims': ('GOLDEN-CLIFFORD-COIN-IDENTITY',
+                                             'COHERENT-W-SPATIAL-CLIFFORD-PROPAGATION',
+                                             'COHERENT-W-LOCALIZED-RING-CLOSURE',
+                                             'COHERENT-W-LOCAL-NATIVE-NETWORK',
+                                             'COHERENT-W-NATIVE-FROBENIUS-PROPAGATION',
+                                             'COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR',
+                                             'INTEGER-W-SPECTRAL-ENERGY-PULLBACK'),
+                                  'bytes': 21850,
+                                  'sha256': 'ba648d9706c0a9970202b7fdb8c77f206da88ccf3dbcfb31adcefc3db3f0133c',
+                                  'required_clauses': ('The carrier, coin, routing, target '
+                                                       'contact, coupling and retained clock are '
+                                                       'construction data.',
+                                                       'There is no unital ring map O[1/5] -> F_5.',
+                                                       'This does not assert that all unrestricted '
+                                                       'late sheets are reachable from time zero.',
+                                                       'The four-point cancellation is a '
+                                                       'characteristic-five assertion.',
+                                                       'The two residue maps are not star '
+                                                       'homomorphisms;',
+                                                       'The latter controlled block is an '
+                                                       'additional amplitude construction;',
+                                                       'The conserved normalized spectral measure '
+                                                       'does not bound raw integer size and is not '
+                                                       'a storage-energy account.',
+                                                       'The scalar convolution B on finite-support '
+                                                       'F_5 fields is injective and not onto.',
+                                                       'This is not an injectivity claim for the '
+                                                       'complete four-channel reduction of A.')},
+ 'finite-apparatuses': {'begin': '### Specified finite apparatuses and complete resource '
+                                 'accounts\n',
+                        'end': '<!-- END FINITE-APPARATUS-CONSOLIDATION -->\n',
+                        'claims': ('ACTIVE-ISOSPECTRAL-RECORD',
+                                   'THERMAL-ORIGINAL-PORT-APPARATUS',
+                                   'COMPACT-ACTIVE-RECORD-APPARATUS',
+                                   'FINITE-COHERENT-BATTERY-DRIFT',
+                                   'OCCUPIED-RECORD-EXPORT-REUSE',
+                                   'LOCAL-THERMAL-TWO-ATTEMPT',
+                                   'DIRAC-CONTACT-COMPLETE-ACCOUNT',
+                                   'DIRAC-CONTACT-SOURCE-COHERENCE'),
+                        'bytes': 42651,
+                        'sha256': '73cb9595a2bfafa1d0f995bf8bf8c0d73777225af32f58992e00e99b34ddce0b',
+                        'required_clauses': ('These constructions establish conditional existence '
+                                             'and quantitative bounds. They do not identify the '
+                                             'different carriers or energy operators.',
+                                             'The source preparation and equal-spectrum identity '
+                                             'admit all 26 receiver labels and arbitrary passive '
+                                             'references.',
+                                             'Both windows are cuts of the same unmeasured '
+                                             'evolution.',
+                                             'It is not exact conservation of E.',
+                                             'The final cartridge provides the final reset; '
+                                             'omitting it changes the stated endpoint.',
+                                             'This energy statement is unconditioned and retains '
+                                             'every copied source/fuel residual.',
+                                             'The theorem proves the stated implication under '
+                                             'these contracts',
+                                             'Variance is necessary, not sufficient:')},
+ 'native-return-windows': {'begin': '### U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS [T]\n',
+                           'end': '<!-- END NATIVE-WHOLE-SHEET-RETURN-WINDOWS -->\n',
+                           'claims': ('U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS',),
+                           'bytes': 10451,
+                           'sha256': 'c608f20b3d442307d33ac1e44f2015c837ac95b3985fcd7ee3f10a5ce9adfa0f',
+                           'required_clauses': ('They are not physical outcome probabilities, '
+                                                'independent prepared contacts or reset rates.',
+                                                'In particular the complete sheet, not a selected '
+                                                'point or special piston configuration, is '
+                                                'quantified.',
+                                                'This does not classify all pointwise returns of '
+                                                'special trajectories.',
+                                                'The counted windows overlap; no coherent source, '
+                                                'independent repeated uses, permanent record, '
+                                                'energy account or physical occurrence law follows '
+                                                'from this theorem.')}}
+
+V106_SOURCE_FILES = {'notes/canon/C-SOURCE-PHASE-NATIVE-1/CORE.proposed.md': {'bytes': 1180,
+                                                          'sha256': '5b9579ca83e3792b06f96b4aa9b5b5f5ef22be19ab6e4efe3144cc5e7a8e3752',
+                                                          'git_blob': '4ffdd48954f99cda329a2dd0b9e23404ebfba5d4',
+                                                          'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                                          'claims': ()},
+ 'notes/canon/C-SOURCE-PHASE-NATIVE-1/DEPENDENCIES.proposed.tsv': {'bytes': 2813,
+                                                                   'sha256': '0c64cda4f4fb6c7be7d0a2c34162b84ac2520658cf0f44f048663d4938c19c4d',
+                                                                   'git_blob': '1dbe28e4a011f69b7da991a15e11685c73913647',
+                                                                   'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                                                   'claims': ()},
+ 'notes/canon/C-SOURCE-PHASE-NATIVE-1/INTEGRATION.md': {'bytes': 3512,
+                                                        'sha256': '419d3ea5ef6d04dc87cfb2b98ca111be3c09677357507dad4b72bb2f442cc128',
+                                                        'git_blob': 'b6b3642776a5457a9150f82c3cedceee300444ae',
+                                                        'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                                        'claims': ()},
+ 'notes/canon/C-SOURCE-PHASE-NATIVE-1/NORMATIVE.proposed.tsv': {'bytes': 1105,
+                                                                'sha256': 'b42e6de81ea13a0e2b870adc53ef0d5056d557b55c1e8dcd9701242a3758615f',
+                                                                'git_blob': '1c1297d46353ab5c575a7ad74a4d0fd44f6edfd6',
+                                                                'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                                                'claims': ()},
+ 'probes/P-SOURCE-PHASE-NATIVE-1/EXPECTED.txt': {'bytes': 787,
+                                                 'sha256': 'e203ed14efde161bc6c6e97fa440edc8f50891c8efed6beb4f8b0a6d7876dec2',
+                                                 'git_blob': '241f3dfbf5e6fd304963ce269108e8663d7b2499',
+                                                 'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                                 'claims': ()},
+ 'probes/P-SOURCE-PHASE-NATIVE-1/PREREG.md': {'bytes': 13553,
+                                              'sha256': 'da48bc3dcccdb4f383fc7d52f83fa616b4d92cecf433a9cf366de839417ede17',
+                                              'git_blob': 'c276021c3636fbfb0914f8ed305762fe96a30ebb',
+                                              'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                              'claims': ()},
+ 'probes/P-SOURCE-PHASE-NATIVE-1/RESULT.md': {'bytes': 2509,
+                                              'sha256': '975c0189d60292c98abe594d265261b4e36adf4b8e55dac2bda73ba84dcf67bd',
+                                              'git_blob': '3cea0f5d482dc464f349c9d35fac3a70ce6b3c96',
+                                              'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                              'claims': ()},
+ 'probes/P-SOURCE-PHASE-NATIVE-1/RUN.md': {'bytes': 3656,
+                                           'sha256': '502d33a16e4df0829dc360f2cfe46d32e3907c18b996e948def463b7836682dc',
+                                           'git_blob': 'b657a1d70c66baddf4ccc53c0ba7c08726b59dad',
+                                           'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                           'claims': ()},
+ 'probes/P-SOURCE-PHASE-NATIVE-1/verify.py': {'bytes': 17973,
+                                              'sha256': '22394150562fdb24b48a2d0c8eea43c4741f4d724b8640d9b394de60f2e3da20',
+                                              'git_blob': 'a0482b8a941c32226657215b928dfc7b56eb7c03',
+                                              'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                              'claims': ()},
+ 'notes/canon/C-SOURCE-PHASE-NATIVE-1/PROPOSAL.md': {'bytes': 25108,
+                                                     'sha256': 'c24b564de831b7202038eb7da4601b31a3eabe3de352aded2872f1074b7391a4',
+                                                     'git_blob': '776b3a447bcb5fdc21ca25799e66de3134fe2654',
+                                                     'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                                     'claims': ('GOLDEN-CLIFFORD-COIN-IDENTITY',
+                                                                'COHERENT-W-SPATIAL-CLIFFORD-PROPAGATION',
+                                                                'COHERENT-W-LOCALIZED-RING-CLOSURE',
+                                                                'COHERENT-W-LOCAL-NATIVE-NETWORK',
+                                                                'COHERENT-W-NATIVE-FROBENIUS-PROPAGATION',
+                                                                'COHERENT-W-PHASE-RETAINED-LOCAL-FACTOR',
+                                                                'INTEGER-W-SPECTRAL-ENERGY-PULLBACK')},
+ 'notes/canon/C-SOURCE-PHASE-NATIVE-1/REGISTRY.proposed.tsv': {'bytes': 4841,
+                                                               'sha256': '1265c95c3773518f7208f6c69c12635c05c596460b48b6fccdc393caecdfe352',
+                                                               'git_blob': 'f0b68b76ea65370d8ef8d1a9eb9c5985b0ec7877',
+                                                               'reviewed_commit': '5ce14091995dfdc0e57fe7b256b72aed6f16ac3e',
+                                                               'claims': ()},
+ 'notes/C-FINITE-PHASE-OCCUPIED-RECORD-N/ACTIVE_EQUAL_SPECTRUM.md': {'bytes': 23985,
+                                                                     'sha256': 'c6c5e76e48014ba8f670ff9ae8ea44557867b9dc92de38cef94a5e527bad7e5f',
+                                                                     'git_blob': 'a65cf1fdf1e830f4f04d6ea987d9e8a2aea1172c',
+                                                                     'reviewed_commit': '191ab035be823bd9d6fdc9effba81528fa026e49',
+                                                                     'claims': ('ACTIVE-ISOSPECTRAL-RECORD',)},
+ 'notes/C-AUTONOMOUS-ORIGINAL-PORT-SOURCE-N/THERMAL_CHANNEL.md': {'bytes': 22342,
+                                                                  'sha256': 'a8cf2a367a0051e5637d53ccc033601ea4f7bce308b9a47f08ce383ede9c090b',
+                                                                  'git_blob': '019aaa7fd4fc70e964e82894d010a9d00723a1fe',
+                                                                  'reviewed_commit': '191ab035be823bd9d6fdc9effba81528fa026e49',
+                                                                  'claims': ('THERMAL-ORIGINAL-PORT-APPARATUS',)},
+ 'notes/C-COMPACT-ENERGY-RECORD-N/COMPACT_MODEL.md': {'bytes': 19714,
+                                                      'sha256': '4c5e59c361adc43ce74d546d65cefb520819dad58357ed6df91b35c9db2f16fc',
+                                                      'git_blob': '381f32303b8233203bec0a64521cc29e389a0776',
+                                                      'reviewed_commit': 'c2b06d3ee52778f804da1f84ba9f963bae1ad46e',
+                                                      'claims': ('COMPACT-ACTIVE-RECORD-APPARATUS',)},
+ 'notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/FINITE_BATTERY.md': {'bytes': 17144,
+                                                               'sha256': 'e955c50fc6149042035ceee6ea05682acc213c08c89a0a0f3034e04e4f690889',
+                                                               'git_blob': '0d1f50f6c94e9bf6452949f7758ff8c3a73c6f01',
+                                                               'reviewed_commit': '811daddc3b2f085ee5bc6f50261ac95a4c11fe44',
+                                                               'claims': ('FINITE-COHERENT-BATTERY-DRIFT',)},
+ 'notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/REUSE_RESET.md': {'bytes': 21247,
+                                                            'sha256': 'aa7da301da65fb2ab248e11433fd6aa52f70e8421851e3e4e5a81d8467fdaeb8',
+                                                            'git_blob': 'df6989d9d14b6f18ef1b019964278b26d2487f92',
+                                                            'reviewed_commit': '811daddc3b2f085ee5bc6f50261ac95a4c11fe44',
+                                                            'claims': ('OCCUPIED-RECORD-EXPORT-REUSE',)},
+ 'notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/TWO_USE_CHANNEL.md': {'bytes': 21339,
+                                                          'sha256': '5c7e34055d05698b059b6b1df1fc1454b4804cb6c8def708249fc97780463590',
+                                                          'git_blob': '39cb78ef51ad22f9a7f7a722c9494a1df4d6b559',
+                                                          'reviewed_commit': 'e23b0a08ed24667dfbedf948588211f977428d8e',
+                                                          'claims': ('LOCAL-THERMAL-TWO-ATTEMPT',)},
+ 'notes/C-DIRAC-CONTACT-WORK-ACCOUNT-N/PROOF.md': {'bytes': 15014,
+                                                   'sha256': 'e1133dbf1fb8226390c2b5eccbc3681fe56368d2ba23c3764248b9a5a9f0d7fd',
+                                                   'git_blob': '80bdc4e8c945d829e74609edd84d7a498ba46c04',
+                                                   'reviewed_commit': '6f8e8e93a3b459695262c50c2ccbd120cdeb7e99',
+                                                   'claims': ('DIRAC-CONTACT-COMPLETE-ACCOUNT',
+                                                              'DIRAC-CONTACT-SOURCE-COHERENCE')},
+ 'notes/C-AUTONOMOUS-ORIGINAL-PORT-SOURCE-N/ENERGY_ACCOUNT.md': {'bytes': 21901,
+                                                                 'sha256': '91709dbf69b45237843ec255c7250c400469f19295719fe2f5ff539609e91e7d',
+                                                                 'git_blob': 'daf71b03e95410ba4ad76cdc8366da32d9dc653a',
+                                                                 'reviewed_commit': '191ab035be823bd9d6fdc9effba81528fa026e49',
+                                                                 'claims': ('THERMAL-ORIGINAL-PORT-APPARATUS',)},
+ 'notes/C-AUTONOMOUS-ORIGINAL-PORT-SOURCE-N/PROGRAM_RESOURCES.md': {'bytes': 15647,
+                                                                    'sha256': '4c99bddca603154a0c02eab1ccab41b2a827585a23ae8ebbf3243fdd4b84c070',
+                                                                    'git_blob': 'b74978306291123a174bfe1453e388f593bca2a6',
+                                                                    'reviewed_commit': '191ab035be823bd9d6fdc9effba81528fa026e49',
+                                                                    'claims': ('THERMAL-ORIGINAL-PORT-APPARATUS',)},
+ 'notes/C-AUTONOMOUS-ORIGINAL-PORT-SOURCE-N/STATIC_CONTROLLER.md': {'bytes': 20918,
+                                                                    'sha256': '34801cddf165084c18660adbd67c097929d5b4721d3415730a4f195e5d6ed92f',
+                                                                    'git_blob': '8087a0e1b3e1ac41b446da144a64650db1416ede',
+                                                                    'reviewed_commit': '191ab035be823bd9d6fdc9effba81528fa026e49',
+                                                                    'claims': ('THERMAL-ORIGINAL-PORT-APPARATUS',)},
+ 'notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_COMPILATION.md': {'bytes': 16147,
+                                                            'sha256': 'a9457075246315260643759e4ce810415f00f1c4e87b4d507680b4526f5b9a4d',
+                                                            'git_blob': '5c24ba25cd8af2c301069c1a9b44178d86bccdb9',
+                                                            'reviewed_commit': 'e23b0a08ed24667dfbedf948588211f977428d8e',
+                                                            'claims': ('LOCAL-THERMAL-TWO-ATTEMPT',)},
+ 'notes/C-LOCAL-TWO-ATTEMPT-REUSE-N/LOCAL_CONTROLLER.md': {'bytes': 25540,
+                                                           'sha256': '67a11b1bb0e814ee0c04b78ebe50d9077ffc00d1acf67ccdc7ce894c45e2d735',
+                                                           'git_blob': 'bebe814d67cccfba4c8b5b4f8d3c30c7780825c5',
+                                                           'reviewed_commit': 'e23b0a08ed24667dfbedf948588211f977428d8e',
+                                                           'claims': ('LOCAL-THERMAL-TWO-ATTEMPT',)},
+ 'notes/C-ORIGINAL-PORT-SOURCE-PREPARATION-N/LOCAL_REALIZATION.md': {'bytes': 15286,
+                                                                     'sha256': 'ab5682056497ec9841d9a7bf4edc275d9939b8a33ce2b9578a7cd5279c5453d5',
+                                                                     'git_blob': '5f2691b2495583365b65d34fb31aa44ce7eae325',
+                                                                     'reviewed_commit': '191ab035be823bd9d6fdc9effba81528fa026e49',
+                                                                     'claims': ('THERMAL-ORIGINAL-PORT-APPARATUS',)},
+ 'notes/C-ORIGINAL-PORT-SOURCE-PREPARATION-N/SOURCE_CIRCUIT.md': {'bytes': 17158,
+                                                                  'sha256': '3604955a750bb9c6475ed4588fcaa36e1dcad6867eb694976e4d26693130e14c',
+                                                                  'git_blob': 'fea890cd90c5f1d6c14e477c51509e08da2e8ffa',
+                                                                  'reviewed_commit': '191ab035be823bd9d6fdc9effba81528fa026e49',
+                                                                  'claims': ('ACTIVE-ISOSPECTRAL-RECORD',
+                                                                             'COMPACT-ACTIVE-RECORD-APPARATUS')},
+ 'notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/THERMAL_CLOCK.md': {'bytes': 22465,
+                                                              'sha256': '9f4fe55e092da7012db4d26c9e06f347b59939c47332c098546fc3421d55d105',
+                                                              'git_blob': 'e0caaf2165a0e32909d31024bd24077429746fb7',
+                                                              'reviewed_commit': '811daddc3b2f085ee5bc6f50261ac95a4c11fe44',
+                                                              'claims': ('LOCAL-THERMAL-TWO-ATTEMPT',
+                                                                         'OCCUPIED-RECORD-EXPORT-REUSE')},
+ 'notes/C-SPECTRAL-ENERGY-FINITE-RECORD-N/THERMAL_RESOURCES.md': {'bytes': 16111,
+                                                                  'sha256': 'ab4b91deb6cc5a7d019251bec1016d512338694e6b0afb7de70a11df2ccd2c4d',
+                                                                  'git_blob': 'a8bc6d9ba3f91a49ca0eb2f5a283c80c1f1e6da3',
+                                                                  'reviewed_commit': '811daddc3b2f085ee5bc6f50261ac95a4c11fe44',
+                                                                  'claims': ('LOCAL-THERMAL-TWO-ATTEMPT',
+                                                                             'OCCUPIED-RECORD-EXPORT-REUSE')},
+ 'notes/C-J-TWO-PATH-NATIVE-BOUNDARY-N/NATIVE.md': {'bytes': 59584,
+                                                    'sha256': '9be31afd81eb6a3470ba0728264fb5a8a238a28b9babda2d6b17f978ec648b1f',
+                                                    'git_blob': '68f2d138bf333e13e9180f6aeb705f843601eace',
+                                                    'reviewed_commit': '843147876af63f3aaa21fe8510038fbe1ad3c9a5',
+                                                    'claims': ('U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS',)},
+ 'notes/C-J-TWO-PATH-NATIVE-BOUNDARY-N/PROOF.md': {'bytes': 41696,
+                                                   'sha256': 'cd6c035b0377c7112b8072a44058dd152b96a79ca689c3cb5b4f284879db8d3a',
+                                                   'git_blob': 'f5ad828e50bf58b26a1df3c61113cec7653dadfd',
+                                                   'reviewed_commit': '843147876af63f3aaa21fe8510038fbe1ad3c9a5',
+                                                   'claims': ('U-NATIVE-WHOLE-SHEET-RETURN-WINDOWS',)}}
+
+V106_REPRODUCTIONS = ('C-FIELD-J-CONTENT-TRANSPORT-N',
+ 'C-FIELD-J-CONTENT-TRANSPORT-REVIEW-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-REVIEW-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-REVIEW-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-REVIEW-N',
+ 'C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N',
+ 'PHOTON-Z5-EXACT-HEATBATH-KERNEL',
+ 'alpha-exact-lemma',
+ 'alpha-value',
+ 'born-faces',
+ 'born-quartet',
+ 'census',
+ 'color-ladder',
+ 'cosmology-register',
+ 'coupling-metrology',
+ 'dirac-ladder',
+ 'force-born-dictionary',
+ 'foundations-places',
+ 'gravity-chain',
+ 'hyperplane-codec',
+ 'kernel',
+ 'kernel-connectivity',
+ 'mass-ladder',
+ 'maxwell',
+ 'native-quadratic-obstructions',
+ 'observer-boost',
+ 'pentit-p5-closure',
+ 'photon-electron',
+ 'qdd-route-a',
+ 'quadratic-memory-l5',
+ 'scalar-hermitian-norm',
+ 'status-separation',
+ 'u_raw_residue_port',
+ 'weinberg')
+
+V106_NEW_REPRODUCTIONS = ()
+
+V106_STATUS_PARTITION = {'C': 39, 'D': 59, 'F': 19, 'H': 2, 'O': 24, 'T': 450}
+
+V106_METRICS = {'claims': '593',
+ 'status_T-LOCK': '0',
+ 'status_T': '450',
+ 'status_D': '59',
+ 'status_C': '39',
+ 'status_H': '2',
+ 'status_O': '24',
+ 'status_F': '19',
+ 'live_H_O': '26',
+ 'reproductions': '37',
+ 'evidence_none': '175',
+ 'evidence_one-architecture': '9',
+ 'evidence_recorded-audit': '31',
+ 'evidence_two-architecture': '378'}
+
+V106_CHECKS = (('V106-PRIOR-BYTES',
+  'thirteen exact v106 inputs reconstruct public v105 before all 184 unchanged historical guards'),
+ ('V106-THEOREM-LEDGERS',
+  '16 inline L1 theorems and 1 explicit definition have exact append-only ledgers, declarations '
+  'and status counts'),
+ ('V106-DEPENDENCIES',
+  'the exact appended premise and boundary edges preserve every earlier dependency and do not make '
+  'an open physical owner a theorem premise'),
+ ('V106-OWNER-BOUNDARY',
+  'all 577 prior claims and 26 live owners retain exact scopes; gates, Frontier programs and '
+  'Frontier text are unchanged'),
+ ('V106-PROOF-SCOPE',
+  'complete byte-pinned proofs retain the declared source, energy, clock, preparation, occurrence '
+  'and native-scope boundaries'),
+ ('V106-INLINE-EVIDENCE',
+  'each new theorem has exact scope-hashed inline evidence and declaration; no analytical proof is '
+  'relabelled as a two-architecture computation'),
+ ('V106-SOURCE-CUSTODY',
+  '29 reviewed source files retain exact bytes, SHA-256 and Git blob identities with complete '
+  'claim coverage'),
+ ('V106-REPRO-INVENTORY',
+  'the validated actual 37-directory reproduction inventory is unchanged; this structural audit '
+  'executes no scientific verifier'))
+
+
+@lru_cache(maxsize=1)
+def v106_current_snapshot():
+    data = {}
+    try:
+        for name, contract in V106_INPUT_PATCH.items():
+            content = v107_previous_bytes(ROOT / 'canon' / name)
+            if content is None:
+                return None
+            if (len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            data[name] = content
+        inventory = frozenset(v107_previous_reproduction_dirs())
+        if inventory != frozenset(V106_REPRODUCTIONS):
+            return None
+        if inventory - frozenset(V106_NEW_REPRODUCTIONS) != frozenset(V105_REPRODUCTIONS):
+            return None
+        for relative, contract in V106_SOURCE_FILES.items():
+            path = ROOT / relative
+            if not path.is_file() or path.is_symlink():
+                return None
+            content = path.read_bytes()
+            blob = hashlib.sha1(b'blob ' + str(len(content)).encode('ascii')
+                               + b'\0' + content).hexdigest()
+            if (len(content) != contract['bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['sha256']
+                    or blob != contract['git_blob']):
+                return None
+    except OSError:
+        return None
+    return {'canon': data, 'reproductions': inventory}
+
+
+@lru_cache(maxsize=13)
+def v106_previous_bytes(path):
+    """Reconstruct exact public v105 from the complete validated v106 view."""
+    if path.parent != ROOT / 'canon' or path.name not in V106_INPUT_PATCH:
+        return None
+    snapshot = v106_current_snapshot()
+    if snapshot is None:
+        return None
+    contract = V106_INPUT_PATCH[path.name]
+    lines = snapshot['canon'][path.name].decode('utf-8').splitlines(keepends=True)
+    for first, last, original in reversed(contract['restore']):
+        if not 0 <= first <= last <= len(lines):
+            return None
+        lines[first:last] = original.splitlines(keepends=True)
+    previous = ''.join(lines).encode('utf-8')
+    if (len(previous) != contract['prior_bytes']
+            or hashlib.sha256(previous).hexdigest() != contract['prior_sha256']):
+        return None
+    return previous
+
+
+def v106_previous_reproduction_dirs():
+    """Remove exactly the declared additions from the validated actual set."""
+    snapshot = v106_current_snapshot()
+    return (set(snapshot['reproductions']) - set(V106_NEW_REPRODUCTIONS)
+            if snapshot is not None else set())
+
+
+def v106_current_checks():
+    snapshot = v106_current_snapshot()
+    if snapshot is None:
+        return [(tag, description, False) for tag, description in V106_CHECKS]
+    prior_bytes = {name: v106_previous_bytes(ROOT / 'canon' / name)
+                   for name in V106_INPUT_PATCH}
+    if any(value is None for value in prior_bytes.values()):
+        return [(tag, description, False) for tag, description in V106_CHECKS]
+    names = tuple(name for name in V106_INPUT_PATCH if name.endswith('.tsv'))
+    prior = {name: v87_table_bytes(prior_bytes[name]) for name in names}
+    current = {name: v87_table_bytes(snapshot['canon'][name]) for name in names}
+    old_index = {row['claim_id']: row for row in prior['REGISTRY.tsv']}
+    index = {row['claim_id']: row for row in current['REGISTRY.tsv']}
+    normative = {row['item_id']: row for row in current['NORMATIVE.tsv']}
+    evidence = {row['claim_id']: row for row in current['EVIDENCE.tsv']}
+    additions = {name: current[name][len(prior[name]):] for name in V106_ADDITIONS}
+    exact_additions = all(
+        current[name][:len(prior[name])] == prior[name]
+        and len(additions[name]) == contract['rows']
+        and v104_rows_sha256(additions[name]) == contract['sha256']
+        for name, contract in V106_ADDITIONS.items())
+    claim_ids = set(V106_CLAIMS)
+    added_items = claim_ids | set(V106_DEFINITIONS)
+    exact_theorems = all(
+        index.get(claim, {}).get('status') == 'T'
+        and normative.get(claim, {}).get('item_type') == 'THEOREM'
+        and normative.get(claim, {}).get('claim_id') == claim
+        and normative.get(claim, {}).get('status') == 'T'
+        and normative.get(claim, {}).get('layer') == 'L1'
+        and normative.get(claim, {}).get('gate_ids') == ''
+        and normative.get(claim, {}).get('statement_source') == 'canon/CANON.md::' + claim
+        for claim in claim_ids)
+    exact_definitions = all(
+        normative.get(item, {}).get('item_type') == 'DEFINITION'
+        and normative.get(item, {}).get('claim_id') == ''
+        and normative.get(item, {}).get('status') == ''
+        and normative.get(item, {}).get('layer') == 'L1'
+        and normative.get(item, {}).get('gate_ids') == ''
+        and normative.get(item, {}).get('statement_source') == 'canon/CANON.md::' + item
+        for item in V106_DEFINITIONS)
+    declared = additions['HISTORY.tsv']
+    exact_declarations = (
+        len(declared) == len(claim_ids)
+        and {row['claim_id'] for row in declared} == claim_ids
+        and all(row['event_sequence'] == '1'
+                and row['event_type'] == 'DECLARE'
+                and row['previous_status'] == '-' and row['new_status'] == 'T'
+                and row['release'] == 'canon-v106-candidate'
+                and row['scope_sha256'] == hashlib.sha256(
+                    index[row['claim_id']]['scope'].encode('utf-8')).hexdigest()
+                and row['evidence_id'] == evidence[row['claim_id']]['evidence_id']
+                and row['evidence_sha256'] == evidence[row['claim_id']]['sha256']
+                and row['evidence_location'] == evidence[row['claim_id']]['location']
+                for row in declared))
+    exact_evidence = all(
+        index[claim]['evidence'] == 'inline'
+        and evidence.get(claim, {}).get('evidence_kind') == 'INLINE_CANON'
+        and evidence.get(claim, {}).get('location') == 'inline'
+        and evidence.get(claim, {}).get('hash_mode') == 'registry-scope-sha256-v1'
+        and evidence.get(claim, {}).get('architecture_requirement') == 'none'
+        and evidence.get(claim, {}).get('sha256') == hashlib.sha256(
+            index[claim]['scope'].encode('utf-8')).hexdigest()
+        for claim in claim_ids)
+    counts = {status: sum(row['status'] == status for row in index.values())
+              for status in {row['status'] for row in index.values()}}
+    metrics = {row['metric']: row['value'] for row in current['STATUS_COUNTS.tsv']}
+    dependencies = additions['DEPENDENCIES.tsv']
+    exact_dependencies = (
+        exact_additions
+        and all(row['item_id'] in added_items and row['depends_on'] in normative
+                for row in dependencies)
+        and {(row['item_id'], row['depends_on'], row['relation']) for row in dependencies}
+            == set(V106_DEPENDENCY_EDGES)
+        and all(row['relation'] == 'BOUNDED_BY'
+                for row in dependencies
+                if row['depends_on'] in index
+                and index[row['depends_on']]['status'] in {'H', 'O'}))
+    old_live = {claim: row for claim, row in old_index.items() if row['status'] in {'H', 'O'}}
+    live = {claim: row for claim, row in index.items() if row['status'] in {'H', 'O'}}
+    unchanged_owners = (
+        len(old_index) == 577 and len(live) == 26 and old_live == live
+        and all(index.get(claim) == row for claim, row in old_index.items())
+        and all(current[name] == prior[name] for name in ('GATES.tsv', 'FRONTIER_PROGRAMS.tsv'))
+        and snapshot['canon']['FRONTIER.md'] == prior_bytes['FRONTIER.md']
+        and current['CORE_SELECTION.tsv'] == prior['CORE_SELECTION.tsv']
+            + additions['CORE_SELECTION.tsv'])
+    canon = snapshot['canon']['CANON.md'].decode('utf-8')
+    exact_proofs = True
+    proof_claims = []
+    for label, contract in V106_PROOF_CONTRACTS.items():
+        first = canon.find(contract['begin'])
+        last = canon.find(contract['end'], first + len(contract['begin'])) if first >= 0 else -1
+        block = canon[first:last].encode('utf-8') if 0 <= first < last else b''
+        normalized = ' '.join(block.decode('utf-8').split())
+        exact_proofs = exact_proofs and (
+            canon.count(contract['begin']) == 1
+            and len(block) == contract['bytes']
+            and hashlib.sha256(block).hexdigest() == contract['sha256']
+            and all(block.decode('utf-8').count('### ' + claim + ' [T]\n') == 1
+                    for claim in contract['claims'])
+            and all(clause in normalized for clause in contract['required_clauses']))
+        proof_claims.extend(contract['claims'])
+    exact_proofs = (exact_proofs and len(proof_claims) == len(claim_ids)
+                    and set(proof_claims) == claim_ids)
+    source_claims = {claim for contract in V106_SOURCE_FILES.values()
+                     for claim in contract['claims']}
+    source_custody = (
+        bool(V106_SOURCE_FILES) and source_claims == claim_ids
+        and all(len(contract['reviewed_commit']) == 40
+                and set(contract['claims']) <= claim_ids
+                for contract in V106_SOURCE_FILES.values()))
+    results = (
+        len(V106_INPUT_PATCH) == 13 and set(V106_INPUT_PATCH) == set(V105_INPUT_PATCH)
+        and all(contract['prior_bytes'] == V105_INPUT_PATCH[name]['current_bytes']
+                and contract['prior_sha256'] == V105_INPUT_PATCH[name]['current_sha256']
+                for name, contract in V106_INPUT_PATCH.items()),
+        exact_additions and exact_theorems and exact_definitions and exact_declarations
+        and len(index) == 577 + len(claim_ids) and set(index) == set(old_index) | claim_ids
+        and counts == V106_STATUS_PARTITION and metrics == V106_METRICS,
+        exact_dependencies,
+        unchanged_owners,
+        exact_proofs and exact_dependencies and unchanged_owners,
+        exact_evidence and exact_declarations,
+        source_custody,
+        snapshot['reproductions'] == frozenset(V106_REPRODUCTIONS)
+        and v106_previous_reproduction_dirs() == set(V105_REPRODUCTIONS)
+        and set(V106_NEW_REPRODUCTIONS).isdisjoint(V105_REPRODUCTIONS),
+    )
+    return [(tag, description, ok) for (tag, description), ok in zip(V106_CHECKS, results)]
+
+
+
+# Exact v105 release accounting and reversible public v104 reconstruction.
+# Structural custody only: no scientific verifier is executed or imported.
+V105_PRIOR_COMMIT = 'e6240e2689bb22aab5f02bad90b75d3692bb96d9'
+
+V105_ACCEPTED_SOURCE_COMMIT = '44a2d76e9888d42a5eec5082752e4439b9f0f354'
+
+V105_INPUT_PATCH = {'REGISTRY.tsv': {'current_sha256': '460db26185e18ef684ebd9db2e2dd4163a18830a5b362489dc41eeb2526e82af',
+                  'current_bytes': 560217,
+                  'prior_sha256': 'abfa07b8b01820969cad68ae3a630b9420edc1f2be3203ab6ca6b646746035f5',
+                  'prior_bytes': 559376,
+                  'restore': ((577, 578, ''),)},
+ 'NORMATIVE.tsv': {'current_sha256': 'e51c8475e3d6c23659ea7950f7c8230de862a9a27ed93ae4415e87be723c0523',
+                   'current_bytes': 74087,
+                   'prior_sha256': '125c4efc967b1e3485cc23308fe16047f934859190f65ee0ff7894ff39cbf383',
+                   'prior_bytes': 73952,
+                   'restore': ((641, 642, ''),)},
+ 'DEPENDENCIES.tsv': {'current_sha256': '934098c7200d523742ef8a11a17675154fb57b6a237e36fe5676f7905c650641',
+                      'current_bytes': 190485,
+                      'prior_sha256': 'cb78fdb98873fdbeb0e7fcaa3a2c29ca2a20579a5d45ff4a259091a13ab17022',
+                      'prior_bytes': 189820,
+                      'restore': ((1158, 1161, ''),)},
+ 'EVIDENCE.tsv': {'current_sha256': 'e7223862470764513b1f84da75c875137d7ac4adc0f17ecdae35649707aad184',
+                  'current_bytes': 115937,
+                  'prior_sha256': '02b31c2360d90bc6c88379bbfcaf0e0515703785b0eb4b2cce598e063a0dbe8f',
+                  'prior_bytes': 115694,
+                  'restore': ((577, 578, ''),)},
+ 'HISTORY.tsv': {'current_sha256': '32d2a6153a70586e365e6407246dbd684b9b36261feb9aef4ef9f6530729684b',
+                 'current_bytes': 514301,
+                 'prior_sha256': '0a07b4fe6f3bf2f86f3a04be7f77e8de8faac943356285f9f7d6b206763eab2e',
+                 'prior_bytes': 513660,
+                 'restore': ((1124, 1125, ''),)},
+ 'GATES.tsv': {'current_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'current_bytes': 13324,
+               'prior_sha256': 'a42d76b446e376d89a3fb5fa9714cc6a5700c63abc169c5083fa209c067ec01e',
+               'prior_bytes': 13324,
+               'restore': ()},
+ 'FRONTIER_PROGRAMS.tsv': {'current_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'current_bytes': 1502,
+                           'prior_sha256': 'e4bc1986226d7b1c356eca2c942b2be39a9ad69fde1c7859f4adae597a9a8e1b',
+                           'prior_bytes': 1502,
+                           'restore': ()},
+ 'CORE_SELECTION.tsv': {'current_sha256': 'f46e16de790ca7658eb44133b9fefe0dba311b44d24dcee6e3f01184c801d355',
+                        'current_bytes': 1044,
+                        'prior_sha256': '29754cb5e761424cfc2da3cae48739a4930f650b8842096edc22bd12e81286c8',
+                        'prior_bytes': 1006,
+                        'restore': ((42, 43, ''),)},
+ 'CANON.md': {'current_sha256': '73894f331dac3226fe30c86f1ccd893bc2761b0220557e0bfb374d049aa2fa31',
+              'current_bytes': 1295029,
+              'prior_sha256': 'c8d0cfadb44cf882af9f8ac303ba558b232663451d634d99467ce6d2c4a6814d',
+              'prior_bytes': 1262204,
+              'restore': ((0, 1, '# TWIST-J Public Canon v104\n'),
+                          (2,
+                           3,
+                           '**Release identity.** Public Canon v104. Normative authority and '
+                           'activation\n'),
+                          (31,
+                           32,
+                           'only. Public Canon v104 also declares the discrete architecture used '
+                           'to read\n'),
+                          (44,
+                           45,
+                           'seed of the two algebraic projections. Public Canon v104 does not '
+                           'claim\n'),
+                          (27410, 28202, ''))},
+ 'CORE.md': {'current_sha256': '5318823839f7f42c61cc5245166493b3cd9b641b849e288a12ec300ee60d1e9e',
+             'current_bytes': 38193,
+             'prior_sha256': 'bce891d62b48aa95e2e124856e82bb16799ad930b422a8264542c84bfcb7fbf9',
+             'prior_bytes': 37109,
+             'restore': ((2,
+                          3,
+                          '**Release identity:** Public Canon v104. Normative authority and '
+                          'activation\n'),
+                         (18,
+                          19,
+                          'Public Canon v104 also declares a discrete architecture. It does not\n'),
+                         (42, 51, ''),
+                         (433, 434, ''))},
+ 'FRONTIER.md': {'current_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'current_bytes': 27382,
+                 'prior_sha256': '8574c3d4b0cc70278dec7d64e2a51022718cc54497c64025d9e6021775fcbaf0',
+                 'prior_bytes': 27382,
+                 'restore': ()},
+ 'CHANGELOG.md': {'current_sha256': '171fb023be7507fc07e5f503d96006d56196874a328cbf5b24aa8ec940349ff7',
+                  'current_bytes': 211143,
+                  'prior_sha256': '23e6eec483b1745fd28e5ba237d47e7859dfd7ed65d842a0ec8a11f6e027580f',
+                  'prior_bytes': 209766,
+                  'restore': ((1, 30, ''),
+                              (615,
+                               616,
+                               '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'
+                               'Registry snapshot: 576 claims; 0 T-LOCK, 433 T, 59 D, 39 C, 2 H, '
+                               '24 O, 19 F; 26 live H/O.\n'
+                               'Reproduction witnesses: 36.\n'
+                               '<!-- END GENERATED CURRENT COUNTS -->\n'))},
+ 'STATUS_COUNTS.tsv': {'current_sha256': '7dd73ffdcdf98568843fe55d1fdfe74de21eb740231f650d599074b9fc4f4b35',
+                       'current_bytes': 244,
+                       'prior_sha256': 'b04da5eeff19c95e557ccc7424dad83fe1c5b636fd94f9a53ca554b19b2f03bf',
+                       'prior_bytes': 244,
+                       'restore': ((1, 2, 'claims\t576\n'),
+                                   (3, 4, 'status_T\t433\n'),
+                                   (10, 11, 'reproductions\t36\n'),
+                                   (14, 15, 'evidence_two-architecture\t377\n'))}}
+
+V105_ADDITIONS = {'REGISTRY.tsv': {'rows': 1,
+                  'sha256': '61ec38c6da9adee8fab7cfa53e8155f5d6d7777c1992a2a1615d306c6dae5084'},
+ 'NORMATIVE.tsv': {'rows': 1,
+                   'sha256': '47414353a37893ffae0ed32981de48f43fd6d10816b97c22abc2fd33878045fe'},
+ 'DEPENDENCIES.tsv': {'rows': 3,
+                      'sha256': 'e6e0fbf435b1d0fd22f1cf4c9f9913d5e7c000537cf1c7127466af533a233732'},
+ 'EVIDENCE.tsv': {'rows': 1,
+                  'sha256': 'b1da73e9097c059bf89d1e8f5c2e047510e09d76d7df8ae5e54243c6697b8fdf'},
+ 'HISTORY.tsv': {'rows': 1,
+                 'sha256': 'bc338acfd6c3b69aea45a85e24658914f0e5a49d9a7a55257f9091eebb067961'},
+ 'CORE_SELECTION.tsv': {'rows': 1,
+                        'sha256': 'a5e6dfeddb5c4a74c3a47f6fb130014d90025f1989ae3d8fa4fb87697461ee3c'}}
+
+V105_CLAIM = 'HOMOGENEOUS-CAPTURE-CURRENT-RECORD'
+
+V105_PROOF_CONTRACT = {'begin': '### HOMOGENEOUS-CAPTURE-CURRENT-RECORD [T]\n',
+ 'end': '## 16. p = 5 and the wall\n',
+ 'claim_marker': '### HOMOGENEOUS-CAPTURE-CURRENT-RECORD [T]\n',
+ 'bytes': 32825,
+ 'sha256': '3ca91d436e687161d8c16751af419217f5c2074a5d2b48c34cb06581bf18bec8'}
+
+V105_REPRODUCTION = 'C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N'
+
+V105_REPRODUCTION_FILES = {'EXPECTED.txt': {'bytes': 708,
+                  'sha256': '46a5221d8fea9d0c8855c5d18d2823381053c7f1e64d538452bb3afa48d09441'},
+ 'README.md': {'bytes': 6646,
+               'sha256': '07291e9f06da294c85f6c69617e186c5f095882580865581eead22de07acd9c1'},
+ 'RUN.md': {'bytes': 9574,
+            'sha256': '5911750f27ff9f93b03ee25a5ad03c646e62a3eaaa22220298b9dfe38858f1d1'},
+ 'verify.py': {'bytes': 58164,
+               'sha256': 'd1f82078039f09e69010048d31a4f49cbfdbc6cfa9ac126d30beb8e2df2691b6'}}
+
+V105_BUNDLE_SHA256 = '23c51d03ab2b4cc932390b73ee248c4e817c2a81dd8f0af39cb09ec0fb3d454d'
+
+V105_REPRODUCTIONS = ('C-FIELD-J-CONTENT-TRANSPORT-N',
+ 'C-FIELD-J-CONTENT-TRANSPORT-REVIEW-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-N',
+ 'C-FIELD-J-INTERNAL-CONTROL-REVIEW-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-N',
+ 'C-FIELD-J-LOCAL-INSTRUMENT-REVIEW-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-N',
+ 'C-FIELD-J-PREPARATION-MECHANISM-REVIEW-N',
+ 'C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N',
+ 'PHOTON-Z5-EXACT-HEATBATH-KERNEL',
+ 'alpha-exact-lemma',
+ 'alpha-value',
+ 'born-faces',
+ 'born-quartet',
+ 'census',
+ 'color-ladder',
+ 'cosmology-register',
+ 'coupling-metrology',
+ 'dirac-ladder',
+ 'force-born-dictionary',
+ 'foundations-places',
+ 'gravity-chain',
+ 'hyperplane-codec',
+ 'kernel',
+ 'kernel-connectivity',
+ 'mass-ladder',
+ 'maxwell',
+ 'native-quadratic-obstructions',
+ 'observer-boost',
+ 'pentit-p5-closure',
+ 'photon-electron',
+ 'qdd-route-a',
+ 'quadratic-memory-l5',
+ 'scalar-hermitian-norm',
+ 'status-separation',
+ 'u_raw_residue_port',
+ 'weinberg')
+
+V105_BOUNDARY_CLAUSES = ('A pre-existing \\(d_1\\) by itself is not a binding herald.',
+ 'The occupation intertwiner below is not an intertwiner from the original six-pentit checkpoint '
+ 'map \\(U\\)',
+ 'The model is also distinct from the funded receiver in COMMON-HISTORY-FUNDED-AREA-RECEIVER.',
+ 'The order is \\(U=U_0C\\), with the right factor first.',
+ 'one macrostep is two synchronized microticks.',
+ 'This is an isometry on the entire old-memory/reference state.',
+ 'Its old information moves coherently into the pulse label',
+ 'The event accepts all old-memory output labels.',
+ 'local current of spectral energy from the local charge current (H7).',
+ 'not supply a finite-resource preparation',
+ 'a finite-time effect with controlled false positives',
+ 'a quantitative finite-interval or future-uniform retention bound.',
+ 'The mathematical spectral weight is not a physical occurrence postulate;',
+ 'QDD-INSTRUMENT-APPARATUS.',
+ 'p(Q_{\\rm full})\\ge p(Q_{\\rm win})>2/10^{28}.')
+
+V105_CHECKS = (('V105-PRIOR-BYTES',
+  'thirteen complete v105 inputs and the validated 37-directory inventory reconstruct exact public '
+  'v104 before all 177 unchanged historical guards'),
+ ('V105-CONNECTED-THEOREM',
+  'one connected L1 asymptotic theorem binds exact scope and declaration additions; all 577 claims '
+  'retain the declared status partition'),
+ ('V105-DEPENDENCIES',
+  'two exact mathematical premises and one apparatus boundary retain every prior dependency '
+  'without making the open physical owner a theorem premise'),
+ ('V105-OWNER-BOUNDARY',
+  'all 576 prior claims and 26 live owners, gates and Frontier programs remain exact; 41 prior '
+  'CORE selections gain one pinned theorem selection'),
+ ('V105-PROOF-EVIDENCE',
+  'the complete connected Canon proof and unchanged accepted four-file reproduction bundle retain '
+  'the exact quantitative certificate and evidence identity'),
+ ('V105-PHYSICAL-BOUNDARY',
+  'the occupation law, joint event and reference-preserving record remain distinct from checkpoint '
+  'derivation, finite operations, spectral-energy current and physical occurrence'),
+ ('V105-REPRO-INVENTORY',
+  'exactly one pinned reproduction extends the inventory from 36 to 37; its validated historical '
+  'view retains all previous inventory predicates without scientific execution'))
+
+
+@lru_cache(maxsize=1)
+def v105_current_snapshot():
+    """Admit a fixed input snapshot only after all current contracts validate.
+
+    A missing or changed Canon input, unexpected reproduction directory, or
+    changed accepted reproduction source rejects the entire historical view.
+    RUNS receipts and interpreter caches are not scientific source bytes.
+    """
+    data = {}
+    try:
+        for name, contract in V105_INPUT_PATCH.items():
+            content = v106_previous_bytes(ROOT / 'canon' / name)
+            if content is None:
+                return None
+            if (len(content) != contract['current_bytes']
+                    or hashlib.sha256(content).hexdigest() != contract['current_sha256']):
+                return None
+            data[name] = content
+        inventory = frozenset(v106_previous_reproduction_dirs())
+        if len(inventory) != 37 or inventory != frozenset(V105_REPRODUCTIONS):
+            return None
+        if inventory != frozenset(V103_REPRODUCTIONS) | {V105_REPRODUCTION}:
+            return None
+        folder = REPRODUCE / V105_REPRODUCTION
+        files = sorted((path for path in folder.rglob('*') if path.is_file()
+                        and '__pycache__' not in path.parts and path.suffix != '.pyc'
+                        and 'RUNS' not in path.relative_to(folder).parts),
+                       key=lambda path: path.relative_to(folder).as_posix())
+        if {path.relative_to(folder).as_posix() for path in files} != set(V105_REPRODUCTION_FILES):
+            return None
+        manifest = []
+        for path in files:
+            contract = V105_REPRODUCTION_FILES[path.relative_to(folder).as_posix()]
+            content = path.read_bytes()
+            sha256 = hashlib.sha256(content).hexdigest()
+            if len(content) != contract['bytes'] or sha256 != contract['sha256']:
+                return None
+            manifest.append(sha256 + '  ' + path.relative_to(ROOT).as_posix() + '\n')
+        bundle_sha256 = hashlib.sha256(''.join(manifest).encode('utf-8')).hexdigest()
+        if bundle_sha256 != V105_BUNDLE_SHA256:
+            return None
+    except OSError:
+        return None
+    return {'canon': data, 'reproductions': inventory, 'bundle_sha256': bundle_sha256}
+
+
+@lru_cache(maxsize=13)
+def v105_previous_bytes(path):
+    """Reconstruct exact v104 only from the completely validated v105 view."""
+    if path.parent != ROOT / 'canon' or path.name not in V105_INPUT_PATCH:
+        return None
+    snapshot = v105_current_snapshot()
+    if snapshot is None:
+        return None
+    patch = V105_INPUT_PATCH[path.name]
+    lines = snapshot['canon'][path.name].decode('utf-8').splitlines(keepends=True)
+    for first, last, original in reversed(patch['restore']):
+        if not 0 <= first <= last <= len(lines):
+            return None
+        lines[first:last] = original.splitlines(keepends=True)
+    previous = ''.join(lines).encode('utf-8')
+    if (len(previous) != patch['prior_bytes']
+            or hashlib.sha256(previous).hexdigest() != patch['prior_sha256']):
+        return None
+    return previous
+
+
+def v105_previous_reproduction_dirs():
+    """Remove only the one admitted addition from the validated actual set."""
+    snapshot = v105_current_snapshot()
+    return (set(snapshot['reproductions']) - {V105_REPRODUCTION}
+            if snapshot is not None else set())
+
+
+def v105_current_checks():
+    """Audit v105 separately; all historical predicates retain their scope."""
+    snapshot = v105_current_snapshot()
+    if snapshot is None:
+        return [(tag, description, False) for tag, description in V105_CHECKS]
+    names = tuple(name for name in V105_INPUT_PATCH if name.endswith('.tsv'))
+    prior = {name: v87_table_bytes(v105_previous_bytes(ROOT / 'canon' / name))
+             for name in names}
+    current = {name: v87_table_bytes(snapshot['canon'][name]) for name in names}
+    old_index = {row['claim_id']: row for row in prior['REGISTRY.tsv']}
+    index = {row['claim_id']: row for row in current['REGISTRY.tsv']}
+    normative = {row['item_id']: row for row in current['NORMATIVE.tsv']}
+    evidence = {row['claim_id']: row for row in current['EVIDENCE.tsv']}
+    additions = {name: current[name][len(prior[name]):] for name in V105_ADDITIONS}
+    exact_additions = all(current[name][:len(prior[name])] == prior[name]
+        and len(additions[name]) == contract['rows']
+        and v104_rows_sha256(additions[name]) == contract['sha256']
+        for name, contract in V105_ADDITIONS.items())
+    claim = V105_CLAIM
+    row, norm, ev = index.get(claim, {}), normative.get(claim, {}), evidence.get(claim, {})
+    exact_theorem = (row.get('status') == 'T'
+        and norm.get('item_type') == 'THEOREM' and norm.get('claim_id') == claim
+        and norm.get('status') == 'T' and norm.get('layer') == 'L1'
+        and norm.get('gate_ids') == ''
+        and norm.get('statement_source') == 'canon/CANON.md::' + claim)
+    declarations = additions['HISTORY.tsv']
+    exact_declaration = len(declarations) == 1 and all(
+        item['claim_id'] == claim and item['event_type'] == 'DECLARE'
+        and item['previous_status'] == '-' and item['new_status'] == 'T'
+        and item['release'] == 'canon-v105-candidate'
+        and item['scope_sha256'] == hashlib.sha256(row.get('scope', '').encode()).hexdigest()
+        and item['evidence_sha256'] == ev.get('sha256')
+        and item['evidence_location'] == ev.get('location')
+        for item in declarations)
+    dependencies = additions['DEPENDENCIES.tsv']
+    exact_dependencies = (len(dependencies) == 3
+        and current['DEPENDENCIES.tsv'] == prior['DEPENDENCIES.tsv'] + dependencies
+        and {(item['depends_on'], item['relation']) for item in dependencies} == {
+            ('CONTACT-W-SPECTRAL-READING', 'REQUIRES'),
+            ('CONTACT-W-BOUND-PAIR-RESPONSE', 'REQUIRES'),
+            ('QDD-INSTRUMENT-APPARATUS', 'BOUNDED_BY')}
+        and all(item['item_id'] == claim and item['depends_on'] in normative
+                for item in dependencies)
+        and index.get('QDD-INSTRUMENT-APPARATUS', {}).get('status') == 'O')
+    old_live = {key: item for key, item in old_index.items() if item['status'] in {'H', 'O'}}
+    live = {key: item for key, item in index.items() if item['status'] in {'H', 'O'}}
+    unchanged_owners = (len(old_index) == 576
+        and all(index.get(key) == item for key, item in old_index.items())
+        and old_live == live and len(live) == 26
+        and all(current[name] == prior[name] for name in ('GATES.tsv', 'FRONTIER_PROGRAMS.tsv'))
+        and snapshot['canon']['FRONTIER.md'] == v105_previous_bytes(FRONTIER)
+        and len(prior['CORE_SELECTION.tsv']) == 41
+        and additions['CORE_SELECTION.tsv'] == [{'rank': '42', 'claim_id': claim}]
+        and current['CORE_SELECTION.tsv'] == prior['CORE_SELECTION.tsv'] + additions['CORE_SELECTION.tsv'])
+    canon = snapshot['canon']['CANON.md'].decode('utf-8')
+    contract = V105_PROOF_CONTRACT
+    first = canon.find(contract['begin'])
+    last = canon.find(contract['end'], first + len(contract['begin'])) if first >= 0 else -1
+    block = canon[first:last].encode('utf-8') if 0 <= first < last else b''
+    exact_proof = (canon.count(contract['begin']) == 1
+        and block.decode('utf-8').count(contract['claim_marker']) == 1
+        and len(block) == contract['bytes']
+        and hashlib.sha256(block).hexdigest() == contract['sha256'])
+    location = 'reproduce/' + V105_REPRODUCTION
+    exact_evidence = (row.get('evidence') == location
+        and ev.get('evidence_kind') == 'REPRODUCTION' and ev.get('location') == location
+        and ev.get('hash_mode') == 'bundle-manifest-sha256-v1'
+        and ev.get('architecture_requirement') == 'two-architecture'
+        and ev.get('sha256') == snapshot['bundle_sha256'] == V105_BUNDLE_SHA256)
+    normalized = ' '.join(block.decode('utf-8').split())
+    exact_boundaries = all(clause in normalized for clause in V105_BOUNDARY_CLAUSES)
+    counts = {status: sum(item['status'] == status for item in index.values())
+              for status in {item['status'] for item in index.values()}}
+    metrics = {item['metric']: item['value'] for item in current['STATUS_COUNTS.tsv']}
+    results = (
+        len(V105_INPUT_PATCH) == 13 and set(V105_INPUT_PATCH) == set(V104_INPUT_PATCH)
+        and all(v105_previous_bytes(ROOT / 'canon' / name) is not None for name in V105_INPUT_PATCH)
+        and all(contract['prior_bytes'] == V104_INPUT_PATCH[name]['current_bytes']
+                and contract['prior_sha256'] == V104_INPUT_PATCH[name]['current_sha256']
+                for name, contract in V105_INPUT_PATCH.items()),
+        len(index) == 577 and set(index) == set(old_index) | {claim}
+        and exact_additions and exact_theorem and exact_declaration
+        and counts == {'T': 434, 'D': 59, 'C': 39, 'H': 2, 'O': 24, 'F': 19}
+        and metrics == {'claims': '577', 'status_T-LOCK': '0', 'status_T': '434',
+            'status_D': '59', 'status_C': '39', 'status_H': '2', 'status_O': '24',
+            'status_F': '19', 'live_H_O': '26', 'reproductions': '37',
+            'evidence_none': '159', 'evidence_one-architecture': '9',
+            'evidence_recorded-audit': '31', 'evidence_two-architecture': '378'},
+        exact_additions and exact_dependencies,
+        unchanged_owners,
+        exact_proof and exact_evidence,
+        exact_proof and exact_boundaries and exact_dependencies and unchanged_owners,
+        len(snapshot['reproductions']) == 37
+        and snapshot['reproductions'] == set(V103_REPRODUCTIONS) | {V105_REPRODUCTION}
+        and v105_previous_reproduction_dirs() == set(V103_REPRODUCTIONS)
+        and len(V105_REPRODUCTION_FILES) == 4 and exact_evidence,
+    )
+    return [(tag, description, ok) for (tag, description), ok in zip(V105_CHECKS, results)]
 
 
 # Exact v104 release accounting and reversible public v103 reconstruction.
@@ -525,7 +12937,9 @@ def v104_previous_bytes(path):
     patch = V104_INPUT_PATCH.get(path.name)
     if patch is None:
         return None
-    current = path.read_bytes()
+    current = v105_previous_bytes(path)
+    if current is None:
+        return None
     if (len(current) != patch['current_bytes']
             or hashlib.sha256(current).hexdigest() != patch['current_sha256']):
         return None
@@ -550,7 +12964,7 @@ def v104_current_checks():
     names = tuple(name for name in V104_INPUT_PATCH if name.endswith('.tsv'))
     prior = {name: v87_table_bytes(v104_previous_bytes(ROOT / 'canon' / name))
              for name in names}
-    current = {name: v87_table_bytes((ROOT / 'canon' / name).read_bytes())
+    current = {name: v87_table_bytes(v105_previous_bytes(ROOT / 'canon' / name))
                for name in names}
     old_index = {row['claim_id']: row for row in prior['REGISTRY.tsv']}
     index = {row['claim_id']: row for row in current['REGISTRY.tsv']}
@@ -599,8 +13013,8 @@ def v104_current_checks():
         and all(row['claim_id'] in V104_IDS and row['rank'] == str(31 + number)
                 for number, row in enumerate(additions['CORE_SELECTION.tsv']))
         and v104_rows_sha256(additions['CORE_SELECTION.tsv']) == V104_ADDITIONS['CORE_SELECTION.tsv']['sha256']
-        and FRONTIER.read_bytes() == v104_previous_bytes(FRONTIER))
-    canon = CANON.read_bytes().decode('utf-8')
+        and v105_previous_bytes(FRONTIER) == v104_previous_bytes(FRONTIER))
+    canon = (v105_previous_bytes(CANON) or b'').decode('utf-8')
     exact_proofs = set(V104_PROOF_CONTRACTS) == set(V104_IDS)
     for claim, contract in V104_PROOF_CONTRACTS.items():
         first = canon.find(contract['begin'])
@@ -679,7 +13093,7 @@ def v104_current_checks():
         exact_proofs and exact_evidence and exact_bundle,
         exact_source,
         len(V103_REPRODUCTIONS) == 36
-        and {path.name for path in REPRODUCE.iterdir() if path.is_dir()} == set(V103_REPRODUCTIONS),
+        and v105_previous_reproduction_dirs() == set(V103_REPRODUCTIONS),
     )
     return [(tag, description, ok) for (tag, description), ok in zip(V104_CHECKS, results)]
 
@@ -1477,7 +13891,7 @@ def v103_current_checks():
         unchanged_owners,
         scope_boundary,
         len(V103_REPRODUCTIONS) == 36
-        and {path.name for path in REPRODUCE.iterdir() if path.is_dir()} == set(V103_REPRODUCTIONS)
+        and v105_previous_reproduction_dirs() == set(V103_REPRODUCTIONS)
         and set(V103_REPRODUCTIONS) == set(V102_REPRODUCTIONS),
     )
     return [(tag, description, ok) for (tag, description), ok in zip(V103_CHECKS, results)]
@@ -2451,7 +14865,7 @@ def v102_current_checks():
         unchanged_owners,
         scope_boundary,
         len(V102_REPRODUCTIONS) == 36
-        and {path.name for path in REPRODUCE.iterdir() if path.is_dir()} == set(V102_REPRODUCTIONS)
+        and v105_previous_reproduction_dirs() == set(V102_REPRODUCTIONS)
         and set(V102_REPRODUCTIONS) == set(V100_REPRODUCTIONS) | {V101_REPRODUCTION},
     )
     return [(tag, description, ok) for (tag, description), ok in zip(V102_CHECKS, results)]
@@ -2891,7 +15305,7 @@ def v101_previous_bytes(path):
 
 def v101_previous_reproduction_dirs():
     """Expose the exact v100 inventory only after validating the v101 set."""
-    current = {path.name for path in REPRODUCE.iterdir() if path.is_dir()}
+    current = v105_previous_reproduction_dirs()
     expected = set(V100_REPRODUCTIONS) | {V101_REPRODUCTION}
     return current - {V101_REPRODUCTION} if current == expected else set()
 
@@ -2960,7 +15374,7 @@ def v101_current_checks():
         and v102_previous_bytes(ROOT / 'canon/FRONTIER.md') == v101_previous_bytes(ROOT / 'canon/FRONTIER.md'),
         exact_proofs and exact_additions,
         exact_audit and len(V100_REPRODUCTIONS) == 35
-        and len({path.name for path in REPRODUCE.iterdir() if path.is_dir()}) == 36
+        and len(v105_previous_reproduction_dirs()) == 36
         and v101_previous_reproduction_dirs() == set(V100_REPRODUCTIONS),
     )
     return [(tag, description, ok) for (tag, description), ok in zip(V101_CHECKS, results)]
@@ -21141,9 +33555,27 @@ def run():
     checks.extend(v102_current_checks())
     checks.extend(v103_current_checks())
     checks.extend(v104_current_checks())
+    checks.extend(v105_current_checks())
+    checks.extend(v106_current_checks())
+    checks.extend(v107_current_checks())
+    checks.extend(v108_current_checks())
+    checks.extend(v109_current_checks())
+    checks.extend(v110_current_checks())
+    checks.extend(v111_current_checks())
+    checks.extend(v112_current_checks())
+    checks.extend(v113_current_checks())
+    checks.extend(v114_current_checks())
+    checks.extend(v115_current_checks())
+    checks.extend(v116_current_checks())
+    checks.extend(v117_current_checks())
+    checks.extend(v118_current_checks())
+    checks.extend(v119_current_checks())
+    checks.extend(v120_current_checks())
+    checks.extend(v121_current_checks())
+    checks.extend(v122_current_checks())
 
     print("TWIST-J theorem/dictionary separation audit")
-    print("historical guards: exact reconstructed v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v104")
+    print("historical guards: exact reconstructed v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v122")
     print("exact algebra and finite computations remain distinct from physical readings")
     print()
     passed = 0

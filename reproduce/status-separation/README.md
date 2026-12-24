@@ -12,8 +12,7 @@ The audit reads `canon/REGISTRY.tsv`, `canon/NORMATIVE.tsv`,
 `canon/CORE_SELECTION.tsv`, `canon/FRONTIER.md`, `canon/CANON.md`, the frozen
 v70 successor-manifest package, and the minimal-reproduction directory
 inventory, uses the Python standard library,
-and emits deterministic text. Its one hundred seventy-seven checks cover the current
-registry partition,
+and emits deterministic text. The inherited 232 checks cover earlier registry partitions,
 the axiom and plenum, the two arithmetic places, the carry lifts, the
 checkpoint no-go, the exact KERNEL-Z6-SYNCHRONIZATION all-n theorem, the
 branch-invariant C8-BILINEAR-SHADOW theorem, the exact boost drift and
@@ -139,7 +138,7 @@ Run from the repository root:
 python3 reproduce/status-separation/verify.py
 ```
 
-Expected: byte-identical output to `EXPECTED.txt`, `RESULT 177/177 ALL PASS`,
+Expected: byte-identical output to `EXPECTED.txt`, `RESULT 241/241 ALL PASS`,
 exit 0, and empty stderr.
 
 The v75 check pins eight new theorem rows at their exact scopes and frozen
@@ -887,3 +886,503 @@ PASS lines and seven specified new descriptions before execution. It is not
 a captured run receipt. This is maintenance of the existing release audit;
 replay acceptance belongs to the distinct subsequently frozen successor
 candidate. No earlier frozen candidate is rewritten.
+
+
+## Public Canon v105 boundary
+
+Seven structural guards extend the release audit to v105 while preserving all
+177 earlier predicates, constants and PASS descriptions. The adapter first
+validates the byte count and SHA-256 of all thirteen complete current Canon
+inputs, the exact 37-directory reproduction inventory, and all four accepted
+source files of C-HOMOGENEOUS-CAPTURE-CURRENT-RECORD-N. A mismatch rejects
+the historical view; it never falls back to raw current bytes or a fabricated
+old directory set. Exact inverse edits then reconstruct public v104 at
+`e6240e2689bb22aab5f02bad90b75d3692bb96d9`; those thirteen prior inputs are
+also byte-identical at accepted source commit
+`44a2d76e9888d42a5eec5082752e4439b9f0f354`. Every reconstructed file must
+match its complete v104 byte count and SHA-256 before entering the unchanged
+v104-to-v103 reconstruction chain.
+
+Only four historical Canon reads are routed through the new adapter: the
+v104 inverse-patch input and its current table, Frontier and Canon-proof
+reads. Five inventory reads in the v104, v103, v102 and v101 layers use the
+validated actual set with exactly the one new directory removed. The v101
+layer still checks its 36-directory contract before removing its own named
+addition for the older chain. No earlier count predicate is broadened.
+
+The new guards bind one connected L1 asymptotic theorem, its complete inline
+proof, exact scope and declaration, two mathematical premise edges and the
+separate apparatus boundary. The accepted four-file reproduction bundle is
+byte-pinned without executing or importing its scientific verifier. All 576
+prior claims, all 26 live H/O owners, gates, Frontier programs and Frontier
+text stay exact. The 41 prior CORE selections gain only this theorem at
+rank 42. Current totals are 577 claims, T434/D59/C39/H2/O24/F19 and 37
+reproductions.
+
+The declared occupation-space law is distinct from derivation from the
+original checkpoint U. The positive joint asymptotic event preserves
+arbitrary old memory and reference correlations; a pre-existing receiver
+label is not a binding herald. Charge current does not become a local
+spectral-energy current. Finite preparation, a selective finite detector,
+quantitative retention and physical occurrence remain outside the theorem,
+with QDD-INSTRUMENT-APPARATUS retaining its open scope.
+
+The 184-check EXPECTED transcript is authored before execution from all 177
+unchanged earlier PASS lines and seven specified new descriptions. It is not
+a run receipt, a fresh scientific campaign or an evidence-class promotion.
+This maintenance changes only the existing structural release audit. Actual
+execution and cross-architecture acceptance belong to the subsequently
+frozen complete successor candidate; no earlier frozen tree is rewritten.
+
+
+## Public Canon v106 boundary
+
+Eight structural guards extend the existing release-accounting chain to v106. All thirteen complete current Canon inputs are pinned by byte count and SHA-256. Only explicit inverse line edits reconstruct exact public v105 at `892a0b11089d34e241e1eb76d2c03247022d18e6`; every reconstructed file must match its complete prior hash. The original v105 input reader and inventory reader consume that validated view. All 184 prior predicates, constants and PASS descriptions remain unchanged.
+
+The new guards bind 16 inline L1 theorem rows, 1 explicit definition, 29 exact reviewed source files, complete proof blocks, scope hashes, declarations and dependency additions. All 577 earlier claims and all 26 live H/O owners retain their exact rows. Gates, Frontier programs, Frontier text and the 37-directory reproduction inventory are unchanged. The individual supplied models retain their own premises and do not acquire native preparation, physical occurrence or a complete physical apparatus through consolidation.
+
+The 192-check EXPECTED transcript was authored from all 184 unchanged earlier PASS lines and eight specified new guard descriptions before execution. It is not captured output or a run receipt. This structural audit executes no scientific verifier. Replay and cross-architecture acceptance belong to the subsequently frozen complete release candidate.
+
+
+## Public Canon v107 boundary
+
+Eight structural guards extend the audit to the independently reviewed narrow
+contact/preparation fold. The complete thirteen current Canon inputs are bound
+by byte count and SHA-256; explicit inverse line edits reconstruct exact public
+v106 at a193e389fb1ddb0bdc89165b015c95a17eb1e425. Every reconstructed file must
+match its complete prior hash. Only the v106 current-input and reproduction-
+inventory readers consume this validated view. All 192 earlier predicates,
+constants and PASS descriptions remain unchanged. No old-byte fallback exists.
+
+The new guards bind four conditional L1 theorems and one open common-apparatus
+owner, their exact append-only ledgers, proofs, evidence, dependencies and
+resource boundaries. All 593 earlier claims and all 26 earlier live H/O owners
+retain their exact scopes. The new L1 owner is explicitly STOP and introduces
+no physical closure or layer gate. The new totals are 598 claims:
+T454/D59/C39/H2/O25/F19, with 27 live H/O owners.
+
+All 43 accepted source files from
+95454af39bfaa932963939d613c584415b56a653 retain exact byte counts, SHA-256 and Git
+blob identities. The complete seven-file minimum probe retains its bundle hash
+and two-architecture evidence. The contact, retained-bank and fixed-word
+theorems are proof-carried inline statements; the common-apparatus owner also
+uses an inline scope identity. Their evidence is not relabelled as finite
+computation. The independent review's declared scope, known-input preparation
+with exactly four auxiliary slots, conserved initial trace accounts, retained-
+output limits and unproved same-carrier composition remain explicit.
+
+The unchanged accepted contact verifier and expected transcript are installed
+in the new three-file relative-contact reproduction. Its exact bundle extends
+the actual reproduction inventory from 37 to 38. The outer adapter removes
+only that named directory when exposing the v106 inventory. This structural
+audit imports and executes no scientific verifier; ordinary repository CI
+separately replays the contact audit on both architectures.
+
+The 200-check EXPECTED transcript is authored before execution from the 192
+unchanged PASS lines and eight specified new descriptions. It is not captured
+output or a run receipt. Formal replay starts only after the complete content
+candidate has been frozen and publicly pushed. No earlier frozen tree is
+rewritten.
+
+
+## Public Canon v108 boundary
+
+Eight current structural guards extend the exact inverse chain to v108. All
+thirteen complete current Canon inputs are pinned by byte count and SHA-256.
+Explicit inverse line edits reconstruct public v107 at
+0c33e2b281e39127c269ef5dd7f5b529a62e9e65 before the unchanged historical
+predicates run. Only the v107 input and reproduction-inventory readers consume
+that validated view. All 200 prior predicates, module constants and PASS
+descriptions remain unchanged; there is no old-byte fallback.
+
+Four proof-carried rhythm theorems are added at L1. The stable
+RELATIVE-CONTACT-COMMON-APPARATUS-OPEN identifier changes from O to T only for
+the independently reviewed finite two-input, 56-slot contact-and-permutation
+construction. Its complete prepared input family, 46 designated auxiliary
+slots, accounts 128/156, four retained record banks and finite stock-funded
+reuse remain explicit. Ten input slots are allocated; only eight vary.
+Prepared inputs and the five supplied whole-slot swaps are premises. The
+result does not supply native U, arbitrary post-start external loading,
+regeneration of spent memory or a physical energy/time calibration.
+
+The owner keeps its complete two-architecture public-probe evidence. The
+four general rhythm theorems use inline scope-hashed proofs; the exposed
+one-architecture rhythm census and reported extra review computation are not
+promoted. All 42 accepted source files from the probe, independent review
+and rhythm package retain exact bytes, SHA-256 and Git blob identities.
+
+All 597 other prior claim rows and all 26 remaining live H/O owners are
+unchanged. No gate is added, removed or relabelled; the separate native
+memory-contact and physical-apparatus owners remain open. Only the closed
+owner leaves the Frontier program. The resulting partition is 602 claims:
+T459/D59/C39/H2/O24/F19. The reproduction inventory remains exactly 38.
+
+EXPECTED.txt is authored before execution by retaining the 200 historical
+PASS lines and appending eight specified structural descriptions. It is not
+a captured run receipt. This audit imports and executes no scientific
+verifier. The first replay of the complete successor candidate occurs only
+after its public immutable pin and readback.
+
+
+## Public Canon v109 boundary
+
+Eight current structural guards extend the exact inverse chain to v109.
+All thirteen complete current Canon inputs are pinned by byte count and
+SHA-256. Explicit inverse line edits reconstruct public v108 at
+17de90b58f814238e151aac77badde6654b52627 before the 208 unchanged historical
+predicates run. Only the v108 current-input and reproduction-inventory
+readers consume that validated view. All prior module constants and PASS
+descriptions remain unchanged. There is no old-byte fallback.
+
+Six L1 theorems cover the positional bank copier, its four-place obstruction,
+finite funded workbank reuse, the first-tick affine trace transfer, the marked
+carry mirror and fixed-input carry precision. One separate L1 computation
+records the finite carry circuit. Their exact statements and proof blocks
+are byte-pinned in the Canon. The contact construction and native receiver
+construction retain their own laws and supplied interfaces. The fold adds
+neither a native memory-contact bridge nor physical apparatus closure.
+
+The six theorems use inline scope-hashed evidence. The finite computation
+uses the complete two-architecture public probe probes/P-NATIVE-RECEIVER-CARRY-MIRROR-1.
+All 48 files in 6 accepted source/review directories retain exact
+bytes, SHA-256 and Git blob identities. Source review is distinguished from
+the authoring session's structural audit; this adapter is not an independent
+mathematical acceptance or a scientific reproduction of those packages.
+
+All 602 prior claims, all 26 live H/O owners, every gate and the Frontier
+remain unchanged. Two Core selections refer to funded workbank reuse and
+the finite carry circuit. The registry partition is 609 claims:
+T465/D59/C40/H2/O24/F19. The reproduction inventory remains exactly 38.
+
+EXPECTED.txt is authored before execution by retaining all 208 historical
+PASS lines and appending eight specified structural descriptions. It is
+not a captured run receipt. This audit imports and executes no scientific
+verifier. The successor candidate is replayed only after its immutable
+public content pin and readback under the release procedure.
+
+
+## Public Canon v110 boundary
+
+Eight current structural guards extend the exact inverse chain to v110.
+All thirteen complete current Canon inputs are pinned by byte count and
+SHA-256. Explicit inverse line edits reconstruct public v109 at
+e6dfc3de9659139d654000954733c084b8a6b86b before all 216 unchanged historical
+predicates run. Only the v109 current-input and reproduction-inventory
+readers consume that validated view. All prior module constants, predicates
+and PASS descriptions remain unchanged. There is no old-byte fallback.
+
+Three L1 theorem proofs cover the five-height compiler, prepared-height
+finite apparatus and all-integer affine phase obstruction. Their exact
+scope rows, declarations, dependencies, history, proof blocks and inline
+scope-hashed evidence are pinned. All 609 prior claim rows and scopes, all
+26 live H/O owners, every gate and the Frontier are preserved. The partition
+is 612 claims: T468/D59/C40/H2/O24/F19. Supplied prepared inputs, fixed program
+order, finite fresh archives and the stated affine all-integer hypotheses
+remain explicit; no autonomous preparation, physical interpretation or
+native-U bridge is inferred.
+
+The accepted source inventory contains 55 files, bound to their exact public
+commits, bytes, Git blobs and SHA-256 values. The five synthesis audit files,
+three supplementary S3 reproduction files and one metadata tooling test are
+also bound, giving 64 checked source and integration files. The review's
+disclosed exposure,
+pre-freeze implementation repairs and missing initial failed-run artifacts
+remain part of that fixed disposition. This authoring-session structural
+adapter is not another independent scientific review.
+
+The first frozen v110 integration attempt returned 216/224 because its
+directory map omitted the existing forward-filter inventory. The preserved
+[failure disposition](../../notes/canon/V110-SYNTHESIS/FAILURE-1.md) records
+the missing key and the unchanged failed pin. This successor adds that
+literal mapping and binds the disposition; all functions, EXPECTED.txt
+bytes and 224 criteria remain unchanged. A successful corrected candidate
+is not a first-attempt PASS.
+
+The second candidate passed the 224-guard and S3 direct audits, then failed
+two tooling unit tests whose exact metadata expectations still described
+v109. The preserved
+[second failure disposition](../../notes/canon/V110-SYNTHESIS/FAILURE-2.md)
+records that outcome. This third candidate binds the corrected metadata test
+and updated disposition without changing Canon, functions, EXPECTED.txt or
+224 criteria. Engineering metadata unit tests may run during preparation;
+the first scientific audit of this candidate still follows its immutable
+public content pin and byte readback. The earlier CI failure remains a
+failure, not a completed two-architecture gate.
+
+The actual inventory is exactly 40 directories: the historical 38 plus the
+already accepted post-v109 C-FORWARD-ONLY-CAPTURE-FILTER-N supplement and the
+new s3-height-phase supplement. The four forward-filter files remain pinned
+at 68c57f1e5d1dbd17abeec941ef1d9e01bd9f8d4d; no forward-filter claim enters
+this fold. Only after validating both exact supplemental inventories and
+the complete 40-directory set does the adapter remove those two names from
+the historical inventory view. It does not bypass an unrecognized directory.
+
+The new S3 wrapper separately executes the unchanged finite compiler and
+assembly audits through the ordinary full reproduction jobs. Its bytes are
+checked here, but this structural adapter imports and executes no scientific
+verifier. The three T rows use INLINE_CANON evidence with architecture
+requirement none; no new REPRODUCTION evidence row or formal RUNS obligation
+is introduced.
+
+EXPECTED.txt is authored before execution by preserving all 216 historical
+PASS descriptions and appending eight specified structural descriptions.
+It is not a captured run receipt. The first execution of this complete
+successor candidate occurs only after its immutable public content pin and
+byte readback. Direct-run stdout, stderr and failures are retained outside
+the repository; full CI separately executes both required architectures.
+
+
+## Public Canon v111 boundary
+
+Eight structural guards extend the exact inverse chain to v111. Thirteen
+complete current Canon inputs are bound by byte count and SHA-256. Explicit
+inverse line edits reconstruct public v110 at
+d52f741fe45c8d0d66f9d375ab13325215a3c9af before all 224 historical guards run.
+The existing current-summary tooling test also has a separately bound exact
+inverse, because v110 source custody includes that file. Only the v110
+snapshot reads these validated prior views. Every historical predicate,
+constant, PASS description and ordering is retained. There is no old-byte
+fallback and no historical source is fetched at runtime.
+
+The fold adds seven L1 theorems and two L1 computations. All nine scope,
+normative, evidence and declaration rows and all added dependencies are exact.
+Every previous 612 claim row and scope is unchanged. All 26 H/O owners,
+gates, Frontier programs, Frontier text and Core selections are unchanged.
+The partition is T475/D59/C42/H2/O24/F19, totalling 621 claims. The generic
+escape implication is T; the finite plenum certificate and prepared record
+consequence are C. A T claim cannot require a C or open premise. The C record
+may require its C certificate and keeps its analytical future extension.
+
+Complete proof sections retain the distinct conservative and funded laws,
+the restricted common-payer family, finite stock, identity-refusal boundary,
+supplied plenum preparation, specified phase family and counted passive
+clock. Equality of the two preparations is S,H,Q only; their reduced colour
+words differ. The new record transfers an existing persistent distinction.
+Receiver-only account equality does not hide the outgoing packet sign or
+other whole-field differences. Receiver/site discovery was result-exposed.
+Active full-chain reading, formation, reuse, native full U, occurrence and
+physical calibration remain outside these results.
+
+All 37 files in the six accepted source directories are bound to their exact
+public source pins, bytes, SHA-256 and Git blob identities. This includes
+both neutral architecture receipts. Both C evidence rows bind the eight
+non-RUNS files of reproduce/plenum-full-chain-record, including RUN.md and
+RESULT.md, with the ordinary bundle serialization and two-architecture
+requirement. The earlier six-file intake manifest does not replace that
+complete evidence bundle. Seven T rows retain inline scope-hashed evidence.
+This structural check is neither an independent mathematical review nor an
+execution of the scientific verifiers. The preparation session's separately
+tasked internal reviews and the supplied limited independent endpoint review
+retain their disclosed scopes.
+
+The actual reproduction inventory is exactly 41 directories. Only after
+validating that set and every plenum source file does the adapter remove
+plenum-full-chain-record from the historical 40-directory view. It rejects
+an unknown directory or changed admitted file. The status-separation verifier
+does not hash itself or its own directory bundle.
+
+The frozen first v111 candidate in PR #1977 failed the tooling test's old
+current-summary counts before scientific replay. The second in PR #1978
+preserved the same Canon bytes and passed all 294 completed public probes
+on both required architectures, but failed this unchanged v110 structural
+witness when it encountered the new registry. Both frozen attempts and their
+failed workflow results are retained. This successor extends the structural
+witness; it changes no prior scientific verifier, threshold or expected
+scientific result, and all Canon bytes remain identical to those candidates.
+
+EXPECTED.txt is authored before execution by preserving PASS lines 1 through
+224 verbatim and appending eight specified structural descriptions. The new
+232 count is a contract, not an observed success. No scientific verifier is
+imported or executed by this adapter. The first execution of this complete
+successor follows its immutable public content pin and byte readback. Both
+complete architecture jobs and the exact-head activation gate must then pass.
+
+## Public Canon v112 boundary
+
+Nine structural checks extend the exact inverse chain to v112. The 13 Canon
+inputs and updated architecture metadata test are bound to the exact
+successor content bytes. Exact inverse line edits recover the prior inputs
+from Public Canon v111 at 4350f1fff2e6bcdafce10550341473e219aa6f28. Only the
+v111 input reads use these validated views. All 232 historical predicates,
+PASS descriptions and ordering are retained. There is no historical byte
+fallback or runtime fetch.
+
+The fold preserves the identifiers and statuses of all 621 previous claims,
+all 19 F rows, the 26 live H/O owners and all ten root queue positions. Five
+new claims consist of three T theorems, one D dictionary and one C
+computation. The two METRO scope records keep O: the dimensional obligation
+covers the remaining outside-common-ENC4 class and the parent R1 remains the
+complement of the full original dimensional class. The open residual gate
+and the separate adopted ENC4 normalization gate have their own owners.
+The v112 partition is T478/D60/C43/H2/O24/F19, totalling 626 claims.
+
+The statements bind the complete-state observation contract, the funded
+long-wave sector, the fixed-reference finite H3 record and the separate
+ENC4 theorem and normalization dictionary. The finite H3 evidence is the
+three-file reproduction bundle with two-architecture evidence. The two
+neutral RUNS records are pinned separately for custody. The Core selection
+and section 18 changes are presentation audits; all twelve section 18
+normative owners remain, including the open rapidity evaluation statement.
+
+The exact current inventory is 43 reproduction directories. The three-file
+post-v111 ENC4 review supplement was already on the public main base, and
+the five-file H3 reproduction was admitted through the intake. The adapter
+validates the complete directory inventory and exact admitted source bytes
+before removing only these two directory names from the v111 projection.
+It binds the public source and provenance files without hashing its own
+directory or treating structural checks as independent mathematical review.
+
+EXPECTED.txt preserves PASS lines 1 through 232 verbatim and adds nine
+predeclared descriptions. The 241-check result is an output contract,
+rather than an execution receipt. The structural adapter executes no
+scientific verifier. Formal complete replay follows the prospective
+immutable source pin and fresh byte readback, on both required architectures.
+
+## Public Canon v113 photon dictionary closure
+
+The v113 adapter checks the reviewed fold against exact v112 input bytes using
+a hash-pinned reverse patch. Every v112 and earlier assertion is evaluated on
+its own reconstructed inputs. The four additional guards check both named
+dictionary lifts, their common sealed public probe bundle and exact lifecycle
+records, and the reduction from 26 to 25 live H/O owners. The rest of the
+Frontier schedule is preserved. The aggregate partition is
+T478/D62/C43/H2/O23/F19 with 627 claims.
+
+The incidence-support and global-null-set dictionaries are restricted to the
+adopted carrier and admissible maps. The local Hermitian germ and the separated
+single-chart obstruction retain their earlier scopes. The adapter verifies the
+ledger and source custody, without replaying the photon proof or deciding a
+physical photon, continuum limit, or massless phase. The separately required
+architecture jobs replay frozen scientific evidence.
+
+## Public Canon v114 theorem and finite H3 boundaries
+
+The v114 adapter validates the current Canon and architecture metadata bytes
+and reverses the exact release delta before the 245 historical checks run.
+The first four checks pin the finite-volume D3 variance theorem and the two
+finite H3 computations, their exact registry, normative, evidence and
+declaration memberships, and their public probe manifests. The fifth checks
+the pinned rank-43 output at 159 B and 181 B against the recorded emitters
+of the natural encounters at 135 and 671. It requires the Canon and registry
+to say that 181 B emits O and supplies neither encounter. The Frontier,
+dependency and gate ledgers and the 43-directory reproduction inventory
+match v113. The status partition is T479/D62/C45/H2/O23/F19 with 630 claims.
+
+The reverse fold needs no Git history. The audit reads evidence bytes and
+does not run the scientific verifiers. The H3 additions have finite
+computation status. The D3 statement concerns the specified finite-volume
+equilibrium ensemble.
+
+## Public Canon v115 recurrent H3 transfers
+
+The v115 adapter reconstructs the exact v114 inputs before running the 250
+historical guards. Six new guards check the two finite L1 computations,
+their distinct public probe bundles and declaration records, the unchanged
+Frontier, dependency and gate ledgers, and the 43-directory reproduction
+inventory. The partition is T479/D62/C47/H2/O23/F19, totalling 632 claims.
+
+The shorter probe (#2047) gives one pair with both material transfers and
+one recurrent B2 source. Its finite census has zero such pairs with two
+recurrent sources. The 14,613 held contacts from the historical writer 28
+renewals give zero receiver material transfers and zero material-changing
+receiver operations. The extended probe (#2049) gives two recurrent B2
+sources on writer 1 of the same rank-43 trajectory. Both contacts move
+both receiver material rails with matched readiness and distinct B1/B2
+outcomes. It stops at the first pair on its first launch. Q9 stays open.
+
+The frozen default outputs report local Python checks of four events in
+#2047 and two in #2049, with zero full independent replays inside their
+respective default cutoffs. Separate supplementary records describe the
+complete five-coordinate forward replays from launch. The adapter audits
+those records and reads the frozen stdout. The architecture jobs replay the
+frozen default scientific verifiers separately.
+
+## Public Canon v116 third-cell relay and continuation
+
+The v116 adapter reconstructs the exact v115 inputs for the 256 historical
+guards. Six additional guards check both finite L1 computations, distinct
+probe and declaration records, and the unchanged Frontier, dependency and
+gate ledgers and 43-directory reproduction inventory. The partition is
+T479/D62/C49/H2/O23/F19, totalling 634 claims. The 25 live H/O entries and Q9
+remain open at their previous scopes.
+
+The original relay probe (#2053) records 102 successful B1 deliveries and
+13 successful B2 deliveries through tick 67108864. Both fixed #2049 words
+are refused at site 3 and then overwritten at site 2. The supplementary
+grouping records disjoint readiness sets among successful deliveries.
+
+The continuation (#2055) confirms the successful historical B2 and 702
+B1 and 188 B2 deliveries from reads in the later interval. It records zero
+instances of the fixed pre-C readiness in that interval. Its zero pair
+count compares successful new B1 reads against the fixed, historical and
+full B2 pools. That scope excludes old B1 reads paired with new B2 reads.
+
+The adapter reads the frozen records and checks their custody and stated
+boundaries. The separate architecture jobs run the scientific verifiers.
+
+## Public Canon v117 intervention and quadratic contact bounds
+
+The v117 adapter reconstructs the exact v116 inputs for all 262 historical
+guards. Six additional guards check the four L1 theorems and one finite L1
+computation, the reviewed source pins, the dependency edges and the 45
+reproduction directories. The partition is T483/D62/C50/H2/O23/F19,
+totalling 639 claims. The 25 live H/O scopes and the gate ledgers persist.
+
+The frozen H3 transcript distinguishes three rescued fresh intact
+positives from their three exchanged copies and records silent controls.
+The two new reproduction bundles independently replay the finite
+ingredients of the affine and native-word counts. Their boundaries
+distinguish the affine construction's reachable occupied continuation
+from the native lower bound on full ready slices.
+
+
+## Public Canon v118 L1 fold
+
+The v118 adapter reconstructs exact v117 inputs for all 268 historical
+guards. Four additional guards check that the new declarations have their
+own correctly located Canon headings, extend the ledgers without rewriting
+prior rows, and pin the reviewed public source bytes. The live-owner,
+gate-ledger and reproduction boundaries remain fixed. The adapter reads
+sealed evidence and checks custody. The public architecture jobs replay the
+scientific verifiers separately.
+
+
+## Public Canon v119 L1 fold
+
+The v119 adapter reconstructs exact v118 inputs for all 272 historical
+guards. Four additional guards verify the five correctly located Canon
+headings, the unchanged prior claim rows, the declared evidence and
+lifecycle records, and the unchanged live Frontier and gate ledgers.
+The new H3 reproduction is included in the 46-directory inventory and
+excluded from the historical inventory. The current registry has 650
+claims and 25 live H/O rows. The expected result is 276/276.
+
+## Public Canon v120, prepared currents and fixed-volume spectra
+
+The v120 checks restore all v119 inputs before running the 276 historical
+guards. They bind each RESULT.md entry to its entire public probe bundle,
+keep the rejected predecessor separate and preserve the frontier, gates,
+core selection and 46 reproduction directories. The expected result is
+280/280. These checks audit custody and scope. The architecture jobs run
+the scientific programs separately.
+
+## Public Canon v121, two inputs at one H3 site
+
+The v121 checks reconstruct the exact v120 inputs before running the
+280 historical checks. Four further checks bind the two computations
+and two theorems to their L1 statements, sole native-law premise,
+complete six-file probe and scope history. The live frontier, selection
+and gates remain unchanged. The expected result is 284/284. The separate
+probe replay checks the finite evidence. The metric argument and the
+addressed observation counterexample have direct proofs.
+
+## Public Canon v122, proton witness and dark-energy references
+
+The four additional checks restore the complete v121 inputs for the 284
+earlier guards, compare every registry field and dependency endpoint, verify
+the three reading boundaries and reproduce the proton comparison from
+`data/EXTERNAL_SOURCES.tsv`. The last check uses exact fractions, the
+published nine-place reciprocal-alpha enclosure and Machin's formula with
+alternating-series bounds. The measurement uncertainty is the CODATA
+standard uncertainty on the ratio alone. No claim threshold is inferred.
+The expected result is 288/288.
