@@ -11,6 +11,13 @@ empty stderr and `integrity=PASS`. It returned **LT for both signs** against
 the preregistered squared threshold 5041/6272640000. Consequently both
 per-sign dispositions and the overall disposition are INCONCLUSIVE.
 No result, parameter or comparison was replaced after execution.
+Fired falsifiers: none. A failed sufficient bound is not a refutation.
+
+Scope: the bare occupation encoding, the two sources psi_+ and psi_-, terms
+of support diameter at most two, and the energy Q=E0 f(U_rec) with
+f(exp(-i theta))=theta for 0<=theta<2pi. This energy is a declared choice,
+not derived. It was nominated in #1772, not merged when this record was
+written. PROOF.md restates it.
 
 ## Exact observations
 
@@ -51,7 +58,10 @@ to exclude energy-action error below E0/1200 for either setting.
 This failure of a sufficient bound does not show that any diameter-two
 Hamiltonian meets that error, that the actual forbidden tail is small, or
 that a change of source, energy, encoding or threshold is justified.
-The diameter-two question remains open. The original source family,
+This test leaves the diameter-two question open. The later probe
+[P-SOURCE-WEIGHTED-DUAL-RANGE2-1](../P-SOURCE-WEIGHTED-DUAL-RANGE2-1/RESULT.md)
+reports a conditional obstruction for both sources by a different test; it
+does not change the outcome here. The original source family,
 all 26 old-memory labels and passive references are retained.
 
 The conditional diameter-one obstruction in
@@ -108,4 +118,5 @@ are reproduction, not new selected scientific trials.
 
 Required two-architecture CI evidence belongs in the pull request once
 earned. No external independent review or Canon promotion is claimed.
-Only this probe directory changes; Public Canon v105 remains the authority.
+Only this probe directory changes. Public Canon v105 was the authority at
+the pin; STATUS.md names the current one.

@@ -15,6 +15,8 @@ a diameter-two realization nor a small true forbidden energy tail. The
 nearest-neighbor obstruction in the pinned predecessor is unchanged.
 An exact post-run bound also shows that increasing the Fourier cutoff alone
 cannot rescue this same filtered test; RESULT.md gives the short derivation.
+The later probe P-SOURCE-WEIGHTED-DUAL-RANGE2-1 reports a conditional
+diameter-two obstruction by a different test.
 
 | File | Purpose |
 |---|---|
@@ -38,4 +40,5 @@ The repository replay compares stdout exactly and requires empty stderr.
 Required GitHub x86_64 and aarch64 results are reported in the pull request
 after their actual replay logs are available. Reproduction and same-session
 reviews do not constitute independent external scientific acceptance.
-The sole authority remains ACTIVE Public Canon v105.
+Public Canon v105 was the authority at the pin; STATUS.md names the
+current one.
