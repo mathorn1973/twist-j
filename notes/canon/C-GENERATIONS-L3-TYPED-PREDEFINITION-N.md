@@ -69,7 +69,11 @@ and confined to the photon lane: four registry rows
 matching dependency and evidence rows, and the release-identity string in
 `canon/CORE.md`. No registry row, gate, dependency, layer definition, or
 scheduler label cited by this note changed between the two releases, so every
-disposition below is restated at v72 with no change of content. The
+disposition below is restated at v72 with no change of content.
+Later state at Public Canon v122: GENERATIONS-L3 is still [O] with the same
+gate and dependency floor. CURVATURE-OPERATOR-CANONICAL, quoted as [O] in
+section 11, is now [T], a classification with a nonunique result, and
+PHOTON-CONE-CONVERGENCE is [D]. The
 coordination lock base of issue #685 stays at
 `b7d7ba5d0b9f42c3ac30eda4e70e19e1494eed23`, which is history and is not
 repinned. The definition disposition remains `STOP-PREDEFINITION`.
