@@ -1,0 +1,4 @@
+G01 actual seam and contractible-flow embeddings: 18
+G02 finite five-angle profile class cardinalities: [8, 19, 20, 196]
+G03 positive, gauge-invariant local reversal witnesses: 216
+G04 four matched boundary transfers, tagged 5 by 10 physical partition digits: 50

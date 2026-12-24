@@ -1,0 +1,28 @@
+{
+  "canon": "Public Canon v119",
+  "public_main": "aec3b579fe6ec3c77d44a555bc2f773017ded43f",
+  "sources": [
+    {
+      "git_blob": "405f085ce1bd88c0b874f0cb876310b6f524134d",
+      "head": "464e7af7142d40ced87e09fb61d5cb88d148f8a2",
+      "path": "probes/P-INTEGER-POINCARE-2/EXPECTED.txt",
+      "pr": 2346,
+      "sha256": "b25e59c298d155d50985474e75ee02397e117f5e358ea60effa4b735726f335f"
+    },
+    {
+      "git_blob": "f999767169582e88e1a3053b256bd07409da3082",
+      "head": "289d3280b27e9b86b6837906766e65812d010d1b",
+      "path": "probes/P-H3-NATIVE-OPERATION-PAIR-1/core.py",
+      "pr": 2358,
+      "sha256": "72e6bda7a614db95d0e8e6af749be5f2ce0625bec7ab08b6f3c76fb76d095199"
+    },
+    {
+      "git_blob": "f999767169582e88e1a3053b256bd07409da3082",
+      "head": "62d2bd4c75e0f9d89b1c874c96fd101e944181b7",
+      "path": "probes/P-H3-INTERNAL-PROGRAM-JUNCTION-1/core.py",
+      "pr": 2360,
+      "sha256": "72e6bda7a614db95d0e8e6af749be5f2ce0625bec7ab08b6f3c76fb76d095199"
+    }
+  ],
+  "status": "NON-CANONICAL"
+}

@@ -1,0 +1,45 @@
+{
+  "architecture": "x86_64",
+  "date": "2026-12-10",
+  "python": "3.12.16",
+  "runs": [
+    {
+      "output": "verify_periodic_flows.txt",
+      "program": "verify_periodic_flows.py",
+      "returncode": 0,
+      "source_sha256": "4c2057c2169734da6c39e7a1ad9a99249e89ab723ae86125f2f798994c6c381d",
+      "stderr_bytes": 0,
+      "stdout_bytes": 3701,
+      "stdout_sha256": "fae78df8a603e7b2578a123a90a21189f82349f15804edbb7a0f5a9c502bbba3"
+    },
+    {
+      "output": "verify_minimum.txt",
+      "program": "verify_minimum.py",
+      "returncode": 0,
+      "source_sha256": "0958a6f42dd0295d4cefc02cbb122ecbdf421b19c2b6e50a06b96c6d9011975b",
+      "stderr_bytes": 0,
+      "stdout_bytes": 3186,
+      "stdout_sha256": "b7222c60115d984fd97ee4e92c5c1445b411c04f4c2580b226a301b53c71224b"
+    },
+    {
+      "output": "verify_native_bridge.txt",
+      "program": "verify_native_bridge.py",
+      "returncode": 0,
+      "source_sha256": "976be8d0b8879048dfe8075309c30a2c57994a61422b48532a454f69cf266de8",
+      "stderr_bytes": 0,
+      "stdout_bytes": 16954,
+      "stdout_sha256": "288aefa48121fe372ae6b2c04ec0a34e874adf4441827ab66b9ed78e6f4d654d"
+    },
+    {
+      "output": "verify_metric_countercheck.txt",
+      "program": "verify_metric_countercheck.py",
+      "returncode": 0,
+      "source_sha256": "76ed48fa136ee221debb5a70db5663efa9225160ff7bdddc353f0ef79fb6bcb2",
+      "stderr_bytes": 0,
+      "stdout_bytes": 657,
+      "stdout_sha256": "9b165cf09a7ba50d393f32cc52ebe110a2c313d11f064cddaca98899ae0a4f94"
+    }
+  ],
+  "status": "NON-CANONICAL local exact audit, no formal repository gate",
+  "system": "Linux"
+}
