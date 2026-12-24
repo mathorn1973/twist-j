@@ -31,7 +31,7 @@ Common phase and global sign cancel. This formula uses both sites at one cut. Th
 
 ## 2. The first strictly later response
 
-Write $w=(y_{t-1},y_t)$ and $\tau(t)=\min\{s>t:\delta_s\ne0\}$, with the trajectory continued periodically. The change $\delta_s$ is measured across B at Y alone. No test of a sum over different ticks is involved. Let
+Write $w=(y_{t-1},y_t)$ and $\tau(t)=\min\{s>t: \delta_s\ne0\}$, with the trajectory continued periodically. The change $\delta_s$ is measured across B at Y alone. No test of a sum over different ticks is involved. Let
 $$
 P(w)=\{\kappa_t:\ w\text{ occurs at }t\},\qquad
 D(w)=\{\delta_{\tau(t)}:\ w\text{ occurs at }t\}.
