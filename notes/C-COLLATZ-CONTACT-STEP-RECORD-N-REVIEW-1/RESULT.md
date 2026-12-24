@@ -1,5 +1,11 @@
 # RESULT — nezávislý posudek PR #1862, fáze 2
 
+**NON-CANONICAL.** Posudek nepřijímá žádné tvrzení a nemění žádný status.
+
+`README.md`, `PREREG.md` a `review.py` jsou zmrazené texty fáze 1. Věta
+v `README.md`, že složka obsahuje právě tři soubory, platila jen tehdy.
+Výsledek posudku je v tomto souboru.
+
 ## Rozhodnutí: PASS S POZNÁMKOU
 
 Poznámky (žádná není věcná neshoda): (i) `BREAK-EXPECTED.txt` nelze na jiné
