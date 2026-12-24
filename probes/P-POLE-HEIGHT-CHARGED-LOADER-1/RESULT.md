@@ -24,7 +24,8 @@ The search pruned each beam to at most 2000 states and each visited
 history to 20000 states. It is neither breadth-first exhaustive search
 nor a complete test of all words of length at most forty. No claim about
 nonexistence, shortest length or insufficiency of all charged helpers
-follows. The source and search parameters remain unchanged.
+follows. The source and search parameters remain unchanged. No failure
+criterion of PREREG.md section 6 fired.
 
 Because no word was found, the conditional found-word audit did not run:
 there is no new B-family loading trajectory, A-wrapper result, measured
@@ -41,7 +42,9 @@ five explicitly listed helper phases; odd-input forward lengths obey the
 phase-specific lower bounds 11 through 15; any successful B-loader's
 forward-prefix stock must obey 20<=B_load<=101 for the declared account.
 These proofs preceded execution. The non-finding neither proves nor
-refutes general reachability in the six-slot carrier.
+refutes general reachability in the six-slot carrier. The bounds for a
+successful odd input or B-loader are conditional; by the later proof in
+P-POLE-HEIGHT-ODD-ORBIT-1 no such word exists in this preparation.
 
 The inverse-funded-map recovery contract remains distinct from funding
 four separate forward contacts for each inverse. The supplied two-bank
@@ -50,9 +53,12 @@ switch, a durable copied record or free reset.
 
 ## Remaining construction
 
-The unknown-input loading interface remains open. A materially different
-search or added resources require their own prospective record; this
-identifier is completed and must not be silently extended. The native
+Later probes settled the loading question that was open at this run.
+P-POLE-HEIGHT-ODD-ORBIT-1 proves that no word loads t=-1 or t=+1 from this
+six-slot preparation, so no common loader exists here.
+P-POLE-HEIGHT-FIVE-INPUT-REPLAY-1 verifies a common five-input word after
+the blank is replaced by the helper 1+j-2j^3. This identifier is completed
+and must not be silently extended. The native
 finite-field piston to integral-slot interface is also still missing.
 
 No physical electric charge, common calibrated action, electron state,
