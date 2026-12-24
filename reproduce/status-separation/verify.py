@@ -3484,6 +3484,18 @@ V112_CHECKS = [('V112-PRIOR-BYTES',
 
 V112_SCOPE_CHANGES = frozenset(('METRO-ADMISSIBILITY', 'METRO-ADMISSIBILITY-DIM'))
 V112_ADDED_REPRODUCTIONS = frozenset(('h3-referenced-record', 'metro-enc4-review'))
+# Stored after v122 with NON-CANONICAL notes (pull request 2387). No Canon claim uses them.
+V122_NOTES_REPRODUCTIONS = frozenset((
+    'C-FINITE-HAMILTONIAN-READOUT-N',
+    'C-HOMOGENEOUS-RECORD-RETENTION-BALANCE-N',
+    'C-HOMOGENEOUS-RECORD-RETENTION-N',
+    'C-THERMAL-LAUNCH-CAPACITY-N',
+    'FIELD-CYCLOTOMIC-WINDOW-AUDIT-N',
+    'FIELD-L5-ENERGY-FUNDED-COUPLING-N',
+    'FIELD-TWO-CELL-ENERGY-TRANSFER-N',
+    'field-finite-chain-first-delivery-n',
+    'field-work-record-unit-n',
+))
 V112_STANDALONE_SOURCES = frozenset(('notes/canon/METRO-ENC4-CLOSURE-2026-11-13.md',
  'notes/canon/METRO-ENC4-REVIEW-RESPONSE-2026-11-13.md'))
 
@@ -4059,7 +4071,7 @@ def v120_current_checks():
             and not any(path.is_symlink() for path in REPRODUCE.iterdir())
             and frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
             == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS
-            | V117_REPRODUCTIONS | V119_REPRODUCTIONS
+            | V117_REPRODUCTIONS | V119_REPRODUCTIONS | V122_NOTES_REPRODUCTIONS
         )
     except (OSError, KeyError, ValueError, IndexError, TypeError):
         return failed
@@ -4539,7 +4551,8 @@ def v119_current_inputs():
 
 def v118_reproduction_dirs():
     """Project the current reproduction directory set back to v118."""
-    return frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir()) - V119_REPRODUCTIONS
+    return (frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
+            - V119_REPRODUCTIONS - V122_NOTES_REPRODUCTIONS)
 
 
 def v119_current_checks():
@@ -4577,7 +4590,7 @@ def v119_current_checks():
             and not any(path.is_symlink() for path in REPRODUCE.iterdir())
             and frozenset(path.name for path in REPRODUCE.iterdir() if path.is_dir())
             == frozenset(V111_REPRODUCTIONS) | V112_ADDED_REPRODUCTIONS
-            | V117_REPRODUCTIONS | V119_REPRODUCTIONS
+            | V117_REPRODUCTIONS | V119_REPRODUCTIONS | V122_NOTES_REPRODUCTIONS
         )
     except (OSError, KeyError, ValueError, IndexError, TypeError):
         return failed
