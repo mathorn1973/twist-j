@@ -85,7 +85,7 @@ obsahuje dvě racionální složky a umožňuje jinou, tříkruhovou četbu.
 - Na nosiči s vazbami je každý nenulový oběh pětičlenný. Celočíselné
   oběhy tvoří mříž indexu 256 a jejich integrované proudy mají šest
   nezávislých racionálních směrů.
-- Nejmenší energie je 4: 420 stavů, 84 oběhů, z nich 24 s nenulovým proudem.
+- Na nosiči s vazbami je nejmenší energie 4: 420 stavů, 84 oběhů, z nich 24 s nenulovým proudem.
   Nenulový proud vyžaduje alespoň 15 původních souřadnic v celém oběhu.
 - H3 na 2×2 uskuteční celé dodané lineární působení ve dvou skutečných
   ticích. Existuje i jednotné kódování s Q_H3=50E.
