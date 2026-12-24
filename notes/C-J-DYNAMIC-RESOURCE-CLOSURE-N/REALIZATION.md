@@ -384,7 +384,7 @@ depend on this particular history representation.
 ## 6. Exact scalar simulation at a constant amplitude account
 
 Let the marked address set be \(\Lambda=Y_\infty\) and consider
-finite-support fields \(z:\Lambda\to O\). The bijection (R7)
+finite-support fields \(z: \Lambda\to O\). The bijection (R7)
 induces one fixed site permutation
 
 \[
