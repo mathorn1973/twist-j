@@ -17,6 +17,13 @@ COUNTING       notes/RH-ONE-WALL-CROSSREF_2026-08-17.md applies to every item he
 AUTHORITY      none. Every status label below is copied from the file that
                carries it; nothing is promoted, lowered or reinterpreted.
 COMPUTATION    none. No scientific code was run for this overview.
+LATER STATE    the branch and pull request states below are those of
+               2026-09-27. Now on main under notes/: RH-SIGNED-MOMENT (#856),
+               RH-BINARY-ROUTING-REVIEW-2026-09-10 (#933),
+               C-RH-MOBIUS-MEAN-CHANNEL-N.md (#979),
+               RH-ATTACK-2026-09-15 (#1020),
+               C-RH-JACOBI-GROWTH-LADDER-N.md (#1031). Public Canon v122 has
+               no row named RH, and the RH rows listed here keep their status.
 ```
 
 ## 0. The answer in one page
@@ -323,8 +330,8 @@ Three observations that follow from the table and not from any single file:
 - **The referee discipline is the program's strongest asset.** Six
   over-claims were caught by the lanes' own adversarial reviews and
   withdrawn in writing before any fold (section 0). The cost is visible in
-  the branch sprawl of section 6; the benefit is that nothing false has
-  reached the registry.
+  the branch sprawl of section 6; the benefit is that these six claims
+  did not reach the registry.
 - **Progress and motion are different quantities.** From v67 to v92 the
   registry grew by 129 rows while the two RH-adjacent live rows did not
   move. The handoff map of 2026-09-08 already said this for v81; it remains
@@ -367,7 +374,7 @@ Further debts, each already named in an earlier map and still open:
   2026-08-24 are not executed.
 - Handoff repo hygiene: `README.md` still says Public Canon v54 in its
   first paragraph; `INDEX.md` is the 2026-08-11 manifest; the Ray-Pick
-  consolidation's SHA-256 is still "PENDING FLEET/STUDIO READBACK".
+  consolidation's SHA-256 is still marked as pending a readback.
 - Nothing in the September RH work has a two-architecture replay; all lane
   verifiers ran on x86_64 only, so none of their computations can be filed
   as `C`.
@@ -405,9 +412,9 @@ several per week without moving either live row.
    `F-WATCH-2026-09-15.md`: STOP on a claim, `F` only on an exact enclosure
    or machine-checked proof in an independent public record.
 7. Do not open a new RH probe, a new finite positivity scan, or a new
-   scalar inequality on this lane. Each such object is already refuted by
-   the wall on sight (section 4) and would land as candidate-T without a
-   fold vehicle.
+   scalar inequality on this lane. In this overview's reading such an
+   object meets the obstructions of section 4 again and would land as
+   candidate-T without a fold vehicle. This is advice, not a theorem.
 
 ## 8. Sources
 
