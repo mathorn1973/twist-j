@@ -11,6 +11,16 @@ Basis: Public Canon v109, tag `canon-v109`, content commit
 revision was written; `STATUS.md` alone declares authority.
 Companion map: `notes/STAVBA-STROJE-2026-11-08/`.
 
+Note added at storage (Public Canon v122): the text below describes v109.
+Since v110, `RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER [T]` translates the five
+prepared heights into the five clock phases, and
+`RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS [T]` composes it with the
+work core for every k fixed in advance. The mismatch of input dialects named
+under `CC-CONTACT` in section 5 is therefore resolved for prepared heights.
+Input preparation, stock and schedule remain supplied; this note does not
+claim that `CC-CONTACT` is closed. Quotations from `canon/CORE.md` follow
+the v109 wording.
+
 Two earlier definition surfaces are related but distinct:
 `notes/canon/DEF-TYPED-APPARATUS-RECORD-CONTRACT.md` types one apparatus
 profile at the L4 to L5 boundary (manifest fields, carriers, equalities) and

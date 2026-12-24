@@ -5,6 +5,8 @@
 ```text
 STATUS:        NON-CANONICAL VERIFICATION RECORD
 AUTORITA:      ŽÁDNÁ
+NEZÁVISLOST:   čtenáři, rozhodčí i kritik patří k téže relaci; slovo
+               nezávislý níže neznamená vnější posudek
 METODA:        osm nezávislých čtenářů po shlucích (nativní U, kontaktní
                aparát, tepelná a energetická vrstva, aritmetika přenosu,
                polní automaty a zdroje, měření a výskyt, rozpracované PR,

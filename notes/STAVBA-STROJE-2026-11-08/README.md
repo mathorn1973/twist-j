@@ -9,9 +9,21 @@ konečného přístroje, který program od Public Canon v100 skládá po částe
 oddělit, co je dokázané, co spočítané, co přijaté a co otevřené; pojmenovat
 rozhraní mezi částmi; a vybrat nejmenší další rozhodnutelné kroky.
 
+**Dodatek při uložení (Public Canon v122):** mapa popisuje stav v109.
+Chybějící překlad mezi výškami zavaděče a hodinami stopek na kontaktním
+nosiči (oddíly 1, 5, 6, 8 bod 3, 9 a 10 a řádek `S2/K2` → `S3/K2`
+v `INTERFACES.tsv`) mezitím dodal v110:
+`RELATIVE-CONTACT-FIVE-HEIGHT-COMPILER [T]` převádí pět připravených výšek
+na pět fází hodin s vypůjčenou zásobou a
+`RELATIVE-CONTACT-PREPARED-HEIGHT-FINITE-APPARATUS [T]` ho skládá
+s pracovním jádrem pro každé předem dané `k`. Příprava vstupů, zásoba a
+rozvrh zůstávají dodané. Citace z `canon/CORE.md` jsou ze znění v109.
+`check_assembly.py` dnes vypíše 658 tvrzení místo uložených 609; statusy
+92 citovaných řádků stále souhlasí.
+
 Tato mapa není Canon, preregistrace, evidence ani návrh na změnu statusu.
-Navazuje na `notes/PRACOVNI-MAPA-V81-2026-09-08/` (jen na větvi PR #907,
-v tomto stromu není; kopie v `twistj-handoff`) a na konsolidaci
+Navazuje na `notes/PRACOVNI-MAPA-V81-2026-09-08/` (při psaní mapy jen na
+větvi PR #907, dnes už v tomto stromu) a na konsolidaci
 `notes/CONSOLIDATION-2026-11-07/` (jen na větvi PR #1952, v tomto stromu
 není), kterou nenahrazuje: konsolidace shrnuje celý Canon podle témat, tato mapa jen jednu
 věc, stroj. Každé číslo níže je buď z registru, nebo z pojmenovaného souboru.
@@ -151,7 +163,7 @@ Co je citováno z otevřených větví, z GitHubu nebo z jiného repozitáře, j
 tak označeno a v tomto stromu není; mechanicky kontrolovány jsou jen
 soubory tohoto stromu.
 Lokálně prošly `tools/check_policy.py` (POLICY PASS) a `tools/check_ledger.py`
-(LEDGER PASS, 609 claims, 26 gates). Osm nezávislých čtenářů po shlucích,
+(LEDGER PASS, 609 claims, 26 gates). Osm oddělených čtenářů téže relace po shlucích (není to nezávislý posudek),
 jedna syntéza a ověření klíčových tvrzení dvěma rozhodčími jsou zaznamenány
 ve `VERIFICATION.md`. Statusy jsou výhradně slova programu: `T`, `D`, `C`,
 `H`, `O`, `F` z registru; `candidate-T`, `candidate-C`, `PASS`, `fired`,
