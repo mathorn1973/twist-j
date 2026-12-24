@@ -199,7 +199,7 @@ No terminal proves or falsifies:
 ## Execution contract
 
 After this preregistration and \`diagnostic.py\` are committed and publicly
-read back, execute the frozen script once on JAS 2. A process error or missing
+read back, execute the frozen script once on one machine. A process error or missing
 complete stdout gives STOP_EXECUTION and consumes the identifier. Do not
 shorten or retry under this name.
 

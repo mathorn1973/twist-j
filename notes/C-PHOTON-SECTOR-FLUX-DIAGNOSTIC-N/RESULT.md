@@ -7,19 +7,20 @@
 
 ## Frozen execution
 
-The single preregistered JAS 2 execution completed:
+The single preregistered execution completed:
 
 - architecture: aarch64
 - Python: 3.12.3
 - exit code: 0
 - stdout: 2810 bytes
 - stderr: empty
-- PREREG SHA-256:
-  \`0228fb21b26297f4084d2ec1e83111e70a2cf181322765d1173695af78bec210\`
+- PREREG SHA-256 (version that was run; one machine name was removed from the
+  stored file later):
+  `0228fb21b26297f4084d2ec1e83111e70a2cf181322765d1173695af78bec210`
 - diagnostic SHA-256:
-  \`057eb5a892ad37a0304a7df18284b70c8fde370285da0d6f992af08f71bd08f5\`
+  `057eb5a892ad37a0304a7df18284b70c8fde370285da0d6f992af08f71bd08f5`
 - inherited mobility-kernel SHA-256:
-  \`9ea1cdc70da3819821d42350a7fd368a0aaee83665ed0d39beeb895a22b000d6\`
+  `9ea1cdc70da3819821d42350a7fd368a0aaee83665ed0d39beeb895a22b000d6`
 
 ## Guard outcome
 
