@@ -12,8 +12,9 @@ It then bounds the original logarithmic energy on that forbidden output.
 
 The exact first calculation passed all integrity checks but its full
 remainder bound was too large. Both preregistered comparisons are LT.
-Diameter two remains open: no local realization or new obstruction is
-established. The fixed sources, energy, projection and thresholds were
+This test leaves diameter two open: it establishes no local realization
+and no new obstruction. The later probe P-SOURCE-WEIGHTED-DUAL-RANGE2-1
+reports a conditional obstruction for both sources. The fixed sources, energy, projection and thresholds were
 not changed after the public pin.
 
 | File | Purpose |

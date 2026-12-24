@@ -10,6 +10,13 @@ The first execution completed with exit zero, empty stderr and integrity
 PASS. Both original settings have `d<0`, so neither passes the fixed
 necessary-and-sufficient algebraic comparison for this sufficient physical
 certificate. The positive values of e do not overcome the failed d guard.
+Fired falsifiers: none. A failed sufficient bound is not a refutation.
+
+Scope: the bare occupation encoding, the two sources psi_+ and psi_-, terms
+of support diameter at most two, and the energy Q=E0 f(U_rec) with
+f(exp(-i theta))=theta for 0<=theta<2pi. This energy is a declared choice,
+not derived. It was nominated in #1772, not merged when this record was
+written. PROOF.md restates it.
 
 | Setting | Sign of d | Sign of e | Gap versus 1/1800 | Disposition |
 |---|---|---|---|---|
@@ -51,7 +58,10 @@ remains unchanged.
 Further progress needs a stronger controlled estimate, for example one
 that bounds the error against a selected forbidden output vector rather
 than its full norm. Any new scientific execution requires its own fixed
-equations, identifiers, program and public pin. This probe's degree,
+equations, identifiers, program and public pin. The later probe
+[P-SOURCE-WEIGHTED-DUAL-RANGE2-1](../P-SOURCE-WEIGHTED-DUAL-RANGE2-1/RESULT.md)
+uses such an estimate and reports a conditional diameter-two obstruction
+for both sources. It does not change the outcome here. This probe's degree,
 projection, sources, thresholds, verifier and output remain unchanged.
 
 ## Custody and acceptance
@@ -69,4 +79,5 @@ Two other same-session agents statically reviewed the complete proof,
 program and final preregistration before the pin. These checks found no
 substantive defect; they are not external independent scientific acceptance.
 The twelve proof obligations remain available for that external review.
-Only this probe directory changes. Public Canon v105 remains the authority.
+Only this probe directory changes. Public Canon v105 was the authority at
+the pin; STATUS.md names the current one.
