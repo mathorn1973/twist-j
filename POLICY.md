@@ -457,12 +457,15 @@ the approved controller SHA and exact successful recovery run/attempt, including
 all mandatory steps. A printed marker or an earlier review is insufficient.
 Preserve all earlier cancellations as cancellations.
 
-The architecture jobs have 90 minutes for the complete inventory. Both
-aarch64 attempts on the v117 candidate exhausted the previous 60-minute
-job budget. The second x86_64 attempt finished in 56 minutes 46 seconds.
-The 60-minute publication and 5-minute aggregate budgets continue to apply.
+The architecture jobs have 150 minutes for the complete inventory. Both
+aarch64 attempts on the v117 candidate exhausted the original 60-minute
+job budget, and the second x86_64 attempt finished in 56 minutes 46 seconds.
 [First attempt](https://github.com/mathorn1973/twist-j/actions/runs/45269010116/attempts/1)
 and [second attempt](https://github.com/mathorn1973/twist-j/actions/runs/45269010116/attempts/2).
+The following 90-minute budget left less than 10 minutes on 2026-12-23, when a
+complete replay took 80 minutes 16 seconds on x86_64 and 75 minutes 57 seconds
+on aarch64. [Complete replay](https://github.com/mathorn1973/twist-j/actions/runs/51254294309).
+The 60-minute publication and 5-minute aggregate budgets continue to apply.
 
 Each individual probe verifier has 600 seconds, with one 900-second
 allowance for the sealed `P-H3-RELAY-CONTINUATION-1` replay. The runner
