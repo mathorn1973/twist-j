@@ -5,9 +5,11 @@ NON-CANONICAL / NO AUTHORITY. L1 only. Frozen reservation
 with four result-exposed preregistration addenda D-G.
 Base Public Canon v117, main 6f2e112aafc4f3aca4222bb4bf3dced1d79fe2ed.
 
-Exact bounded negative results: arbitrary fixed-horizon affine
-cyclic transport of four independent integer coefficients is
-obstructed; all 1296 two-tick branch words in the stated relay
+Exact bounded negative results: fixed-horizon cyclic transport of
+four arbitrary integer coefficients is obstructed for the one affine
+encoding of PROOF.md section 1 (neutral material pairs at four
+distinct sites, one common factor, common stock), not for every
+affine encoding; all 1296 two-tick branch words in the stated relay
 carrier exclude an active-C full return; no frozen horizontal
 single-defect translation or direct height-8 single-marker
 translation was found. All original failures are retained.
