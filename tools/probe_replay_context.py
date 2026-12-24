@@ -29,7 +29,21 @@ REPLAY_CONTROL_PATHS = frozenset({
 # declarations supplied by a run record. External source files may evolve in
 # the current tree. Local frozen bundle files must still equal their pin.
 ADMITTED_CONTEXT_PATHS = {
+    'P-INTEGER-CUBIC-NOETHER-CLOSURE-1': frozenset({
+        'canon/CANON.md',
+        'canon/CORE.md',
+        'canon/FRONTIER.md',
+        'canon/REGISTRY.tsv',
+        'canon/CHANGELOG.md',
+    }),
     'P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1': frozenset({
+        'canon/CANON.md',
+        'canon/CORE.md',
+        'canon/FRONTIER.md',
+        'canon/REGISTRY.tsv',
+        'canon/CHANGELOG.md',
+    }),
+    'P-INTEGER-RECIPROCAL-SOURCE-ACTION-1': frozenset({
         'canon/CANON.md',
         'canon/CORE.md',
         'canon/FRONTIER.md',
@@ -44,6 +58,13 @@ ADMITTED_CONTEXT_PATHS = {
         'canon/CHANGELOG.md',
     }),
     'P-INTEGER-PRIMITIVE-SOURCE-METRIC-1': frozenset({
+        'canon/CANON.md',
+        'canon/CORE.md',
+        'canon/FRONTIER.md',
+        'canon/REGISTRY.tsv',
+        'canon/CHANGELOG.md',
+    }),
+    'P-INTEGER-JOINT-VARIATION-1': frozenset({
         'canon/CANON.md',
         'canon/CORE.md',
         'canon/FRONTIER.md',
@@ -148,14 +169,23 @@ ADMITTED_CONTEXT_PATHS = {
     }),
 }
 ADMITTED_BUNDLE_PATHS = {
+    'P-INTEGER-CUBIC-NOETHER-CLOSURE-1': frozenset({
+        'probes/P-INTEGER-CUBIC-NOETHER-CLOSURE-1/breaker.py',
+    }),
     'P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1': frozenset({
         'probes/P-INTEGER-NONLINEAR-CONSTRAINT-PROPAGATION-1/breaker.py',
+    }),
+    'P-INTEGER-RECIPROCAL-SOURCE-ACTION-1': frozenset({
+        'probes/P-INTEGER-RECIPROCAL-SOURCE-ACTION-1/breaker.py',
     }),
     'P-INTEGER-MAURER-CARTAN-LAPSE-CLOSURE-3': frozenset({
         'probes/P-INTEGER-MAURER-CARTAN-LAPSE-CLOSURE-3/breaker.py',
     }),
     'P-INTEGER-PRIMITIVE-SOURCE-METRIC-1': frozenset({
         'probes/P-INTEGER-PRIMITIVE-SOURCE-METRIC-1/breaker.py',
+    }),
+    'P-INTEGER-JOINT-VARIATION-1': frozenset({
+        'probes/P-INTEGER-JOINT-VARIATION-1/breaker.py',
     }),
     'P-INTEGER-AUTONOMOUS-JOINT-ENERGY-1': frozenset({
         'probes/P-INTEGER-AUTONOMOUS-JOINT-ENERGY-1/breaker.py',
