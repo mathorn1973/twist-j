@@ -1,0 +1,5 @@
+CHARACTER_IDENTITY PASS scalar_mixtures=45 all_nontrivial_roots_symbolic; zero_frequency_excluded=YES
+SLOW_BAND PASS rational_profiles=45 threshold=1-1/L
+THERMAL_MAZUR PASS two_sector_fixtures=63 sign_and_normalization=EXACT
+INFERENCE_CONTROL Gamma_zero_does_not_force_P_zero; abstract_matrices_not_fixed_W
+AUDIT PASS; Delta_nonzero>=P>=Gamma; one_sided_limit_transfer=VALID; actual_Gamma_floor=OPEN; P1=OPEN
