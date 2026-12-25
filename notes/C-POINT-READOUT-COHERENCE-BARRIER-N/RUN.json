@@ -1,0 +1,31 @@
+{
+  "start_utc": "2026-10-07T21:51:22.381694+00:00",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.41",
+  "architecture": "x86_64",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "command": [
+    "python",
+    "-B",
+    "audit.py"
+  ],
+  "timeout_seconds": 45,
+  "public_pre_execution_receipt": "https://github.com/mathorn1973/twist-j/issues/1418#issuecomment-6047564236",
+  "source_sha256": {
+    "PREREG.md": "3c1a0860e0c1ec2bd228f4317464a06b0a4903910f5012a8246c478b76320a21",
+    "PROOF.md": "92ca9fa1e2518add415c6bfa8dfb3f86df434bdbc36e6c7071bde999cea92b91",
+    "audit.py": "8a4ad56663b8fd7ef0df2d9dcbc799906be0e79bb6398a2c7e1c3c7f0e393937"
+  },
+  "environment": {
+    "PYTHONHASHSEED": "0",
+    "LC_ALL": "C",
+    "TZ": "UTC",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_milliseconds": 14359,
+  "stdout_bytes": 745,
+  "stderr_bytes": 0,
+  "stdout_sha256": "0e00d24b23c67d648cab2a966c1df0ace10b142c822aae8ccd0e0f903597839a",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
