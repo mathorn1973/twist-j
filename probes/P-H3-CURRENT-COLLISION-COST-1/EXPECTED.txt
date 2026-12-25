@@ -1,0 +1,5 @@
+C box 390625 admitted 28561 refused 362064 minimum 8
+C image k=-500..500 and zero-gain rotation PASS
+B gaps 110 pairs at sum <=7 1300 inactive/B1/B2 900 200 200 minimum 10
+H3 fields 24 four sizes, two phases, full accounts and inverse PASS
+Witness stock: scalar C 8, active B 10, both in one tick 14
