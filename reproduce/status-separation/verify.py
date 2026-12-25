@@ -3502,6 +3502,233 @@ V112_STANDALONE_SOURCES = frozenset(('notes/canon/METRO-ENC4-CLOSURE-2026-11-13.
 
 
 
+# Remove only the v123 rows and prose. The v122 checks then read exact v122 bytes.
+V123_DELTA = {'canon/CANON.md': (1697345,
+                    '22598d25ec4256fcc7d7661223e7c7ed3085e00ff1d2257992b59318dd763a79',
+                    [(0,
+                      3,
+                      '# TWIST-J Public Canon v122\n'
+                      '\n'
+                      '**Release identity.** Public Canon v122. Normative authority and '
+                      'activation\n'),
+                     (19128, 19207, ''),
+                     (27481, 27529, '')]),
+ 'canon/CHANGELOG.md': (230173,
+                        '35e536871103b2fff38c1a6fee3b94bc43164dc962b3aa75d8d7eea67d8ecdca',
+                        [(1, 20, ''),
+                         (30, 30, '<!-- BEGIN GENERATED CURRENT COUNTS -->\n'),
+                         (32, 32, '<!-- END GENERATED CURRENT COUNTS -->\n')]),
+ 'canon/CORE.md': (17207,
+                   'ac768a78a227f30bf4ff9fd492f6f2712442372d8ab5616f7ce759ce29099912',
+                   [(2,
+                     3,
+                     '**Release identity:** Public Canon v122. Authority and activation are '
+                     'declared\n'),
+                    (12, 13, 'Public Canon v122 also declares a discrete architecture.\n')]),
+ 'canon/DEPENDENCIES.tsv': (213781,
+                            'f04d751ea3315975d7c38e8b9a19d63bf70d2389e1beb4af247aa7452ebbbdb5',
+                            [(1281, 1286, '')]),
+ 'canon/EVIDENCE.tsv': (133025,
+                        'ac18ff79753a2fd9d81892eb2f2d4f04e57f76c0cb2da8398b4a753bf7048d41',
+                        [(659, 662, '')]),
+ 'canon/HISTORY.tsv': (557193,
+                       '1eb9298eb7f4b79be38ededfa41d6130522234e041197aea521a870ff9773ab1',
+                       [(1211, 1214, '')]),
+ 'canon/NORMATIVE.tsv': (85198,
+                         'ebd24140c7d686267a751ec0ca8b9cdb977afed51080ab693076bd17e462ba94',
+                         [(724, 727, '')]),
+ 'canon/REGISTRY.tsv': (641947,
+                        '132785addfc3eb7cba1616e5d11f19c8d7c6e7a605d2f0399fd0e953c088e95e',
+                        [(659, 662, '')]),
+ 'canon/SHA256SUMS': (415,
+                      'd593d51f1df0b0243086d2321a499d37d19fde5452c6c67a05a6837c343b90eb',
+                      [(0,
+                        2,
+                        '77c920b667ed99210766ece2883de8a7e756f893628afae4ef501343f4999e2c  '
+                        'canon/CANON.md\n'
+                        'b6fa2d7f72b001bfd6841026a0c6eb799955e0cf49aea0b5280b677a2bc79b41  '
+                        'canon/CORE.md\n'),
+                       (3,
+                        5,
+                        'f54fdb4b3a53db94e315b458e053d7acdf4b8b40307e83052050919dbd7cb988  '
+                        'canon/REGISTRY.tsv\n'
+                        'bce58c2db937d467399e746efd0eaa9f44f299e9ce05ce0445937cfebdc0c2ee  '
+                        'canon/CHANGELOG.md\n')]),
+ 'canon/STATUS_COUNTS.tsv': (244,
+                             'f45e9f0a1f9c8ecb6b93d8ab8b96dce55e6f433ea6cf607c8a36037e99dd59fe',
+                             [(1, 2, 'claims\t658\n'),
+                              (3, 4, 'status_T\t497\n'),
+                              (10, 11, 'reproductions\t46\n'),
+                              (14, 15, 'evidence_two-architecture\t409\n')]),
+ 'tools/test_architecture_map_report.py': (67053,
+                                           '5589169badc31545cf9a1f3320730704b380ac37e0ad4669185308a99a799585',
+                                           [(563, 621, ''),
+                                            (623,
+                                             625,
+                                             '        # v121 adds two L1 computations and two L1 '
+                                             'theorems.\n'
+                                             '        self.assertEqual(self.report.claims, '
+                                             '658)\n'),
+                                            (627,
+                                             628,
+                                             '            {"C": 55, "D": 62, "F": 19, "H": 2, '
+                                             '"O": 23, "T": 497},\n'),
+                                            (635,
+                                             636,
+                                             '                "two-architecture": 409,\n'),
+                                            (643,
+                                             644,
+                                             '            '
+                                             'len(self.report.transitive_architecture_dependents), '
+                                             '394\n')])}
+V123_CLAIMS = {'COIN-INTEGRAL-READ-CONDITIONAL': ('T',
+                                    '10. Relativity as counting',
+                                    'P-INTEGRAL-READ-LATTICE-1'),
+ 'H3-C-CONTACT-CURRENT-IMAGE': ('T',
+                                '2. Time, space, and the decoder',
+                                'P-H3-CURRENT-COLLISION-COST-1'),
+ 'H3-JOINT-COLLISION-STOCK': ('T',
+                              '2. Time, space, and the decoder',
+                              'P-H3-CURRENT-COLLISION-COST-1')}
+V123_BUNDLES = {'P-INTEGRAL-READ-LATTICE-1': '967ae0b3c40a1d1a74808e9cd981b9cf1d6bfe1e7e4419897271295567218222',
+ 'P-H3-CURRENT-COLLISION-COST-1': '38f7def6907240592ccd48383dd28f0c9aab3e2c188737e0378c0bf5e5ed6f8a'}
+V123_EDGES = [('COIN-INTEGRAL-READ-CONDITIONAL', 'COIN-SELECTION-CONDITIONAL', 'REQUIRES'),
+ ('H3-C-CONTACT-CURRENT-IMAGE', 'H3-C-CONTACT-CURRENT-QUANTIZATION', 'REQUIRES'),
+ ('H3-C-CONTACT-CURRENT-IMAGE', 'H3-FUNDED-LONGWAVE-SECTOR', 'REQUIRES'),
+ ('H3-JOINT-COLLISION-STOCK', 'H3-C-CONTACT-CURRENT-IMAGE', 'REQUIRES'),
+ ('H3-JOINT-COLLISION-STOCK', 'H3-FUNDED-LONGWAVE-SECTOR', 'REQUIRES')]
+V123_CHECKS = (('V123-PRIOR-BYTES', 'all v122 inputs restored for 288 historical guards'),
+ ('V123-CLAIM-LEDGERS', 'three L1 theorems extend the prior ledgers'),
+ ('V123-EVIDENCE', 'both complete probe bundles and all new history and scope hashes agree'),
+ ('V123-CURRENT', 'the current image, stock thresholds and same-orbit condition stay on L1'),
+ ('V123-BOUNDARY',
+  'the lattice test carries no derivation and the frontier, gates and core selection are '
+  'unchanged'))
+
+
+@lru_cache(maxsize=1)
+def v123_current_inputs():
+    """Bind the current files before reconstructing v122."""
+    current, previous = {}, {}
+    try:
+        for relative, old in V119_INPUT_PATCH.items():
+            v120 = V120_DELTA.get(relative, (old['current_bytes'], old['current_sha256'], ()))
+            v121 = V121_DELTA.get(relative, v120)
+            size, digest, _ = V122_DELTA.get(relative, v121)
+            length, expected, edits = V123_DELTA.get(relative, (size, digest, ()))
+            data = v117_exact_path(ROOT / relative)
+            if len(data) != length or hashlib.sha256(data).hexdigest() != expected:
+                return None
+            prior = v111_restore_bytes(data, {
+                'restore': edits, 'prior_bytes': size, 'prior_sha256': digest,
+            })
+            if prior is None:
+                return None
+            current[relative], previous[relative] = data, prior
+    except (OSError, ValueError):
+        return None
+    return current, previous
+
+
+def v123_current_checks():
+    failed = [(tag, desc, False) for tag, desc in V123_CHECKS]
+    inputs = v123_current_inputs()
+    if inputs is None or not V123_DELTA.keys() <= V119_INPUT_PATCH.keys():
+        return failed
+    current, previous = inputs
+    failed[0] = (*V123_CHECKS[0], True)
+
+    def additions(name, key=0):
+        relative = 'canon/' + name + '.tsv'
+        data, prefix = current[relative], previous[relative]
+        if not data.startswith(prefix) or not data.endswith(b'\n'):
+            raise ValueError(name)
+        if any(line.split('\t')[key] in V123_CLAIMS
+               for line in prefix.decode('utf-8').splitlines()[1:]):
+            raise ValueError(name)
+        rows = [line.split('\t') for line in data[len(prefix):].decode('utf-8').splitlines()]
+        if {row[key] for row in rows} != V123_CLAIMS.keys():
+            raise ValueError(name)
+        return rows
+
+    def unique(name, key=0):
+        rows = additions(name, key)
+        if len(rows) != len(V123_CLAIMS):
+            raise ValueError(name)
+        return {row[key]: row for row in rows}
+
+    try:
+        registry, normative = unique('REGISTRY'), unique('NORMATIVE')
+        evidence, history = unique('EVIDENCE'), unique('HISTORY', 4)
+        edges = sorted(tuple(row[:3]) for row in additions('DEPENDENCIES'))
+        text = current['canon/CANON.md'].decode('utf-8')
+        declarations = len(V123_CLAIMS) == 3
+        custody = all(v120_bundle_digest('probes/' + probe) == digest
+                      for probe, digest in V123_BUNDLES.items())
+        for claim, (status, section, probe) in V123_CLAIMS.items():
+            body = text.split('\n## ' + section + '\n')[1].split('\n## ')[0]
+            row, event = registry[claim], history[claim]
+            kind = 'THEOREM'
+            source = 'canon/CANON.md::' + (claim if claim.startswith('H3-') else section)
+            path, digest = 'probes/' + probe + '/RESULT.md', V123_BUNDLES[probe]
+            marker = (f'\n### {claim} [{status}]\n' if claim.startswith('H3-')
+                      else f'\n{claim} [{status}] ')
+            declarations = declarations and (
+                status == 'T' and body.count(marker) == 1
+                and row[1] == status and row[3:5] == [section, path] and bool(row[5])
+                and normative[claim][1:] == [kind, claim, status, 'L1', '', source]
+            )
+            custody = custody and (
+                evidence[claim][1:] == [
+                    'EV-' + claim, 'PUBLIC_PROBE', path, digest,
+                    'bundle-manifest-sha256-v1', 'two-architecture',
+                ]
+                and event[:3] == ['CANON123-DECLARE-' + claim, '1', '2026-12-25']
+                and event[3:8] == ['canon-v123', claim, 'DECLARE', '-', status]
+                and event[8] == hashlib.sha256(row[2].encode('utf-8')).hexdigest()
+                and event[9:12] == [evidence[claim][1], path, digest]
+            )
+        image = registry['H3-C-CONTACT-CURRENT-IMAGE'][2]
+        joint = registry['H3-JOINT-COLLISION-STOCK'][2]
+        stock = (
+            all(normative[key][3:5] == ['T', 'L1'] for key in registry if key.startswith('H3-'))
+            and all(mark in image for mark in (
+                'fill 5Z.', 'gives 5k.', 'is 8, including all rails and sites.', 'across C before B.',
+            ))
+            and all(mark in joint for mark in (
+                'minimum total stock Q=10.', 'same orbit is Q=14,', 'arbitrary time separation.',
+                'At Q=14 one field realizes both at the same head in one tick.',
+            ))
+        )
+        rows = {row[0]: row for row in (
+            line.split('\t')
+            for line in current['canon/REGISTRY.tsv'].decode('utf-8').splitlines()
+        )}
+        choice = 'COIN-INTEGRAL-READ'
+        boundary = (
+            edges == V123_EDGES
+            and 'adopts no selector' in registry['COIN-INTEGRAL-READ-CONDITIONAL'][2]
+            and choice not in rows
+            and choice + ' [D]' not in text
+            and 'No new read\nconvention is adopted.' in text
+            and rows['MINIMAL-READ-DERIVATION'][1] == 'O'
+            and rows['COIN-MINIMAL-READ'][1] == 'D'
+            and all(current['canon/' + name] == previous['canon/' + name] for name in (
+                'FRONTIER.md', 'FRONTIER_PROGRAMS.tsv', 'CORE_SELECTION.tsv', 'GATES.tsv',
+            ))
+            and b'live_H_O\t25\n' in current['canon/STATUS_COUNTS.tsv']
+            and b'reproductions\t55\n' in current['canon/STATUS_COUNTS.tsv']
+            and len(V122_NOTES_REPRODUCTIONS) == 9
+            and all(('reproduce/' + directory).encode() not in current['canon/' + name]
+                    for name in ('EVIDENCE.tsv', 'REGISTRY.tsv')
+                    for directory in V122_NOTES_REPRODUCTIONS)
+        )
+    except (OSError, KeyError, ValueError, IndexError, TypeError):
+        return failed
+    return [(tag, desc, ok) for (tag, desc), ok in
+            zip(V123_CHECKS, (True, declarations, custody, stock, boundary))]
+
+
 # Invert only the v122 reference and witness edits. All older hashes remain binding.
 V122_DELTA = {'canon/CANON.md': (1691033,
                     '77c920b667ed99210766ece2883de8a7e756f893628afae4ef501343f4999e2c',
@@ -3591,14 +3818,17 @@ V122_CHECKS = (
 
 @lru_cache(maxsize=1)
 def v122_current_inputs():
-    """Bind the current files before reconstructing the prior release."""
+    """Recover v121 from the byte-checked v122 view."""
+    latest = v123_current_inputs()
+    if latest is None:
+        return None
     current, previous = {}, {}
     try:
         for relative, old in V119_INPUT_PATCH.items():
             v120 = V120_DELTA.get(relative, (old['current_bytes'], old['current_sha256'], ()))
             size, digest, _ = V121_DELTA.get(relative, v120)
             length, expected, edits = V122_DELTA.get(relative, (size, digest, ()))
-            data = v117_exact_path(ROOT / relative)
+            data = latest[1][relative]
             if len(data) != length or hashlib.sha256(data).hexdigest() != expected:
                 return None
             prior = v111_restore_bytes(data, {
@@ -33573,9 +33803,10 @@ def run():
     checks.extend(v120_current_checks())
     checks.extend(v121_current_checks())
     checks.extend(v122_current_checks())
+    checks.extend(v123_current_checks())
 
     print("TWIST-J theorem/dictionary separation audit")
-    print("historical guards: exact reconstructed v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v122")
+    print("historical guards: exact reconstructed v122, v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v123")
     print("exact algebra and finite computations remain distinct from physical readings")
     print()
     passed = 0

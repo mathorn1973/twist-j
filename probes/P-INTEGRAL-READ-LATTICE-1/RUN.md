@@ -28,7 +28,7 @@ LC_ALL=C LANG=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 TZ=UTC \
 command: python3 probes/P-INTEGRAL-READ-LATTICE-1/verify.py
 ```
 
-## Local formal run
+## Local formal leg
 
 ```text
 platform: Ubuntu 24.04.5 LTS
@@ -49,9 +49,30 @@ stderr_bytes: 0
 
 `EXPECTED.txt` is the exact stdout of this run.
 
-## Required GitHub workflow
+## Required GitHub leg
 
-The required pull-request workflow reruns the pinned verifier on x86_64 and
-aarch64 and compares both outputs with `EXPECTED.txt` byte for byte. Its public
-`check` on the pull request is the record of the two-architecture gate. The
-local leg is x86_64, so it does not satisfy that gate alone.
+```text
+status: PASS
+workflow_run_id: 51707755278
+job_id: 159844256493
+job_url: https://github.com/mathorn1973/twist-j/actions/runs/51707755278/job/159844256493
+event: pull_request
+tested_head_commit: d72de6f295edaa417a450bcae8af40b4e6fdee0e
+checkout_merge_commit: 18fc74c09f19195bf397046e50860c3fd8ee6d2d
+platform: GitHub-hosted runner image ubuntu-24.04-arm
+architecture: aarch64
+python: CPython 3.12.16
+verifier_sha256: 2451f9dad563d3c439b6e2e32b1be401dbdb045ef87aa6e887933677b71bcaf9
+stdout_sha256: 385160510688aef12413b2a88c11e3853c0c8cbf618f4b2401ed1693a8c1351d
+verdict: VERIFY PASS
+```
+
+The x86_64 job 159844256090 of the same run also printed `VERIFY PASS` with the
+same two hashes.
+
+## Two-architecture gate
+
+The local leg is x86_64 and the recorded GitHub leg is aarch64. Both outputs
+equal `EXPECTED.txt` byte for byte, so the gate of `POLICY.md` section 4 is
+satisfied. This section and the GitHub leg were added after the merge of pull
+request 2393. The pinned files are unchanged.

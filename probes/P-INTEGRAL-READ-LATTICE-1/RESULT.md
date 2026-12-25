@@ -6,7 +6,8 @@ claim issue  2392
 pin_commit   177210f529e6f3af7ec60ddd5dc7cf607d14d905
 basis        Public Canon v122
 local leg    x86_64, exit 0, empty stderr, all checks PASS
-falsifiers   none of F1 to F4 fired; F5 awaits the required workflow
+GitHub leg   aarch64, VERIFY PASS, byte identical
+falsifiers   none of F1 to F5 fired
 verdict      the theorem holds under the declared choice
 closes       nothing
 ```
@@ -41,7 +42,10 @@ that value.
   only for `n <= 12`, although its printed label says "without bound". Check D1
   tests `m = 1..50`.
 - The choice must not be defended by saying that `beta_3` cannot be read.
-- No independent review has been made.
+- One reviewer recomputed the theorem and the gauge identity and accepted both.
+  Two first objections were arithmetic errors and were withdrawn after a
+  calculation supplied by the author side. The alternatives were only read.
+  This is not a strong independent review.
 
 ## Status
 

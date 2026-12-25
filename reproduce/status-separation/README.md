@@ -1386,3 +1386,16 @@ published nine-place reciprocal-alpha enclosure and Machin's formula with
 alternating-series bounds. The measurement uncertainty is the CODATA
 standard uncertainty on the ratio alone. No claim threshold is inferred.
 The expected result is 288/288.
+
+## Public Canon v123
+
+The first 288 checks still use the exact reconstructed v122 inputs.
+Five guards bind the new ledger rows, their scopes and histories, and
+the two complete five-file probe bundles. They distinguish single-contact
+current from active collision and require the **same orbit** qualification
+for the joint stock bound. The lattice check covers the conditional theorem without adopting the premise.
+MINIMAL-READ-DERIVATION stays open. The frontier, core selection and
+layer gates remain byte identical. The audit checks status separation
+and evidence custody. The proofs are in sections 2 and 10 of the Canon.
+
+Expected result: 293/293.
