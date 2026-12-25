@@ -1,5 +1,21 @@
 # Canon changelog (public series)
 
+## Public Canon v123
+
+<!-- BEGIN GENERATED CURRENT COUNTS -->
+Registry snapshot: 660 claims; 0 T-LOCK, 498 T, 63 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 55.
+<!-- END GENERATED CURRENT COUNTS -->
+
+One L1 theorem and one L1 dictionary row concern the read coin. On the pair
+beta_1 and beta_3, only beta_1 admits a common integral lattice for the shift
+and the one-rung beat. The dictionary adopts INTEGRAL-READ as an explicit
+choice. It was made after beta_1 was known, is not evidence for beta_1 and is
+not derived from the architecture. COIN-MINIMAL-READ is unchanged and
+MINIMAL-READ-DERIVATION stays O and STOP. All live obligations and gates are
+unchanged. The witness count now includes nine reproductions that were stored
+with NON-CANONICAL notes after v122. No claim uses them.
+
 ## Public Canon v122
 
 No live row moved. All 658 claim statuses and all 28 gates are unchanged.
@@ -9,10 +25,8 @@ and 13 and the cosmology register now point directly to the failed
 constant dark-energy reading. The dependency explanations reflect that
 result. The mathematical forms and the open density question stand.
 
-<!-- BEGIN GENERATED CURRENT COUNTS -->
 Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 46.
-<!-- END GENERATED CURRENT COUNTS -->
 
 ## Public Canon v121
 

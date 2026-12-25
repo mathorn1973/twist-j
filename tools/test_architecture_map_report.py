@@ -561,13 +561,57 @@ class ArchitectureMapReportTests(unittest.TestCase):
                 self.assertNotIn(claim, self.report.dependency_terminals)
                 self.assertNotIn(claim, self.report.transitive_architecture_dependents)
 
+    def test_v123_integral_read_is_a_declared_choice(self) -> None:
+        def keyed(name, fields, key="claim_id"):
+            return {
+                row[key]: row for row in architecture.read_tsv(ROOT / "canon" / name, fields)
+            }
+
+        normative = keyed("NORMATIVE.tsv", architecture.NORMATIVE_FIELDS, "item_id")
+        registry = keyed("REGISTRY.tsv", architecture.REGISTRY_FIELDS)
+        evidence = keyed("EVIDENCE.tsv", architecture.EVIDENCE_FIELDS)
+        dependencies = architecture.read_tsv(
+            ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+        )
+        theorem, choice = "COIN-INTEGRAL-READ-CONDITIONAL", "COIN-INTEGRAL-READ"
+        expected = {
+            theorem: ("T", {"COIN-SELECTION-CONDITIONAL"}, ("adopts no selector",)),
+            choice: ("D", {theorem}, (
+                "explicit choice", "not evidence for beta_1",
+                "named unadopted alternatives",
+                "no claim that the decoder architecture forces the choice",
+            )),
+        }
+        source = "probes/P-INTEGRAL-READ-LATTICE-1/RESULT.md"
+        requires = architecture.dependency_graph(normative, dependencies, "REQUIRES")
+        self.assertEqual(
+            {claim for claim, row in registry.items() if row["evidence"] == source},
+            set(expected),
+        )
+        for claim, (status, premises, markers) in expected.items():
+            with self.subTest(claim=claim):
+                self.assertEqual(normative[claim]["layer"], "L1")
+                self.assertEqual(normative[claim]["gate_ids"], "")
+                self.assertEqual(registry[claim]["status"], status)
+                self.assertEqual(requires[claim], premises)
+                self.assertEqual(evidence[claim]["architecture_requirement"], "two-architecture")
+                for marker in markers:
+                    self.assertIn(marker, registry[claim]["scope"])
+        # The choice closes nothing: the derivation stays open and uses neither row.
+        self.assertEqual(registry["MINIMAL-READ-DERIVATION"]["status"], "O")
+        self.assertEqual(registry["COIN-MINIMAL-READ"]["status"], "D")
+        self.assertFalse(
+            [row for row in dependencies
+             if row["depends_on"] in expected and row["item_id"] not in expected]
+        )
+
     def test_current_counts_match_the_public_summary(self) -> None:
         # audit(ROOT) reads this checkout, not the historical v10 map note.
-        # v121 adds two L1 computations and two L1 theorems.
-        self.assertEqual(self.report.claims, 658)
+        # v123 adds one L1 theorem and one L1 dictionary row.
+        self.assertEqual(self.report.claims, 660)
         self.assertEqual(
             self.report.status_counts,
-            {"C": 55, "D": 62, "F": 19, "H": 2, "O": 23, "T": 497},
+            {"C": 55, "D": 63, "F": 19, "H": 2, "O": 23, "T": 498},
         )
         self.assertEqual(
             self.report.evidence_counts,
@@ -575,7 +619,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
                 "none": 209,
                 "one-architecture": 9,
                 "recorded-audit": 31,
-                "two-architecture": 409,
+                "two-architecture": 411,
             },
         )
         self.assertFalse(self.report.count_mismatches)
@@ -583,7 +627,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
     def test_architecture_is_a_hub_not_the_only_non_algebraic_root(self) -> None:
         self.assertEqual(len(self.report.direct_architecture_requires), 204)
         self.assertEqual(
-            len(self.report.transitive_architecture_dependents), 394
+            len(self.report.transitive_architecture_dependents), 396
         )
         self.assertEqual(len(self.report.dependency_terminals), 95)
         # v95 adds ten inline theorems (architecture_requirement=none).

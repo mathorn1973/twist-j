@@ -1,6 +1,6 @@
-# TWIST-J Public Canon v122
+# TWIST-J Public Canon v123
 
-**Release identity.** Public Canon v122. Normative authority and activation
+**Release identity.** Public Canon v123. Normative authority and activation
 state are declared exclusively by [STATUS.md](../STATUS.md). An identical
 tree on any other ref is a release candidate, not a second authority.
 
@@ -27399,6 +27399,50 @@ prices, anonymity and totality; the row itself stays O and STOP by its own
 decision text, since one clause pair is not the complete registered decoder
 class, and COIN-MINIMAL-READ [D] remains the adopted dictionary. No lift is
 performed and GATE-L5-L1-MINIMAL-READ is untouched.
+
+COIN-INTEGRAL-READ-CONDITIONAL [T] gives a second conditional selection on
+the pair. Write `C = sqrt(5) A` for the integer coin matrix and
+
+```
+S(z) = diag(z,z^-1),       G = (I+C)/2,       G^2 = G+I.
+```
+
+A finitely generated full-rank `Z[z,z^-1]`-lattice in `Q(z)^2` that is stable
+under both `S(z)` and `G` exists for `beta_1` and does not exist for `beta_3`.
+If such a lattice exists, `S(z)G` acts on it. By Cayley-Hamilton its
+eigenvalues are integral over `Z[z,z^-1]`. This ring is integrally closed, so
+the trace lies in it. With diagonal `(a,-a)` of `C`,
+
+```
+tr(S(z)G) = ((1+a)z + (1-a)z^-1)/2.
+```
+
+For `beta_3`, `a=2` gives the coefficient `3/2`, a contradiction. For
+`beta_1`, `G=[[1,1],[1,0]]` and `Z[z,z^-1]^2` is stable. The theorem adopts
+no selector.
+
+COIN-INTEGRAL-READ [D] adopts the following explicit choice:
+
+```
+INTEGRAL-READ   the read coin is the ladder alternator;
+                one read tick is one rung;
+                the shift and this beat preserve one common lattice over Z
+```
+
+The choice selects `beta_1`. It is not derived from the architecture. It was
+formulated after `beta_1` was known and is not evidence for `beta_1`. Three
+alternatives are named and unadopted. Coefficients in `Z[1/2]` admit both
+coins, and so does a beat of three rungs. The checkerboard lattice `x+y` even
+is stable under the `beta_3` beat and not under the `beta_1` beat, but the
+shift does not preserve it. LADDER-ALTERNATOR-BASIS [T] and
+LADDER-LIGHTCONE [T] do not mention the read walk, so using them here is part
+of the choice.
+
+COIN-MINIMAL-READ [D] stays adopted and unchanged. Both choices select the
+same coin, and their agreement is not independent evidence. The choice must
+not be defended by saying that `beta_3` cannot be read.
+MINIMAL-READ-DERIVATION [O] stays O and STOP, and GATE-L5-L1-MINIMAL-READ is
+untouched.
 
 The boost ladder above reads the units of `F = Q(sqrt5)`. The three rows
 below carry the arithmetic structure the whole field supplies under the

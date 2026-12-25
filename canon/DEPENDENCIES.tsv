@@ -1279,3 +1279,7 @@ H3-ONE-SEED-MEETING	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The matching and ordered 
 H3-ONE-SEED-TRANSVERSE	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	The finite histories use the native step, inverse and complete accounts of part 1 on each specified board.
 H3-ONE-SEED-METRIC-AMBIGUITY	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Only the arithmetic, matching, guards and conserved Hermitian account in part 1 enter the confinement and graph argument.
 H3-BALANCED-PAIR-PROJECTION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the parity test, ordered site update and accounts for the two diagonal inputs.
+COIN-INTEGRAL-READ-CONDITIONAL	COIN-SELECTION-CONDITIONAL	REQUIRES	the complete pair {beta_1, beta_3} and its integer coin matrices are the registered input
+COIN-INTEGRAL-READ	COIN-INTEGRAL-READ-CONDITIONAL	REQUIRES	the conditional theorem supplies the selection of beta_1 once the choice is adopted
+COIN-INTEGRAL-READ	LADDER-ALTERNATOR-BASIS	BOUNDED_BY	the row names the ladder alternator and its beat; identifying it with the read coin is part of the choice and not a consequence of that theorem
+COIN-INTEGRAL-READ	LADDER-LIGHTCONE	BOUNDED_BY	the row fixes one ladder tick as one rung; applying this to the read walk is part of the choice

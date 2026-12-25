@@ -1386,3 +1386,12 @@ published nine-place reciprocal-alpha enclosure and Machin's formula with
 alternating-series bounds. The measurement uncertainty is the CODATA
 standard uncertainty on the ratio alone. No claim threshold is inferred.
 The expected result is 288/288.
+
+## Public Canon v123, the integral read as a declared choice
+
+The v123 checks restore the exact v122 inputs before the 288 earlier guards.
+Four further checks bind the conditional theorem and the dictionary row to
+their L1 statements, the five-file probe and the scope history. They also
+check that no other row uses the choice, that MINIMAL-READ-DERIVATION stays O
+and that the frontier, selection and gates are unchanged. The checks do not
+derive the choice. The expected result is 292/292.
