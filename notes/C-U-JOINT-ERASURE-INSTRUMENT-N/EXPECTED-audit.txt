@@ -1,0 +1,6 @@
+NATIVE 625 preparations, 128 ticks: retained source and injective receiver PASS
+ERASURE five C5 spectral branches: exact recovery coefficient 1/5 PASS
+CONDITIONAL QDD ten branches: effects and all post-state dyads PASS
+MINIMAL rank-one outcomes 5; native support boundary 5 -> 25
+EXACT ASSERTIONS 246249
+NON-CANONICAL L1; erasure, phase correction, terminal measurement are ADDED
