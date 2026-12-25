@@ -1,0 +1,6 @@
+AFFINE MATRIX reconstruction: full synchronized states 6250
+CODE carrier 1210 PURE PISTON ALGEBRA 4
+COMPLETE matrix-word cases 1022
+FIXED-RAW-RECEIVER bidirectional transfer; packet labels unchanged
+EXACT ASSERTIONS 30973
+NON-CANONICAL; same-session cross-check, not blind confirmation
