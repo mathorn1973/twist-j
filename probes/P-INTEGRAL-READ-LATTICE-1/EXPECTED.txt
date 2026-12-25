@@ -1,0 +1,14 @@
+PASS A1 positive integer coins [[a,b],[b,-a]] with a^2+b^2=5  [(1, 2), (2, 1)]
+PASS A2 G^2 = G + I for beta_1
+PASS A2 G^2 = G + I for beta_3
+PASS B1 tr(S G) not integral for beta_3  {z^-1: -1/2, z^1: 3/2}
+PASS B2 tr(S G) integral for beta_1  {z^1: 1}
+PASS B3 beta_1: S and G preserve Z[z,1/z]^2, det G = -1
+PASS B4 beta_3: denominators of tr((S G)^n) grow without bound, 2^n for n<=12
+PASS C1 drop Z: over Z[1/2] both beats are admitted
+PASS C2 drop the single rung: at three rungs both beats are integral
+PASS C3 counter-choice: the checkerboard lattice admits beta_3 and not beta_1  {'beta_1': False, 'beta_3': True}
+PASS C4 the shift does not preserve the checkerboard lattice
+PASS D1 Dirac step is the coin [[1,m],[m,-1]] up to gauge and phase, m = 1..50
+PASS D2 at m = 2 that coin is beta_1
+RESULT ALL PASS
