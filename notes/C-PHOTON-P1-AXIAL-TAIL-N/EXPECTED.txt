@@ -1,0 +1,6 @@
+PASS 1: thermal trace, electric sign, support and time shifts (63 cases)
+PASS 2: cyclic Fourier algebra, midpoint identity and nonlocal tails (57 profiles)
+PASS 3: exact cubic envelope and telescoping tail constants (3720 cases)
+PASS 4: W/electric Fourier support, winding current and rational finite-volume floor
+PASS 5: rational soft-mode weighted-tail obstruction and finite positivity controls
+ALL PASS: exact finite algebra; uniform positive P1 and full tensor tails NOT PROVED
