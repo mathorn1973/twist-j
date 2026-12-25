@@ -28,7 +28,7 @@ LC_ALL=C LANG=C PYTHONDONTWRITEBYTECODE=1 PYTHONHASHSEED=0 TZ=UTC \
 command: python3 probes/P-INTEGRAL-READ-LATTICE-1/verify.py
 ```
 
-## Local formal leg
+## Local formal run
 
 ```text
 platform: Ubuntu 24.04.5 LTS
@@ -49,7 +49,7 @@ stderr_bytes: 0
 
 `EXPECTED.txt` is the exact stdout of this run.
 
-## Required GitHub legs
+## Required GitHub workflow
 
 The required pull-request workflow reruns the pinned verifier on x86_64 and
 aarch64 and compares both outputs with `EXPECTED.txt` byte for byte. Its public
