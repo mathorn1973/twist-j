@@ -1,0 +1,6 @@
+AFFINE all 625 preparations through 128 ticks PASS
+GROUP-RING spectral erasers and ten Kronecker branches PASS
+DENSITY all 16 dyads: corrected QDD instruments, uncorrected dephasing PASS
+DIAGONAL rank 5; native support 5 -> 25
+EXACT ASSERTIONS 243141
+NON-CANONICAL L1; conditional operations, not physical measurement

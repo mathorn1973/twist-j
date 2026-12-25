@@ -1,0 +1,6 @@
+NATIVE rectangle 625: (s,t,alpha,beta) -> (s,t+s,alpha,beta)
+COHERENT centered joint isometry: sector Grams 1/5,1/5,3/5
+CYCLOTOMIC tensor: Xi rank 16; three conjugates and one zero
+PASSIVE sharp effect unavailable; invariant ready has no signal
+EXACT ASSERTIONS 22114
+NON-CANONICAL L1; physical amplitude preparation and apparatus NOT PROVIDED

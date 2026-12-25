@@ -1,0 +1,8 @@
+A NATIVE: 15625 states, five exact maps; 6250 synchronized states, both bits PASS
+B WRITE: selected words bbd,cce,dbd,ebd,ace; stored carry 0,0,0,0,1 PASS
+C PHASE CLASS: 011,110
+D READY CONTROL: zero pointer alone insufficient; (input,wrong output)=[(4, 4)]
+E PRODUCT: actual prefix correct at tick 2; arbitrary-tail retention from tick 3
+F CONDITIONAL BANK: fixed increments 0..30; complete unit-carry counts through 128 PASS
+G RESET BOUNDARY: no W-changing native edge on X14; carry is not affine
+RESULT 198909 exact assertions PASS; NON-CANONICAL; one local architecture

@@ -1,0 +1,6 @@
+AFFINE native shot and 625-state Cartesian factor PASS
+KRONECKER centered sectors: 1/5,1/5,3/5; exact reconstruction
+CYCLOTOMIC companion tensor metric PASS; Xi rank16
+READY constraint rank4; sharp detector coefficients 5/4,0,0,0,0
+EXACT ASSERTIONS 3792
+NON-CANONICAL L1; same-session matrix cross-check only
