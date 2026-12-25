@@ -1,6 +1,6 @@
-# TWIST-J Public Canon v122
+# TWIST-J Public Canon v123
 
-**Release identity.** Public Canon v122. Normative authority and activation
+**Release identity.** Public Canon v123. Normative authority and activation
 state are declared exclusively by [STATUS.md](../STATUS.md). An identical
 tree on any other ref is a release candidate, not a second authority.
 
@@ -19126,6 +19126,85 @@ zero modulo five. As Tr(z)=5z_0-sum z_i, the scalar gain belongs to 5Z.
 A refusal fixes both words and has zero gain. A different gain on any
 legal pair refutes this statement. The formula concerns C only.
 
+### H3-C-CONTACT-CURRENT-IMAGE [T]
+
+For every $z\in O$, the full cyclotomic trace satisfies
+$5\mid\operatorname{Tr}(z)$ exactly when $z\in(1-j)O$. The scalar head
+gains of a single C contact fill $5\mathbb Z$. Use the unchanged L1 law
+on any finite torus with both dimensions even and at least two, under
+either matching bit. The smallest total stock $Q$ allowing a nonzero
+scalar head gain is eight, counting every rail at every site.
+
+Indeed, $\operatorname{Tr}(z)=5z_0-\sum_i z_i$ in the basis above.
+Reduction at $j=1$ modulo five identifies $O/(1-j)O$ with $\mathbb F_5$
+since $1+X+X^2+X^3+X^4$ takes the value five at one. Thus the vanishing
+of the residue is exactly the trace condition. For each integer $k$ the
+admitted pair $(k+1,k-1)$ has $m=k$, $u=1$ and gain
+$\operatorname{Tr}(k(1-\bar\rho))=5k$. A refusal gives zero.
+
+Here $\operatorname{Tr}$ is the trace from $\mathbb Q(j)$ to
+$\mathbb Q$, so $q(w)=\operatorname{Tr}(h(w))/2$ is the trace of $h(w)$
+from the real subfield with no further division. A nonzero word costs at least
+two. Positivity and the coordinate formula in part 1 make $q$ a positive
+integer there, and $2q(w)\equiv-(\sum_i w_i)^2\pmod 5$ excludes one
+because three is not a square modulo five.
+Nonzero gain requires both $m$ and $u$ nonzero. The pair then costs
+$2(q(m)+q(u))\ge8$, with equality for $(2,0)$ in an otherwise empty
+field. The gain is measured across C before applying B.
+
+### H3-JOINT-COLLISION-STOCK [T]
+
+On the same class of tori with either initial matching bit, an active
+B1 or B2 requires total stock at least ten.
+**A nonzero scalar C head gain and an active B anywhere on the same orbit
+require at least fourteen**, even with arbitrary time between them.
+Fourteen already suffices for both events at the same head in one tick.
+
+At an active B use the two centres $m_c,f_c$ and half-gaps $d,f$ of
+part 1. Put $g=d$ for B1 and $g=f$ for B2. The two gap norms are $h(g)$
+and $(2-\varphi)h(g)$ in some order. Expanding $g\bar g$ pairs conjugate
+powers of $j$. Since $j+j^{-1}=\varphi-1$ and $j^2+j^{-2}=-\varphi$,
+write $h(g)=a+b\varphi$ with $a,b\in\mathbb Z$. Taking the real trace,
+
+$$
+ q(d)+q(f)=\operatorname{Tr}_{\mathbb Q(\sqrt 5)/\mathbb Q}
+       ((3-\varphi)(a+b\varphi))=5a>0.
+$$
+
+The stock at the site is $2q(m_c)+2q(f_c)+10a$. A lone site
+$(1,-1,J,-J)$ survives C since none of its four words is even.
+It takes B1 at $Q=10$.
+
+If B is active and $Q<14$, then $a=1$ and both centres vanish since a
+nonzero centre would add at least four. The resonance condition makes
+both gaps nonzero. Their costs sum to five, so the minimum word cost
+of two forces the split into two and three. B exchanges the gap norms.
+Every word at the site thus costs at most three on either side of B.
+The rest of the field together also costs at most three.
+
+This bound on each individual word persists
+forwards and backwards. Each matched pair then costs at most six, so the head
+gain is zero by the bound eight. Conservation of the pair sum of costs
+then fixes the tail cost too. The same exclusion works backwards since the
+pair cost is conserved and a nonzero inverse gain would give a nonzero
+forward gain on the same pair.
+An inactive B fixes its words and any active B has the form just proved.
+Induction excludes nonzero C gain on the entire orbit. The words can
+still change, for instance in a rotation of an opposite pair.
+
+For the sharp example choose a vertical matched edge from $p+2k$ to
+$p+2k+1$ modulo the height. Put $(1-\bar\rho,1+\bar\rho)$ on its r0
+rail, with CLK $=J$ and CORR $=-J$ at the head. All other words vanish.
+The edge costs eight and the two extra words cost six. C produces
+$(0,2)$ on the edge with head gain $+5$. Both extra words refuse
+contact with zero. B1 therefore acts on $(2,0,J,-J)$ at the head.
+The prices compare complete initial fields without prescribing the
+linear sums Qm and Qr. They concern scalar transport and local exchange
+on L1. They set no threshold for changing a word, recording a sign,
+recovering an input or sustaining a net current over a period.
+
+[Proof, exact witnesses and controls](../probes/P-H3-CURRENT-COLLISION-COST-1/RESULT.md)
+
 ### H3-REFERENCE-CIRCULATION [T]
 
 Use all four rails and the matching bit of the L1 H3 law above. At every
@@ -27399,6 +27478,54 @@ prices, anonymity and totality; the row itself stays O and STOP by its own
 decision text, since one clause pair is not the complete registered decoder
 class, and COIN-MINIMAL-READ [D] remains the adopted dictionary. No lift is
 performed and GATE-L5-L1-MINIMAL-READ is untouched.
+
+COIN-INTEGRAL-READ-CONDITIONAL [T] tests each coin for a lattice
+preserved by two maps. Let z be an indeterminate and R the Laurent ring
+`Z[z,z^-1]`. Work in `Q(z)^2`. Use the positive-orientation coins
+`A=A(1,2)` for `beta_1` and `A=A(2,1)` for `beta_3`, respectively.
+In this test G denotes the beat defined below.
+
+```
+C = sqrt(5) A = [[1,2],[2,-1]] or [[2,1],[1,-2]],
+S(z) = diag(z,z^-1),   G = (I+C)/2,   G^2 = G+I.
+```
+
+A finitely generated R-submodule spanning `Q(z)^2` over `Q(z)` and stable
+under S and the one-rung beat G exists exactly for `beta_1`. Its standard
+lattice `R^2` works since `G=[[1,1],[1,0]]`. Conversely, stability under
+both maps implies stability under SG. Express the images of a finite
+set of generators as R-linear combinations of those generators. The
+resulting square matrix over R acts on a free module mapping onto the
+lattice. By Cayley-Hamilton its monic characteristic polynomial
+annihilates the matrix, hence also SG on the lattice and its span.
+Both eigenvalues are integral over R. Their sum is integral too. It lies
+in `Q(z)` and therefore in R, since R is a localization of a unique
+factorization domain and is integrally closed. But if C has diagonal
+`(a,-a)`, then
+
+```
+tr(SG) = ((1+a)z + (1-a)z^-1)/2.
+```
+
+For `beta_3` the coefficient of z is `3/2`. This contradiction also
+excludes nonfree lattices. The theorem adopts no selector.
+
+The hypotheses matter. Over `Z[1/2][z,z^-1]` both standard lattices
+work. Both also work over R for a three-rung beat, since `G^3=2G+I`.
+The fixed checkerboard `{(x,y) in R^2 : x+y in 2R}` is preserved by the
+`beta_3` beat, which makes the new sum `2x`. The `beta_1` beat sends
+`(1,1)` to `(2,1)`. The shift sends `(1,1)` to `(z,z^-1)`, also outside
+the checkerboard.
+
+The one-rung lattice condition is a hypothesis here. No new read
+convention is adopted. COIN-MINIMAL-READ [D] stays in force.
+
+The lattice test leaves open other ways of reading `beta_3` with its
+five inputs at a rung and six away from a rung.
+MINIMAL-READ-DERIVATION [O] stays O and STOP. The
+GATE-L5-L1-MINIMAL-READ gate is unchanged.
+
+[Integral lattice proof and audit](../probes/P-INTEGRAL-READ-LATTICE-1/RESULT.md)
 
 The boost ladder above reads the units of `F = Q(sqrt5)`. The three rows
 below carry the arithmetic structure the whole field supplies under the

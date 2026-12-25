@@ -561,13 +561,71 @@ class ArchitectureMapReportTests(unittest.TestCase):
                 self.assertNotIn(claim, self.report.dependency_terminals)
                 self.assertNotIn(claim, self.report.transitive_architecture_dependents)
 
+    def test_v123_read_lattice_and_native_current_boundaries(self) -> None:
+        def keyed(name, fields, key="claim_id"):
+            return {
+                row[key]: row for row in architecture.read_tsv(ROOT / "canon" / name, fields)
+            }
+
+        normative = keyed("NORMATIVE.tsv", architecture.NORMATIVE_FIELDS, "item_id")
+        registry = keyed("REGISTRY.tsv", architecture.REGISTRY_FIELDS)
+        evidence = keyed("EVIDENCE.tsv", architecture.EVIDENCE_FIELDS)
+        dependencies = architecture.read_tsv(
+            ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+        )
+        expected = {
+            "COIN-INTEGRAL-READ-CONDITIONAL": (
+                "T", "P-INTEGRAL-READ-LATTICE-1",
+                {"COIN-SELECTION-CONDITIONAL"},
+            ),
+            "H3-C-CONTACT-CURRENT-IMAGE": (
+                "T", "P-H3-CURRENT-COLLISION-COST-1",
+                {"H3-C-CONTACT-CURRENT-QUANTIZATION", "H3-FUNDED-LONGWAVE-SECTOR"},
+            ),
+            "H3-JOINT-COLLISION-STOCK": (
+                "T", "P-H3-CURRENT-COLLISION-COST-1",
+                {"H3-C-CONTACT-CURRENT-IMAGE", "H3-FUNDED-LONGWAVE-SECTOR"},
+            ),
+        }
+        requires = architecture.dependency_graph(normative, dependencies, "REQUIRES")
+        sources = {f"probes/{src}/RESULT.md" for _, src, _ in expected.values()}
+        self.assertEqual(
+            {claim for claim, row in registry.items() if row["evidence"] in sources},
+            set(expected),
+        )
+        for claim, (status, src, premises) in expected.items():
+            with self.subTest(claim=claim):
+                self.assertEqual(normative[claim]["layer"], "L1")
+                self.assertEqual(normative[claim]["gate_ids"], "")
+                self.assertEqual(registry[claim]["status"], status)
+                self.assertEqual(registry[claim]["evidence"], f"probes/{src}/RESULT.md")
+                self.assertEqual(requires[claim], premises)
+                self.assertEqual(evidence[claim]["architecture_requirement"], "two-architecture")
+        self.assertFalse(
+            [row for row in dependencies
+             if row["depends_on"] in expected and row["item_id"] not in expected]
+        )
+        image = registry["H3-C-CONTACT-CURRENT-IMAGE"]["scope"]
+        joint = registry["H3-JOINT-COLLISION-STOCK"]["scope"]
+        self.assertIn("fill 5Z", image)
+        self.assertIn("minimum total stock Q=10.", joint)
+        self.assertIn("same orbit is Q=14,", joint)
+        self.assertIn("is 8, including all rails and sites.", image)
+        self.assertIn(
+            "C=sqrt(5) A equal to", registry["COIN-INTEGRAL-READ-CONDITIONAL"]["scope"]
+        )
+        self.assertIn("adopts no selector", registry["COIN-INTEGRAL-READ-CONDITIONAL"]["scope"])
+        self.assertEqual(registry["COIN-MINIMAL-READ"]["status"], "D")
+        self.assertEqual(registry["MINIMAL-READ-DERIVATION"]["status"], "O")
+        self.assertNotIn("COIN-INTEGRAL-READ", registry)
+
     def test_current_counts_match_the_public_summary(self) -> None:
         # audit(ROOT) reads this checkout, not the historical v10 map note.
-        # v121 adds two L1 computations and two L1 theorems.
-        self.assertEqual(self.report.claims, 658)
+        # v123 adds three L1 theorems.
+        self.assertEqual(self.report.claims, 661)
         self.assertEqual(
             self.report.status_counts,
-            {"C": 55, "D": 62, "F": 19, "H": 2, "O": 23, "T": 497},
+            {"C": 55, "D": 62, "F": 19, "H": 2, "O": 23, "T": 500},
         )
         self.assertEqual(
             self.report.evidence_counts,
@@ -575,7 +633,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
                 "none": 209,
                 "one-architecture": 9,
                 "recorded-audit": 31,
-                "two-architecture": 409,
+                "two-architecture": 412,
             },
         )
         self.assertFalse(self.report.count_mismatches)
@@ -583,7 +641,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
     def test_architecture_is_a_hub_not_the_only_non_algebraic_root(self) -> None:
         self.assertEqual(len(self.report.direct_architecture_requires), 204)
         self.assertEqual(
-            len(self.report.transitive_architecture_dependents), 394
+            len(self.report.transitive_architecture_dependents), 395
         )
         self.assertEqual(len(self.report.dependency_terminals), 95)
         # v95 adds ten inline theorems (architecture_requirement=none).

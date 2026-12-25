@@ -1,5 +1,24 @@
 # Canon changelog (public series)
 
+## Public Canon v123
+
+Section 2 gives the full one-contact current set in H3. A nonzero
+scalar gain costs at least eight, an active B at least ten, and both
+on one orbit at least fourteen. Each bound is attained. Section 10
+proves that only the one-rung beat of `beta_1` preserves a common
+integral lattice with the shift on the registered pair.
+The lattice condition remains a hypothesis. No dictionary is added.
+
+All earlier rows, 25 live questions and 28 gates are unchanged.
+MINIMAL-READ-DERIVATION remains O and STOP. The inventory includes nine
+additional reproductions stored with non-canonical notes. No registered
+claim relies on those nine.
+
+<!-- BEGIN GENERATED CURRENT COUNTS -->
+Registry snapshot: 661 claims; 0 T-LOCK, 500 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 55.
+<!-- END GENERATED CURRENT COUNTS -->
+
 ## Public Canon v122
 
 No live row moved. All 658 claim statuses and all 28 gates are unchanged.
@@ -9,10 +28,8 @@ and 13 and the cosmology register now point directly to the failed
 constant dark-energy reading. The dependency explanations reflect that
 result. The mathematical forms and the open density question stand.
 
-<!-- BEGIN GENERATED CURRENT COUNTS -->
 Registry snapshot: 658 claims; 0 T-LOCK, 497 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 46.
-<!-- END GENERATED CURRENT COUNTS -->
 
 ## Public Canon v121
 
