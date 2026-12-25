@@ -1,0 +1,8 @@
+GRID PASS distributions=14175 strict_jensen=14013 zero_H=30
+CONTROLS PASS positive_H=5/3 balanced_variance=75/11 strict_Gamma=23/3 strict_H=44/9
+FOURIER PASS basis_checks=10 explicit_controls=YES
+REAL_SUBFIELD PASS sign_checks=7 Qsqrt5=EXACT
+L_FACTOR PASS even_L_checks=9
+DENOMINATOR_MUTATION PASS wrong=22/243 correct=2
+NONZERO_CHARACTER PASS checks=108 zero_mode_excluded=YES
+AUDIT PASS; Gamma>=single_cut_Fisher; twist_derivative_route=EXACT; fixed_model_floor=OPEN; P1=OPEN
