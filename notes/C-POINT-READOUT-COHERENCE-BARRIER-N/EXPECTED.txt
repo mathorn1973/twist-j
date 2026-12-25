@@ -1,0 +1,10 @@
+PASS field: exact cyclotomic conjugation and w^2=(phi+2)/16
+PASS target: inherited equal-diagonal j/j^-1 pair has opposite work
+PASS point effects: 3840 permutation/mask forms, 96000 matrix units
+PASS auxiliary: 384 coherent-ready records; SWAP transfers supplied coherence
+PASS score: 81 exact Hermitian witnesses for Delta_mean=-2 Im(A_fg) sin(theta)
+PASS loops: both projectors, equal diagonals, inactive identity and exact integer ticks
+PASS nonmonomial control: opposite quarter-tick phases, detection and work signs
+PASS trace gap: norm-one witness and exact attainment of distance 1/2
+RESULT: finite audit PASS; universal protocol and continuity claims are proof-only
+BOUNDARY: native preparation, physical work and generator NOT DERIVED
