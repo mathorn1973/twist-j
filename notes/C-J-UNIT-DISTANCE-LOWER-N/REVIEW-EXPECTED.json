@@ -1,0 +1,54 @@
+{
+  "U341_equals_supplied_CSV": true,
+  "W3_D1": 301,
+  "W4_D1": 891,
+  "algebraic_denominator": {
+    "complete_norm341_enumeration_agrees": true,
+    "directions": 160,
+    "eta": [
+      20,
+      5,
+      0,
+      4,
+      0
+    ],
+    "eta_norm": 341,
+    "local": [
+      {
+        "eta_p": [
+          4,
+          2,
+          2,
+          1,
+          0
+        ],
+        "p": 11
+      },
+      {
+        "eta_p": [
+          4,
+          -2,
+          -2,
+          1,
+          0
+        ],
+        "p": 31
+      }
+    ]
+  },
+  "checker_sha256": "27535caca41156d04a2ab410bff78c22d055203d2c4b86cbca0247198268e278",
+  "complete_unit_counts": {
+    "1": 10,
+    "11": 90,
+    "121": 250,
+    "2": 10,
+    "31": 90,
+    "341": 810,
+    "5": 10
+  },
+  "corner_checks_341": 12960,
+  "edge_lower_bound_341": 27614591539605,
+  "edges_D1": 3140,
+  "method": "complete real-quadratic norm enumeration; separate cyclic convolution",
+  "status": "PASS"
+}
