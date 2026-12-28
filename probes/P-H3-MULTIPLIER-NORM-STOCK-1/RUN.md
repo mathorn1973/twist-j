@@ -12,6 +12,11 @@ pin_tree: d70c3d3a39a76efa53770da9f379a6c36e306b20
 prereg_sha256: 588afe4d30bea736ef93973cbe307ddca36bbb5582fe73ac0973d43311c1569f
 verifier_sha256: a4d3d1b37bd00071791bc33578eeaeba70eed8b185f4f6bf538d1dd6b645f848
 command: python3 probes/P-H3-MULTIPLIER-NORM-STOCK-1/verify.py
+```
+
+## Local formal leg
+
+```text
 platform: Ubuntu 24.04.5 LTS
 architecture: x86_64
 python: 3.12.3
@@ -39,7 +44,9 @@ platform: GitHub-hosted runner image ubuntu-24.04-arm
 architecture: aarch64
 python: CPython 3.12.16
 verifier_sha256: a4d3d1b37bd00071791bc33578eeaeba70eed8b185f4f6bf538d1dd6b645f848
+exit_code: 0
 stdout_sha256: a91c0a6ba659fbb4f6e1d23e618218620d7b6c6e6e05a5b268fcb8c773b64391
+stderr_bytes: 0
 verdict: VERIFY PASS
 ```
 
