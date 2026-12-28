@@ -1,5 +1,5 @@
 TWIST-J theorem/dictionary separation audit
-historical guards: exact reconstructed v122, v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v123
+historical guards: exact reconstructed v123, v122, v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v124
 exact algebra and finite computations remain distinct from physical readings
 
 PASS 01 COUNTS     registry and companion-ledger counts match Public Canon v85
@@ -295,5 +295,12 @@ PASS 290 V123-CLAIM-LEDGERS three L1 theorems extend the prior ledgers
 PASS 291 V123-EVIDENCE both complete probe bundles and all new history and scope hashes agree
 PASS 292 V123-CURRENT the current image, stock thresholds and same-orbit condition stay on L1
 PASS 293 V123-BOUNDARY the lattice test carries no derivation and the frontier, gates and core selection are unchanged
+PASS 294 V124-PRIOR-BYTES all v123 inputs restored for 293 historical guards
+PASS 295 V124-CLAIM-LEDGERS three L1 theorems and their seven explicit premise edges
+PASS 296 V124-EVIDENCE all three scope and history records bind the complete five-file probe
+PASS 297 V124-SECTORS constant factors preserve parity and resonance under the stated criterion
+PASS 298 V124-MINIMA the joint M bound requires both events on one orbit with no prescribed time gap
+PASS 299 V124-EXCHANGE only the current example matches the full accounts of the two preparations
+PASS 300 V124-BOUNDARY no mass assignment, new dictionary, gate or change to a live question
 
-RESULT 293/293 ALL PASS
+RESULT 300/300 ALL PASS

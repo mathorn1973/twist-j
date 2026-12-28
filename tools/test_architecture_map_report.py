@@ -601,9 +601,13 @@ class ArchitectureMapReportTests(unittest.TestCase):
                 self.assertEqual(registry[claim]["evidence"], f"probes/{src}/RESULT.md")
                 self.assertEqual(requires[claim], premises)
                 self.assertEqual(evidence[claim]["architecture_requirement"], "two-architecture")
-        self.assertFalse(
-            [row for row in dependencies
-             if row["depends_on"] in expected and row["item_id"] not in expected]
+        # Only the invariant-stock proof uses the two v123 scalar bounds.
+        self.assertCountEqual(
+            [(row["item_id"], row["depends_on"], row["relation"]) for row in dependencies
+             if row["depends_on"] in expected and row["item_id"] not in expected],
+            [("H3-INVARIANT-STOCK-MINIMA", premise, "REQUIRES") for premise in (
+                "H3-C-CONTACT-CURRENT-IMAGE", "H3-JOINT-COLLISION-STOCK",
+            )],
         )
         image = registry["H3-C-CONTACT-CURRENT-IMAGE"]["scope"]
         joint = registry["H3-JOINT-COLLISION-STOCK"]["scope"]
@@ -619,13 +623,54 @@ class ArchitectureMapReportTests(unittest.TestCase):
         self.assertEqual(registry["MINIMAL-READ-DERIVATION"]["status"], "O")
         self.assertNotIn("COIN-INTEGRAL-READ", registry)
 
+    def test_v124_h3_sector_stock_and_exchange_scope(self) -> None:
+        sectors = "H3-SECTOR-MULTIPLIER-CLASSIFICATION"
+        minima = "H3-INVARIANT-STOCK-MINIMA"
+        exchange = "H3-EMBEDDING-EXCHANGE-OCCURRENCE"
+        law = "H3-FUNDED-LONGWAVE-SECTOR"
+        source = "probes/P-H3-MULTIPLIER-NORM-STOCK-1/RESULT.md"
+        expected = {
+            sectors: {law},
+            minima: {law, sectors, "H3-C-CONTACT-CURRENT-IMAGE", "H3-JOINT-COLLISION-STOCK"},
+            exchange: {law, sectors},
+        }
+        registry = {
+            row["claim_id"]: row for row in architecture.read_tsv(
+                ROOT / "canon/REGISTRY.tsv", architecture.REGISTRY_FIELDS
+            ) if row["evidence"] == source
+        }
+        normative = {
+            row["item_id"]: row for row in architecture.read_tsv(
+                ROOT / "canon/NORMATIVE.tsv", architecture.NORMATIVE_FIELDS
+            )
+        }
+        dependencies = architecture.read_tsv(
+            ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+        )
+        self.assertEqual(registry.keys(), expected.keys())
+        self.assertCountEqual(
+            [(r["item_id"], r["depends_on"], r["relation"]) for r in dependencies
+             if r["item_id"] in expected or r["depends_on"] in expected],
+            [(claim, dep, "REQUIRES") for claim, deps in expected.items() for dep in deps],
+        )
+        for claim in expected:
+            item = normative[claim]
+            with self.subTest(claim=claim):
+                self.assertEqual(registry[claim]["status"], "T")
+                self.assertEqual((item["item_type"], item["layer"], item["gate_ids"]),
+                                 ("THEOREM", "L1", ""))
+                self.assertNotIn(claim, self.report.transitive_architecture_dependents)
+        self.assertIn("both factors lie outside 2O and h(c)=h(c')", registry[sectors]["scope"])
+        self.assertIn("176 for both on one orbit with no prescribed time gap", registry[minima]["scope"])
+        self.assertIn("D changes from -2 to 2", registry[exchange]["scope"])
+
     def test_current_counts_match_the_public_summary(self) -> None:
         # audit(ROOT) reads this checkout, not the historical v10 map note.
-        # v123 adds three L1 theorems.
-        self.assertEqual(self.report.claims, 661)
+        # v124 adds three L1 theorems.
+        self.assertEqual(self.report.claims, 664)
         self.assertEqual(
             self.report.status_counts,
-            {"C": 55, "D": 62, "F": 19, "H": 2, "O": 23, "T": 500},
+            {"C": 55, "D": 62, "F": 19, "H": 2, "O": 23, "T": 503},
         )
         self.assertEqual(
             self.report.evidence_counts,
@@ -633,7 +678,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
                 "none": 209,
                 "one-architecture": 9,
                 "recorded-audit": 31,
-                "two-architecture": 412,
+                "two-architecture": 415,
             },
         )
         self.assertFalse(self.report.count_mismatches)

@@ -1284,3 +1284,10 @@ H3-C-CONTACT-CURRENT-IMAGE	H3-C-CONTACT-CURRENT-QUANTIZATION	REQUIRES	The trace 
 H3-C-CONTACT-CURRENT-IMAGE	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the matching and the integral quadratic account used for the sharp stock bound.
 H3-JOINT-COLLISION-STOCK	H3-C-CONTACT-CURRENT-IMAGE	REQUIRES	The trace identity, the minimum word cost of two and the cost-eight bound keep every scalar word cost fixed under C on the low-stock invariant set.
 H3-JOINT-COLLISION-STOCK	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the two resonance branches, the inverse and the conserved total stock.
+H3-SECTOR-MULTIPLIER-CLASSIFICATION	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 supplies the rail matchings, parity decisions, ordered resonance tests and the conserved quadratic account.
+H3-INVARIANT-STOCK-MINIMA	H3-SECTOR-MULTIPLIER-CLASSIFICATION	REQUIRES	Common powers of the real unit preserve M, contact admission, nonzero centres and gaps, and all active B branches.
+H3-INVARIANT-STOCK-MINIMA	H3-C-CONTACT-CURRENT-IMAGE	REQUIRES	The one-contact proof gives the minimum word cost and the necessary centre and half-gap condition for a nonzero gain.
+H3-INVARIANT-STOCK-MINIMA	H3-JOINT-COLLISION-STOCK	REQUIRES	An active B costs at least ten. The individual word bound below fourteen excludes a marked contact in either time direction on an orbit with a collision.
+H3-INVARIANT-STOCK-MINIMA	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 gives positivity of Q off zero and fixes the account, torus sizes and matching bit used by each attaining field.
+H3-EMBEDDING-EXCHANGE-OCCURRENCE	H3-SECTOR-MULTIPLIER-CLASSIFICATION	REQUIRES	The definitions of Q, D and M from Qh=a+b phi fix the comparison under the substitution phi -> 1-phi.
+H3-EMBEDDING-EXCHANGE-OCCURRENCE	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 fixes the coefficients, guard order and matching at every step of both orbit comparisons.

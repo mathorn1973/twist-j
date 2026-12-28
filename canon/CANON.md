@@ -1,6 +1,6 @@
-# TWIST-J Public Canon v123
+# TWIST-J Public Canon v124
 
-**Release identity.** Public Canon v123. Normative authority and activation
+**Release identity.** Public Canon v124. Normative authority and activation
 state are declared exclusively by [STATUS.md](../STATUS.md). An identical
 tree on any other ref is a release candidate, not a second authority.
 
@@ -19204,6 +19204,199 @@ on L1. They set no threshold for changing a word, recording a sign,
 recovering an input or sustaining a net current over a period.
 
 [Proof, exact witnesses and controls](../probes/P-H3-CURRENT-COLLISION-COST-1/RESULT.md)
+
+### H3-SECTOR-MULTIPLIER-CLASSIFICATION [T]
+
+Use the unchanged L1 H3 law in part 1 of the native-law subsection.
+Both torus sizes are even and at least two. The matching bit may start
+at either value. Write the quadratic account of the whole field as
+$Q_h=a+b\varphi$ with $a,b\in\mathbb Z$. Set
+
+$$
+ Q=2a+b,\qquad D=b,\qquad M=Q^2-5D^2
+    =4N_{\mathbb Q(\sqrt5)/\mathbb Q}(Q_h).
+$$
+
+All three integers are conserved because $Q_h$ is conserved. For
+$c,c'\in O$, multiply every matter word (r0, r2) by $c$ and every
+radiation word (CLK, CORR) by $c'$, leaving the bit alone.
+Apart from the trivial
+$(0,0)$, this map commutes with the complete tick on every field
+if and only if
+
+$$
+ c\notin 2O,\qquad c'\notin 2O,\qquad h(c)=h(c').
+$$
+
+For sufficiency, $O/2O$ is a field. A primitive fifth root in
+characteristic two first occurs in degree four since the order of
+two modulo five is four. Thus the fifth cyclotomic polynomial stays
+irreducible. Each nonzero residue preserves every parity decision
+in its sector. The C formula is linear on each admitted pair. At B
+the half-gaps become $cd,c'f$. Their zero tests agree with the
+original ones and both norm comparisons acquire the same nonzero
+factor. Each branch acts linearly within each sector. This proves
+commutation and preserves the site, time and branch of every active B.
+
+For necessity, isolate the word 1 on r0. C refuses the pair with
+zero. A nonzero $c\in2O$ instead gives two nonzero words
+$c(1\pm\rho)/2$ and no B can act. A lone 1 on CLK tests $c'$
+in the same way. It remains to consider multipliers that are zero
+or outside $2O$. Isolate $(1,-1,J,-J)$ at one site. C fixes it and
+B1 takes the gaps $(1,J)$ to $(J,1)$. C also fixes the scaled site
+$(c,-c,c'J,-c'J)$. Since $J$ is a unit, each nonzero word there
+lies outside $2O$ and meets a distinct zero neighbour on its rail.
+If exactly one multiplier is zero, B cannot act and the surviving
+gap differs from the required one. With both multipliers nonzero,
+B1 requires $h(c')=h(c)$.
+Otherwise the resulting matter gap is $c$ or $Ic$, neither equal to
+$Jc$ since $J\ne1$ and $J^2\ne1$.
+
+The signed odd integer factors of equal square in H3-ONE-SEED-MEETING
+are a special case. For any admitted multiplier pair the whole $Q_h$
+scales by $h(c)$, so $M$ scales by $N_{\mathbb Q(j)/\mathbb Q}(c)$.
+This norm is positive because the conjugates pair off into squared
+moduli. It is one for units. Nonunits need not give a surjection.
+The classification concerns constant factors on these two sectors only.
+
+### H3-INVARIANT-STOCK-MINIMA [T]
+
+On each such torus, for either initial bit, minimize $M$ over all
+complete preparations, without fixing the linear sums. A current event
+means a nonzero scalar head gain across C before B. A collision means
+an active B1 or B2. For both, require one orbit, with no prescribed
+time gap and no requirement that the sites agree.
+
+| Required on one orbit | Least $M$ | One attaining $(Q,D)$ |
+| --- | ---: | ---: |
+| Current | 64 | $(8,0)$ |
+| Collision | 80 | $(10,-2)$ |
+| Both | 176 | $(14,-2)$ |
+
+To prove the lower bounds, mark every admitted C pair with both
+centre $m$ and half-gap $u$ nonzero. A current requires a mark.
+Since $\varphi(\varphi-1)=1$ and $\bar\varphi=\varphi$, every
+$\varphi^k$, $k\in\mathbb Z$, is a unit with $h(\varphi^k)=\varphi^{2k}$.
+By the multiplier theorem, scaling the entire field by this unit
+preserves admission, active B branches and $M$. It preserves marks
+because it multiplies $m,u$ by the same nonzero factor.
+
+The scalar gain can change even from zero to nonzero. On the oriented
+C pair $(1+j,1-j)$ the head change in $h$ is $2\varphi-1$, of real trace
+zero. Multiplication of both words by $\varphi$ multiplies that
+change by $\varphi^2$, giving real trace five.
+
+A mark costs $2(q(m)+q(u))\ge8$ by H3-C-CONTACT-CURRENT-IMAGE.
+An active B costs at least ten. The proof of H3-JOINT-COLLISION-STOCK
+also excludes a mark anywhere on an orbit with B below fourteen.
+Indeed, each word then costs at most three at the collision and
+throughout the orbit in both directions. Each matched pair costs at
+most six. Thus the bounds $8,10,14$ apply to a mark, a collision and
+their conjunction even after rescaling.
+
+For a nonzero field all these rescalings have positive integer $Q$
+by part 1. Choose one minimizing $Q$. Its neighbours have quadratic
+accounts $\varphi^{\pm2}Q_h$. Using $\varphi^2=1+\varphi$ and
+$\varphi^{-2}=2-\varphi$, their real traces are $(3Q\pm5D)/2$.
+Neither neighbour lowers $Q$, so
+
+$$
+ 5|D|\le Q,\qquad M\ge4Q^2/5,\qquad D\equiv Q\pmod 2.
+$$
+
+At $Q=8$ this forces $D=0$, and $Q\ge9$ gives $M\ge324/5>64$.
+At $Q\ge10$ it gives $M\ge80$. For the joint bound, $Q=14$ permits
+at most $|D|=2$, giving $M\ge176$, and $Q\ge15$ gives $M\ge180$.
+
+For equality take in turn a lone 2 on an r0 tail, a lone site
+$(1,-1,J,-J)$, and the matched r0 pair $(1-\bar\rho,1+\bar\rho)$
+with CLK $=J$ and CORR $=-J$ at its head. All unlisted words vanish.
+The quadratic accounts are $4$, $6-2\varphi$ and $8-2\varphi$.
+In the first tick the first and third preparations give head gain
+$+5$ and the second and third take B1. These integer minima give
+no physical mass assignment.
+
+### H3-EMBEDDING-EXCHANGE-OCCURRENCE [T]
+
+Apply $\sigma_e:j\mapsto j^e$ to the prepared words only. Keep the
+matching and the law, including $\rho,J,I$, fixed. For $e=2,3,4$
+this fails to commute with the tick on every allowed torus with
+either initial bit. A lone 2 at an r0 tail is fixed, but its output
+$1+\rho$ there is not. Since $\sigma_2$ commutes with conjugation,
+it sends $Q_h$ to $\sigma_2(Q_h)$. It exchanges the two real
+embeddings by sending $\varphi$ to $1-\varphi$. Thus it preserves
+$Q,M$ and negates $D$. It preserves neither the occurrence of a
+current event nor that of a collision on a complete orbit.
+
+Both examples use $n_x=2,n_y=4,p=0$. List column zero in increasing
+row order, with all unlisted words zero. For the current use only r0,
+with words $(m+v,m-v,-m-v,-m+v)$ starting at $(m,v)=(1,j^4)$.
+All matched differences are even and B never acts. At bit zero C
+multiplies $v$ by $\rho$, with heads $\pm(m-v)$. At bit one it
+multiplies $m$ by $\rho$, with heads $\pm(m+v)$. Each head gain
+is its cost after C minus its cost before C. Both $m,v$ remain
+fifth roots, so for $w=v/m$ the costs are
+
+$$
+ q(m\pm v)=q(1\pm w)=4\pm\operatorname{Tr}_{\mathbb Q(j)/\mathbb Q}(w).
+$$
+
+The ratio alternates between $j^4$ and $j$, both of trace $-1$.
+There is no gain. The image starts at $(1,j^3)$, so its ratio
+alternates between $j^3$ and 1, of traces $-1$ and 4. Both heads
+lose five at every tick. A return requires an even number of ticks
+because the bit flips. Each pair of ticks multiplies the nonzero
+column by $\rho$ of order five. Both periods are therefore ten,
+with zero and twenty nonzero gains respectively, even though
+$Q_m=Q_r=0$ and $Q_h=8$ in both preparations.
+
+For the collision use the four sites
+
+$$
+ (2,0,0,0),\quad(0,-1-j,J,-J),\quad(-J,0,0,0),\quad(0,0,0,0).
+$$
+
+First evolve C alone. The isolated nonzero words on the other rails
+lie outside $2O$ and stay fixed. Put $z=\rho$, $U_k=1+z^k$ and
+$V_k=1-z^k$. Thus $U_1=J$ and $z$ has order five even modulo two.
+The r0 column after $t$ ticks is
+
+| $t$ | r0 column |
+| --- | --- |
+| 1 | $(J,V_1,-J,0)$ |
+| 2 | $(J,0,-2z,0)$ |
+| $2k+1$, $1\le k\le4$ | $(J,0,-zU_k,-zV_k)$ |
+| $2r+6$, $2\le r\le5$ | $(U_r,0,-J,V_r)$ |
+
+At tick 1 only $(2,0)$ is admitted. At tick 2 the difference of
+$(V_1,-J)$ is 2, giving $(0,-2z)$, while $(0,J)$ is refused.
+At ticks 3, 5, 7 and 9 the pair in rows $(2,3)$ rotates its half-gap
+and $(J,0)$ stays fixed. On each following matching the pair
+$(0,-zU_k)$ is refused because $z^k\ne1$ modulo two. Rows $(3,0)$
+match in residue exactly when $z^{k+1}=1$ modulo two. Hence ticks
+4, 6 and 8 fix the column.
+
+At tick 9, $z^5=1$ gives $-zU_4=-J$ and $-zV_4=V_1$. Tick 10
+therefore takes $(V_1,U_1)$ in rows $(3,0)$ to $(V_2,U_2)$.
+This rotation repeats at ticks 12, 14 and 16, with $(0,-J)$ always
+refused. At ticks 11, 13 and 15 both pairs are refused since
+$z^r$ differs from both 1 and $z$ modulo two for $r=2,3,4$.
+Now $U_5=2,V_5=0$, so the field and bit have returned.
+
+Only row 1 can have a nonzero radiation gap. Its post-C r0 word
+is always zero or $V_1$, neither congruent to $-1-j$ modulo two.
+Thus B is inactive at each step and the C calculation gives the
+complete orbit.
+
+In the image the isolated words on the other rails still lie outside
+$2O$. The first C presents $(V_1,-J,1+j^4,-1-j^4)$ at row 1.
+The gaps are $1,1+j^4$ since $V_1+J=2$. The second gap has norm
+$1+\varphi=T^{-1}\ne T$, so B1 fails and B2 acts. These preparations
+have $Q=20,M=380$ but $D=-2$ and $D=2$. This collision example rules
+out deciding occurrence by $Q,M$ alone. The current example already
+agrees on the full accounts.
+
+[Proof audit and exact orbit replays](../probes/P-H3-MULTIPLIER-NORM-STOCK-1/RESULT.md)
 
 ### H3-REFERENCE-CIRCULATION [T]
 
