@@ -1,0 +1,10 @@
+multipliers: residue field PASS, pairs 8 histories 96 ticks 576 active B1/B2 1529 1520 PASS
+excluded multipliers with an explicit failure 8 PASS
+cost at most three: words 31 ordered pairs 961 admitted cells 3721 active 400 PASS
+accounts reduced 35866 least M at reduced Q>=8,10,14: 64 80 176
+witnesses 24 M = 64, 80, 176 PASS
+exchange current input (Q,D) (16, 0) period 10 gains 0 active B []
+exchange current image (Q,D) (16, 0) period 10 gains 20 active B []
+exchange collision input (Q,D) (20, -2) period 16 gains 4 active B []
+exchange collision image (Q,D) (20, 2) period 16 gains 4 active B [(1, (0, 1), 2), (2, (0, 1), 1)]
+VERIFY PASS
