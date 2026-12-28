@@ -25,4 +25,25 @@ stderr_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 stderr_bytes: 0
 ```
 
-The aarch64 leg is the required GitHub job of the pull request.
+## Required GitHub leg
+
+```text
+status: PASS
+workflow_run_id: 52377475214
+run_attempt: 1
+job_id: 162009101605
+job_url: https://github.com/mathorn1973/twist-j/actions/runs/52377475214/job/162009101605
+event: pull_request
+tested_head_commit: e474093a3d1c0ec334537016a9e775b3dc48d6cd
+platform: GitHub-hosted runner image ubuntu-24.04-arm
+architecture: aarch64
+python: CPython 3.12.16
+verifier_sha256: a4d3d1b37bd00071791bc33578eeaeba70eed8b185f4f6bf538d1dd6b645f848
+stdout_sha256: a91c0a6ba659fbb4f6e1d23e618218620d7b6c6e6e05a5b268fcb8c773b64391
+verdict: VERIFY PASS
+```
+
+The [x86_64 job](https://github.com/mathorn1973/twist-j/actions/runs/52377475214/job/162009101122)
+printed the same two hashes in the same attempt. Both jobs and the aggregate
+passed. Adding this record leaves PREREG.md, verify.py and EXPECTED.txt
+unchanged.

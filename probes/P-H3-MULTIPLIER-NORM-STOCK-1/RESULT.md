@@ -20,7 +20,14 @@ $(Q,D)=(16,0)$ and zero linear sums, yet only the image ever has a gain.
 
 The [exact output](EXPECTED.txt) covers 96 histories with 3,049 active B, eight
 excluded multiplier pairs, 35,866 reduced accounts, 24 attaining cases and four
-complete orbits. See the [run record](RUN.md).
+complete orbits. The output is byte-identical on x86_64 and aarch64. See the
+[run record](RUN.md).
+
+**Convention.** An ordered matched pair runs from its tail, at a coordinate of
+the parity of the matching bit, to its head, one step further. In the field
+with M = 176 the tail carries $1-\bar\rho$ and the head carries
+$1+\bar\rho$ together with CLK $=J$ and CORR $=-J$. With the two radiation
+words at the tail instead, B is not active in the first tick.
 
 The statements for all fields follow from the proofs, not from these samples.
 The proofs have not yet had an independent reading, which is required before
