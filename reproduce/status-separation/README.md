@@ -1399,3 +1399,14 @@ layer gates remain byte identical. The audit checks status separation
 and evidence custody. The proofs are in sections 2 and 10 of the Canon.
 
 Expected result: 293/293.
+
+## Public Canon v124
+
+Seven new checks bind the three H3 theorems to the full five-file probe
+and its seven premise edges. The earlier 293 checks read the exact v123
+view. The new checks distinguish constant sector factors from general
+symmetries, the invariant M from scalar Q, and agreement on the full
+accounts from agreement on Q and M alone. The 25 live questions and
+all 28 gates are unchanged. Section 2 contains the proofs.
+
+The expected result is 300/300.

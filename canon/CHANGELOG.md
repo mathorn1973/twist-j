@@ -1,5 +1,22 @@
 # Canon changelog (public series)
 
+## Public Canon v124
+
+Section 2 classifies the constant matter and radiation multipliers
+that commute with the H3 tick. The least invariant stock M is 64 for
+a nonzero scalar C head gain, 80 for an active B and 176 for both
+on one orbit. These minima complement the scalar Q bounds 8, 10 and 14.
+Two complete-orbit examples show how exchanging the embeddings of
+the preparation can change which events occur under the same law.
+
+The three theorems concern L1. All 661 previous registry rows, 25 live
+questions and 28 gates are unchanged. No physical dictionary is added.
+
+<!-- BEGIN GENERATED CURRENT COUNTS -->
+Registry snapshot: 664 claims; 0 T-LOCK, 503 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 55.
+<!-- END GENERATED CURRENT COUNTS -->
+
 ## Public Canon v123
 
 Section 2 gives the full one-contact current set in H3. A nonzero
@@ -14,10 +31,8 @@ MINIMAL-READ-DERIVATION remains O and STOP. The inventory includes nine
 additional reproductions stored with non-canonical notes. No registered
 claim relies on those nine.
 
-<!-- BEGIN GENERATED CURRENT COUNTS -->
 Registry snapshot: 661 claims; 0 T-LOCK, 500 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 55.
-<!-- END GENERATED CURRENT COUNTS -->
 
 ## Public Canon v122
 
