@@ -17,7 +17,8 @@ keeps its norm and every row its accounts. The first change then occurs at $11D_
 even $L$ and at $19D_L$ for odd $L$. So these data do not determine its time.
 
 The [exact output](EXPECTED.txt) covers 204 free columns with $L\le3$ and complete
-fields up to the first change for $L\le2$. See the [run record](RUN.md).
+fields up to the first change for $L\le2$. The output is
+byte-identical on x86_64 and aarch64. See the [run record](RUN.md).
 
 **Limits.** The statements for every $L$ rest on the proofs. The initial bit
 and the factor three are needed. At $L=1$ bit one gives tick 9 and amplitude 2 gives
