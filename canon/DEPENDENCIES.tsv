@@ -1291,3 +1291,5 @@ H3-INVARIANT-STOCK-MINIMA	H3-JOINT-COLLISION-STOCK	REQUIRES	An active B costs at
 H3-INVARIANT-STOCK-MINIMA	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 gives positivity of Q off zero and fixes the account, torus sizes and matching bit used by each attaining field.
 H3-EMBEDDING-EXCHANGE-OCCURRENCE	H3-SECTOR-MULTIPLIER-CLASSIFICATION	REQUIRES	The definitions of Q, D and M from Qh=a+b phi fix the comparison under the substitution phi -> 1-phi.
 H3-EMBEDDING-EXCHANGE-OCCURRENCE	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 fixes the coefficients, guard order and matching at every step of both orbit comparisons.
+H3-ADAPTIVE-TREE	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 fixes the alternating matchings, parity test, ordered B branches, inverse and conserved accounts used in the tree construction.
+H3-ONE-WORD-TWO-QUESTIONS	H3-FUNDED-LONGWAVE-SECTOR	REQUIRES	Part 1 gives the word cost, integer bound, unchanged tick and full accounts for the complete finite orbits and the two-reference enumeration.
