@@ -14,8 +14,6 @@ verifier_sha256: 415760cf81a9c620939c68121a6df538459e6a5c0c2bb31cbe2349c252cecce
 command: python3 probes/P-H3-DYADIC-RETURN-1/verify.py
 ```
 
-## Local formal leg
-
 ```text
 platform: Ubuntu 24.04.5 LTS
 architecture: x86_64
@@ -30,8 +28,4 @@ stderr_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 stderr_bytes: 0
 ```
 
-## Required GitHub leg
-
-```text
-status: PENDING
-```
+The required GitHub runs on x86_64 and aarch64 are pending.
