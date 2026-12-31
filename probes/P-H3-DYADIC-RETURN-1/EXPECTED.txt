@@ -1,0 +1,15 @@
+units 1+rho^a, a=1..4: PASS; rho^5=1 True
+rings K 0 t_K 1 followed nonzero 24 mirror 24 all even 12 both bits 12 failing fields skipped 59 PASS
+rings K 1 t_K 9 followed nonzero 24 mirror 24 all even 12 both bits 12 failing fields skipped 181 PASS
+rings K 2 t_K 41 followed nonzero 24 mirror 24 all even 12 both bits 12 failing fields skipped 520 PASS
+rings K 3 t_K 169 followed nonzero 24 mirror 24 all even 12 both bits 12 failing fields skipped 787 PASS
+family K 0 Q 8 first return 1 period 2 PASS
+family K 1 Q 32 first return 9 period 18 PASS
+family K 2 Q 128 first return 41 period 82 PASS
+family K 3 Q 512 first return 169 period 338 PASS
+family K 4 Q 2048 first return 681 period 1362 PASS
+joint matter K=1,3 first return 1521 period 3042 PASS
+joint radiation K=1,3 first return 1521 period 3042 PASS
+lone words K=0,1,3 cases 72 PASS
+lone words 4w cases 24 t_2 = 41 first return 169 period 338 PASS
+VERIFY PASS
