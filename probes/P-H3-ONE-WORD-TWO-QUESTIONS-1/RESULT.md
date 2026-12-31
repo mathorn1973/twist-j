@@ -23,7 +23,8 @@ at a fixed tick changes the form that is answered.
 are all words with $q=28$ on which B is active with both references.
 
 The [exact output](EXPECTED.txt) lists the complete orbits, replacements and
-enumeration. See the [run record](RUN.md).
+enumeration. The
+output is byte-identical on x86_64 and aarch64. See the [run record](RUN.md).
 
 **Limits.** This is a finite result for the listed preparations and one choice per
 run. With initial bit 1 and $t=+$ the state returns after two ticks without a
