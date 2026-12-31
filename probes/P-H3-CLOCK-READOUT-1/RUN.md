@@ -14,8 +14,6 @@ verifier_sha256: 07d70d0e375b3df42d0cf916ef6bc7c202338b2027fffb9f3613dd1b412cfac
 command: python3 probes/P-H3-CLOCK-READOUT-1/verify.py
 ```
 
-## Local formal leg
-
 ```text
 platform: Ubuntu 24.04.5 LTS
 architecture: x86_64
@@ -30,8 +28,4 @@ stderr_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 stderr_bytes: 0
 ```
 
-## Required GitHub leg
-
-```text
-status: PENDING
-```
+The required GitHub runs on x86_64 and aarch64 are pending.
