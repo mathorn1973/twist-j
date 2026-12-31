@@ -1,0 +1,20 @@
+local identities, both orientations and both answers: PASS
+layout D 0 torus 8 10 sites measured 1 Q 114 PASS
+layout D 1 torus 24 10 sites measured 3 Q 1847 PASS
+layout D 2 torus 24 30 sites measured 7 Q 5313 PASS
+layout D 3 torus 76 30 sites measured 15 Q 15065 PASS
+layout D 4 torus 76 82 sites measured 31 Q 34569 PASS
+layout D 5 torus 166 82 sites measured 63 Q 77367 PASS
+layout D 6 torus 166 170 sites measured 127 Q 162963 PASS
+layout D 7 torus 356 170 sites measured 255 Q 343630 PASS
+layout D 8 torus 356 362 sites measured 511 Q 704964 PASS
+layout D 9 torus 726 362 sites measured 1023 Q 1444687 PASS
+layout D 10 torus 726 730 sites measured 2047 Q 2924133 PASS
+orbits D 0 all inputs 2 periods 10 to 10 PASS
+orbits D 1 all inputs 8 periods 50 to 100 PASS
+orbits D 2 all inputs 128 periods 90 to 190 PASS
+orbits D 3 all paths 16 periods 260 to 390 PASS
+orbits D 4 all paths 32 periods 430 to 590 PASS
+sent word D 3 exchanged 48 removed 48 PASS
+initial bit 1 returns after 2 ticks without a second measurement 70 PASS
+VERIFY PASS
