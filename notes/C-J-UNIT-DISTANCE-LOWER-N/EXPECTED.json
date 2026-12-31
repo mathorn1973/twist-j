@@ -1,0 +1,187 @@
+{
+  "algebra_cases": 2401,
+  "complete_unit_enumerations": [
+    {
+      "D": 1,
+      "complete_box_bound": 1,
+      "directions": 10
+    },
+    {
+      "D": 2,
+      "complete_box_bound": 3,
+      "directions": 10
+    },
+    {
+      "D": 5,
+      "complete_box_bound": 8,
+      "directions": 10
+    },
+    {
+      "D": 11,
+      "complete_box_bound": 17,
+      "directions": 90
+    }
+  ],
+  "complete_window_audit": {
+    "D": 1,
+    "W3_points": 301,
+    "W4_points": 891,
+    "all_arcs": 6280,
+    "all_pairs_agree": true,
+    "edges": 3140,
+    "inner_arcs": 3010
+  },
+  "families": [
+    {
+      "D": 1,
+      "core_cube_points": 1,
+      "corner_direction_checks": 160,
+      "cube_M": 0,
+      "directions": 10,
+      "edge_lower_bound": 5,
+      "m": 0,
+      "outer_points_lower_bound": 81,
+      "outer_points_upper_bound": 28561
+    },
+    {
+      "D": 11,
+      "core_cube_points": 83521,
+      "corner_direction_checks": 1440,
+      "cube_M": 8,
+      "directions": 90,
+      "edge_lower_bound": 3758445,
+      "m": 1,
+      "outer_points_lower_bound": 279841,
+      "outer_points_upper_bound": 395254161
+    },
+    {
+      "D": 341,
+      "core_cube_points": 68184176641,
+      "corner_direction_checks": 12960,
+      "cube_M": 255,
+      "directions": 810,
+      "edge_lower_bound": 27614591539605,
+      "m": 2,
+      "outer_points_lower_bound": 217611987121,
+      "outer_points_upper_bound": 363025382900625
+    },
+    {
+      "D": 13981,
+      "core_cube_points": 193408947238031281,
+      "corner_direction_checks": 116640,
+      "cube_M": 10485,
+      "directions": 7290,
+      "edge_lower_bound": 704975612682624019245,
+      "m": 3,
+      "outer_points_lower_bound": 611413538104738161,
+      "outer_points_upper_bound": 1025639558097930406801
+    },
+    {
+      "D": 852841,
+      "core_cube_points": 2678160745209829542866641,
+      "corner_direction_checks": 1049760,
+      "cube_M": 639630,
+      "directions": 65610,
+      "edge_lower_bound": 87857063246608458153740158005,
+      "m": 4,
+      "outer_points_lower_bound": 8464343586240762713327121,
+      "outer_points_upper_bound": 14200779802835782846134900625
+    }
+  ],
+  "generators": [
+    {
+      "conjugate_zero_roots": [
+        9,
+        3,
+        4,
+        5
+      ],
+      "p": 11,
+      "pi": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "roots_mod_p": [
+        3,
+        4,
+        5,
+        9
+      ]
+    },
+    {
+      "conjugate_zero_roots": [
+        8,
+        16,
+        2,
+        4
+      ],
+      "p": 31,
+      "pi": [
+        -2,
+        -2,
+        1,
+        1
+      ],
+      "roots_mod_p": [
+        2,
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "conjugate_zero_roots": [
+        18,
+        10,
+        37,
+        16
+      ],
+      "p": 41,
+      "pi": [
+        -2,
+        -1,
+        0,
+        2
+      ],
+      "roots_mod_p": [
+        10,
+        16,
+        18,
+        37
+      ]
+    },
+    {
+      "conjugate_zero_roots": [
+        9,
+        58,
+        20,
+        34
+      ],
+      "p": 61,
+      "pi": [
+        -2,
+        -2,
+        1,
+        0
+      ],
+      "roots_mod_p": [
+        9,
+        20,
+        34,
+        58
+      ]
+    }
+  ],
+  "limitations": [
+    "No enumeration of W(3,341) or W(4,341).",
+    "Completeness of structural U_341 uses the written classification.",
+    "Asymptotics are proved in the text, not established by finite tests.",
+    "One author/session and one architecture; no human review."
+  ],
+  "scientific_status": "INTERNAL / NON-CANONICAL / candidate-C",
+  "source_commit": "6805cfdbf9d0698b32e3b290b0b0e0baaa1559a9",
+  "status": "PASS",
+  "verifier_sha256": "98b2e8e8a2247e56fe9a1ea05758f128956b8cf4fed8e28538149518b1ad14a0"
+}
