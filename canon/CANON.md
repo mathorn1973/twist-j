@@ -1,6 +1,6 @@
-# TWIST-J Public Canon v124
+# TWIST-J Public Canon v125
 
-**Release identity.** Public Canon v124. Normative authority and activation
+**Release identity.** Public Canon v125. Normative authority and activation
 state are declared exclusively by [STATUS.md](../STATUS.md). An identical
 tree on any other ref is a release candidate, not a second authority.
 
@@ -19397,6 +19397,269 @@ out deciding occurrence by $Q,M$ alone. The current example already
 agrees on the full accounts.
 
 [Proof audit and exact orbit replays](../probes/P-H3-MULTIPLIER-NORM-STOCK-1/RESULT.md)
+
+### H3-ADAPTIVE-TREE [T]
+
+An answer can decide where the next write occurs. For every integer
+$D\geq0$ there is an even H3 torus with a complete binary tree of depth
+$D$. Prepare an arbitrary sign at each of its $2^{D+1}-1$ nodes and start
+with matching bit zero. The unchanged L1 law reads just the $D+1$ signs
+on one path. At each branching node its sign chooses the next child.
+Unselected nodes stay fixed. All answers coexist for exactly nine
+consecutive states per period. The first return of the field and bit is
+
+$$
+P=10+\sum_{\text{selected edges}}(8m+2[d=-]),
+$$
+
+where $m$ is the edge length and $d$ its sign. Brackets give 1 when
+the enclosed condition holds and 0 otherwise. Each visited node has two
+active B events, a write and a release. Here a reading means the branch
+of a write recorded in the right pair of words.
+
+#### A sign-independent layout
+
+Use part 1 of the native law above. Write a cell as $(a,b,c,w)$ in
+rail order and each word in the basis $1,j,j^2,j^3$. At even depth the local input
+and output are $(c,w)$. At odd depth use $(-w,-c)$. The latter change
+fixes the right half-gap and negates its centre, so it commutes with B.
+A common sign and reversal of the two endpoints each commute with C.
+
+    V=(0,-2,-1,0)      A=(J+I)V      B0=(I-J)V
+    L=(0,-1,-1,1)      O*=L-2V       G=((1,1,1,-1),(1,1,0,0))
+
+    d   R_d           S_d            W_d            W'_d
+    +   (1,0,0,0)     (-1,2,0,2)     (1,-4,-4,-2)   (-2,7,5,3)
+    -   (-1,0,1,3)    (1,2,-1,-1)    (5,8,7,1)      (-4,-5,-7,-3)
+
+Put $(A,dB_0)$ on the left of each node with sign $d$, $O_*$ on
+its local output and $-dB_0$ on rail $b$ at offset $(2,2)$. Place the
+root at $(0,0)$ with input $L$. Flipping a sign exchanges opposite
+words, preserving the initial accounts and every slot norm. Set all
+unspecified words to zero.
+
+Assign each node its possible arrival tick $t$, starting at 1 for the
+root. Put $G$ on the left rails of the vertical neighbour matched at
+$t+1$. The output rail is horizontal at even depth and vertical at odd
+depth. At a branching node the plus path goes towards the neighbour
+matched on that rail at $t+1$, the minus path the other way. Path $d$
+has odd length $m_d$. At distances 1 through $m_d$ place alternating
+$W_d,W'_d$ in the parent's sign convention. The last word occupies
+the child's input rail. Set $t'=t+m_d+[d=-]$ for that child.
+These assignments use edge labels alone. In particular, $t'$ has
+opposite parity to $t$ on the plus path and equal parity on the minus
+path, independently of any sign stored at the child.
+
+For $r$ levels left take $E(r)=0$ when $r\leq0$. Otherwise choose the
+smallest $m_d\geq E(r-2)+5$ congruent to 5 for plus or 1 for minus
+modulo 10. Set $E(r)=\max_d m_d+E(r-2)$. Before the auxiliary words,
+induction bounds the subtree extents along and across its output axis
+by $E(r),E(r-1)$. Thus each child subtree stays at least five places
+from the parent's incoming axis. Apply this separation again at each
+child. The auxiliary offsets extend at most two places forward or one
+back, leaving a gap of at least two between otherwise separate occupied
+coordinates. On the left rails only a node and its guard are neighbours.
+On the right rails neighbouring occupied slots lie along a single path
+or meet at its endpoint. Interior path sites have only one occupied
+right rail. An even translation and empty margins close the layout
+on an even torus without new contacts.
+
+#### The write and its reversal
+
+For local input $L$ the two half-gaps are $(JV,V)$ for plus and
+$(IV,V)$ for minus. B2 maps the first pair to $(V,JV)$ and B1 maps
+the second to $(V,IV)$ since $IJ=1$. Both give the same left half-gap
+$V$. The right words are now $(R_d,S_d)$. The opposite branch undoes
+the write.
+
+Read parity in coefficient order. Initially both left words have parity
+0011, distinct from the guard's 1111 and 1100. After writing, only
+$b$ for plus or $a$ for minus matches its guard. Direct substitution
+in C gives the common parities after zero through four contacts.
+
+    pair                    0    1    2    3    4
+    b and guard, +         1100 0010 1110 1101 1010
+    a and guard, -         1111 0010 1001 1100 0101
+    S+,W+                  1000 0111 0011 0010 1010
+    -L,W'+                 0111 1000 1100 1101 0101
+    S-,W-                  1011 0111 0100 0011 0101
+    -L,W'-                 0111 1011 1000 1111 1001
+
+Five contacts restore the pair since $\rho^5=1$. The other left word
+keeps the first parity of the row. Guard contacts at $t+1,t+3,\ldots$
+therefore permit B only at offsets 9 and 0 modulo 10. No listed parity
+is zero. An empty slot next to a listed word therefore stays empty.
+At the root, the first C therefore leaves the input $L$ in place and
+the first B writes there.
+
+Put $\beta=0111$, $\alpha_+=1000$ and $\alpha_-=1011$. At rest the
+path starts at $O_*$ with parity $\beta$ and alternates with
+$\alpha_d$. Waiting children have unequal right parities. Both
+$R_d$ and $S_d$ have parity $\alpha_d$. The emitted $S_d$ starts only
+path $d$ at $t+1+[d=-]$. The second outputs of $C(S_d,W_d)$ and $C(-L,W'_d)$
+are $-L$ and $S_d$. Successive edges advance one per tick and leave
+alternating parities behind. Since $m=m_d$ is odd, the child receives
+$-L$, locally $L$, and writes at $t'$. Its new input has parity
+$\alpha_+$ or $\alpha_-$, distinct from the preceding $\beta$.
+At the parent the right parities are now $\alpha_d,\beta$. A leaf
+has no outgoing path. After it writes, its input is blocked on the
+preceding edge by $\beta$ or is isolated at depth zero. Its right
+pair stays fixed until its release at $u=t+9$.
+
+Suppose the child releases at $u'$ with $u'-t'\equiv9\pmod{10}$.
+Its restored input faces the last edge at $u'+1$. Edge $k$ counted
+from the parent takes its four remaining contacts at
+
+$$
+u'+7(m-k)+i,\qquad i\in\{1,3,5,7\}.
+$$
+
+Indeed columns 2 through 4 of each path row exclude the external
+parities $\beta,\alpha_d$ and zero. On the first edge they also exclude
+$\alpha_{-d}$. These exclusions block premature B at the ends. The
+fifth contact restores the pair and the preceding edge can move on
+the next tick. Thus $S_d$ returns at $u'+7m$, at offset 9 modulo 10
+for plus or 8 for minus. In the latter case the output faces the
+other path and waits one tick. The parent releases at
+
+$$
+u=u'+7m+[d=-],\qquad u-t=(u'-t')+8m+2[d=-]\equiv9\pmod{10}.
+$$
+
+Induction restores all guards and paths by the root release at even
+tick $P$. The root retains $R_d\ne L$ at every intermediate cut, which
+proves minimality. Evaluate $h$ on $0,L,O_*,R_d$ and both entries at
+all five stages of the four path rows. Only $R_+$ gives 1 and only
+$R_-$ gives $8+7\varphi$. Checking both right rails therefore reads
+the whole path from the leaf write through its eighth successor.
+The leaf record disappears on the next tick. For instance, depth one
+has three prepared nodes. The plus path has length 5 and writes on
+tick 6 with first return 50. The minus path has length 11 and writes
+on tick 13 with first return 100.
+
+Immediately after a branching node writes, replace only $S_d$ by
+$S_{-d}$.
+The right parities at that node differ until the other child is reached.
+The forward calculation now writes there at $t+m_{-d}+[d=+]$. Replacing
+$S_d$ by zero instead stops all later B. Only left guard cycles remain,
+restoring the edited state in ten ticks. These edits can change the
+accounts. With initial bit one and root plus, or bit one at depth zero,
+tick 2 faces the empty guard side and no matching path. B reverses the
+write immediately. Each depth has its own prepared field. The construction
+selects a site and supplies no physical observer or probability law.
+
+[Proof audit and corrected half-gaps](../probes/P-H3-ADAPTIVE-TREE-1/RESULT.md)
+
+### H3-ONE-WORD-TWO-QUESTIONS [T]
+
+A stored sign can also select which property of one unchanged sample
+is read. This finite L1 result uses the 48 preparations below, one
+choice per run. For $r_+=-2$ and $r_-=-2\rho$ define the integer
+linear form
+
+$$
+\Pi(b,r)=\frac{q(b+r)-q(b-r)}2
+        =5\sum_i b_i r_i-\Big(\sum_i b_i\Big)\Big(\sum_i r_i\Big).
+$$
+
+The sums run over the four coefficients in the basis $1,j,j^2,j^3$.
+Take the four samples of cost $q(b)=28$ below. Their labels give the signs
+of the two forms in the order $r_+,r_-$.
+
+    xy    b_xy               Pi(b,r+)   Pi(b,r-)
+    ++    (-2,2,-2,0)           16         16
+    +-    (0,2,2,4)             16         -4
+    -+    (-2,-2,-4,-4)         -4         16
+    --    (2,4,2,0)             -4         -4
+
+#### Preparation and complete orbits
+
+Start with bit zero on the 4 by 8 torus. Coordinates are (column,row).
+Write $s=\pm1$ for the source sign and $b_S=s(-1,-1,3,2)$. In rail
+order $(a,b,c,w)$ use the following words and zero elsewhere.
+
+    site       a              b             c                w
+      (0,0)    0              0             (0,-1,-1,1)      0
+    S (0,1)    (-3,-1,-1,0)   b_S           (-2,-2,-2,-1)    (2,2,2,1)
+    P (0,2)    (-1,1,0,0)     (-1,3,0,2)    (1,0,2,3)        (0,0,-1,-1)
+    D (0,3)    (-1,1,2,1)     b_xy          (0,-1,-2,0)      (-2,-1,0,0)
+    M (0,4)    (3,0,0,1)      (1,0,-2,-1)   (1,0,2,3)        (0,-1,0,-1)
+      (0,5)    0              0             1                0
+      (0,6)    0              0             (0,-1,-2,0)      0
+      (3,1)    0              0             0                (0,-1,-1,-1)
+      (1,3)    0              0             0                (0,-1,-1,0)
+      (3,3)    0              0             0                (0,-1,-1,0)
+
+On rail $b$ in column 2 put the other three samples in any order at
+rows 0, 2 and 4, put $-b_S$ at row 6 and put 1 at each odd row.
+The $2\cdot4\cdot6$ choices all have $Q_m=(0,10,-3,3)$,
+$Q_r=(1,-8,-5,4)$, $Q_h=164+46\varphi$ and $Q=374$.
+
+The following finite calculation uses part 1 of the native law above.
+For each sign, sample and permutation, alternate the matchings starting
+at zero. Apply C before B, compare each complete state with the input
+including its bit, and stop at the first positive equality. Over
+$24\cdot26+24\cdot60=2064$ ticks the active sites in order and the
+values seen at the sample write are as follows. The number after each site
+is its tick.
+
+    s   active sites and ticks          post-C a_D   answer   first return
+    +   S1 P2 D3 D12 P19 S26              -2          x           26
+    -   S1 M7 D8 D17 M24 S60              -2 rho      y           60
+
+At tick 1 B2 for plus or B1 for minus leaves $c_S=(-1,0,-2,-1)$ or
+$(-2,-1,1,1)$ respectively. The relay at P or M precedes the sample
+write. The entire cell D stays fixed through tick 2 or 7. At tick 3
+or 8 only its $a$ changes under C. The right half-gap is $k=1-\rho$.
+The branch at site D is B2 for 16 and B1 for $-4$. In fact, for
+$u=(b-r)/2$ the two active branches B2 and B1 require respectively
+$h(u)=T h(k)=3-\varphi$ and $h(u)=T^{-1}h(k)=3+4\varphi$.
+Thus $q(u)=5$ or 10 and $\Pi(b,r)=q(b)+q(r)-4q(u)=36-4q(u)$.
+
+From tick 1 until just before return, $q(a_S)$ is 33 for plus and
+22 for minus, against 15 initially. The sample record is present in
+states 3 through 11 for $s=+$ and 8 through 16 for $s=-$, inclusive.
+In that interval $q(w_D)$ is 13 for a positive sample answer and 3 for
+a negative one. Outside it the value is 8. Thus both answers are readable together
+for nine states. With initial bit one and $s=+$, all 24 corresponding
+fields return in two ticks without a write at site D.
+
+#### Testing the choice
+
+For each of the eight triples $(s,x,y)$ fix the reserve order by the
+sample table, omitting the selected sample. Repeat the indicated
+portions of the calculation on these modified states.
+
+* After tick 1 replace one word at S by its counterpart for the opposite
+  source. Only replacing $c_S$ changes the reference and arrival time at site D.
+* Exchange $c_S$ with the zero $c$ at $(2,7)$ after tick 1 for either
+  sign or after tick 2 for minus. Each of these twelve swaps preserves
+  the accounts. Ten ticks restore the edited field and bit with no
+  active B, excluding every later write.
+* Immediately before tick 3 change $a_P$ to $(3,1,0,1)$ for plus,
+  or immediately before tick 8 change $a_M$ to $(-1,1,0,1)$ for minus.
+  Now the other reference arrives at the same tick. The answer changes
+  exactly when $x\ne y$.
+
+For example, the sample $(0,2,2,4)$ gives 16 with $-2$ and $-4$ with
+$-2\rho$. At tick 3 the last control changes its branch from B2 to B1
+without changing the sample or the tick. The single-word replacements
+need not preserve the accounts.
+
+#### Exhaustion at the stated cost
+
+Fix $k$ and require activity for both references. With
+$u=(b-r_+)/2$, the second test uses $u-k$ up to sign. Since $q(u)$
+is 5 or 10 and $\sum u_i^2\leq 2q(u)$, every $|u_i|\leq4$. For each
+of the $9^4$ tuples retain $u$ if both $h(u)$ and $h(u-k)$ belong to
+$\{3-\varphi,3+4\varphi\}$. This leaves just six values of $b=2u-2$,
+the four displayed samples and $(-4,-4,-4,0)$ of cost 48 and
+$(0,-2,0,0)$ of cost 8. Only the four samples lie at cost 28.
+
+The result gives one selected form per run. It implies no physical
+measurement, incompatibility of observables or selection of a decoder.
+
+[Finite proof, interventions and exact replay](../probes/P-H3-ONE-WORD-TWO-QUESTIONS-1/RESULT.md)
 
 ### H3-REFERENCE-CIRCULATION [T]
 

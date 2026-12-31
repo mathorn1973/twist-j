@@ -1410,3 +1410,14 @@ accounts from agreement on Q and M alone. The 25 live questions and
 all 28 gates are unchanged. Section 2 contains the proofs.
 
 The expected result is 300/300.
+
+## Public Canon v125
+
+The first 300 checks read the exact v124 inputs. Six more checks bind
+the two selection theorems to distinct five-file probes and to part 1
+of the native H3 law. One concerns the next site at any finite depth.
+The other concerns one form of a sample in 48 specified preparations.
+The earlier finite branch-choice result stays at C. The live frontier,
+layer gates and core selection are unchanged. Section 2 gives the proofs.
+
+The expected result is 306/306.
