@@ -664,13 +664,47 @@ class ArchitectureMapReportTests(unittest.TestCase):
         self.assertIn("176 for both on one orbit with no prescribed time gap", registry[minima]["scope"])
         self.assertIn("D changes from -2 to 2", registry[exchange]["scope"])
 
+    def test_v125_h3_selection_uses_only_the_native_law(self) -> None:
+        tree = "H3-ADAPTIVE-TREE"
+        word = "H3-ONE-WORD-TWO-QUESTIONS"
+        claims = {tree, word}
+        registry = {
+            r["claim_id"]: r for r in architecture.read_tsv(
+                ROOT / "canon/REGISTRY.tsv", architecture.REGISTRY_FIELDS
+            )
+        }
+        items = {
+            r["item_id"]: r for r in architecture.read_tsv(
+                ROOT / "canon/NORMATIVE.tsv", architecture.NORMATIVE_FIELDS
+            )
+        }
+        edges = architecture.read_tsv(
+            ROOT / "canon/DEPENDENCIES.tsv", architecture.DEPENDENCY_FIELDS
+        )
+        self.assertCountEqual(
+            [(r["item_id"], r["depends_on"], r["relation"]) for r in edges
+             if r["item_id"] in claims or r["depends_on"] in claims],
+            [(claim, "H3-FUNDED-LONGWAVE-SECTOR", "REQUIRES") for claim in claims],
+        )
+        for claim in claims:
+            with self.subTest(claim=claim):
+                item = items[claim]
+                self.assertEqual((item["item_type"], item["layer"], item["gate_ids"]),
+                                 ("THEOREM", "L1", ""))
+                self.assertEqual(registry[claim]["status"], "T")
+                self.assertEqual(registry[claim]["evidence"], f"probes/P-{claim}-1/RESULT.md")
+                self.assertNotIn(claim, self.report.transitive_architecture_dependents)
+        self.assertIn("for each finite depth", registry[tree]["scope"])
+        self.assertIn("48 listed 4 by 8", registry[word]["scope"])
+        self.assertEqual(registry["H3-WORD-BRANCH-CHOICE"]["status"], "C")
+
     def test_current_counts_match_the_public_summary(self) -> None:
         # audit(ROOT) reads this checkout, not the historical v10 map note.
-        # v124 adds three L1 theorems.
-        self.assertEqual(self.report.claims, 664)
+        # v125 adds two L1 theorems.
+        self.assertEqual(self.report.claims, 666)
         self.assertEqual(
             self.report.status_counts,
-            {"C": 55, "D": 62, "F": 19, "H": 2, "O": 23, "T": 503},
+            {"C": 55, "D": 62, "F": 19, "H": 2, "O": 23, "T": 505},
         )
         self.assertEqual(
             self.report.evidence_counts,
@@ -678,7 +712,7 @@ class ArchitectureMapReportTests(unittest.TestCase):
                 "none": 209,
                 "one-architecture": 9,
                 "recorded-audit": 31,
-                "two-architecture": 415,
+                "two-architecture": 417,
             },
         )
         self.assertFalse(self.report.count_mismatches)
