@@ -1,0 +1,12 @@
+free column L 0 D 1 period 2 cases 64 PASS
+free column L 1 D 9 period 18 cases 64 PASS
+free column L 2 D 41 period 82 cases 64 PASS
+free column L 3 D 169 period 338 cases 12 PASS
+clock 0104410221 period 20, word -1 at row 1 only at cut 10 PASS
+clock 0401140334 period 20, word -1 at row 1 only at cut 11 PASS
+residues modulo 3: only w=1 with h(d)=1 PASS
+contact L 0 Q 280 first change 10 mirrored 11 PASS
+contact L 1 Q 820 first change 90 mirrored 171 PASS
+contact L 2 Q 2980 first change 410 mirrored 451 PASS
+controls at L 1: bit one gives 9, amplitude 2 gives 1 PASS
+VERIFY PASS
