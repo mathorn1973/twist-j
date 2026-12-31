@@ -21,8 +21,8 @@ later B.
 
 The [exact output](EXPECTED.txt) covers all inputs for $D\le2$, all paths for
 $D=3,4$ and the layout for $D\le10$. In its layout lines "sites measured"
-counts the prepared nodes, of which one run measures $D+1$. See the
-[run record](RUN.md).
+counts the prepared nodes, of which one run measures $D+1$. The
+output is byte-identical on x86_64 and aarch64. See the [run record](RUN.md).
 
 **Limits.** The general statement rests on the written proof. Each depth needs
 its own prepared torus. With initial bit 1 and a positive first answer the state returns
