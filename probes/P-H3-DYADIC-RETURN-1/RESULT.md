@@ -18,7 +18,8 @@ such a line the periods are therefore unbounded.
 $2^Kw$ returns first at $t_K$. The lone word $4w$ returns only at 169, not at $t_2=41$.
 
 The [exact output](EXPECTED.txt) covers rings and the family for small $K$, joint
-runs and lone words. See the [run record](RUN.md).
+runs and lone words. The output is
+byte-identical on x86_64 and aarch64. See the [run record](RUN.md).
 
 **Limits.** The general statements rest on the proofs. The test is sufficient,
 and its necessity is open here. Fields with both sectors nonzero can activate B and lie outside
