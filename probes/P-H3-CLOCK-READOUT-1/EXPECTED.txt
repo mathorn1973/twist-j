@@ -1,0 +1,10 @@
+family states 1600 both directions [800, 800] PASS
+Z = Z* f^h and Z gains f on all states; rows h [5, 0, 5, 0, 19, 4, 19, 4] PASS
+frequencies: four present on the matching port, only -1/j absent on the other PASS
+one fixed seven-cut reader gives Z on all states PASS
+no reader with 6 cuts, either direction sets 19000 PASS
+no reader with 3 cuts, direction supplied sets 500 PASS
+bit rule on all states; distinct records of 10, 11, 12 bits [70, 74, 80] PASS
+eleven equal bits from cut one, h 8 and 9: 000000000000 000000000001 PASS
+eleven pairs defeat every binary function at distances 1 to 5 PASS
+VERIFY PASS
