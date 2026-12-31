@@ -1,5 +1,5 @@
 TWIST-J theorem/dictionary separation audit
-historical guards: exact reconstructed v123, v122, v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v124
+historical guards: exact reconstructed v124, v123, v122, v121, v120, v119, v118, v117, v116, v115, v114, v113, v112, v111, v110, v109, v108, v107, v106, v105, v104, v103, v102, v101, v100, v99, v98, v97, v96, v95, v94, v93, v92, v91, v90, v89, v88, v87, v86 and v85; current boundary: v125
 exact algebra and finite computations remain distinct from physical readings
 
 PASS 01 COUNTS     registry and companion-ledger counts match Public Canon v85
@@ -302,5 +302,11 @@ PASS 297 V124-SECTORS constant factors preserve parity and resonance under the s
 PASS 298 V124-MINIMA the joint M bound requires both events on one orbit with no prescribed time gap
 PASS 299 V124-EXCHANGE only the current example matches the full accounts of the two preparations
 PASS 300 V124-BOUNDARY no mass assignment, new dictionary, gate or change to a live question
+PASS 301 V125-PRIOR-BYTES all v124 inputs restored for 300 historical guards
+PASS 302 V125-CLAIM-LEDGERS two L1 theorems each use the native H3 law alone
+PASS 303 V125-EVIDENCE distinct complete probes, exact scope hashes and declaration events
+PASS 304 V125-TREE  separate finite depths, selected sites, nine states and the matching bit
+PASS 305 V125-WORD  one selected form, fixed references and the 48 prepared fields
+PASS 306 V125-BOUNDARY the earlier finite result, dictionaries, gates and live questions are unchanged
 
-RESULT 300/300 ALL PASS
+RESULT 306/306 ALL PASS

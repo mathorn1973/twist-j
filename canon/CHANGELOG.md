@@ -1,5 +1,23 @@
 # Canon changelog (public series)
 
+## Public Canon v125
+
+Section 2 asks what a stored answer can select under the H3 tick.
+On a prepared binary tree it selects the next site. Each finite depth
+has a construction, and all answers on the chosen path can be read
+together for nine states. In a separate family of 48 preparations it
+selects one of two linear forms of the same word. A change of reference
+at a fixed tick separates the choice of form from the arrival time.
+
+Both theorems are at L1. The second covers one choice per run.
+All 664 earlier registry rows, 25 live questions and 28 gates are
+unchanged. Neither construction assigns physical meaning to the read.
+
+<!-- BEGIN GENERATED CURRENT COUNTS -->
+Registry snapshot: 666 claims; 0 T-LOCK, 505 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
+Reproduction witnesses: 55.
+<!-- END GENERATED CURRENT COUNTS -->
+
 ## Public Canon v124
 
 Section 2 classifies the constant matter and radiation multipliers
@@ -12,10 +30,8 @@ the preparation can change which events occur under the same law.
 The three theorems concern L1. All 661 previous registry rows, 25 live
 questions and 28 gates are unchanged. No physical dictionary is added.
 
-<!-- BEGIN GENERATED CURRENT COUNTS -->
 Registry snapshot: 664 claims; 0 T-LOCK, 503 T, 62 D, 55 C, 2 H, 23 O, 19 F; 25 live H/O.
 Reproduction witnesses: 55.
-<!-- END GENERATED CURRENT COUNTS -->
 
 ## Public Canon v123
 
