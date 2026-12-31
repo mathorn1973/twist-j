@@ -20,7 +20,8 @@ nonconstant binary function of the exponent difference, some two states with
 equal bit, equal sum and different $h$ agree on eleven cuts.
 
 The [exact output](EXPECTED.txt) covers all 1600 states, 19,500 sets of times modulo 41
-and the eleven pairs against all 32 functions. See the [run record](RUN.md).
+and the eleven pairs against all 32 functions. The output is
+byte-identical on x86_64 and aarch64. See the [run record](RUN.md).
 
 **Limits.** The statements hold for this family only. Nonlinear readers and
 adaptive times are outside the seven-cut bound. $h_R-h_L$ is a
