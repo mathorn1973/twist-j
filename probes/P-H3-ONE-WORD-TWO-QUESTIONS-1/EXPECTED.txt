@@ -1,0 +1,5 @@
+words with an active branch for both references 6 with q = 28 4 PASS
+complete orbits 48 Q 374 periods 26 and 60 PASS
+exchange of the record c 8 of a, b or w 24 record moved away 12 reference exchanged at a fixed tick 8 PASS
+initial bit 1 with t = +: period 2, no second measurement 24 PASS
+VERIFY PASS
